@@ -387,6 +387,12 @@
       ]
     },
     {
+      "text": "REVISIONES DE LECCION",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:271"
+      ]
+    },
+    {
       "text": "Recursos de estudio por capítulo en un solo lugar accesible.",
       "usedAt": [
         "scripts/build-resource-hub.mjs:254"
@@ -417,12 +423,6 @@
       "text": "Revisiones de capítulo",
       "usedAt": [
         "scripts/build-resource-hub.mjs:276"
-      ]
-    },
-    {
-      "text": "Revisiones de la lección",
-      "usedAt": [
-        "scripts/build-resource-hub.mjs:271"
       ]
     },
     {

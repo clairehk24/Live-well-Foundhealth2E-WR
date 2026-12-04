@@ -268,7 +268,7 @@ function renderInicioPage(model) {
           <p>Las tarjetas de vocabulario muestran definiciones y permiten cambiar de idioma y reproducir el audio.</p>
         </article>
         <article class="resource-collection">
-          <p class="resource-collection__eyebrow">Revisiones de la lección</p>
+          <p class="resource-collection__eyebrow">REVISIONES DE LECCION</p>
           <h3>${model.counts.lessons} revisiones de lección</h3>
           <p>Completa los espacios en blanco y comprueba tus respuestas, muéstralas o vuelve a empezar.</p>
         </article>

@@ -33,12 +33,12 @@ These hub strings have no Spanish control equivalent in the inspected Foundation
 | No se encontraron preguntas de repaso para este capítulo. | scripts/build-resource-hub.mjs:456 |
 | No se encontraron términos para esta lección. | scripts/build-resource-hub.mjs:351 |
 | No se pudo reproducir el audio. Inténtalo de nuevo. | site/resource-hub.js:92 |
+| REVISIONES DE LECCION | scripts/build-resource-hub.mjs:271 |
 | Recursos de estudio por capítulo en un solo lugar accesible. | scripts/build-resource-hub.mjs:254 |
 | Recursos de las lecciones | scripts/build-resource-hub.mjs:331 |
 | Reproducir | site/resource-hub.js:123, site/resource-hub.js:161, site/resource-hub.js:85, site/resource-hub.js:95 |
 | Reproducir audio: {word} | scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template |
 | Revisiones de capítulo | scripts/build-resource-hub.mjs:276 |
-| Revisiones de la lección | scripts/build-resource-hub.mjs:271 |
 | Saltar al contenido principal | scripts/build-resource-hub.mjs:559 |
 | Selecciona un capítulo | scripts/build-resource-hub.mjs:284 |
 | Siguiente → | site/resource-hub.js:214 |
