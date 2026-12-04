@@ -1,0 +1,1213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-7-5.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-7-5__0001__h1__L7">
+        <source>LESSON 7.5: Understanding Grief and Loss</source>
+        <target>LECCIÓN 7.5: Entender el duelo y la pérdida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0004__list-item__L15">
+        <source>bereavement</source>
+        <target>período de duelo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0005__list-item__L16">
+        <source>customs</source>
+        <target>costumbres</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0006__list-item__L17">
+        <source>grief</source>
+        <target>duelo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0007__list-item__L18">
+        <source>mourning</source>
+        <target>luto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0008__list-item__L19">
+        <source>rituals</source>
+        <target>rituales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0009__h3__L21">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0010__paragraph__L23">
+        <source>Death and dying are normal parts of the human experience. How different people experience and deal with death can differ based on things like their age, religious beliefs, and culture. Understanding how people experience grief and mourn losses can help you better cope with death and dying in your life.</source>
+        <target>La muerte y la agonía son partes normales de la experiencia humana. La manera en que diferentes personas experimentan y afrontan la muerte puede diferir en función de cosas como su edad, sus creencias religiosas y su cultura. Entender cómo las personas experimentan el dolor y hacen duelo por las pérdidas puede ayudarte a afrontar mejor la muerte y la agonía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0011__h3__L25">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0012__list-item__L27">
+        <source>Describe how children understand the concept of death.</source>
+        <target>Describir cómo entienden los niños el concepto de la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0013__list-item__L28">
+        <source>Explain how and why people might experience grief differently.</source>
+        <target>Explicar cómo y por qué las personas pueden experimentar el dolor de manera diferente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0014__list-item__L29">
+        <source>Compare and contrast grief and mourning.</source>
+        <target>Comparar y contrastar duelo y luto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0015__list-item__L30">
+        <source>Describe how cultural influences can affect our understanding or experience of grief and mourning.</source>
+        <target>Describir cómo las influencias culturales pueden afectar nuestro entendimiento o experiencia del duelo y el luto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0016__list-item__L31">
+        <source>Describe ways that customs and rituals may be part of the mourning.</source>
+        <target>Describir formas en que las costumbres y los rituales pueden ser parte del luto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0017__h3__L33">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0018__paragraph__L35">
+        <source>Communicating Support for Those in Grief (Social Awareness)</source>
+        <target>Comunicar apoyo a quienes están de duelo (conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0019__h3__L37">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0020__paragraph__L39">
+        <source>What experiences do you have with losing someone or something you loved and cared about? Reflect on your experience and the different emotions you felt during that time.</source>
+        <target>¿Qué experiencias tienes con la pérdida de alguien o algo que amabas y te importaba? Reflexiona sobre tu experiencia y las diferentes emociones que sentiste en ese momento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0021__h3__L41">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0022__paragraph__L43">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0023__h2__L47">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0024__paragraph__L51">
+        <source>**Sloane** was doing well in school and enjoying her social life when her mom was killed in a car accident. Her mom&apos;s death was sudden and shocking, and Sloane didn&apos;t know what to do or how to cope. Sloane&apos;s younger sister, Amber, had a hard time understanding that her mom wasn&apos;t coming home. Amber kept asking, &quot;When will mommy get home?&quot; Sloane never knew what to say and she would just start crying. She took some time off of school and she and Amber went to their church to talk to the pastor a few times. She appreciated the comfort he provided and she liked thinking about her mom being in a better place. Their dad also had a friend come over who lost a parent when he was young. Listening to his story, Sloane realized that she was coping with the loss of her mom in pretty healthy ways. She started to understand that grieving was going to take a long time and that she and Amber needed to accept the different emotions they experienced as normal and as part of the healing process. Have you ever thought about grief as something people might experience in really different ways?</source>
+        <target>A Sloane le estaba yendo bien en la escuela y disfrutaba de su vida social, cuando su mamá murió en un accidente automovilístico. La muerte de su madre fue repentina e impactante y Sloane no sabía qué hacer o cómo afrontarla. A la hermana menor de Sloane, Amber, le costaba entender que su madre no volvería a casa. Preguntaba constantemente, “¿Cuándo llegará mamá a casa?” Sloane nunca sabía qué responder y se ponía a llorar. Se tomó un tiempo sin ir a la escuela y ella y Amber fueron a su iglesia a hablar con el pastor varias veces. Apreciaba el consuelo que le brindaba y le gustaba pensar que su mamá estaba en un lugar mejor. Su padre también hizo venir a un amigo que perdió a uno de sus padres cuando era joven. Cuando escuchó su historia, Sloane se dio cuenta de que estaba afrontando la pérdida de su mamá de forma bastante saludable. Empezó a entender que el duelo iba a llevar mucho tiempo y que ella y Amber debían aceptar las diferentes emociones que sentían como algo normal y como parte del proceso de sanación. ¿Alguna vez pensaste en el duelo como algo que las personas pueden experimentar de formas realmente diferentes?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0025__image-alt__L54">
+        <source>Decorative.</source>
+        <target>Decorativo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0026__h2__L59">
+        <source>Understanding Death</source>
+        <target>Entender la muerte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0027__paragraph__L61">
+        <source>Death is a natural and an unavoidable part of life. We will all experience the death of loved ones, and, eventually, we ourselves will die. Our understanding of death develops as we grow and age, and we process and react to death differently across the lifespan. How we understand death depends on our ability to comprehend four concepts:</source>
+        <target>La muerte es una parte natural e inevitable de la vida. Sufriremos la muerte de seres queridos y, eventualmente, nosotros también moriremos. Nuestra comprensión de la muerte se desarrolla a medida que crecemos y envejecemos, y procesamos y reaccionamos a la muerte de manera diferente a lo largo de la vida. La manera en que entendemos la muerte depende de nuestra capacidad de comprender cuatro conceptos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0028__list-item__L63">
+        <source>Irreversibility (death as permanent)</source>
+        <target>Irreversibilidad (la muerte como permanente)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0029__list-item__L64">
+        <source>Finality (all functioning ceases)</source>
+        <target>Finitud (todo el funcionamiento cesa)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0030__list-item__L65">
+        <source>Inevitability (certainty that all living things die)</source>
+        <target>Inevitabilidad (certeza de que todos los seres vivos mueren)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0031__list-item__L66">
+        <source>Causality (the general causes of death)</source>
+        <target>Causalidad (las causas generales de la muerte)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0032__h3__L68">
+        <source>Young Children and Death</source>
+        <target>Los niños de corta edad y la muerte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0033__paragraph__L70">
+        <source>Infants and toddlers are not yet developed enough to understand the concept of *death*, but they can react to others&apos; emotions. By the time a child reaches preschool, they view death as temporary. Children at this age only understand concrete and clear concepts, so when talking with a young child about death, be direct and avoid saying &quot;They have gone to sleep.&quot; A child understands this to mean the person has gone to bed and will be getting up again. Young children will often ask when the person is coming back again. Therefore, communication about the death may need to be repeated over a period of time.</source>
+        <target>Los bebés y los niños pequeños no son suficientemente maduros para comprender el concepto de la *muerte*, pero pueden reaccionar ante las emociones de los demás. Para cuando un niño llega a la edad preescolar, ve la muerte como algo temporal. Los niños de esta edad solo entienden conceptos claros y concretos, así que, al hablar con un niño de corta edad sobre la muerte, hay que ser directo y evitar decir “Se fue a dormir”. Un niño entiende que esto significa que la persona se ha ido a la cama y que volverá a levantarse. Los niños de corta edad suelen preguntar cuándo regresa la persona. Por lo tanto, la comunicación acerca de la muerte tal vez deba repetirse durante un tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0034__h3__L72">
+        <source>School-Age Children and Death</source>
+        <target>Los niños en edad escolar y la muerte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0035__paragraph__L74">
+        <source>Elementary-age children may not yet understand death as irreversible, and they may not grasp what causes death to occur. Children of this age will often think they did something to make the deceased person go away and may need to be comforted and reassured. Children will also take cues from adults — if they see adults coping with the loss in productive ways, they will process their grief better as well.</source>
+        <target>Los niños de escuela primaria tal vez aún no entiendan la muerte como algo irreversible, y posiblemente no entiendan qué provoca la muerte. Los niños de esta edad suelen pensar que hicieron algo para que la persona fallecida se vaya y pueden necesitar ser consolados y tranquilizados. Los niños también captan señales de los adultos; si los ven afrontar la pérdida de maneras productivas, también procesarán mejor su duelo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0036__h3__L76">
+        <source>Teens and Death</source>
+        <target>Los adolescentes y la muerte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0037__paragraph__L78">
+        <source>Adolescents understand death just as adults do. Many adolescents have not experienced a significant loss, however, and may not feel comfortable talking about death or sharing how they are feeling when someone dies. Experiencing a loss during these years can also trigger questions about the meaning of life. Patience and opportunities to talk openly and in safe spaces are important for processing grief at this age.</source>
+        <target>Los adolescentes entienden la muerte igual que los adultos. Sin embargo, muchos adolescentes no han experimentado una pérdida significativa y pueden no sentirse cómodos hablando sobre la muerte o compartiendo cómo se sienten cuando alguien muere. Experimentar una pérdida durante estos años también puede desencadenar preguntas sobre el sentido de la vida. La paciencia y las oportunidades para hablar abiertamente y en espacios seguros son importantes para procesar el duelo a esta edad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0038__h3__L80">
+        <source>Older Adults and Death</source>
+        <target>Los adultos mayores y la muerte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0039__paragraph__L82">
+        <source>Older adults experience loss more frequently as peers die, and they also experience smaller losses around declining health or independence. It is important for older adults to have social support and connections so that they can process losses while also engaging fully in life.</source>
+        <target>Los adultos mayores experimentan la pérdida con más frecuencia a medida que mueren sus pares, y también experimentan pérdidas menores en torno al deterioro de la salud o la independencia. Es importante que los adultos mayores tengan apoyo y conexiones sociales para que puedan procesar las pérdidas y a la vez participar plenamente de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0040__h2__L84">
+        <source>Experiencing Grief</source>
+        <target>Experimentar el duelo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0041__paragraph__L86">
+        <source>Everyone eventually experiences losses in their lives. **Grief** refers to the internal emotions a person experiences when coping with loss. You can experience grief for anything that you have an emotional connection to — loss of a loved one, loss of a family pet, loss of a job, loss of independence — to name a few.</source>
+        <target>Todo el mundo experimenta eventualmente pérdidas en su vida. El **duelo** se refiere a las emociones internas que experimenta una persona cuando afronta una pérdida. Puedes experimentar duelo por cualquier cosa con la que tengas una conexión emocional, como la pérdida de un ser querido, la pérdida de una mascota de la familia, la pérdida de un trabajo, la pérdida de la independencia, por nombrar solo unas cuantas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0042__paragraph__L88">
+        <source>When the loss is significant, like the death of a loved one, grief can be experienced for a long time. It is common to experience grief related to a death for several years around holidays, birthdays, and special events when reminders and memories of the loved one are elevated. It is important to experience grief and to talk about feelings of loss. People generally experience a range of emotions with grief, and everyone experiences grief differently (see table 7.2). There is no single way to grieve a loss. Most people experience several stages of emotions as they move through the grieving process (see figure 7.17). People may experience these emotions in different ways and in different orders. It is important to allow the feelings to happen and to understand that they are a normal part of managing the emotional pain of losing someone or something you care about. The process of grieving is natural, and it is not the same thing as depression or mental illness.</source>
+        <target>Cuando la pérdida es significativa, como la muerte de un ser querido, se puede experimentar duelo durante mucho tiempo. Es común sentir el duelo durante varios años en la época de las fiestas, fechas de cumpleaños y en eventos especiales donde aumentan los recordatorios y los recuerdos del ser querido. Es importante atravesar el duelo y hablar acerca de los sentimientos de pérdida. En general, las personas atraviesan una serie de emociones con el duelo, y cada uno lo vive de manera diferente (tabla 7.2). No hay una sola manera de llorar una pérdida. La mayoría de las personas atraviesan varias etapas de emociones a medida que avanzan en el proceso del duelo (figura 7.17). Las personas pueden experimentar estas emociones de diferentes formas y en diferentes órdenes. Es importante dejar que los sentimientos se manifiesten y comprender que son una parte normal de manejar el dolor emocional de perder a alguien o algo que te importa. El proceso del duelo es natural, y no es lo mismo que una depresión o una enfermedad mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0043__figure-caption__L90">
+        <source>Table 7.2 Types of Grief</source>
+        <target>Tabla 7.2 Tipos de duelo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0044__table-cell__L92">
+        <source>Type</source>
+        <target>Tipo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0045__table-cell__L92">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0046__table-cell__L94">
+        <source>Anticipatory</source>
+        <target>Anticipado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0047__table-cell__L94">
+        <source>This type of grief can happen before the loss occurs. For example, you can feel grief if someone is terminally ill before the death happens.</source>
+        <target>Este tipo de duelo se puede producir antes de que ocurra la pérdida. Por ejemplo, puedes sentir dolor si alguien tiene una enfermedad terminal antes de que se produzca la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0048__table-cell__L95">
+        <source>Normal or common</source>
+        <target>Normal o común</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0049__table-cell__L95">
+        <source>Some people are able to continue on with their normal routine or activities despite their feelings of grief. To others, they may not appear to be grieving.</source>
+        <target>Algunas personas pueden seguir adelante con su rutina o actividades normales a pesar de sus sentimientos de dolor. Para los demás, no parece que estuvieran de duelo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0050__table-cell__L96">
+        <source>Delayed</source>
+        <target>Retrasado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0051__table-cell__L96">
+        <source>Grief does not hit everyone on the same time frame. For some, grief intensifies months after the loss when the initial aftermath has passed.</source>
+        <target>El duelo no afecta a todos en el mismo momento. Para algunos, el duelo se intensifica meses después de la pérdida, cuando las secuelas iniciales han pasado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0052__table-cell__L97">
+        <source>Inhibited</source>
+        <target>Inhibido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0053__table-cell__L97">
+        <source>This type of grief involves staying busy and trying to avoid feeling the emotions of grief. Oftentimes it can lead to physical symptoms like migraines and digestive issues. It can also evolve into complicated grief.</source>
+        <target>Este tipo de duelo implica mantenerse ocupado y tratar de evitar sentir las emociones del duelo. A menudo puede provocar síntomas físicos, como migrañas y problemas digestivos. También puede transformarse en un duelo complicado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0054__table-cell__L98">
+        <source>Complicated</source>
+        <target>Complicado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0055__table-cell__L98">
+        <source>This type of grief is less common, but it can lead to self-harm or mental illness. It involves irrational thoughts and behaviors that keep the person from acknowledging the loss.</source>
+        <target>Este tipo de duelo es menos común, pero puede llevar a una autolesión o una enfermedad mental. Implica pensamientos y conductas irracionales que le impiden a la persona reconocer la pérdida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0056__table-cell__L99">
+        <source>Disenfranchised</source>
+        <target>No reconocido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0057__table-cell__L99">
+        <source>This type of grief happens when the person experiencing the loss does not get support or acceptance for their grief. This can happen with the loss of a pet, a non-family member, or with our own loss of a limb, hearing, vision, etc.</source>
+        <target>Este tipo de duelo ocurre cuando la persona que experimenta la pérdida no obtiene apoyo o aceptación por su dolor. Esto puede ocurrir con la pérdida de una mascota, de una persona que no es miembro de la familia, o con nuestra propia pérdida de una extremidad, del oído, de la vista, etc.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0058__table-cell__L100">
+        <source>Absent</source>
+        <target>Ausente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0059__table-cell__L100">
+        <source>Absent grief happens if a person refuses to believe that the person has died or the loss has occurred. This type of grief is rare and may accompany unsolved crimes, disappearances, and other complicating factors.</source>
+        <target>El duelo ausente ocurre cuando una persona se niega a creer que la persona ha fallecido o que la pérdida se ha producido. Este tipo de duelo es poco frecuente y puede acompañar crímenes no resueltos, desapariciones y otros factores complicados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0060__table-cell__L101">
+        <source>Exaggerated</source>
+        <target>Exagerado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0061__table-cell__L101">
+        <source>Exaggerated grief extends over a long period of time, and a person&apos;s ability to function does not improve. Exaggerated grief can happen when multiple losses occur close together and lead to depression.</source>
+        <target>El duelo exagerado se prolonga mucho tiempo y la capacidad de funcionar de la persona no mejora. El duelo exagerado puede producirse cuando ocurren varias pérdidas seguidas y llevan a la depresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0062__image-alt__L105">
+        <source>Five-panel illustrated diagram showing the stages of grief and loss, each with an icon and a representative quote. Stage 1 — Denial: two figures, one comforting the other; &quot;This isn&apos;t happening to me!&quot; Stage 2 — Anger: a figure with an agitated posture; &quot;Why is this happening to me?&quot; Stage 3 — Bargaining: a figure in a pleading pose; &quot;I promise I&apos;ll be a better person if...&quot; Stage 4 — Depression: a figure slumped alone at a desk; &quot;I don&apos;t care anymore.&quot; Stage 5 — Acceptance: a figure with arms open, standing in light; &quot;I&apos;m ready for whatever comes.&quot;</source>
+        <target>Diagrama ilustrado de cinco paneles que muestra las etapas del duelo y la pérdida, cada uno con un ícono y una cita representativa. Etapa 1 — Negación: dos figuras, una consolando a la otra; &quot;¡Esto no me está sucediendo!&quot; Etapa 2 — Enojo: una figura con una postura agitada; &quot;¿Por qué me sucede esto?&quot; Etapa 3 — Negociación: una figura en una pose suplicante; &quot;Prometo ser una mejor persona si...&quot; Etapa 4 — Depresión: una figura desplomada sola en un escritorio; &quot;Ya no me importa.&quot; Etapa 5 — Aceptación: una figura con los brazos abiertos, de pie en la luz”; &quot;Estoy preparado para lo que venga.&quot;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0063__figure-caption__L107">
+        <source>Figure 7.17 Stages of grief and loss.</source>
+        <target>Figura 7.17 Etapas del duelo y la pérdida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0064__h2__L111">
+        <source>Mourning and Bereavement</source>
+        <target>Duelo y luto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0065__paragraph__L113">
+        <source>In comparison to grief, **mourning** refers to the external process and behaviors associated with grieving the loss of a loved one. Mourning is what others see when we experience grief. There are many ways to mourn a loss, and mourning can be influenced by family, religious, cultural, spiritual, and community-based traditions. Some examples of how we mourn include:</source>
+        <target>En comparación con el duelo, el **luto** se refiere al proceso externo y las conductas asociadas con llorar la pérdida de un ser querido. El luto es lo que ven los demás cuando atravesamos el duelo. Hay muchas maneras de llorar una pérdida, y el luto puede estar influenciado por tradiciones familiares, religiosas, culturales, espirituales y comunitarias. Algunos ejemplos de cómo llevamos el luto incluyen:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0066__list-item__L115">
+        <source>Crying or wailing</source>
+        <target>Llanto o lamentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0067__list-item__L116">
+        <source>Wearing a certain color or type of clothing</source>
+        <target>Usar ropa de determinado tipo o color</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0068__list-item__L117">
+        <source>Attending a funeral even if you yourself are not experiencing grief</source>
+        <target>Asistir a un funeral aunque no estés de duelo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0069__list-item__L118">
+        <source>Visiting a gravesite on a loved one&apos;s birthday or holiday</source>
+        <target>Visitar una tumba el día del cumpleaños de un ser querido o en una fiesta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0070__list-item__L119">
+        <source>Celebrating their life each year to remember someone important to you</source>
+        <target>Celebrar su vida todos los años para recordar a alguien importante para ti</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0071__list-item__L120">
+        <source>Lighting a candle on the anniversary of a loved one&apos;s loss.</source>
+        <target>Encender una vela en el aniversario de la pérdida de un ser querido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0072__paragraph__L122">
+        <source>Our cultural and religious traditions can also influence our **bereavement**, which refers to the amount of time you experience grief and express mourning.</source>
+        <target>Nuestras tradiciones culturales y religiosas también pueden influir en nuestro período de duelo, que se refiere a la cantidad de tiempo en que sientes la pérdida y expresas el luto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0073__h3__L124">
+        <source>Cultural and Religious Influences on Mourning and Bereavement</source>
+        <target>Influencias culturales y religiosas en el duelo y el luto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0074__paragraph__L126">
+        <source>Every culture on earth has rituals and customs regarding death and bereavement. **Customs** are traditional ways to behave, and **rituals** provide specific routines to follow. Having acceptable ways for people to express their grief and providing a sense of routine and ritual during a confusing time can be very beneficial to the healing process. Customs and traditions can also help bring a community of bereaved people together and provide opportunities for social support.</source>
+        <target>Todas las culturas del mundo tienen rituales y costumbres relacionadas con la muerte y el luto. Las **costumbres** son formas tradicionales de comportarse, y los **rituales** proporcionan rutinas específicas a seguir. Tener formas aceptables para que las personas expresen su dolor y proporcionar un sentido de rutina y ritual durante un tiempo de confusión puede ser muy beneficioso para el proceso de sanación. Las costumbres y tradiciones también pueden ayudar a unir a una comunidad de personas en duelo y ofrecer oportunidades de apoyo social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0075__paragraph__L128">
+        <source>These same customs and rituals can also feel burdensome if they do not match the experience of grief a person is feeling. It is important to recognize personal differences in how we feel and what makes us comfortable and uncomfortable. Allowing people to grieve in their own way as much as possible is important as well. The following are examples of different ways customs and rituals may be experienced when dealing with death:</source>
+        <target>Estas mismas costumbres y rituales también pueden resultar agobiantes si no se condicen con la experiencia de dolor que siente una persona. Es importante reconocer diferencias personales en la forma en que nos sentimos y lo que nos hace sentir cómodos e incómodos. Permitir que las personas hagan el duelo a su propia manera en la medida de lo posible también es importante. Los siguientes son ejemplos de formas diferentes en que se pueden experimentar las costumbres y los rituales cuando se afronta la muerte:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0076__list-item__L130">
+        <source>The way in which a body is handled after death, including who can handle the deceased and whether the body is buried or cremated</source>
+        <target>La forma en que se maneja un cuerpo después de la muerte, incluido quién puede manipular al difunto y si el cuerpo se entierra o se incinera</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0077__list-item__L131">
+        <source>Prayers, sacraments, and ceremonies performed on the deceased after death</source>
+        <target>Las oraciones, sacramentos y ceremonias realizadas al difunto después de la muerte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0078__list-item__L132">
+        <source>Type of funeral service and the specifics of those services</source>
+        <target>El tipo de servicio funerario y los detalles específicos de esos servicios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0079__list-item__L133">
+        <source>Whether or not grief is expressed privately or publicly, including whether or not wailing or crying is appropriate or expected</source>
+        <target>Si el duelo se expresa o no de forma privada o pública, incluido si el llanto o el lamento son adecuados o esperados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0080__list-item__L134">
+        <source>The way in which people of different genders and ages are expected to experience loss</source>
+        <target>La forma en que se espera que las personas de diferentes géneros y edades experimenten la pérdida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0081__list-item__L135">
+        <source>Whether people are expected to grieve alone or in groups</source>
+        <target>Si se espera que las personas hagan el duelo solas o en grupo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0082__list-item__L136">
+        <source>Expectations about the acceptable length of times loved ones should grieve and when people are allowed to return to activities such as dating, celebrating holidays, or re-marrying</source>
+        <target>Las expectativas sobre la duración aceptable del duelo de los seres queridos y el momento en que se permite a las personas volver a realizar actividades como salir con alguien, celebrar las fiestas o volver a casarse</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0083__list-item__L137">
+        <source>Roles and responsibilities children and others are expected to take on after a parent or family member dies</source>
+        <target>Los roles y responsabilidades que se espera que asuman los niños y otras personas después de la muerte de un padre o miembro de la familia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0084__h3__L141">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0085__paragraph__L143">
+        <source>Spend some time learning about how your own culture and religion respond to death and dying. Reflect on the traditions and rituals that mean the most to you and share your thoughts with someone you trust.</source>
+        <target>Dedica algún tiempo a aprender acerca de cómo tu propia cultura y religión responden a la muerte y la agonía. Reflexiona sobre las tradiciones y los rituales que tienen más significado para ti y comparte tus reflexiones con alguien de confianza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0086__h3__L147">
+        <source>Social Support During Mourning and Bereavement</source>
+        <target>Apoyo social durante el duelo y el luto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0087__paragraph__L149">
+        <source>How we interact with and support others during their grief can affect how they manage their experience and move on with their life. Social support during grief is important and it comes in many forms. Ways to offer support include ensuring the person feels cared for and loved, has worth and value, and feels that they matter to others; helping to alleviate the complexities of a death, from assisting with funeral arrangements to helping manage financial and estate matters; assisting with connecting the person with community resources like grief support groups; and encouraging the person to establish or re-establish networks and friendships.</source>
+        <target>La forma en que interactuamos y apoyamos a los demás durante su duelo puede afectar cómo manejan su experiencia y siguen adelante con su vida. El apoyo social durante el duelo es importante y adopta muchas formas. Las formas de ofrecer apoyo incluyen asegurarse de que la persona se sienta cuidada y querida, que tenga valor y aprecio y sienta que es importante para los demás; ayudar a aliviar las complejidades de una muerte, desde asistir con los arreglos del funeral hasta ayudar a manejar asuntos financieros y patrimoniales; ayudar a conectar a la persona con recursos de la comunidad, como grupos de apoyo para atravesar el duelo; y alentar a la persona para que establezca o restablezca lazos y amistades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0088__h3__L151">
+        <source>Communicating Support for Those in Grief</source>
+        <target>Comunicar apoyo a quienes están de duelo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0089__paragraph__L153">
+        <source>Communicating in a helpful way is one of the most challenging things to do when supporting others through their grief. While there is no single correct way to support those who are grieving, the following is a list of some general suggestions:</source>
+        <target>Comunicarse de manera útil es una de las cosas más difíciles de hacer cuando se ofrece apoyo a otros en su duelo. Si bien no hay una única forma correcta de apoyar a quienes están de duelo, la siguiente es una lista de algunas sugerencias generales:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0090__list-item__L155">
+        <source>*Express your condolences.* In other words, simply share that you are sorry for their loss.</source>
+        <target>*Expresa tus condolencias.* En otras palabras, simplemente comparte que sientes su pérdida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0091__list-item__L156">
+        <source>*Do small yet helpful things.* Show support by bringing them a hot meal, washing the dishes, or taking care of a pet.</source>
+        <target>*Haz cosas pequeñas pero útiles.* Demuestra tu apoyo llevándole una comida caliente, lavando los platos o cuidando de una mascota.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0092__list-item__L157">
+        <source>*Be available and present.* Sometimes you don&apos;t have to do or say anything. Just be there and let the person know you are available.</source>
+        <target>*Ponte a disposición y hazte presente.* A veces no es necesario hacer ni decir nada. Solo tienes que estar allí y asegurarte de que la persona sepa que estás disponible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0093__list-item__L158">
+        <source>*Listen and share.* If the person is telling stories about their loved one, listen even if you&apos;ve heard the story before. Talking about the deceased person is natural and normal and can help the person feel comforted and cope.</source>
+        <target>*Escucha y comparte.* Si la persona te está contando historias sobre su ser querido, escucha aunque ya hayas escuchado la historia antes. Hablar sobre la persona fallecida es natural y normal y puede ayudar a la persona a sentirse reconfortada y a afrontar la situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0094__list-item__L159">
+        <source>*Stay connected.* Many people may show up for a funeral or be present for the person initially. Understand that grief can take time and stay with the person even when it seems hard to do. Your effort of support does not need to be a big thing; small things over a period of time can matter more.</source>
+        <target>*Mantente conectado.* Muchas personas pueden presentarse al funeral o estar presentes inicialmente. Comprende que el duelo puede llevar tiempo y quédate con la persona aun cuando parezca difícil hacerlo. Tu esfuerzo de apoyo no necesita ser algo grande; las cosas pequeñas a lo largo del tiempo pueden importar más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0095__paragraph__L161">
+        <source>Avoid making the following comments:</source>
+        <target>Evita hacer los siguientes comentarios:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0096__list-item__L163">
+        <source>&quot;It will all be fine.&quot; While this may seem okay, it often makes the person feel like their pain and sorrow are unnecessary.</source>
+        <target>“Todo va a estar bien”. Si bien puede parecer adecuado, a menudo hace que la persona sienta que su pena y su dolor son innecesarios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0097__list-item__L164">
+        <source>&quot;They are in a better place now.&quot; While some religious traditions believe this, for many people in mourning, this sentiment neither acknowledges how they are feeling nor helps the person process their sorrow or loss.</source>
+        <target>“Ahora está en un lugar mejor”. Si bien algunas tradiciones religiosas lo creen, para muchas personas que están de luto este sentimiento no reconoce cómo se sienten ni las ayuda a procesar su dolor o su pérdida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0098__list-item__L165">
+        <source>&quot;I know how you feel.&quot; Even if you have experienced a similar loss, no one knows exactly how someone else is feeling; a person in grief needs time and space to process their own experience.</source>
+        <target>“Sé cómo te sientes”. Aunque hayas experimentado una pérdida similar, nadie sabe exactamente cómo se siente otra persona; una persona en duelo necesita tiempo y espacio para procesar su propia experiencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0099__h3__L169">
+        <source>Career Connection: Mortician</source>
+        <target>Orientación vocacional: Director de funeraria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0100__paragraph__L171">
+        <source>Morticians, also known as funeral directors, play a vital role in helping grieving families manage the ins and outs of a funeral service. Some of the responsibilities of the job include scheduling the burial, coordinating funeral arrangements, preparing the body for the service, submitting paperwork to certify the death, and providing emotional support for family members and loved ones. Being a mortician requires at minimum a two-year associates degree from an approved program, and a bachelor&apos;s degree is often preferred. An apprenticeship and licensing exam are also required.</source>
+        <target>Los directores de funerarias desempeñan una función vital al ayudar a las familias en duelo a manejar los pormenores de un servicio fúnebre. Algunas de las responsabilidades del trabajo incluyen programar el entierro, coordinar los arreglos funerarios, preparar el cuerpo para el servicio, presentar la documentación para certificar la muerte y ofrecer apoyo emocional a los miembros de la familia y seres queridos. Para ser director de funeraria se requiere como mínimo una tecnicatura de dos años de un programa aprobado, y habitualmente se prefiere una licenciatura. También se requiere realizar una pasantía y rendir un examen para obtener la licencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0101__h3__L177">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0102__paragraph__L179">
+        <source>This lesson focused on interpersonal communication. Here is one more way you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la comunicación interpersonal. Aquí hay otra manera en la que puedes desarrollar habilidades para una vida saludable relacionada con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0103__paragraph__L183">
+        <source>Research the resources in your community that deal with death, dying, and grief support. Create a list of morticians, funeral homes and graveyards, grief counselors, and other services that help people cope with and manage the loss of a loved one.</source>
+        <target>Investiga los recursos de tu comunidad que tratan con la muerte, la agonía y el apoyo en casos de duelo. Crea una lista de directores de funerarias, empresas fúnebres y cementerios, consejeros de duelo y otros servicios que ayudan a las personas a afrontar y manejar la pérdida de un ser querido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0104__paragraph__L187">
+        <source>Think about a time you lost something important to you. The loss may not be a person or pet but could be something else you valued, like a prized possession, winning a competition, or a friendship. What influenced the way you experienced that loss? What helped you the most and what influences made it more difficult to accept the loss you experienced?</source>
+        <target>Piensa en un momento en el que perdiste algo importante para ti. La pérdida puede no ser una persona o una mascota, sino otra cosa que valorabas, como una posesión preciada, ganar una competencia o una amistad. ¿Qué influyó en la forma que atravesaste esa pérdida? ¿Qué te ayudó más y qué influencias hicieron que fuera más difícil aceptar la pérdida que sufriste?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0105__h3__L193">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0106__paragraph__L195">
+        <source>Talking to people who are grieving a loss can be uncomfortable and challenging. Write out an example of something you could say in each of the following scenarios. When you are done, compare your responses with another person or group. Collectively, identify what you think are the two best examples you came up with and role-play those scenarios.</source>
+        <target>Hablar con personas que están llorando una pérdida puede ser incómodo y difícil. Escribe un ejemplo de algo que podrías decir en cada una de las siguientes situaciones. Cuando termines, compara tus respuestas con otra persona o grupo. Colectivamente, identifiquen lo que consideren los dos mejores ejemplos que se les ocurrieron y hagan un juego de roles de esas situaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0107__paragraph__L199">
+        <source>Krysia&apos;s 15-year-old cat Max died recently. Her family adopted him when she was just a toddler, and Max was a constant presence throughout her life. To Krysia and her family, Max was considered more than a pet — he was family.</source>
+        <target>El gato de 15 años de Krysia, Max, murió recientemente. Su familia lo adoptó cuando ella era solo una niña pequeña y Max fue una presencia constante durante toda su vida. Para Krysia y su familia, Max era más que una mascota; era parte de la familia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0108__list-item__L201">
+        <source>What could you say to Krysia to show support?</source>
+        <target>¿Qué podrías decirle a Krysia para demostrarle apoyo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0109__list-item__L202">
+        <source>What challenge might Krysia be facing as she grieves this loss?</source>
+        <target>¿Qué dificultad podría estar enfrentando Krysia mientras llora su pérdida?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0110__paragraph__L206">
+        <source>Mikaila&apos;s mom passed away after a three-year battle against cancer. Mikaila is a first-year high school student. Her parents got a divorce when she was 11 years old, and she spent most of the time with her mom.</source>
+        <target>La mamá de Mikaila falleció después de tres años de batallar contra el cáncer. Mikaila es una estudiante de primer año de preparatoria. Sus padres se divorciaron cuando tenía 11 años y ella pasó la mayor parte del tiempo con su madre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0111__list-item__L208">
+        <source>What could you say to Mikaila to show support?</source>
+        <target>¿Qué podrías decirle a Mikaila para demostrarle apoyo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0112__list-item__L209">
+        <source>What could you do to help Mikaila?</source>
+        <target>¿Qué podrías hacer para ayudar a Mikaila?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0113__paragraph__L213">
+        <source>John&apos;s partner Colleen passed away suddenly after 45 years of marriage. John and Colleen were inseparable and did everything together. John feels lost and alone.</source>
+        <target>La pareja de John, Colleen, falleció repentinamente después de 45 años de casados. John y Colleen eran inseparables y hacían todo juntos. John se siente perdido y solo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0114__list-item__L215">
+        <source>What could you say to John?</source>
+        <target>¿Qué podrías decirle a John?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0115__list-item__L216">
+        <source>What are some ways you could show support for John?</source>
+        <target>¿Cuáles son algunas formas en que podrías demostrarle apoyo a John?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0116__h2__L222">
+        <source>Lesson Review: Understanding Grief and Loss</source>
+        <target>Revisión de la lección: Entender el duelo y la pérdida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0117__h3__L224">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0118__list-item__L226">
+        <source>Understanding death requires a person to be able to understand the concepts of irreversibility, finality, inevitability, and causality.</source>
+        <target>Comprender la muerte requiere que una persona pueda entender los conceptos de irreversibilidad, finitud, inevitabilidad y causalidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0119__list-item__L227">
+        <source>Young children cannot fully understand death and may continue to ask about when the person is returning.</source>
+        <target>Los niños pequeños no pueden comprender plenamente la muerte y pueden seguir preguntando cuándo regresará la persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0120__list-item__L228">
+        <source>Grief is a normal emotion that occurs when someone experiences a loss. Types of grief include anticipatory, normal, delayed, inhibited, complicated, disenfranchised, absent, and exaggerated.</source>
+        <target>El duelo es una emoción normal que ocurre cuando alguien experimenta una pérdida. Los tipos de duelo incluyen el anticipado, el normal, el retrasado, el inhibido, el complicado, el no reconocido, el ausente y el exagerado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0121__list-item__L229">
+        <source>Common stages people experience during grief include denial, anger, bargaining, depression, and acceptance.</source>
+        <target>Las etapas más comunes que las personas atraviesan durante el duelo son negación, ira, negociación, depresión y aceptación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0122__list-item__L230">
+        <source>Mourning refers to the external process and behaviors associated with grieving the loss of a loved one; bereavement refers to the amount of time a person experiences grief or expresses mourning.</source>
+        <target>El luto se refiere al proceso externo y las conductas asociadas con llorar la pérdida de un ser querido; el período de duelo se refiere a la cantidad de tiempo en que una persona atraviesa el duelo o expresa el luto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0123__list-item__L231">
+        <source>Cultural and religious traditions can have significant impacts on mourning and bereavement, including expectations around customs and rituals.</source>
+        <target>Las tradiciones culturales y religiosas pueden tener un impacto significativo en el duelo y el luto, incluidas las expectativas en torno a costumbres y rituales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0124__h3__L233">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0125__list-item__L235">
+        <source>To understand death, children must comprehend irreversibility, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, inevitability, and causality.</source>
+        <target>Para comprender la muerte, los niños deben comprender los conceptos de irreversibilidad, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, inevitabilidad y causalidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0126__list-item__L236">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a normal emotion that is caused by the loss of a loved one or a pet.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es una emoción normal provocada por la pérdida de un ser querido o una mascota.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0127__list-item__L237">
+        <source>If someone doesn&apos;t experience grief until months after a death, they have \_\_\_\_\_\_\_\_\_\_\_\_\_\_ grief.</source>
+        <target>Si alguien no experimenta dolor hasta meses después de una muerte, tiene duelo \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0128__list-item__L238">
+        <source>The stages of grief include denial, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, bargaining, depression, and acceptance.</source>
+        <target>Las etapas del duelo incluyen negación, \_\_\_\_\_\_\_\_, negociación, depresión y aceptación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0129__list-item__L239">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ refers to how a person expresses their grief.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ se refiere a cómo una persona expresa su duelo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0130__list-item__L240">
+        <source>The period of time that a person expresses grief is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El período durante el cual una persona expresa su duelo se conoce como \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0131__h3__L242">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0132__paragraph__L244">
+        <source>Identify two religious traditions and research their customs and rituals surrounding death and dying. Identify what the two customs have in common and what makes each unique.</source>
+        <target>Identifica dos tradiciones religiosas e investiga sus costumbres y rituales en torno a la muerte y la agonía. Identifica qué tienen en común las dos costumbres y qué las hace únicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0133__h3__L246">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-5__0134__paragraph__L248">
+        <source>Ask your parent or guardian if they have any special wishes for when they die. Find out what cultural or religious traditions they hope others will honor.</source>
+        <target>Pregúntales a tus padres o a tu tutor si tienen algún deseo especial para cuando mueran. Averigua qué tradiciones culturales o religiosas esperan que respeten los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-5.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

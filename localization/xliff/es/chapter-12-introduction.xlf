@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-12-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-12-introduction__0001__h1__L8">
+        <source>Chapter 12: Tobacco and E-Cigarettes</source>
+        <target>Capítulo 12: Tabaco y cigarrillos electrónicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0002__paragraph__L10">
+        <source>**LESSON 12.1** Tobacco Products and Vaping</source>
+        <target>**LECCIÓN 12.1** Productos de tabaco y vapeo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0003__paragraph__L11">
+        <source>**LESSON 12.2** Regulations and Influences on Tobacco Product Use</source>
+        <target>**LECCIÓN 12.2** Regulaciones e influencias en el consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0004__paragraph__L12">
+        <source>**LESSON 12.3** Avoiding and Quitting Tobacco Product Use</source>
+        <target>**LECCIÓN 12.3** Evitar y dejar de consumir productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0005__image-alt__L17">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0006__h2__L21">
+        <source>Understanding My Health: What Do I Know About Tobacco Products?</source>
+        <target>Entender mi salud: ¿Qué sé acerca de los productos de tabaco?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0007__paragraph__L23">
+        <source>Tobacco, regardless of how it is consumed, can cause short- and long-term consequences. People who are exposed to second- and thirdhand smoke can also suffer tobacco related illnesses. An interesting concept about tobacco is once you quit using, your body can begin to heal itself; however, it may not be able to recover completely depending on the severity of damage. Complete the following self-assessment by putting an X in the box below the word *true* or *false* for each question to help you understand your knowledge about tobacco products. After completing the self-assessment, check your answers with the answer key at the bottom of the assessment.</source>
+        <target>El tabaco, independientemente de cómo se consume, puede provocar consecuencias a corto y largo plazo. Las personas que están expuestas al humo indirecto o de tercera mano también pueden sufrir enfermedades relacionadas con el tabaco. Un concepto interesante sobre el tabaco es que una vez que dejas de consumirlo, tu cuerpo puede comenzar a curarse; sin embargo, es posible que no pueda recuperarse por completo dependiendo de la gravedad del daño. Completa la siguiente autoevaluación colocando una X en el casillero debajo de la palabra *verdadero* o *falso* para cada pregunta para ayudarte a comprender tu conocimiento sobre los productos de tabaco. Después de completar la autoevaluación, verifica tus respuestas con la clave de respuestas en la parte inferior de la evaluación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0008__table-cell__L27">
+        <source>True</source>
+        <target>Verdadero</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0009__table-cell__L27">
+        <source>False</source>
+        <target>Falso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0010__table-cell__L29">
+        <source>1. Tobacco use is the number one cause of preventable deaths in the United States.</source>
+        <target>1. El tabaquismo es la principal causa de muerte evitable en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0011__table-cell__L30">
+        <source>2. E-cigarettes are a safe alternative to smoking regular cigarettes.</source>
+        <target>2. Los cigarrillos electrónicos son una alternativa segura a los cigarrillos convencionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0012__table-cell__L31">
+        <source>3. Nicotine is the main addictive chemical in tobacco.</source>
+        <target>3. La nicotina es la principal sustancia química adictiva en el tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0013__table-cell__L32">
+        <source>4. Vaping is the act of inhaling and exhaling aerosol produced by e-cigarettes.</source>
+        <target>4. Vapear es el acto de inhalar y exhalar aerosol producido por los cigarrillos electrónicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0014__table-cell__L33">
+        <source>5. A person cannot become addicted to e-cigarettes.</source>
+        <target>5. Una persona no puede volverse adicta a los cigarrillos electrónicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0015__table-cell__L34">
+        <source>6. Using e-cigarettes is the best way to stop smoking regular cigarettes.</source>
+        <target>6. Consumir cigarrillos electrónicos es la mejor forma de dejar de fumar cigarrillos convencionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0016__table-cell__L35">
+        <source>7. A person has to be 18 years old to purchase any type of tobacco product in the United States.</source>
+        <target>7. Una persona debe tener 18 años para comprar cualquier tipo de producto de tabaco en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0017__table-cell__L36">
+        <source>8. There are multiple apps and text message programs you can download to help you quit using tobacco products.</source>
+        <target>8. Existen muchas aplicaciones y programas de mensajes de texto que puedes descargar para ayudarte a dejar de consumir productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0018__table-cell__L37">
+        <source>9. All 50 states have comprehensive smoke-free laws covering workplaces, restaurants, and bars, which means they are 100 percent smoke-free.</source>
+        <target>9. Los 50 estados tienen leyes integrales antitabaco que se aplican a lugares de trabajo, restaurantes y bares, lo que significa que son 100 por ciento libres de humo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0019__table-cell__L38">
+        <source>10. Secondhand smoke is the tobacco residue that can remain on surfaces for months after someone smokes.</source>
+        <target>10. El humo indirecto es el residuo del tabaco que puede permanecer en las superficies durante meses después de que alguien fuma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0020__figure-caption__L40">
+        <source>Answers: 1. true, 2. false, 3. true, 4. true, 5. false, 6. false, 7. false, 8. true, 9. false, 10. false</source>
+        <target>Respuestas: 1\. verdadero, 2\. falso, 3\. verdadero, 4.verdadero, 5\. falso, 6\. falso, 7\. falso, 8\. verdadero, 9\. falso, 10\. falso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0021__paragraph__L42">
+        <source>My score for What Do I Know About Tobacco Products? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of correct answers)</source>
+        <target>Mi puntaje para ¿Qué sé acerca de los productos de tabaco? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de respuestas correctas)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0022__h2__L46">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0023__image-alt__L50">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-12-introduction__0024__paragraph__L54">
+        <source>Tobacco products come in many different forms: cigarettes, pipes, cigars, smokeless tobacco, and e-cigarettes. While tobacco is the main ingredient in most of the products, nicotine is the addictive chemical that hooks a person to continue using. There are multiple negative health effects that can affect a person who uses tobacco products. Second- and thirdhand smoke can affect nonsmokers. Being aware of who and what influences you will affect the decisions you make about using tobacco products. Tobacco product use is on the rise in teens due primarily to the use of e-cigarettes.</source>
+        <target>Los productos de tabaco vienen en muchas presentaciones diferentes: cigarrillos, pipas, cigarros, tabaco sin humo y cigarrillos electrónicos. Si bien el tabaco es el ingrediente principal en la mayoría de los productos, la nicotina es la sustancia química adictiva que engancha a una persona y la hace seguir consumiendo. Existen múltiples efectos negativos para la salud que pueden afectar a una persona que consume productos de tabaco. El humo indirecto o de tercera mano puede afectar a los no fumadores. Ser consciente de quién y qué te influye afectará las decisiones que tomes sobre el consumo de productos de tabaco. El consumo de tabaco está aumentando entre los adolescentes debido principalmente al consumo de los cigarrillos electrónicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-12-introduction.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,1069 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-10-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-10-3__0001__h1__L7">
+        <source>LESSON 10.3: Bullying and Hazing</source>
+        <target>LECCIÓN 10.3: Hostigamiento y novatadas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0004__list-item__L15">
+        <source>bully</source>
+        <target>hostigamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0005__list-item__L16">
+        <source>bullying</source>
+        <target>hostigador</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0006__list-item__L17">
+        <source>cyberbullying</source>
+        <target>acoso cibernético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0007__list-item__L18">
+        <source>hazing</source>
+        <target>novatada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0008__h3__L20">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0009__paragraph__L22">
+        <source>Bullying and hazing can affect people of all ages and walks of life. Young people are particularly vulnerable to being both perpetrators and victims of these behaviors. Understanding risk factors and how to prevent and respond to both bullying and hazing behaviors can help keep individuals and communities safer.</source>
+        <target>El hostigamiento y las novatadas pueden afectar a personas de todas las edades y condiciones sociales. Los jóvenes son particularmente vulnerables a ser tanto victimarios como víctimas de estas conductas. Comprender los factores de riesgo y cómo prevenir y responder a las conductas de hostigamiento y las novatadas puede ayudar a mantener más seguras a las personas y a las comunidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0010__h3__L24">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0011__list-item__L26">
+        <source>Compare and contrast traditional bullying and cyberbullying.</source>
+        <target>Comparar y diferenciar el hostigamiento tradicional y el acoso cibernético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0012__list-item__L27">
+        <source>Identify strategies for preventing all forms of bullying.</source>
+        <target>Identificar estrategias para prevenir todas las formas de hostigamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0013__list-item__L28">
+        <source>Describe how victims of bullying can seek help.</source>
+        <target>Describir cómo las víctimas de hostigamiento pueden pedir ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0014__list-item__L29">
+        <source>Explain how violating laws against cyberbullying may affect one&apos;s future.</source>
+        <target>Explicar cómo la violación de las leyes contra el acoso cibernético puede afectar el futuro de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0015__list-item__L30">
+        <source>Compare and contrast bullying and hazing.</source>
+        <target>Comparar y diferenciar el hostigamiento y las novatadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0016__list-item__L31">
+        <source>Identify long- and short-term consequences of participating in hazing.</source>
+        <target>Identificar las consecuencias a corto y largo plazo de participar en novatadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0017__h3__L33">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0018__paragraph__L35">
+        <source>Responding to Bullying (Social Awareness)</source>
+        <target>Responder al hostigamiento (conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0019__h3__L37">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0020__paragraph__L39">
+        <source>Do you think teasing someone is the same as bullying? Explain your answer.</source>
+        <target>¿Crees que burlarse de alguien es lo mismo que hostigar a alguien? Explica tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0021__h3__L41">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0022__paragraph__L43">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0023__h2__L47">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0024__paragraph__L51">
+        <source>**Steven** is a pretty small guy. In fact, he is the shortest guy in his class. He also wears glasses and describes himself as a nerd. Steven is a first-year high school student. When he gets to campus, some of the older guys tease him. Sometimes they will crowd around him and trip him up or push him hard enough that he starts to stumble. Steven tries to ignore them and doesn&apos;t want to do anything to escalate the situation or make it more violent. The worst part is that all the other kids in the hallway watch and sometimes laugh—no one seems to care. Steven is a friendly kid, but it seems as if no one wants to hang out with him at school. Why do you think the older students choose to be mean to Steven? Why do you think the other students just watch and don&apos;t choose to help?</source>
+        <target>Steven es un chico bastante pequeño. De hecho, es el más bajo de su clase. También usa anteojos y se describe a sí mismo como un cerebrito. Steven es estudiante de primer año de preparatoria. Cuando llega al campus, algunos de los chicos mayores se burlan de él. A veces se amontonan a su alrededor y lo hacen tropezar o lo empujan con tanta fuerza que pierde el equilibrio. Steven trata de ignorarlos y no quiere hacer nada para escalar la situación o hacerla más violenta. La peor parte es que todos los otros niños en el pasillo miran y a veces se ríen; a nadie parece importarle. Steven es un niño amigable, pero parece que nadie quiere pasar tiempo con él en la escuela. ¿Por qué crees que los estudiantes más grandes son crueles con Steven? ¿Por qué crees que los otros estudiantes solo miran y no ayudan?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0025__h2__L55">
+        <source>Bullying</source>
+        <target>Hostigamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0026__paragraph__L57">
+        <source>**Bullying** refers to any unwanted aggressive behavior by one person or group of people who are not siblings or dating partners. Bullying is a common occurrence in schools across the United States. One in five high school students reports being bullied on school property, and one in seven high school students is a victim of cyberbullying (texting, Instagram, Facebook, or other social media). Bullying involves a real or perceived difference in power and is repeated multiple times. In other words, the person doing the bullying, or **bully**, thinks they are more important or powerful than the person they are bullying. Figure 10.8 highlights the four types of bullying and examples of each: physical, emotional, social, and cyber. **Cyberbullying**, also referred to as *electronic bullying*, is a type of bullying through the use of technology.</source>
+        <target>El **hostigamiento** se refiere a cualquier conducta agresiva no deseada por parte de otra persona o grupo de personas que no sean hermanos ni pareja. El hostigamiento es una situación habitual en las escuelas de los Estados Unidos. Uno de cada cinco alumnos de la escuela preparatoria es víctima de hostigamiento dentro de la escuela, y uno de cada siete es víctima de acoso cibernético (mensajes de texto, Instagram, Facebook u otras redes sociales). El hostigamiento implica una diferencia de poder real o percibida y se repite en muchas ocasiones. En otras palabras, la persona que comete el hostigamiento, u **hostigador**, se cree más importante o poderoso que la persona que está siendo hostigada. La figura 10.8 resalta los cuatro tipos de hostigamiento y ejemplos de cada uno: físico, emocional, social y cibernético. El **acoso cibernético**, también conocido como *acoso electrónico*, es un tipo de hostigamiento a través del uso de la tecnología.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0027__image-alt__L61">
+        <source>Four-panel illustrated graphic showing the types of bullying. Physical bullying — hitting, kicking, punching, spitting, tripping, pushing. Emotional bullying — teasing, name calling, inappropriate sexual comments, verbal or written threats. Social bullying — excluding someone, spreading rumors, making embarrassing comments. Cyberbullying — hurtful rumors, sharing private content without permission, posting lies about others, posting hateful or embarrassing comments about others.</source>
+        <target>Gráfico ilustrado de cuatro imágenes que muestra los tipos de hostigamiento. Hostigamiento físico — pegar, patear, golpear, escupir, hacer tropezar, empujar. Hostigamiento emocional — burlarse, insultar, hacer comentarios sexuales inapropiados, amenazas verbales o escritas. Hostigamiento social — excluir a alguien, difundir rumores, hacer comentarios humillantes Acoso cibernético — rumores hirientes, compartir contenido privado sin permiso, publicar mentiras sobre los demás, publicar comentarios odiosos o humillantes sobre los demás</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0028__figure-caption__L63">
+        <source>Figure 10.8 Types of bullying.</source>
+        <target>Figura 10.8 Tipos de hostigamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0029__h3__L67">
+        <source>Influences on Bullying Behavior</source>
+        <target>Influencias en el comportamiento hostigador</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0030__paragraph__L69">
+        <source>People often become bullies when they have been bullied themselves, or when they have been the victim of other forms of abuse or violence. A person who is both the victim of bullying and the offender is called a *bully victim*. There are common characteristics among many bullies, and among many victims of bullying as well (see figure 10.9).</source>
+        <target>Las personas con frecuencia se convierten en hostigadores cuando ellas a su vez fueron hostigadas, o cuando han sido víctimas de otras formas de abuso o violencia. Una persona que es tanto víctima de hostigamiento como victimario se denomina *víctima hostigador*. Hay características comunes entre muchos hostigadores y también entre muchas víctimas de hostigamiento (figura 10.9).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0031__image-alt__L73">
+        <source>Two-part illustrated diagram showing characteristics of bullies and victims of bullying. The left section, labeled Who are the bullies?, lists the following traits pointing toward a figure of a person standing over a smaller crouching figure: history of being bullied or a victim of violence; lack of empathy; often impulsive; want to control others; seek power, want attention. The right section, labeled Who are the victims?, lists the following traits pointing toward a figure of a person crouching with their head down: seen as weak or small; often from a minority group; may look different in some way; may be unpopular or socially awkward; has interests that aren&apos;t &quot;cool&quot;; low self-esteem.</source>
+        <target>Diagrama ilustrado en dos partes que muestra características de los acosadores y víctimas de hostigamiento. La sección izquierda, titulada ¿Quiénes son los hostigadores?, enumera los siguientes rasgos que apuntan a la figura de una persona de pie sobre una figura más pequeña y agachada: antecedentes de haber ser hostigados o víctimas de violencia; falta de empatía; a menudo impulsivos; deseo de controlar a los demás; buscar el poder, desear atención. La sección derecha, titulada ¿Quiénes son las víctimas?, enumera los siguientes rasgos que apuntan a la figura de una persona agachada con la cabeza baja: se los considera débiles o pequeños; a menudo de un grupo minoritario; pueden verse diferentes de alguna manera; pueden ser impopulares o socialmente torpes; tiene intereses que no son &quot;cool&quot;; autoestima baja.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0032__figure-caption__L75">
+        <source>Figure 10.9 Characteristics of bullies and victims of bullying.</source>
+        <target>Figura 10.9 Características de hostigadores y víctimas de hostigamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0033__h3__L79">
+        <source>Consequences of Bullying</source>
+        <target>Consecuencias del hostigamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0034__paragraph__L81">
+        <source>Bullying is an unacceptable social behavior that can have short- and long-term consequences and even lead to the suicide of the victim. Young people who experience bullying may be afraid to go to school and may have difficulty concentrating. This can lead to poorer academic performance or dropping out of school. Bullying leads to a number of issues including depression, anxiety, and sleep difficulties, and can make a person fearful or distrusting of others. This can negatively affect relationships and social support. The person doing the bullying can also suffer consequences. Those who engage in bullying behavior are at increased risk for serious mental illness, suicide attempts, and heightened aggression.</source>
+        <target>El hostigamiento es una conducta social inaceptable que puede tener consecuencias a corto y largo plazo e incluso puede llevar al suicidio de la víctima. Los jóvenes que padecen hostigamiento pueden tener miedo de ir a la escuela y tener dificultades para concentrarse. Esto puede derivar en un peor rendimiento académico o en deserción escolar. El hostigamiento genera una cantidad de problemas incluyendo depresión, ansiedad y dificultades para dormir y puede hacer que una persona se vuelva temerosa o desconfíe de los demás. Esto puede afectar negativamente las relaciones y el apoyo social. La persona que hostiga también puede sufrir consecuencias. Los que tienen conductas hostigadoras tienen mayor riesgo de enfermedad mental grave, intentos de suicidio y mayor agresividad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0035__h3__L83">
+        <source>Recognizing Bullying</source>
+        <target>Reconocer el hostigamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0036__paragraph__L85">
+        <source>A victim of bullying may display a variety of signs, including</source>
+        <target>Una víctima de hostigamiento puede mostrar una serie de señales, como</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0037__list-item__L87">
+        <source>anger and aggression;</source>
+        <target>enojo y agresión;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0038__list-item__L88">
+        <source>loneliness, antisocial behavior;</source>
+        <target>soledad, conducta antisocial;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0039__list-item__L89">
+        <source>sadness, depression;</source>
+        <target>tristeza, depresión;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0040__list-item__L90">
+        <source>despondency (state of hopelessness or loss of courage); and</source>
+        <target>desánimo (estado de desesperanza o pérdida de coraje); y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0041__list-item__L91">
+        <source>unwillingness to attend school or be in social situations out of fear of their bully.</source>
+        <target>falta de voluntad para asistir a la escuela o estar en situaciones sociales por miedo a su hostigador.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0042__h3__L93">
+        <source>Responding to Bullying</source>
+        <target>Responder al hostigamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0043__paragraph__L95">
+        <source>If you are being bullied, it is important to do something to try to stop the behavior. Remember, you want to work toward an assertive, not aggressive, communication style in these situations. If you respond to aggressive behavior with more aggression, the situation will get worse. When someone is assertive, they express themselves effectively and stand up for their point of view while also respecting the rights and beliefs of others. When someone is aggressive, they don&apos;t consider the rights and beliefs of others. Here are some tips to help you be assertive when standing up to bullying or other forms of peer violence.</source>
+        <target>Si te están hostigando, es importante que hagas algo para intentar detener la conducta. Recuerda, en estas situaciones debes trabajar para lograr un estilo de comunicación asertivo, no agresivo. Si respondes a una conducta agresiva con más agresión, la situación empeorará. Cuando alguien es asertivo, se expresa de manera efectiva y defiende su punto de vista, sin dejar de respetar los derechos y creencias de los otros. Cuando alguien es agresivo, no tiene en cuenta los derechos y creencias de los demás. Aquí hay algunos consejos para ayudarte a ser asertivo cuando te enfrentes al hostigamiento o a otras formas de violencia entre pares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0044__list-item__L97">
+        <source>*Speak up and tell someone.* The most important thing you can do if you are being bullied is to tell someone. A parent, coach, teacher, school counselor, or other trusted adult is a good choice. Use your school reporting system if you have one. Remember that you are valued and no one deserves to be bullied. Advocating for strong school policies that prevent bullying can also be a good way to turn a negative experience into a positive outcome.</source>
+        <target>*Alza tu voz y cuéntale a alguien.* Lo más importante que puedes hacer si te están hostigando es contárselo a alguien. Un padre, entrenador, profesor, consejero escolar u otro adulto de confianza es una buena opción. Utiliza el sistema escolar de denuncias, si tu escuela tiene uno. Recuerda que eres valorado y nadie merece ser hostigado. Abogar por políticas escolares sólidas que prevengan el hostigamiento también puede ser un buen modo de convertir una experiencia negativa en un resultado positivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0045__list-item__L98">
+        <source>*Ask the bully to stop.* Use assertive communication to firmly and confidently ask the bully to stop. Use a calm, even tone of voice, make eye contact, and be honest and direct. Being assertive with a bully works best when it is done early, before the bullying becomes aggressive or excessive. It is also helpful to tell an adult about the situation and to be assertive with others around you who will support you.</source>
+        <target>*Pídele al hostigador que pare.* Utiliza la comunicación asertiva para pedirle con firmeza y confianza al hostigador que pare. Utiliza un tono de voz calmo y parejo, haz contacto visual, sé honesto y directo. Ser asertivo con un hostigador funciona mejor si se hace temprano, antes de que el hostigamiento se vuelva agresivo o excesivo. También es útil contar a un adulto sobre la situación y ser asertivo con otras personas de tu entorno que te apoyen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0046__list-item__L99">
+        <source>*Don&apos;t respond; instead walk away.* If it is possible, avoid the bully and walk away from verbal comments. Bullies want to get a response, especially fear. If you remain emotionless in your expression and walk away from the situation, you are preventing them from getting what they want.</source>
+        <target>*No respondas; en lugar de eso, aléjate.* De ser posible, evita al hostigador y aléjate de los comentarios verbales. Los hostigadores quieren conseguir una respuesta, especialmente el miedo. Si te quedas impasible en tu expresión y te alejas de la situación, estás evitando que consigan lo que quieren.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0047__list-item__L100">
+        <source>*Avoid a physical confrontation.* Whenever possible, avoid fighting back if a bully shoves or pushes you. If a situation turns violent, self-defense may be necessary. Otherwise, don&apos;t stoop to the bully&apos;s level; instead be stronger and better than they are.</source>
+        <target>*Evita una confrontación física.* En la medida de lo posible, evita contraatacar si un hostigador te quita del medio o te empuja. Si una situación se vuelve violenta, puede ser necesario defenderse. De lo contrario, no te rebajes al nivel del hostigador; sé más fuerte y mejor que él.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0048__list-item__L101">
+        <source>*Stay close to friends and adults.* Avoid being isolated or alone when the bully is around. Staying near teachers, other staff members, or security employees during breaks and walking with friends between classes can help. You are more likely to be bullied if you are alone.</source>
+        <target>*Quédate cerca de amigos y adultos.* Evita quedarte solo o aislado cuando el hostigador esté cerca. Quedarte cerca de profesores, miembros del personal o empleados de seguridad durante los recreos y caminar junto a amigos entre clase y clase puede ayudar. Es más probable que te hostiguen si estás solo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0049__h3__L105">
+        <source>Don&apos;t Be a Bystander</source>
+        <target>No seas un espectador</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0050__paragraph__L107">
+        <source>If you are a bystander to bullying, it is also important that you do something. It is not okay to know someone is being bullied and not speak up. Consider these options:</source>
+        <target>Si eres un espectador del hostigamiento, también es importante que hagas algo. No está bien saber que alguien está siendo hostigado y no decir nada al respecto. Considera las siguientes opciones:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0051__list-item__L109">
+        <source>*Say something to the bully.* People who bully may think they&apos;re being funny or cool. If you feel safe, tell the person to stop the bullying behavior. Tell them that you don&apos;t like it and it isn&apos;t funny.</source>
+        <target>*Dile algo al hostigador.* Las personas que hostigan pueden creer que son graciosas o geniales. Si te sientes a salvo, dile a la persona que detenga el comportamiento hostigador. Diles que no te gusta y que no es divertido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0052__list-item__L110">
+        <source>*Don&apos;t bully back.* It won&apos;t help if you use derogatory names or actions. This will likely only make things worse.</source>
+        <target>*No respondas con hostigamiento.* No ayudará si usas nombres o acciones despectivas. Es probable que esto solo empeore las cosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0053__list-item__L111">
+        <source>*Be a friend to the victim.* Be kind to the person being bullied, offering sentiments of support like, &quot;I&apos;m sorry about what happened.&quot; Help them see that it isn&apos;t their fault. Be a friend and invite the student to do something with you, like walking to class together, or working together on a project. Tell the student being bullied to talk to someone about what happened, and offer to go along.</source>
+        <target>*Sé un amigo para la víctima.* Sé amable con la persona que padece hostigamiento y dile palabras de apoyo como “Lamento lo que pasó”. Ayúdale a ver que no es su culpa. Sé un amigo e invita al estudiante a hacer algo contigo, como ir caminando juntos a clase o trabajar juntos en un proyecto. Dile al estudiante que padece el hostigamiento que hable con alguien sobre lo que ocurrió, y ofrece acompañarlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0054__list-item__L112">
+        <source>*Say something to other bystanders.* Speak up if there are other bystanders and tell them that it isn&apos;t okay to just watch and not help.</source>
+        <target>*Di algo a los demás espectadores.* Alza tu voz si hay otros espectadores y diles que no está bien limitarse mirar y no ayudar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0055__list-item__L113">
+        <source>*Tell an adult.* Think about whom you could tell in your school—a teacher, counselor, nurse, principal, bus driver, or coach.</source>
+        <target>*Cuéntale a un adulto.* Piensa a quién podrías contarle en tu escuela: un profesor, un consejero, un enfermero, un director, un chofer de autobús o un entrenador.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0056__h2__L117">
+        <source>Cyberbullying</source>
+        <target>Acoso cibernético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0057__paragraph__L119">
+        <source>Cyberbullying is similar to traditional bullying in a lot of ways. It shares most of the same influences and consequences. In other ways, it is quite different and can even be worse. Electronic media is not only fast but instant, so rumors, lies, and hurtful posts spread quickly and widely. People are often more aggressive online because they can hide behind the screen and remain anonymous, sometimes making cyberbullying even more aggressive and cruel than traditional bullying. See figure 10.10 for examples of what cyberbullying looks like. Hurtful rumors, sharing another person&apos;s private photos and messages, and other behaviors can spread especially fast among students at school as they check their phones throughout the day and chat in person about the messages. With the advent of artificial intelligence, the range and impact of cyberbullying has expanded. Fake media profiles, offensive memes, and deepfake images are examples of ways that artificial intelligence is contributing to cyberbullying. State and federal cyberbullying laws have expanded in order to improve protections for victims and hold perpetrators accountable.</source>
+        <target>El acoso cibernético se parece al hostigamiento tradicional de muchas maneras. Comparte la mayoría de las mismas influencias y consecuencias. En otros aspectos es bastante diferente y puede ser incluso peor. Los medios electrónicos son no solo rápidos sino instantáneos, y los rumores, las mentiras y las publicaciones hirientes se esparcen rápida y ampliamente. Las personas suelen ser más agresivas en Internet porque pueden esconderse detrás de la pantalla y permanecer en el anonimato, lo que a veces hace que el acoso cibernético sea aún más agresivo y cruel que el hostigamiento tradicional. Consulta la figura 10.10 para ver ejemplos de acoso cibernético. Los rumores hirientes, compartir fotos y mensajes privados de otra persona y otras conductas pueden propagarse especialmente rápido entre estudiantes de la escuela cuando revisan sus teléfonos durante todo el día y conversan en persona acerca de los mensajes. Con la llegada de la inteligencia artificial, el alcance y el impacto del acoso cibernético se ha expandido. Los perfiles falsos en las redes, los memes ofensivos o imágenes deepfake son ejemplos de cómo la inteligencia artificial está contribuyendo al acoso cibernético. Se han sancionado leyes estatales y federales contra el acoso cibernético que mejoran las protecciones para las víctimas y hacen que los acosadores deban rendir cuentas de sus actos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0058__image-alt__L123">
+        <source>An illustrated diagram showing six forms of cyberbullying, each depicted with example messages and silhouette figures representing online users. Flaming — picking fights or creating conflicts by using angry and vulgar language; example message shown: &quot;You are the worst pitcher the team has ever had. I don&apos;t know why you bother playing — you ruin your team.&quot; Harassment — sending offensive, insulting, hurtful, or threatening messages; example message shown: &quot;Hey, did you guys hear that Jon lied to the teacher about his homework?&quot; Masquerading — creating a fake identity to harass or harm someone anonymously; example shown as a fake account post: &quot;@markus48 &apos;Hey guys — got myself a new account — follow me here now&apos;&quot;. Outing — sharing embarrassing private photos or reposting personal messages or content; example shows a private message about a crush being forwarded with the caption &quot;Look what Megan sent me — so crushing on you!!&quot; Cyberstalking — repeatedly harassing or threatening someone online, often escalating to a point where the target fears for their safety; depicted with a series of threatening message icons. Responding to other people&apos;s posts with mean and disrespectful comments; example shown: user &quot;Kaylie&quot; posts &quot;Got new kicks!&quot; and receives the reply &quot;Too bad they make you look like an elephant! :(&quot;</source>
+        <target>Un diagrama ilustrado que muestra seis formas de ciberacoso, cada una representada con mensajes de ejemplo y siluetas que representan a usuarios en línea. Flaming — generar peleas o crear conflictos usando un lenguaje agresivo y vulgar;Mensaje de ejemplo mostrado: “Eres el peor lanzador que el equipo haya tenido jamás. No sé por qué te tomas la molestia de jugar: perjudicas a tu equipo.” Acoso — enviar mensajes ofensivos, insultantes, hirientes o amenazantes;Mensaje de ejemplo mostrado: “¡Ey! ¿se enteraron de que Jon le mintió a la maestra acerca de su tarea para el hogar?” Mascarada — crear una identidad falsa para acosar o perjudicar a alguien en forma anónima;Ejemplo mostrado como una publicación de cuenta falsa: “@markus48 ‘Ey, chicos, tengo una cuenta nueva; ahora síganme aquí’” Outing — compartir fotos privadas humillantes o reenviar mensajes o contenidos personales;Ejemplo que muestra un mensaje privado sobre un flechazo siendo reenviado con la leyenda “Mira lo que me envió Megan - ¡está loca por ti!” Acoso cibernético — acosar repetidas veces o amenazar a alguien en línea, que a menudo escala a un punto en que la víctima teme por su seguridadrepresentado con una serie de iconos de mensajes amenazantes. Responder las publicaciones de otros con comentarios crueles e irrespetuosos;Ejemplo mostrado: la usuaria &quot;Kaylie&quot; publica &quot;¡Tengo zapatillas nuevas!&quot; y recibe la respuesta &quot;¡Qué pena que te hagan parecer un elefante! :(&quot;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0059__figure-caption__L125">
+        <source>Figure 10.10 What cyberbullying looks like.</source>
+        <target>Figura 10.10 Cómo se ve el acoso cibernético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0060__paragraph__L129">
+        <source>Sometimes people are trying to be funny and to get attention on social media, and they hurt someone else in the process. If this happens rarely, it is not cyberbullying. True cyberbullying happens repeatedly over time and is intentional. If you hurt someone online by accident, it is important to apologize to the person. Removing a hurtful post and apologizing publicly online shows maturity.</source>
+        <target>A veces las personas tratan de ser graciosas y llamar la atención en las redes sociales y en este proceso hieren a alguien más. Si esto ocurre rara vez, no es acoso cibernético. El verdadero acoso cibernético se produce reiteradamente a lo largo del tiempo y es intencional. Si hieres a alguien en línea sin querer, es importante que te disculpes con la persona. Quitar una publicación hiriente y disculparse públicamente en línea es una señal de madurez.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0061__h3__L131">
+        <source>Digital Communication and Cyberbullying</source>
+        <target>Comunicación digital y acoso cibernético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0062__paragraph__L133">
+        <source>We live in a world of rapid communication that happens mainly in digital forms like texting, social media, and email. How you communicate in a digital environment can have serious consequences for yourself and others now and far into the future. Cyberbullying is a common example of how digital communication can be misused when we don&apos;t exercise good digital citizenship (see figure 10.11). To be a better digital citizen and help prevent cyberbullying you should do the following:</source>
+        <target>Vivimos en un mundo de comunicación rápida que tiene lugar principalmente en formas digitales como mensajes de texto, redes sociales y correo electrónico. La forma en que te comunicas en un ambiente digital puede tener consecuencias graves para ti y para los demás ahora y en un futuro lejano. El acoso cibernético es un ejemplo común de cómo se puede hacer un mal uso de la comunicación digital cuando no hacemos ejercicio de una buena ciudadanía digital (figura 10.11). Para ser un mejor ciudadano digital y ayudar a prevenir el acoso cibernético debes hacer lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0063__list-item__L135">
+        <source>Learn how to share your emotions and point of view while respecting others.</source>
+        <target>Aprender a compartir tus emociones y puntos de vista respetando a los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0064__list-item__L136">
+        <source>Understand how to balance rights to free speech with rights that others have to be free of harassment.</source>
+        <target>Comprender cómo lograr un equilibrio entre los derechos a la libertad de expresión y los derechos de los demás a no sufrir acoso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0065__list-item__L137">
+        <source>Understand legal consequences for some forms of digital communication.</source>
+        <target>Comprender las consecuencias legales de algunas formas de comunicación digital.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0066__image-alt__L141">
+        <source>An illustrated diagram of a person holding a phone and considering whether to post content, surrounded by six questions to ask yourself when using digital forms of communication. The questions are: Would I do or say this in person if my family was watching? Am I doing this because of an emotional reaction? Does what I&apos;m doing represent who I am and the type of person I want to be? Would I like it if someone shared the same information about me? Am I breaking the law or violating school policy by doing this? Do I know this person well enough to know if they would be okay with me sharing the information? A mock social media post labeled &quot;KylieB @kylie_byrde&quot; with a blurred image and a &quot;POST?&quot; button represents the decision moment.</source>
+        <target>Un diagrama ilustrado de una persona que sostiene un teléfono y está considerando si publicar contenido, rodeado de seis preguntas que debes hacerte al usar formas digitales de comunicación. Las preguntas son: ¿Haría o diría esto en persona si mi familia me estuviera viendo? ¿Hago esto como una reacción emocional? ¿Lo que estoy haciendo representa quien soy y el tipo de persona que quiero ser? ¿Me gustaría que alguien compartiera la misma información sobre mí? ¿Estoy infringiendo la ley o violando una política de la escuela si hago esto? ¿Conozco lo suficiente a esta persona para saber si estaría de acuerdo con que comparta la información? Una publicación simulada en redes sociales etiquetada &quot;KylieB @kylie\_byrde&quot; con una imagen borrosa y un botón &quot;¿PUBLICAR?&quot; representa el momento de la decisión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0067__figure-caption__L143">
+        <source>Figure 10.11 Being a good digital citizen—things to ask yourself when using digital forms of communication.</source>
+        <target>Figura 10.11 Ser un buen ciudadano digital: cosas que debes preguntarte cuando uses formas digitales de comunicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0068__h3__L147">
+        <source>Responding to Cyberbullying</source>
+        <target>Responder al acoso cibernético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0069__paragraph__L149">
+        <source>Whether cyberbullying occurs at school or elsewhere, you can respond in ways that are similar to responding to traditional bullying. It can be hard to talk to others about cyberbullying, especially if it means sharing an embarrassing photo or post in the process. It is important to tell a trusted adult about what is happening. The sooner you let someone know, the sooner the situation can be addressed. Also remember the following:</source>
+        <target>Ya sea que el acoso cibernético ocurra en la escuela o en otro lugar, puedes responder de maneras similares a las que utilizas para responder al hostigamiento tradicional. Puede ser difícil hablar con los demás sobre el acoso cibernético, especialmente si para eso tienes que compartir una foto o publicación embarazosa. Es importante contar lo que ocurre a un adulto de confianza. Cuanto antes se lo cuentes a alguien, antes se podrá abordar la situación. También recuerda lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0070__list-item__L151">
+        <source>Don&apos;t join in on cyberbullying.</source>
+        <target>No te sumes al acoso cibernético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0071__list-item__L152">
+        <source>Pay attention to group chats you join or are added to.</source>
+        <target>Presta atención a los chats grupales a los que te unes o te agregan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0072__list-item__L153">
+        <source>Avoid adding or supporting mean comments and becoming part of the problem.</source>
+        <target>Evita agregar o apoyar comentarios crueles y convertirte en parte del problema.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0073__list-item__L154">
+        <source>Reach out to the person being cyberbullied and offer support.</source>
+        <target>Acércate a la persona que fue objeto del acoso cibernético y ofrécele apoyo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0074__list-item__L155">
+        <source>Block anyone who cyberbullies you.</source>
+        <target>Bloquea a cualquiera que te haga acoso cibernético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0075__list-item__L156">
+        <source>Do not respond to a cyberbully because it only reinforces the bully and will make them do more.</source>
+        <target>No le respondas a un acosador cibernético porque lo potencias y reforzará su conducta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0076__list-item__L157">
+        <source>Screenshot an image and keep it as proof that you have been cyberbullied by the person. That way if the post is removed from a site, you still have evidence of what happened.</source>
+        <target>Haz una captura de pantalla de la imagen y guárdala como prueba de que fuiste objeto de acoso cibernético por parte de esa persona. De ese modo, si la publicación es eliminada de un sitio, todavía tienes la prueba de lo sucedido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0077__list-item__L158">
+        <source>Consult the social media site you are using for guidelines and policies about how to handle bullying on their site.</source>
+        <target>Consulta las pautas y políticas de la red social que utilices para ver cómo manejar el hostigamiento en su sitio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0078__h2__L160">
+        <source>When Is Bullying and Cyberbullying Illegal?</source>
+        <target>¿Cuándo es ilegal el hostigamiento y el acoso cibernético?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0079__paragraph__L162">
+        <source>Certain forms of bullying and cyberbullying that include harassment can be considered crimes. People engaged in bullying can face a range of potential legal charges and consequences. The seriousness of both the charge and the consequences varies depending on the state you live in, the type of bullying, the circumstances surrounding the bullying, and the extent to which the victim was affected. Bullying someone because of their race, national origin, gender, sexual orientation, disability, or religion may overlap with discriminatory harassment and civil rights laws. Many of these cases get prosecuted as harassment and result in fines, community service, or jail time. Some cases of bullying are considered hate crimes. Committing online hate crimes can result in federal criminal charges under the Computer Fraud and Abuse Act. Pretending to be someone else through the use of fake accounts or altering images, videos, or voice recordings are forms of online impersonation that can result in jail time.</source>
+        <target>Ciertas formas de hostigamiento y acoso cibernético que incluyen acoso pueden considerarse delitos. Las personas que participan en el hostigamiento pueden enfrentar una variedad de posibles cargos y consecuencias legales. La gravedad tanto del cargo como de las consecuencias varía según el estado en el que vives, el tipo de hostigamiento, las circunstancias en torno al hostigamiento y la medida en que la víctima se vio afectada. Hostigar a alguien por motivos de raza, nacionalidad de origen, género, orientación sexual, discapacidad o religión puede superponerse con las leyes de acoso discriminatorio y de los derechos civiles. Muchos de estos casos son procesados en la justicia como acoso y las penas incluyen multas, servicio comunitario o tiempo en la cárcel. Algunos casos de hostigamiento se consideran delitos de odio. Cometer delitos de odio en Internet puede resultar en cargos penales federales conforme con la Ley de Abuso y Fraude Informático. Hacerse pasar por otra persona a través del uso de cuentas falsas o alterar imágenes, videos o grabaciones de voz son formas de suplantación de identidad en línea que pueden terminar en la cárcel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0080__h3__L166">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0081__paragraph__L168">
+        <source>Take the time to learn about privacy settings on the social media platforms you use and be cautious about sharing too many details about your life. Criminals and other people who might want to harm you can use that information to gain your trust or to attack your character.</source>
+        <target>Tómate tiempo para aprender sobre las configuraciones de privacidad de las plataformas de las redes sociales que usas y sé prudente a la hora de compartir demasiada información sobre tu vida. Los delincuentes y otras personas que podrían querer hacerte daño pueden usar esa información para ganarse tu confianza o atacar tu perfil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0082__h3__L172">
+        <source>State Laws and Cyberbullying</source>
+        <target>Leyes estatales y acoso cibernético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0083__paragraph__L174">
+        <source>Each state enforces different rules that relate to bullying. All fifty states have some sort of bullying legislation in place, but not all states recognize bullying as a crime. Some states allow bullying to be prosecuted if it happens on school property, at school-sanctioned events, or outside of school only if the behavior interferes with a student&apos;s educational opportunities or substantially disrupts operations of a school, classroom, or school-related activity. Many other states also allow cyberbullying to be reported anonymously and provide injunctions (for example, a restraining order that requires the bully to stop). Anyone who violates an order to stop cyberbullying can face criminal charges that can result in jail time and financial penalties. Schools can also impose separate consequences including school suspensions or expulsions.</source>
+        <target>Cada estado impone diferentes reglas relacionadas con el hostigamiento. Los cincuenta estados tienen algún tipo de legislación sobre el hostigamiento, pero no todos los estados reconocen el hostigamiento como un delito. Algunos estados permiten procesar el hostigamiento si ocurre dentro de la escuela, en eventos autorizados por la escuela o fuera de la escuela solo si la conducta interfiere con las oportunidades educativas de un alumno o interrumpe de manera sustancial las actividades de una escuela, un aula o una actividad relacionada con la escuela. Muchos otros estados también permiten que el acoso cibernético se denuncie de forma anónima y disponen órdenes judiciales (por ejemplo, una orden de restricción que requiere que el hostigador detenga su accionar). Toda persona que viole una orden para detener el acoso cibernético puede enfrentar cargos penales que pueden resultar en tiempo en la cárcel y sanciones económicas. Las escuelas también pueden imponer consecuencias por separado, incluyendo suspensiones o expulsiones escolares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0084__h3__L176">
+        <source>Sexting, Child Pornography, and Cyberbullying</source>
+        <target>Sexting, pornografía infantil y acoso cibernético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0085__paragraph__L178">
+        <source>In some cases, cyberbullying can become a much more serious federal crime. Sexting is one example of how cyberbullying can result in very serious charges and consequences. A person who sends sexual or explicit images online or through social media can be charged with distributing pornography. If the victim(s) in the shared photo is a minor, the charge becomes distributing child pornography. This is true even if a minor takes the photo and sends the photo themselves and does so willingly. Being found guilty of the distribution of child pornography is a serious federal offense that will result in a prison sentence and being registered as a lifelong sex offender.</source>
+        <target>En algunos casos, el acoso cibernético puede convertirse en un delito federal mucho más grave. El sexting es un ejemplo de cómo el acoso cibernético puede resultar en cargos y consecuencias muy graves. Una persona que envía imágenes sexuales o explícitas en Internet o a través de las redes sociales puede ser acusada de distribuir pornografía. Si la(s) víctima(s) en la foto que se compartió es menor de edad, el cargo se convierte en distribución de pornografía infantil. Esto es así incluso si un menor toma la foto y la envía él mismo de manera voluntaria. Ser declarado culpable de distribución de pornografía infantil es un delito federal grave que resultará en una condena de prisión y la persona tendrá antecedentes como delincuente sexual de por vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0086__h2__L180">
+        <source>Hazing</source>
+        <target>Novatadas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0087__paragraph__L182">
+        <source>**Hazing** is any activity expected of someone joining or participating in a group that humiliates, degrades, abuses, or endangers them. Hazing is similar to bullying, but it has one major difference. Bullying involves a power imbalance and is done specifically to cause harm to others and to exclude them from social groups. Hazing, on the other hand, is a ritual done as a way of trying to include others as part of a group. People who engage in hazing often fail to see their behavior as harmful. Hazing may involve mental or physical discomfort, embarrassment, humiliation, or ridicule. Hazing is often thought of as something that happens only in colleges, especially in fraternities and sororities. In reality, as many as 47 percent of U.S. high school students have experienced hazing when joining clubs, groups, or teams. The most common types of hazing that students experience involve binge drinking, verbal abuse, humiliation, isolation, and sleep deprivation. Specific examples include the following:</source>
+        <target>**Novatada** es cualquier actividad esperada de alguien que se incorpora o participa en un grupo que humilla, degrada, abusa o pone en peligro a esa persona. Las novatadas son similares al hostigamiento, pero tienen una gran diferencia. El hostigamiento implica un desequilibrio de poder y se realiza específicamente para causar daño a los demás y excluirlos de los grupos sociales. Las novatadas son un ritual que se realiza como una forma de tratar de incluir a otros como parte de un grupo. Las personas que participan en las novatadas a menudo no ven su conducta como dañina. Las novatadas pueden implicar malestar mental o físico, vergüenza, humillación o el ridículo. A menudo se piensa que las novatadas son algo que sucede solo en las universidades, especialmente en fraternidades y hermandades estudiantiles. En realidad, hasta el 47 por ciento de los estudiantes de preparatoria de los EE. UU. han experimentado novatadas al unirse a clubes, grupos o equipos. Los tipos más comunes de novatadas que experimentan los estudiantes incluyen consumo excesivo de alcohol, abuso verbal, humillación, aislamiento y privación del sueño. Los ejemplos específicos son los siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0088__list-item__L184">
+        <source>Assigning embarrassing tasks to victims as a form of public humiliation</source>
+        <target>Asignar tareas vergonzosas a las víctimas como una forma de humillación pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0089__list-item__L185">
+        <source>Banning victims from associating with certain people</source>
+        <target>Prohibir a las víctimas asociarse con determinadas personas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0090__list-item__L186">
+        <source>Depriving victims of necessities such as sleep or food</source>
+        <target>Privar a las víctimas de necesidades como el sueño o la comida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0091__list-item__L187">
+        <source>Forcing victims to binge drink or participate in drinking games</source>
+        <target>Obligar a las víctimas a beber alcohol en exceso o participar en juegos que involucran el consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0092__list-item__L188">
+        <source>Making victims act as a personal servant to older group members</source>
+        <target>Hacer que las víctimas actúen como sirvientes de los miembros mayores del grupo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0093__paragraph__L190">
+        <source>As with bullying, if you experience hazing, talking to a trusted adult and getting the support and help you need are important. Healthy groups, clubs, and teams do not need to engage in dangerous or risky rituals in order to help new members feel welcomed and included. If you are in a position of leadership, it is also important to critically evaluate the traditions that may be in place to ensure that hazing is not occurring.</source>
+        <target>Al igual que con el hostigamiento, si experimentas novatadas, es importante hablar con un adulto de confianza y obtener el apoyo y la ayuda que necesitas. Los grupos, clubes y equipos saludables no necesitan involucrarse en rituales peligrosos o riesgosos para ayudar a los nuevos miembros a sentirse bienvenidos e incluidos. Si tienes una posición de liderazgo, también es importante evaluar de manera crítica las tradiciones que pueden existir para asegurarse de que no ocurran novatadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0094__h3__L192">
+        <source>Consequences of Hazing</source>
+        <target>Consecuencias de las novatadas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0095__paragraph__L194">
+        <source>In the United States, hazing rituals account for at least one death and cause injury or illness to many others annually. Alcohol poisoning from forced drinking is the number one cause of death and serious illness related to hazing. People who instigate hazing are likely to face suspension or expulsion from school and criminal charges—especially when the hazing event involves underage drinking or excessive drinking by adults. Victims of hazing may experience anxiety, depression, or other emotional and mental health consequences.</source>
+        <target>En los Estados Unidos, los rituales de novatadas son la causa de al menos una muerte y causan lesiones o enfermedades a muchas otras personas todos los años. La intoxicación por alcohol debido al consumo obligado es la principal causa de muerte y enfermedades graves relacionadas con las novatadas. Es probable que las personas que instiguen las novatadas enfrenten la suspensión o expulsión de la escuela y cargos penales, especialmente cuando las novatadas involucran el consumo de alcohol en menores de edad o el consumo excesivo de alcohol en adultos. Las víctimas de novatadas pueden experimentar ansiedad, depresión u otras consecuencias emocionales y de salud mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0096__h3__L198">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0097__paragraph__L200">
+        <source>Reflect on yourself and your own circumstances. Think about your risk for engaging in bullying or cyberbullying and your risk of being a victim of bullying or cyberbullying. Write down as many positive and negative influences that you can think of that relate to your risk. Then identify which category each influence represents: individual, peer, family, media, technology, societal. Positive influences protect you from becoming a bully or a bully victim. Negative influences make you more likely of becoming a bully or bully victim. Label each positive influence with a plus sign and each negative influence with a minus sign to determine which risk is higher for you.</source>
+        <target>Reflexiona sobre ti mismo y tus propias circunstancias. Piensa sobre tu riesgo de participar en actividades de hostigamiento o acoso cibernético y tu riesgo de ser una víctima de hostigamiento o acoso cibernético. Escribe todas las influencias positivas y negativas que se te ocurran relacionadas a tu riesgo. Luego identifica qué categoría representa cada influencia: individual, pares, familia, medios, tecnología, sociedad. Las influencias positivas te protegen de convertirte en un hostigador o en una víctima de un hostigador. Las influencias negativas hacen que sea más probable que te conviertas en un hostigador o en una víctima de un hostigador. Marca cada influencia positiva con un signo más y cada influencia negativa con un signo menos para determinar qué riesgo es mayor para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0098__h3__L206">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0099__paragraph__L208">
+        <source>This lesson focused on analyzing influences. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en analizar influencias. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0100__paragraph__L212">
+        <source>Research and identify both your state&apos;s law(s) and school&apos;s rules and policies that are specific to bullying and cyberbullying. Summarize them in your own words and then use a realistic example to illustrate a cyberbullying behavior that could result in either legal charges or serious school penalties.</source>
+        <target>Investiga e identifica las leyes de tu estado y las reglas y políticas de la escuela que son específicas para el hostigamiento y el acoso cibernético. Haz un resumen con tus propias palabras y luego utiliza un ejemplo realista para ilustrar una conducta de acoso cibernético que podría ocasionar cargos legales o sanciones escolares graves.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0101__paragraph__L216">
+        <source>Jesse wanted to be a part of a club at his school. It is a tradition for new members to steal a beer from a grocery store in order to be admitted into the club and he wasn&apos;t so sure if it was worth taking the risk just to be in the club. What are two potential short- and long-term impacts for Jesse if he participated in the tradition, and if he refused to participate in the ritual?</source>
+        <target>Jesse quería ser parte de un club en su escuela. Es una tradición que los nuevos miembros roben una cerveza de una tienda de comestibles para ser admitidos y no estaba muy seguro de si valía la pena correr el riesgo solo por el hecho de formar parte del club. ¿Cuáles son dos impactos potenciales a corto y largo plazo para Jesse si participara en la tradición y si se negara a participar en el ritual?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0102__h2__L222">
+        <source>Lesson Review: Bullying and Hazing</source>
+        <target>Revisión de la lección: Hostigamiento y novatadas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0103__h3__L224">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0104__list-item__L226">
+        <source>Traditional bullying consists of aggressive acts that are physical (e.g., hitting), social (e.g., spreading rumors), or emotional (e.g., name-calling).</source>
+        <target>El hostigamiento tradicional consiste en actos agresivos que son físicos (ej. golpear), sociales (ej. difundir rumores) o emocionales (ej. insultos).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0105__list-item__L227">
+        <source>Cyberbullying is a form of bullying done through technology and can include starting rumors, saying cruel things, and harming someone&apos;s reputation online or via text.</source>
+        <target>El acoso cibernético es una forma de hostigamiento que se realiza a través de la tecnología y puede incluir iniciar rumores, decir cosas crueles y causar un perjuicio a la reputación de alguien en Internet o por mensaje de texto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0106__list-item__L228">
+        <source>Bullies, who themselves may have been victims of bullying or violence, often want to exert power over someone else or seek attention.</source>
+        <target>Los hostigadores, que pueden haber sido víctimas de hostigamiento o violencia, a menudo quieren ejercer poder sobre otra persona o buscar atención.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0107__list-item__L229">
+        <source>Victims of bullying can speak up and tell an adult, ask the bully to stop, walk away, avoid a confrontation, and stay close to friends and adults.</source>
+        <target>Las víctimas de hostigamiento pueden alzar su voz y contarle a un adulto, pedirle al hostigador que pare, alejarse, evitar la confrontación y quedarse cerca de amigos y adultos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0108__list-item__L230">
+        <source>Both bullying and cyberbullying can be against the law and can result in criminal charges. This is especially true of cyberbullying that involves sexually inappropriate messages or images.</source>
+        <target>Tanto el hostigamiento como el acoso cibernético pueden ser ilegales y ocasionar cargos penales. Esto es especialmente cierto en el caso del acoso cibernético que involucra mensajes o imágenes sexualmente inapropiadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0109__list-item__L231">
+        <source>Hazing is similar to bullying except that hazing is done as a ritual way to include others in a group, while bullying is done as a way to harm and exclude others.</source>
+        <target>Las novatadas son similares al hostigamiento, excepto que las novatadas se realizan como una forma de ritual para incluir a otros en un grupo, mientras que el hostigamiento se realiza como una forma de hacer daño y excluir a otros.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0110__h3__L233">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0111__list-item__L235">
+        <source>Bullying can occur through physical, emotional, electronic, or \_\_\_\_\_\_\_\_\_\_\_\_\_\_ actions.</source>
+        <target>El hostigamiento puede ocurrir a través de acciones físicas, emocionales, electrónicas o \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0112__list-item__L236">
+        <source>Sending mean, aggressive text messages is an example of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Enviar mensajes de texto crueles y agresivos es un ejemplo de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0113__list-item__L237">
+        <source>If someone is bullied because of race, national origin, gender, sexual orientation, disability, or religion, the bullying may overlap with discriminatory harassment and \_\_\_\_\_\_\_\_\_\_\_\_\_\_ laws.</source>
+        <target>Si alguien es hostigado por motivos de raza, nacionalidad de origen, género, orientación sexual, discapacidad o religión, el hostigamiento puede superponerse con las leyes de acoso discriminatorio y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0114__list-item__L238">
+        <source>Forcing someone to drink alcohol in order to join a club is an example of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Obligar a alguien a beber alcohol para unirse a un club es un ejemplo de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0115__h3__L240">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0116__paragraph__L242">
+        <source>What are some ways that a group or team could build cohesion and honor rituals for new members without engaging in hazing? Provide specific examples and explain how they might help a group bond in a healthy and supportive way.</source>
+        <target>¿Cuáles son algunas formas en que un grupo o equipo podría crear cohesión y seguir rituales para los nuevos miembros sin participar en novatadas? Brinda ejemplos específicos y explica cómo podrían ayudar a un grupo a unirse de una manera saludable y solidaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0117__h3__L244">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-3__0118__paragraph__L246">
+        <source>Reach out to a younger kid in your neighborhood or community and teach them about strategies for preventing all forms of bullying and cyberbullying. Help them identify whom they could go to for help if they are bullied or cyberbullied.</source>
+        <target>Ponte en contacto con algún niño más joven de tu vecindario o comunidad y enséñale estrategias para prevenir toda forma de hostigamiento y acoso cibernético. Ayúdalo a identificar a quién podría recurrir por ayuda si sufre hostigamiento o acoso cibernético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-3.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

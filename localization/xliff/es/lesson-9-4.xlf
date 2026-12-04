@@ -1,0 +1,1276 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-9-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-9-4__0001__h1__L7">
+        <source>LESSON 9.4: Dating Relationships</source>
+        <target>LECCIÓN 9.4: Relaciones de pareja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0004__list-item__L15">
+        <source>abstinence</source>
+        <target>abstinencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0005__list-item__L16">
+        <source>affirmative consent</source>
+        <target>consentimiento afirmativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0006__list-item__L17">
+        <source>bisexual</source>
+        <target>bisexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0007__list-item__L18">
+        <source>boundaries</source>
+        <target>límites</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0008__list-item__L19">
+        <source>dating</source>
+        <target>salir con alguien</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0009__list-item__L20">
+        <source>emotional attraction</source>
+        <target>atracción emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0010__list-item__L21">
+        <source>emotional intimacy</source>
+        <target>intimidad emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0011__list-item__L22">
+        <source>gay</source>
+        <target>gay</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0012__list-item__L23">
+        <source>heterosexual</source>
+        <target>heterosexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0013__list-item__L24">
+        <source>intimacy</source>
+        <target>intimidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0014__list-item__L25">
+        <source>lesbian</source>
+        <target>lesbiana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0015__list-item__L26">
+        <source>love</source>
+        <target>amor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0016__list-item__L27">
+        <source>physical intimacy</source>
+        <target>intimidad física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0017__list-item__L28">
+        <source>sexting</source>
+        <target>sexting</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0018__list-item__L29">
+        <source>sexual orientation</source>
+        <target>orientación sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0019__list-item__L30">
+        <source>sexually transmitted infections</source>
+        <target>infecciones de transmisión sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0020__h3__L32">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0021__paragraph__L34">
+        <source>Dating means spending time with someone you are romantically interested in. There are both healthy and unhealthy dating relationship characteristics to be aware of as well as many influences that can affect a relationship. This is also a time when you might begin to acknowledge people whom you find attractive. You may also begin thinking about your emotional and physical boundaries as well as how important affirmative consent is. If you decide to become romantically involved, it&apos;s important to seek out healthy dating relationships and to know how to break up and move on when relationships turn unhealthy.</source>
+        <target>Salir con alguien significa pasar tiempo con alguien por quien tienes un interés romántico. Hay características saludables y no saludables en las relaciones de pareja para tener en cuenta, así como muchas influencias que pueden afectar una relación. Este también es un momento en el que podrías comenzar a reconocer a las personas que encuentras atractivas. También puedes comenzar a pensar en tus límites emocionales y físicos, así como en la importancia del consentimiento afirmativo. Si decides tener relaciones de pareja, es importante buscar que sean saludables y saber cómo terminar y seguir adelante cuando se tornan poco saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0022__h3__L36">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0023__list-item__L38">
+        <source>Examine the characteristics of a healthy dating relationship.</source>
+        <target>Investigar las características de una relación de pareja saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0024__list-item__L39">
+        <source>Define the following terms: *sexual orientation*, *heterosexual*, *gay*, *lesbian*, *bisexual*.</source>
+        <target>Definir los siguientes términos: *orientación sexual*, *heterosexual*, *gay*, *lesbiana*, *bisexual*.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0025__list-item__L40">
+        <source>Explain three advantages to choosing abstinence.</source>
+        <target>Explicar tres ventajas de elegir la abstinencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0026__list-item__L41">
+        <source>Practice your refusal skills for a potential physically intimate situation.</source>
+        <target>Practicar tus habilidades de rechazo en caso de una potencial situación física íntima.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0027__list-item__L42">
+        <source>Describe what affirmative consent is in a healthy relationship.</source>
+        <target>Describir qué es el consentimiento afirmativo en una relación saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0028__h3__L44">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0029__paragraph__L46">
+        <source>Skill-Building Challenge: Interpersonal Communication (Refusal Skills)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal (habilidades de rechazo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0030__h3__L48">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0031__paragraph__L50">
+        <source>List three qualities the person you date must have and explain why you need them to have those qualities.</source>
+        <target>Enumera tres cualidades que debe tener la persona con la que sales y explica por qué necesitas que tenga dichas cualidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0032__h3__L52">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0033__paragraph__L54">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0034__h2__L58">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0035__paragraph__L62">
+        <source>**Elly** and Kailah have been dating for a couple of months and really like spending time together. They decide to go bowling with some of their friends. Everyone knows Elly and Kailah are dating, and their friends treat them like any other couple. Eight people show up to bowl, so they are put on two lanes together. They divide into two teams and start bowling. Everyone is having a great time, and there is a lot of laughing and good teasing going on. Elly and Kailah are on opposite teams, having a particularly fun time challenging each other about who will have the higher score. While sitting together, they sometimes hold hands or put their arms around each other. Jack and Amanda, who are also dating, are sitting next to Elly and Kailah and doing the same thing. During the game, Amanda gets a strike and Jack hugs her and gives her a kiss. Kailah beats Elly in the first game, and Elly gives Kailah a congratulatory hug and a kiss on the cheek. Next to the teens are two families with kids around the ages of 4 or 5. One of the adults makes a loud comment about that being inappropriate. All of the teens hear the comment. Elly and Kailah are hurt by the comment and aren&apos;t sure what to do, and their friends want to say something but also aren&apos;t sure what to do. What do you think Elly and Kailah should do in this situation? What could Jack and Amanda do to support their friends?</source>
+        <target>Elly y Kailah salen desde hace un par de meses y les gusta mucho pasar tiempo juntas. Deciden ir a jugar a los bolos con algunos de sus amigos. Todo el mundo sabe que Elly y Kailah están saliendo y los amigos las tratan como a cualquier otra pareja. Se juntan ocho amigos en total, de modo que los ubican en dos carriles juntos. Se dividen en dos equipos y empiezan a jugar. Todo el mundo lo está pasando bien y hay muchas risas y bromas. Elly y Kailah están en equipos opuestos y sobre todo se divierten desafiándose para ver quién saca el puntaje más alto. Cuando se sientan juntas, a veces se toman de la mano o se abrazan. Jack y Amanda, que también están saliendo, se sientan junto a Elly y Kailah y hacen lo mismo. Durante el juego Amanda hace un strike y Jack la abraza y le da un beso. Kailah le gana a Elly en el primer juego, y Elly le da a Kailah un abrazo de felicitación y un beso en la mejilla. Al lado de los adolescentes hay dos familias con niños de unos 4 o 5 años. Uno de los padres hace un comentario en voz alta diciendo que eso es inapropiado. Todos los adolescentes escuchan el comentario. Elly y Kailah están dolidas por el comentario y no saben bien qué hacer y sus amigos quieren decir algo, pero tampoco saben qué hacer. ¿Qué crees que Elly y Kailah deben hacer en esta situación? ¿Qué podrían hacer Jack y Amanda para apoyar a sus amigas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0036__image-alt__L65">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0037__h2__L70">
+        <source>Teen Dating Relationships</source>
+        <target>Relaciones de pareja en la adolescencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0038__paragraph__L72">
+        <source>**Dating** is spending time with someone you are interested in romantically. Dating can be much different in real life than how it&apos;s depicted in advertisements. Couples are shown having a great time together, they may be on the beach or biking or traveling, and there aren&apos;t any problems. They get along and have fun, and the good times seem endless, which is often how the beginning stage of dating seems. However, dating can be (or become) difficult, especially if your or your partner&apos;s time is limited due to other responsibilities like chores, homework, after-school practice, a job, or having to babysit a sibling.</source>
+        <target>**Salir con alguien** significa pasar tiempo con alguien en quien tienes un interés romántico. Las citas pueden ser muy diferentes en la vida real de cómo se describen en los anuncios. Se muestra a las parejas pasándolo muy bien juntos, pueden estar en la playa o paseando en bicicleta o viajando y no hay ningún problema. Se llevan bien y se divierten, y los buenos tiempos parecen interminables, y a menudo es así en la etapa inicial de una relación. Sin embargo, salir con alguien pueden ser (o volverse) difícil, especialmente si tu tiempo o el de tu pareja es limitado debido a otras responsabilidades como tareas del hogar, tareas escolares, prácticas después de clases, un trabajo o tener que cuidar a un hermano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0039__h3__L74">
+        <source>Healthy Dating Relationships</source>
+        <target>Relaciones de pareja saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0040__paragraph__L76">
+        <source>A healthy relationship, regardless of its type, has certain characteristics such as trust, honesty, good communication, and mutual respect. A healthy dating relationship has those characteristics as well as the following.</source>
+        <target>Una relación saludable, independientemente de su tipo, tiene ciertas características como la confianza, la honestidad, una buena comunicación y el respeto mutuo. Una relación de pareja saludable tiene esas características y también las siguientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0041__list-item__L78">
+        <source>*The people dating like each other.* Sometimes people are interested in each other for a particular quality. For instance, an athlete may like someone who is also athletic, and so it seems like a perfect match because they can spend time playing basketball together. As time goes on and the couple spends more time together, one person might realize they don&apos;t actually like their partner&apos;s personality: for example, their partner doesn&apos;t have a good sense of humor or isn&apos;t kind toward others. For a relationship to last, you have to like the person you&apos;re with and enjoy spending time together.</source>
+        <target>*Las personas en una pareja se caen bien mutuamente.* A veces las personas se interesan por otra persona por una cualidad en particular. Por ejemplo, a un deportista le puede gustar alguien que también es deportista, y entonces parece ser una pareja perfecta porque pueden pasar tiempo jugando baloncesto juntos. A medida que pasa el tiempo y la pareja pasa más tiempo juntos, uno de ellos puede darse cuenta de que en realidad no le gusta la personalidad de su pareja: por ejemplo, su pareja no tiene un buen sentido del humor o no es amable con los demás. Para que una relación dure, te tiene que gustar la persona con la que estás y disfrutar del tiempo que pasan juntos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0042__list-item__L80">
+        <source>*The people dating are attracted to each other.* Initially, people may be attracted to one another due to their physical traits, but to sustain a relationship, a deeper kind of attraction is needed. An **emotional attraction** is a connection people feel based on traits such as personality, sense of humor, ways in which they share and care for things, and loyalty to their family and friends. The people dating genuinely like being together even if they are doing nothing; it&apos;s like dating your best friend.</source>
+        <target>*Las personas en una pareja se sienten atraídas mutuamente.* Al principio, las personas pueden sentirse atraídas entre sí debido a sus rasgos físicos, pero para mantener una relación se necesita un tipo de atracción más profunda. La **atracción emocional** es una conexión que sienten las personas basada en los rasgos como la personalidad, el sentido del humor, las formas en que comparten y se interesan por las cosas y la lealtad a sus familias y amigos. A las personas que tienen una relación realmente les gusta estar juntas, incluso si no están haciendo nada; es como salir con tu mejor amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0043__list-item__L82">
+        <source>*The people dating keep their individuality.* People don&apos;t change who they are to be with their partner, nor do they ask their partner to change who they are to be with them. Each person&apos;s values and beliefs, likes and dislikes, and friends and family comprise who they are and shouldn&apos;t be compromised for their romantic partner. Each person in a relationship needs space at times to take care of themselves as well, knowing the other person will still be there for them.</source>
+        <target>*Las personas en una relación romántica mantienen su individualidad.* Las personas no cambian la forma de ser para estar con su pareja, ni tampoco le piden a su pareja que cambien su forma de ser para estar con ellas. Los valores y creencias, los gustos y preferencias, los amigos y la familia de cada persona forman parte de quiénes son y no deberían ponerse en riesgo por su pareja. Todas las personas en una relación necesitan espacio en algunos momentos para cuidar de sí mismas, sabiendo que la otra persona seguirá estando ahí para ellas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0044__list-item__L84">
+        <source>*The people dating know the relationship is stable.* While the people dating love spending time together, they also like spending time with their other friends. It is important people keep a balance in their life and not shut out their other friends. Your friends need to spend time with you, and you need to spend time with them.</source>
+        <target>*Las personas que tienen una relación saben que la relación es estable.* Aunque a las personas que tienen una relación les encanta pasar tiempo juntos, también les gusta pasar tiempo con sus otros amigos. Es importante que las personas mantengan un equilibrio en su vida y no rechacen a sus otros amigos. Tus amigos necesitan pasar tiempo contigo y tú necesitas pasar tiempo con ellos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0045__list-item__L86">
+        <source>*The people dating need to feel safe with each other.* Couples should always respect each other&apos;s personal boundaries and always feel safe with their partner. Feeling safe should include physical, emotional, and mental safety.</source>
+        <target>*Las personas que tienen una relación necesitan sentirse seguras entre sí.* Las parejas siempre deben respetar los límites personales del otro y sentirse seguros con la otra persona. Sentirse seguro comprende la seguridad física, emocional y mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0046__list-item__L88">
+        <source>*The people dating are equals.* Both partners in the relationship should have an equal say in everything they do, and they should both put equal effort into their relationship. At times in any relationship, one person may have to do more than the other person, but one person should never feel they put in all the effort to keep the relationship going.</source>
+        <target>*Las personas que tienen una relación son iguales.* Ambas personas en la relación deben tener el mismo poder de decisión en todo lo que hacen, y ambos deben poner el mismo esfuerzo en su relación. A veces, en cualquier relación, una persona puede tener que hacer más que la otra, pero nunca debe sentir que hace todo el esfuerzo para mantener la relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0047__paragraph__L90">
+        <source>As you begin dating, you will begin to have different feelings for the person you are with, and these dating relationship characteristics will be especially important as you begin to decide on the type of person you want to be in a relationship with.</source>
+        <target>A medida que empieces a salir con alguien, comenzarás a sentir distintos sentimientos por la persona, y estas características de las relaciones de pareja serán especialmente importantes cuando empieces a decidir cuál es el tipo de persona con la que quieres tener una relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0048__h3__L92">
+        <source>Unhealthy Dating Relationships</source>
+        <target>Relaciones de pareja tóxicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0049__paragraph__L94">
+        <source>Dating can be challenging, difficult, and emotional, which can lead to anxiety and depression. You and your partner may not be very good at communicating with each other, so you often find yourselves angry with each other and may not even really know why. If you and your partner don&apos;t communicate well and don&apos;t share what you are actually thinking and feeling, you often end up with conflicting emotions. In one moment, you are happy with each other and in the next moment, you are both mad about something and then happy again. This back and forth of emotions is unhealthy for both of you and your relationship.</source>
+        <target>Salir con alguien puede ser complicado, difícil y emocional, lo que puede provocar ansiedad y depresión. Tu pareja y tú pueden no ser muy buenos comunicándose entre sí, entonces a menudo se enojan con el otro y ni siquiera saben el motivo. Si tu pareja y tú no se comunican bien y no comparten lo que realmente piensan y sienten, a menudo pueden terminar con emociones en conflicto. En un momento, están felices el uno con el otro y en otro momento, ambos están enojados por algo y luego felices nuevamente. Este ida y vuelta de emociones no es saludable para ninguno de los dos ni para su relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0050__paragraph__L96">
+        <source>Sometimes in unhealthy dating relationships, people may find they have neglected their other friendships. You may be spending more time with your partner and less time with your friends. You may be missing out on some really fun things your friends are doing. You may even end up losing friends if you don&apos;t spend time with them. Sometimes the conflict lies between your friends and the person you are dating. If your friends don&apos;t like the person you are dating, it makes it even more difficult because you don&apos;t have the opportunity to be with everyone at once, so doing something together is never an option. It&apos;s not always easy to listen to your friends, but you should get their thoughts on the person you want to date before you do so. Even after you are dating someone, listen to what your friends have to say if they don&apos;t like the person. They might have some important insights you may not be able to see because you are in the relationship. You may also be neglecting your family because you want to spend more time with your partner; this can lead to conflicts as well. As you read in the healthy dating section, keeping your friends and being true to yourself are important qualities to have in a relationship; if these qualities are missing, you may want to rethink who you are dating.</source>
+        <target>A veces, en las relaciones de pareja tóxicas, las personas se dan cuenta de que han descuidado a sus otras amistades. Puede que pases más tiempo con tu pareja y menos con tus amigos. Puede que te estés perdiendo algunas cosas realmente divertidas que hacen tus amigos. Hasta puedes terminar perdiendo amigos si no les dedicas tiempo. A veces, el conflicto está entre tus amigos y la persona con la que estás saliendo. Si a tus amigos no les gusta la persona con la que estás saliendo, dificulta más las cosas porque no tienes la oportunidad de estar con todos al mismo tiempo, así que hacer algo juntos nunca es una opción. No siempre es fácil escuchar a tus amigos, pero deberías escuchar su opinión sobre la persona con la que quieres salir, antes de hacerlo. Incluso después de empezar a salir con alguien, escucha lo que tus amigos tienen para decir si no les gusta la persona. Puede que tengan algunas percepciones importantes que quizás no puedas ver porque estás en la relación. Puede que también descuides a tu familia por querer pasar más tiempo con tu pareja; ésto también puede generar conflictos. Como leíste en la sección de relaciones de pareja saludables, conservar a tus amigos y ser fiel a ti mismo son cualidades importantes que debes tener en una relación; si estas cualidades no están presentes, quizás debas reconsiderar con quién estás saliendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0051__paragraph__L98">
+        <source>Age, status, and power differences can lead to potential legal and emotional impacts in unhealthy dating relationships. Age differences are a common occurrence in relationships. When one person is in high school and the other person is away at college or working full time, this can often result in a power difference. The older person may speak for the younger person, make the majority of the decisions in the relationship, or disregard their partner&apos;s opinion or feelings. In addition, the older person may view their partner as inexperienced in comparison to their own new responsibilities and experiences.</source>
+        <target>Las diferencias de edad, estatus y poder pueden llevar a posibles impactos legales y emocionales en las relaciones de pareja tóxicas. Es frecuente que haya diferencias de edad en las relaciones. Cuando en la relación una persona está en la escuela preparatoria y la otra está en la universidad o trabajando a tiempo completo, a menudo puede dar lugar a una diferencia de poder. Puede que la persona que es mayor hable en nombre de la persona más joven, tome la mayoría de las decisiones en la relación o ignore la opinión o los sentimientos de su pareja. Asimismo, puede que la persona que es mayor vea a su pareja como inexperta en comparación con sus nuevas responsabilidades y experiencias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0052__paragraph__L100">
+        <source>When partners have different status in society, families, or relationships, it is often difficult for the person with lower status to feel comfortable speaking up for themselves or to feel respected in the relationship. Relationships may also begin in settings where there is a power difference due to positions in the setting such as at work or school. Depending on the policies of the workplace, being in a relationship with someone who is in a position of authority over you can result in favoritism, sexual harassment, and termination from their job.</source>
+        <target>Cuando los miembros de la pareja tienen un estatus diferente en la sociedad, en las familias o en las relaciones, a menudo es difícil para la persona con un estatus más bajo sentirse cómoda hablando por sí misma o sentirse respetada en la relación. Las relaciones también pueden comenzar en lugares donde existe una diferencia de poder debido a los puestos en dicho lugar, como en el trabajo o la escuela. Dependiendo de las políticas del lugar de trabajo, tener una relación con alguien que está en una posición de autoridad sobre ti puede dar lugar a favoritismo, acoso sexual y despido de tu trabajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0053__image-alt__L103">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0054__h2__L106">
+        <source>Dating Emotions</source>
+        <target>Emociones en las relaciones de pareja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0055__paragraph__L108">
+        <source>You will experience several different emotions when you are dating someone. Two strong emotions people tend to have are infatuation and love. Infatuation may be a step in the process of getting to love, but it is very different than love. Infatuation is often characterized as an intense but short-lived passion or admiration for someone, so there is a sense of excitement, newness, and often rapid development in the relationship in a very short amount of time. **Love** is a complex emotion that involves intense feelings of affection and is often explained as involving chemistry, closeness, and commitment with your partner:</source>
+        <target>Atravesarás varias emociones diferentes cuando salgas con alguien. Dos emociones fuertes que las personas suelen tener son el enamoramiento y el amor. El enamoramiento puede ser un paso en el proceso de enamorarse, pero es muy diferente al amor. El enamoramiento a menudo se caracteriza como una pasión o admiración intensa pero de corta duración por alguien, por lo que hay una sensación de entusiasmo, novedad y, a menudo, un desarrollo rápido de la relación en un período de tiempo muy corto. El **amor** es una emoción compleja que implica sentimientos de afecto intensos y con frecuencia se explica como una mezcla de química, cercanía y compromiso con tu pareja:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0056__paragraph__L110">
+        <source>**Chemistry** is the electricity or magic you feel when you meet someone and are instantly attracted to them. It&apos;s that nervous, anxious, awkward way you behave when you&apos;re around someone you&apos;re attracted to.</source>
+        <target>**Química** es la electricidad o magia que sientes cuando conoces a alguien y te sientes atraído inmediatamente. Es esa forma nerviosa, ansiosa y torpe de comportarse cuando estás cerca de alguien que te atrae.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0057__paragraph__L112">
+        <source>**Closeness** happens after you are dating for a while. You share secrets, develop trust, and really feel like you know each other. This is when you may begin to think you love the person you are with.</source>
+        <target>La **cercanía** se alcanza después de salir un tiempo. Se comparten secretos, se desarrolla confianza y se siente que de verdad se conocen. Este es el punto en el que puedes empezar a creer que amas a la persona con la que estás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0058__paragraph__L114">
+        <source>**Commitment** is about staying together even if you are having a difficult time. Maybe you had a big fight and things were said that were hurtful, but even though it was difficult, you were able to talk through it and stay together.</source>
+        <target>El **compromiso** consiste en quedarse juntos aunque estén atravesando un momento difícil. Puede que hayan tenido una gran pelea y que se dijeran cosas hirientes, pero aunque fue difícil lograron hablarlo y quedarse juntos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0059__paragraph__L116">
+        <source>Teen relationships may not make it past chemistry, the easy and fun part of dating. Closeness and commitment take time and work, but that&apos;s not a bad thing. You&apos;re a teen, and you don&apos;t necessarily need to be thinking about having a serious, close, and committed relationship. Adults who may have a lot of life experience and relationship skills will also tell you that the commitment part can be hard and often takes a lot of work.</source>
+        <target>Las relaciones entre adolescentes pueden no ir más allá de la química, la parte fácil y divertida de salir con alguien. La cercanía y el compromiso llevan tiempo y trabajo, pero eso no está mal. Eres un adolescente y no necesariamente debes estar pensando en tener una relación seria, cercana y comprometida. Los adultos que pueden tener mucha experiencia de vida y habilidades de relación también te dirán que la parte del compromiso es difícil y requiere de mucho trabajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0060__h2__L118">
+        <source>Family Influences on Dating Relationships</source>
+        <target>Influencias familiares en las relaciones de pareja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0061__paragraph__L120">
+        <source>Before you even begin thinking about dating, your guardian may make some decisions for you. It is not unusual, even for high school students, for your guardian to decide at what age you can begin dating, what your curfew will be when you are dating, where you can or can&apos;t go on a date, who is going to drive, as well as a requirement that the guardians meet each other before you can go out on a date at all. Your family will also influence how you view being in a dating relationship. If your guardians have a happy, mutually respectful relationship, that may be what you expect dating to be like. Conversely, if your guardians argue all the time, that may be your expectation of what a relationship is supposed to be like.</source>
+        <target>Antes de que empieces siquiera a pensar en salir con alguien, tu tutor puede tomar algunas decisiones por ti. No es raro, incluso para los estudiantes de la escuela preparatoria, que tu tutor decida a qué edad puedes empezar a salir con alguien, a qué hora deberás volver a casa cuando salgas, a qué lugares puedes ir o no, quién te llevará, así como también el requisito de que los tutores deben conocerse antes de que puedas salir con alguien. Tu familia también influirá en tu forma de ver las relaciones de pareja. Si tus tutores tienen una relación feliz y de respeto mutuo, es posible que eso sea lo que esperas al salir con alguien. En cambio si tus tutores discuten todo el tiempo, esa puede ser tu expectativa con respecto a cómo debe ser una relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0062__h2__L122">
+        <source>Sexual Orientation and Dating Relationships</source>
+        <target>Orientación sexual y relaciones de pareja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0063__paragraph__L124">
+        <source>**Sexual orientation** is a person&apos;s emotional, romantic, or sexual attraction to other people. Sexual orientation ranges along a continuum from exclusive emotional, romantic, or sexual attraction toward a different sex to exclusive emotional, romantic, or sexual attraction toward the same sex and anywhere in between including not being attracted to anyone at all, which is known as being asexual.</source>
+        <target>La **orientación sexual** es la atracción emocional, romántica o sexual hacia otras personas. La orientación sexual abarca un continuo desde la atracción emocional, romántica o sexual exclusiva hacia el sexo opuesto hasta la atracción emocional, romántica o sexual exclusiva hacia el mismo sexo y cualquier punto intermedio, incluso el no sentirse atraído por nadie en absoluto, lo que se conoce como ser asexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0064__paragraph__L126">
+        <source>People who are attracted to people of a different sex identify as **heterosexual** or straight. Those attracted to the same sex as they are may identify as **gay** or **lesbian** (gay may be used by both males and females while lesbian is only used by females). People who identify as **bisexual** are attracted to people of a different sex than they are and the same sex as they are.</source>
+        <target>Las personas que se sienten atraídas por personas del sexo opuesto se identifican como **heterosexuales**. Las personas que se sienten atraídas por el mismo sexo se identifican como **gays** o **lesbianas** (gay puede usarse tanto para varones como para mujeres, mientras que lesbiana es sólo para mujeres). Las personas que se identifican como **bisexuales** se sienten atraídas por personas del sexo opuesto y del mismo sexo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0065__paragraph__L128">
+        <source>Regardless of your sexual orientation, your desire to be in a dating relationship is exactly the same as anyone else&apos;s desire. It should be your decision alone as to whom you decide to date. The most important thing to know about dating is that there isn&apos;t any reason to rush into it. Having great friends, focusing on school activities, and doing things you are interested in is what high school should be about.</source>
+        <target>Más allá de tu orientación sexual, el deseo de estar en una relación de pareja es exactamente el mismo que el de cualquier persona. Con quién decides salir debe ser exclusivamente tu decisión. Lo más importante que debes saber sobre las relaciones de pareja es que no hay motivos para apresurarse. Tener grandes amigos, concentrarse en las actividades escolares y hacer lo que te interesa es de lo que debería tratarse la escuela preparatoria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0066__h3__L132">
+        <source>Diversity Matters: Public Schools and Sexual Orientation Discrimination</source>
+        <target>La diversidad importa: Las escuelas públicas y la discriminación por orientación sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0067__paragraph__L134">
+        <source>It is against the law to discriminate based on sexual orientation. Public schools can&apos;t single out lesbian, gay, bisexual, transgender, queer or questioning, intersex, asexual, or other (LGBTQIA+) students for negative treatment just because the school officials disapprove of or feel uncomfortable around people whose sexual orientation is different from their own. Discrimination based on perceived sexual orientation violates a person&apos;s constitutional rights, as well as discrimination based on your friendship, family relationship, or other association with LGBTQIA+ people.</source>
+        <target>La ley prohíbe la discriminación por motivos de orientación sexual. Las escuelas públicas no pueden discriminar a estudiantes lesbianas, gays, bisexuales, transgénero, queer o cuestionadores, intersexuales, asexuales u otros (LGBTQIA+) sólo porque las autoridades de la escuela desaprueben o se sientan incómodas alrededor de personas cuya orientación sexual es distinta a la suya. La discriminación en base a la orientación sexual percibida viola los derechos constitucionales de las personas, al igual que la discriminación en base a tu amistad, parentesco u otra asociación con personas LGBTQIA+.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0068__h2__L138">
+        <source>Online Relationship Communication</source>
+        <target>Comunicación en las relaciones por Internet</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0069__paragraph__L140">
+        <source>While technology can make you feel close to someone, it can also cause problems if your partner doesn&apos;t respond either fast enough or how you wanted them to, and this can cause hurt feelings and unnecessary fights. If your partner doesn&apos;t respond quickly to a text, you may start wondering if they are mad at you, what they are really doing (they said they were going to be doing homework), what could be wrong, and on and on. Such thoughts cause people to be jealous and mad at their partner for no reason other than they didn&apos;t respond quickly enough.</source>
+        <target>Si bien la tecnología puede hacerte sentir cerca de alguien, también puede causar problemas si tu pareja no responde lo suficientemente rápido o como tu esperabas y esto puede herir sentimientos y generar peleas innecesarias. Si tu pareja no responde rápido a un mensaje de texto puedes empezar a preguntarte si está enojada contigo, qué está haciendo realmente (dijo que iba a hacer la tarea), qué podría estar mal y muchas cosas más. Estos pensamientos hacen que las personas se pongan celosas y se enojen con su pareja sin otro motivo que el de no haberles respondido lo suficientemente rápido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0070__h3__L142">
+        <source>Inherent Risks of Online Dating Websites and Apps for Teens</source>
+        <target>Riesgos inherentes de los sitios web y las aplicaciones de citas para adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0071__paragraph__L144">
+        <source>Teens do so much online with social media and texting that they might also begin relationships online. While teens may use websites and apps to date, the bigger problem may be not having the resilience to deal with issues that develop from having an online relationship. While there are many online dating sites just for teens, the verification process that determines age isn&apos;t very reliable. Online dating sites have people enter their date of birth to verify their age, yet people are not always honest. The person on the other end of the dating conversation really could be 16 and looking for a friend, but they just as easily could be 39 and looking for an inappropriate relationship with a minor. Regardless of the platform being used, it is important to remember you may not really know who you are texting or messaging and what you say or the pictures you share can be shared worldwide whether you want them to be or not. This is why you must be careful about the kind of information you give out because you don&apos;t really know who it is you&apos;re talking to or what they may actually do with it. Figure 9.6 lists the Dos and Don&apos;ts of online dating.</source>
+        <target>Los adolescentes hacen tantas cosas con las redes sociales y los mensajes de texto que también pueden comenzar una relación virtual. Si bien hoy los adolescentes pueden usar sitios web y aplicaciones, el mayor problema puede ser que no tengan la resiliencia para lidiar con los problemas que surgen al tener una relación por Internet. Si bien hay muchos sitios de citas en Internet solo para adolescentes, el proceso de verificación que determina la edad no es muy confiable. Los sitios de citas en línea exigen que las personas ingresen su fecha de nacimiento para verificar la edad, pero las personas no siempre son sinceras. La persona del otro lado de la conversación podría tener realmente 16 y estar buscando un amigo, pero fácilmente podría tener en realidad 39 años y estar buscando una relación inapropiada con un menor. Independientemente de la plataforma que utilices, es importante recordar que es posible que no sepas realmente a quién le estás enviando mensajes de texto y que lo que dices o las fotos que envías se pueden compartir en todo el mundo, quieras o no. Por eso debes tener cuidado con el tipo de información que compartes, porque no sabes en realidad con quién estás hablando o qué pueden hacer con dicha información. La figura 9.6 enumera los SÍ y los NO en las citas en línea.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0072__image-alt__L148">
+        <source>Two-section list. Don&apos;ts of Online Dating: Don&apos;t give out your real name, address, date of birth, the school you go to, or where you work to anyone you are meeting online. The person you are talking with may not really be who they say they are, so you don&apos;t want them to know personal details about you. Don&apos;t give out information that can identify who you really are, because someone could steal your identity. Don&apos;t meet online friends offline alone. Take a friend or two with you and be sure to meet in a crowded public place like a shopping mall. You should also tell an adult and have them go with you. Don&apos;t engage in sex talk or send sexual pictures. Remember that what you post online can always be traced back to you and can be shared and spread to other websites. Guard your reputation and your dignity by not posting anything offensive. Dos of Online Dating: Many of the online dating sites now have apps that can be downloaded to your phone. Turn off your phone&apos;s built-in GPS locator when using a dating website so that your location can&apos;t be tracked through your phone. Report any offensive or negative online conversations or pictures someone sends you to the website&apos;s administrator and to your guardian. This is a form of bullying and needs to be reported. Keep private information private. Be yourself online. If you are really serious about finding a friend or a date online, you need to be yourself. Assume the person you are chatting with on the Internet may not be who they claim to be. This will help to keep you from giving out information about yourself.</source>
+        <target>Lista de dos secciones. Los NO de las citas en línea No compartas tu verdadero nombre, dirección, fecha de nacimiento, la escuela a la que asistes o dónde trabajas con nadie que conozcas en Internet. La persona con la que hablas puede no ser realmente quien dice ser, así que no debes dejar que sepa detalles personales sobre ti. No brindes datos que puedan identificar quién eres realmente, ya que alguien podría robar tu identidad. No te reúnas en persona con amigos virtuales sin que nadie te acompañe. Lleva uno o dos amigos contigo y asegúrate de que el encuentro se haga en un lugar público concurrido, como un centro comercial. También debes decirle a un adulto y pedirle que te acompañe. No participes en conversaciones sobre sexo ni envíes fotos de contenido sexual. Recuerda que lo que publicas en línea siempre se puede relacionar contigo y se puede compartir y difundir en otros sitios web. No publiques nada ofensivo a fin de cuidar tu reputación y tu dignidad. Los SÍ de las citas en línea Muchos de los sitios de citas en línea ahora tienen aplicaciones que se pueden descargar en tu teléfono. Desactiva el localizador de GPS incorporado en tu teléfono cuando uses un sitio web de citas, para que tu ubicación no se pueda rastrear a través de tu teléfono. Si tienes una conversación virtual ofensiva o negativa o alguien te envía fotos ofensivas, informa al administrador del sitio web y a tu tutor. Esta es una forma de hostigamiento que debe ser denunciada. Mantén la privacidad de la información privada. Sé tú mismo cuando estés en línea. Si realmente tienes intenciones serias de encontrar un amigo o una cita en línea, debes ser tú mismo. Asume que la persona con la que te comunicas en Internet puede no ser quien dice ser. Esto ayudará a impedir que brindes información sobre ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0073__figure-caption__L150">
+        <source>Figure 9.6 Keep these tips in mind if you are considering online dating.</source>
+        <target>Figura 9.6 Ten en cuenta estos consejos si estás pensando en las citas en línea.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0074__h3__L154">
+        <source>Sexting</source>
+        <target>Sexting</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0075__paragraph__L156">
+        <source>**Sexting** means sending photos or videos containing nudity or seminudity or that show or simulate sex acts; it also refers to text messages that discuss or propose sex acts. While sexting usually occurs through text messages, it can be done via any electronic means: email; messaging apps via Instagram, Snapchat, Facebook Messenger; and other social media sites. See figure 9.7 for reasons why some teens sext and for reasons why teens should not sext and why teens do sext.</source>
+        <target>**Sexting** (sextear) significa enviar fotos o videos que contengan desnudos o semidesnudos o que muestren o simulen actos sexuales; también se refiere a los mensajes de texto que discuten o proponen actos sexuales. Si bien el sexting suele ocurrir mediante mensajes de texto, también puede hacerse a través de cualquier medio electrónico: correos electrónicos, aplicaciones de mensajería a través de Instagram, Snapchat, Facebook Messenger y otros sitios de las redes sociales. Consulta la figura 9.7 para conocer los motivos por otros que algunos adolescentes sextean y los motivos por los cuales no deberían hacerlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0076__paragraph__L158">
+        <source>Anything shared electronically may not stay with the person it was intended for and may be shared worldwide. Consequences of sharing any type of sexting image or message may include arrests, jail time, and fines. There also is the possibility of being charged with the distribution or possession of child pornography, which can carry the designation of sex offender. This is a very serious offense; each state has different laws around sexting.</source>
+        <target>Cualquier cosa que se comparta electrónicamente puede no quedarse con la persona a la que iba dirigida y puede ser compartida en todo el mundo. Las consecuencias de compartir cualquier tipo de imagen o mensaje de sexting pueden ser el arresto, pena de prisión y multas. También existe la posibilidad de ser acusado de distribución o tenencia de pornografía infantil, lo que puede constituir la figura de delincuente sexual. Esto es un delito muy grave; cada estado tiene leyes diferentes en torno al sexting.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0077__paragraph__L160">
+        <source>Another consequence of sexting is that you may have to deal with the embarrassment and humiliation of the picture being seen by many people if the picture didn&apos;t remain with the person it was sent to. You may even lose friends if they distance themselves from you for fear they will also be bullied for being your friend. Sexting never seems to only be between two people, and the consequences of the sext will affect many people whether they even knew about it or not.</source>
+        <target>Otra consecuencia del sexting es que quizás tengas que lidiar con la vergüenza y la humillación de que la foto sea vista por muchas personas si la foto no se quedó con la persona a quien le fue enviada. Incluso puedes perder amigos si se distancian de ti por miedo a ser hostigados por ser tu amigo. El sexting nunca parece ser solamente entre dos, y sus consecuencias afectarán a muchas personas, independientemente de que lo sepan o no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0078__image-alt__L164">
+        <source>Two-section list. Reasons Why Teens Should Not Sext: Once you hit send or post the photos, your message is out on the Internet, and you can&apos;t get it back. Even if you delete it, there&apos;s no guarantee someone else hasn&apos;t already downloaded it or taken a screenshot of it to share publicly. You should always ask yourself, &quot;If everyone at school saw this, what would they think of me?&quot; If you don&apos;t like the answer, don&apos;t hit the send button. Whether you are the person who sent the sext (even if it is of you) or the person receiving the sext (whether you asked for it or not), both you and the receiver may be charged with child pornography, depending on your state laws. Even if you aren&apos;t charged with child pornography, you can be charged with some other offense because each of you is in possession of nude or seminude photos of a minor or sex messages from a minor. People may use the sext to sexually bully you — known as slut shaming — because people assume you are willing to engage in sexual activity. It is also called cyberbullying if the sext is used to embarrass or humiliate you. Reasons Why Teens Might Sext: Teen girls say they are pressured by guys to send explicit pictures or messages. Teens might send photos of themselves as a way to flirt or to get compliments, or they might send them as a joke or because someone dared them. Teens who are dating might exchange photos as proof of their commitment to each other. Teens might also sext photos of other teens after a relationship ends, as revenge, or they might send photos they took in the bathroom or the locker room without the other person knowing, in order to bully or humiliate them.</source>
+        <target>Lista de dos secciones. Motivos por los que los adolescentes no deben sextear Una vez que presionas Enviar o publicas las fotos, tu mensaje está en Internet y no puedes recuperarlo. Aunque lo elimines, no hay garantías de que alguien no lo haya descargado o que no haya tomado una captura de pantalla para compartirlo públicamente. Siempre debes preguntarte, &quot;Si toda la escuela viera esto, ¿qué pensarían de mí?&quot; Si no te gusta la respuesta, no lo envíes. Tanto si eres la persona que envió el mensaje con contenido sexual (incluso si es una foto tuya) como la persona que lo recibió (lo hayas solicitado o no), ambos podrían ser acusados de pornografía infantil, según las leyes de tu estado. Aunque no te acusen de pornografía infantil, pueden acusarte de algún otro delito porque ambos tienen fotos de un menor desnudo o semidesnudo o mensajes de contenido sexual de un menor. Las personas pueden sextear para hostigarte sexualmente: esto se conoce como &quot;tildar de prostituta&quot;, porque las personas asumen que estás dispuesta a participar en actividades sexuales. También se llama acoso cibernético si el mensaje explícito se usa para avergonzarte o humillarte. Posibles motivos por los que los adolescentes sextean Las adolescentes dicen que los muchachos las presionan para que envíen imágenes o mensajes explícitos. Los adolescentes envían fotos de sí mismos como manera de coquetear o de recibir cumplidos, o pueden enviarlas como una broma o porque alguien los desafía a hacerlo. Los adolescentes que están de novios pueden intercambiar fotos como demostración de su compromiso con la otra persona. Los adolescentes también pueden enviar fotos explícitas de otros adolescentes después de terminar una relación, como venganza, o pueden enviar fotos que tomaron en el baño o en el vestuario sin que la otra persona se diera cuenta, para hostigarla o humillarla.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0079__figure-caption__L166">
+        <source>Figure 9.7 Teens should not sext, but there are reasons why some teens do.</source>
+        <target>Figura 9.7 Los adolescentes no deberían sextear, pero hay razones por las que algunos lo hacen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0080__h2__L170">
+        <source>Intimacy and Boundaries</source>
+        <target>Intimidad y límites</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0081__paragraph__L172">
+        <source>In a healthy dating relationship, you will eventually experience some type of intimacy with your partner. **Intimacy** is a one-on-one closeness and connectedness with another person that includes trust, acceptance, honesty, safety, compassion, affection, and communication. Developing intimacy takes time; it&apos;s the ability to be vulnerable with another person and share anything with them. Intimacy isn&apos;t only found in dating relationships; people can have levels of intimacy with family members and friends as well. **Emotional intimacy** is a sense of closeness with your partner through empathy, respect, and communication. It includes characteristics such as being able to tell your partner your deepest fears, dreams, and disappointments while feeling safe and understood. You can share the very best of you and the very worst of you, and they will still be there for you. Emotional intimacy may also include saying *I love you*. You and your partner may not get to that point at the same time. Never feel pressured to say it back if you aren&apos;t ready. Tell your partner how you feel when they say it to you and let them know how you feel about them and what your relationship means to you. Don&apos;t feel bad if you aren&apos;t ready to tell your partner you love them. You may just not be ready yet. If your partner doesn&apos;t respect your feelings, you need to think about whether this is really the relationship you thought it was.</source>
+        <target>En una relación de pareja saludable, en algún momento tendrás algún tipo de intimidad con la otra persona. La **intimidad** es una cercanía y conexión individual con otra persona que incluye confianza, aceptación, honestidad, seguridad, compasión, afecto y comunicación. Desarrollar la intimidad lleva tiempo; es la capacidad de ser vulnerable con otra persona y compartir cualquier cosa con ella. La intimidad no solo existe en las relaciones de pareja; las personas también pueden tener niveles de intimidad con familiares y amigos. La **intimidad emocional** es un sentido de cercanía con tu pareja a través de la empatía, el respeto y la comunicación. Incluye características como poder contarle a tu pareja tus miedos, sueños y decepciones más profundos y sentirte seguro y comprendido. Puedes compartir lo mejor y lo peor de ti, y tu pareja seguirá estando a tu lado. La intimidad emocional puede también incluir el decir *Te amo*. Es posible que tú y tu pareja no lleguen a ese punto al mismo tiempo. Nunca te sientas presionado a responder lo mismo si no estás listo. Dile a tu pareja cómo te sientes cuando te lo dice y hazle saber qué sientes y lo que la relación significa para ti. No te sientas mal si no estás listo para decirle a tu pareja que la amas. Puede que todavía no estés preparado. Si tu pareja no respeta tus sentimientos, tienes que plantearte si realmente es la relación que creías que era.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0082__paragraph__L174">
+        <source>**Physical intimacy** is something you will eventually experience in a healthy dating relationship. Physical intimacy is physical sharing, giving, and getting through touch. It may be as simple as holding hands, hugging, and kissing or it could mean you and your partner may consider engaging in sexual activity. It&apos;s important to know that people can have physical intimacy without being in a sexual relationship.</source>
+        <target>La **intimidad física** es una experiencia por la que eventualmente pasarás en una relación de pareja saludable. La intimidad física es compartir físicamente, dar y recibir a través del tacto. Puede ser tan simple como tomarse de la mano, abrazarse y besarse o podría significar que tú y tu pareja consideren realizar actividades sexuales. Es importante saber que las personas pueden tener intimidad física sin tener una relación sexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0083__paragraph__L176">
+        <source>As your dating relationship becomes more serious, it is important that you think about how you feel about physical intimacy and what you may or may not be comfortable with. This will determine your **boundaries**, which define what behavior you will and will not accept from others. Once you&apos;ve determined your boundaries, it&apos;s important to share them with your partner and to enforce them throughout your relationship. If your partner is pushing to be more physical than holding hands and kissing, you need to reevaluate how you feel about your relationship and what you may or may not be ready for. Your boundaries might even change, and if they do, you need to let your partner know what the new boundaries are. There is no rush to be sexually active, and being abstinent often shows the relationship is based on mutual trust and respect, rather than physical needs alone. Being physically intimate should be an ongoing conversation with your partner so that you have a firm understanding of each other&apos;s boundaries. You both need to communicate if something changes. There is no time line or specific age for emotional or physical intimacy to happen; you will know when it is time for you to move to another level. No matter who you are with and how in love you both think you are, keep things at a level you are both comfortable with.</source>
+        <target>A medida que tu relación de pareja se hace más seria, es importante que pienses cómo te sientes con respecto a la intimidad física y con qué te sientes o no cómodo. Esto determinará tus **límites**, que definen qué conducta aceptarás y no aceptarás de los demás. Una vez que hayas determinado tus límites es importante que los compartas con tu pareja y que los hagas cumplir durante toda la relación. Si tu pareja te presiona para tener más contacto físico que tomarse de la mano o besarse, tienes que reevaluar cómo te sientes respecto a tu relación y para qué puedes o no estar listo. Incluso tus límites pueden cambiar, y si lo hacen, debes decirle a tu pareja cuáles son los nuevos límites. No hay apuro para ser sexualmente activo, y a menudo la abstinencia muestra que la relación se basa en la confianza y el respeto mutuos, en lugar de solo en las necesidades físicas. Deben conversar de manera constante con tu pareja sobre la intimidad física para entender claramente los límites del otro. Ambos deben comunicarse si algo cambia. No hay un plazo determinado o una edad específica para que ocurra la intimidad emocional o física; sabrás cuándo llegue el momento indicado de pasar a otro nivel. No importa con quién estés ni lo enamorados que crean estar ambos, mantén las cosas en el nivel con el que ambos se sientan cómodos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0084__image-alt__L179">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0085__h3__L184">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0086__paragraph__L186">
+        <source>Write out what your boundaries are for physical intimacy. That way you will have thought about what you are and are not comfortable doing and will already know rather than trying to figure it out when you&apos;re under pressure to make a decision.</source>
+        <target>Escribe cuáles son tus límites para la intimidad física. De esa manera habrás reflexionado sobre lo que te hace sentir cómodo y lo que no y ya lo sabrás de antemano en lugar de tratar de averiguarlo cuando te presionen a tomar una decisión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0087__h2__L190">
+        <source>Abstinence</source>
+        <target>Abstinencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0088__paragraph__L192">
+        <source>One of the physical boundaries you may decide on in a dating relationship is to practice abstinence. **Abstinence** is the practice of refraining from any type of sexual activity: vaginal, oral, anal, and naked genital-to-genital rubbing, or *outercourse*. Being in a steady dating relationship in high school can lead to conversations and decisions on whether to be sexually active or not. You may be with a partner who wants to pressure you into doing something you&apos;re not ready for. Other risky behaviors associated with teen dating include using alcohol and other drugs and lying to your friends and family in order to keep your partner happy. Any time you are feeling pressured by your partner to do something you don&apos;t want to do, you need to reassess whether this is really the right person for you. Abstinence has no medical side effects, is free, can be used at any time, and is 100 percent effective in protecting against pregnancy, human immunodeficiency virus (HIV), and **sexually transmitted infections** (STIs). Sexually transmitted infections are infections passed from one person to another during vaginal, anal, or oral sex. There are advantages and challenges in choosing abstinence (figure 9.8).</source>
+        <target>Uno de los límites físicos que puedes decidir cuando estás en pareja es practicar la abstinencia. La **abstinencia** es la práctica de abstenerse de cualquier tipo de actividad sexual: vaginal, oral, anal y frotamiento de los genitales desnudos o *sexo sin penetración*. Estar en una relación de pareja estable en la escuela preparatoria puede llevar a conversaciones y decisiones sobre si ser sexualmente activo o no. Puedes estar con una pareja que quiere presionarte a hacer algo para lo que no estás preparado. Otras conductas de riesgo asociadas a las parejas adolescentes incluyen el consumo de alcohol y de otras drogas y las mentiras a amigos y a la familia para mantener a tu pareja contenta. Cada vez que te sientas presionado por tu pareja a hacer algo que no quieres hacer, tienes que recapacitar si realmente es la persona adecuada para ti. La abstinencia no tiene efectos secundarios para la salud, es gratuita, se puede usar en cualquier momento y es 100 por ciento efectiva para proteger contra el embarazo, el virus de inmunodeficiencia humana (VIH) y las **infecciones de transmisión sexual** (ITS). Las infecciones de transmisión sexual son infecciones que pasan de una persona a otra durante el sexo vaginal, anal u oral. Hay ventajas y desafíos al elegir la abstinencia (figura 9.8).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0089__image-alt__L196">
+        <source>Two-section list. Advantages to Being Abstinent: There are no health risks, you will not get pregnant or get your partner pregnant, and you will not contract a sexually transmitted infection (STI). You can choose to be abstinent whenever you want to be. Being abstinent is free and readily available. You can honor your personal, moral, or religious beliefs. Abstinence reduces emotional problems because you have nothing to feel guilty about. Abstinence reduces social problems because you have nothing to hide from anyone. You should wait until you know you are ready for a sexual relationship. Challenges to Being Abstinent: It can be hard to abstain from having sex. There may be pressure from your partner or friends to have sex.</source>
+        <target>Lista de dos secciones. Ventajas de la abstinencia: No hay riesgos para la salud, no quedarás embarazada ni embarazarás a tu pareja, y no contraerás una infección de transmisión sexual (ITS). Puedes optar por la abstinencia cuando quieras. La abstinencia es gratuita y accesible de inmediato. Puedes respetar tus creencias personales, morales o religiosas. La abstinencia reduce los problemas emocionales ya que no tienes ningún motivo para sentirte culpable. La abstinencia reduce los problemas sociales ya que no tienes nada que ocultar. Tal vez te convenga esperar hasta que estés listo para una relación sexual. Desafíos de la abstinencia: Puede ser difícil abstenerse de tener relaciones sexuales. Puede existir presión de tu pareja o de amigos para que lo hagas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0090__figure-caption__L198">
+        <source>Figure 9.8 The advantages to being abstinent far outweigh any challenges.</source>
+        <target>Figura 9.8 Las ventajas de la abstinencia superan ampliamente cualquier dificultad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0091__h2__L202">
+        <source>Refusal Skills</source>
+        <target>Habilidades de rechazo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0092__paragraph__L206">
+        <source>Being able to communicate effectively is very important when you are expressing your desire to be abstinent. You must be able to get your point across in such a way that it is direct and clearly stated so that it leaves no vague areas for interpretation by your partner. Refusal skills are techniques you use to say no to something you don&apos;t want to do. If you are in a situation where your partner is suggesting or pressuring you to kiss, hug, touch each other, or be sexually active and you want to refuse, it is important to use a combination of verbal and nonverbal communication to emphasize your point. Make sure your nonverbal response matches your firm and confident verbal response. For example, if your verbal response is &quot;I don&apos;t want to kiss you,&quot; your nonverbal response could be shaking your head no or putting your hand up like you are stopping someone from getting close to you. No matter how difficult it is to say no in a situation where someone is pressuring you to be physically intimate, the most important thing is that you do what is right for you.</source>
+        <target>Ser capaz de comunicarse de manera efectiva es muy importante al expresar tu deseo de practicar la abstinencia. Ser capaz de transmitir tu punto de vista de manera directa y clara, de modo de no dejar áreas imprecisas para la interpretación de tu pareja. Las habilidades de rechazo son técnicas que se utilizan para decir que no a algo que no quieres hacer. Si estás en una situación en la que tu pareja te insinúa o te presiona para que se besen, se abracen, se toquen o sean sexualmente activos y te quieres negar, es importante que utilices una combinación de comunicación verbal y no verbal para enfatizar tu punto. Asegúrate de que tu respuesta no verbal acompañe tu respuesta verbal firme y segura. Por ejemplo, si tu respuesta verbal es “no quiero besarte”, tu respuesta no verbal podría ser negar con la cabeza o levantar tu mano como si estuvieras impidiendo que alguien se te acerque. No importa lo difícil que sea decir que no en una situación en la que alguien te presiona para que tengas intimidad física, lo más importante es que hagas lo que está bien para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0093__image-alt__L209">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0094__h2__L214">
+        <source>Affirmative Consent</source>
+        <target>Consentimiento afirmativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0095__paragraph__L216">
+        <source>**Affirmative consent** is an agreement between two people to have physical contact with each other. Affirmative consent should be asked for regardless of what it may be such as holding hands, giving hugs, kissing, touching, or having some type of sexual contact. It is very important that the people in the relationship feel comfortable with and want to participate in what is happening. Everyone has boundaries that need to be respected at all times. While the phrase &quot;no means no,&quot; is very true, consent should also be about what people want to do, not just what they don&apos;t want to do. Consent should include communicating what the person wants to do and respecting their partner&apos;s response. Consent should be a clear yes, both physically and verbally. If one person seems hesitant, doesn&apos;t respond, or responds with a &quot;maybe&quot; or &quot;I guess so,&quot; that is not a &quot;yes.&quot; Regardless of how well people know each other or what they may have already done before, they should always ask for consent when it comes to any type of contact.</source>
+        <target>El **consentimiento afirmativo** es un acuerdo entre dos personas para tener contacto físico. Se debe pedir el consentimiento afirmativo independientemente de para qué sea, como tomarse de la mano, darse abrazos, besarse, tocarse o tener algún tipo de contacto sexual. Es muy importante que las personas en la relación se sientan cómodas y quieran participar en lo que está sucediendo. Todos tienen límites que deben respetarse en todo momento. Si bien la frase “no es no” es muy cierta, el consentimiento también debe ser sobre lo que las personas quieren hacer, no solo sobre lo que no quieren hacer. El consentimiento debe incluir comunicar lo que la persona quiere hacer y respetar la respuesta de su pareja. El consentimiento debe ser un claro sí, tanto física como verbalmente. Si una persona está indecisa, no responde o responde con un “quizás” o “supongo”, eso no es un “sí”. Independientemente de lo bien que se conozcan las personas o de lo que ya hayan hecho antes, siempre deben pedir consentimiento cuando se trata de cualquier tipo de contacto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0096__paragraph__L218">
+        <source>Before becoming sexually active, both people need to ask for consent to know whether each wants to be sexually active or not. Consent is also about setting personal boundaries as to what you will do and will not do when it comes to sex. Without consent, sexual activity is considered sexual assault or rape. It doesn&apos;t matter how a person identifies or whom they are having sex with, they need to get or give affirmative consent before anything physical happens.</source>
+        <target>Antes de ser sexualmente activas, ambas personas deben pedir consentimiento para saber si quieren ser sexualmente activas o no. El consentimiento también se trata de establecer los límites personales sobre lo que harás y lo que no harás con respecto al sexo. Sin consentimiento, la actividad sexual se considera agresión sexual o violación. No importa cómo se identifique una persona o con quién tenga sexo, debe obtener o dar su consentimiento afirmativo antes de que suceda cualquier contacto físico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0097__paragraph__L220">
+        <source>Affirmative consent must be given every time people are sexually active. Even if there has been sexual activity before, it doesn&apos;t mean sexual activity will automatically be a part of the relationship again. Affirmative consent means a person cannot be pressured by anyone or under the influence of drugs or alcohol before giving their consent. Consent also means people can change their mind at any time and take back their consent to be sexually active, including in the middle of sexual activity. When consent is given, it should be for a specific act, meaning both people know exactly what they are going to do and it is what both people want to do, not what one person thinks they are supposed to do.</source>
+        <target>El consentimiento afirmativo debe darse cada vez que las personas sean sexualmente activas. Incluso si antes hubo actividad sexual, no significa que la actividad sexual volverá a ser automáticamente parte de la relación. El consentimiento afirmativo significa que nadie puede presionar a una persona o no puede estar bajo la influencia de drogas o alcohol antes de dar su consentimiento. El consentimiento también significa que las personas pueden cambiar de opinión en cualquier momento y retirar su consentimiento para ser sexualmente activas, incluso en medio de la actividad sexual. Cuando se otorga el consentimiento, debe ser para un acto específico, lo que significa que ambas personas sepan exactamente lo que van a hacer y que eso es lo que ambas personas quieren hacer, no lo que una de ellas crea que se supone que deben hacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0098__paragraph__L222">
+        <source>Asking for affirmative consent is as simple as asking the question &quot;What do you want to do?&quot; An example of asking for consent would be &quot;I want to do [fill in the blank]. Is this okay with you?&quot; If your partner says yes, then you have consent. If your partner says no, doesn&apos;t say anything, or says yes but seems hesitant, then you don&apos;t have consent.</source>
+        <target>Pedir el consentimiento afirmativo es tan simple como preguntar “¿Qué quieres hacer?” Un ejemplo de pedir el consentimiento sería “Quiero hacer [completar el espacio en blanco]. ¿Te parece bien?” Si tu pareja dice que sí, entonces tienes el consentimiento. Si tu pareja dice no, no dice nada, o dice sí pero parece dudar, entonces no tienes el consentimiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0099__h2__L224">
+        <source>Breaking Up</source>
+        <target>La ruptura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0100__paragraph__L226">
+        <source>Relationships end for many reasons. Sometimes you change your mind or your feelings change for the person you are with. You might find yourself in an unhealthy relationship, and you know it is better to end it. Breaking up is not an easy decision, and it may take time for you to completely decide that breaking up is what you want to do. If you need support, talk to a trusted adult who can give you good advice. Make sure you completely understand why you want to break up, and then have a face-to-face conversation. Never break up by text message, social media, or email, or have someone else do it for you. When breaking up, think about the concepts shown in figure 9.9.</source>
+        <target>Las relaciones se terminan por muchos motivos. A veces uno puede cambiar de parecer o los sentimientos por la persona con la que estás cambian. Puedes encontrarte en una relación tóxica, y sabes que lo mejor es ponerle fin. Romper no es una decisión fácil, y puede que te lleve tiempo decidir finalmente que romper es lo que quieres hacer. Si necesitas apoyo, habla con un adulto de confianza que pueda darte un buen consejo. Asegúrate de que entiendes completamente por qué quieres romper, y luego ten una conversación cara a cara. Nunca termines una relación por mensaje de texto, por las redes sociales o por correo electrónico, ni hagas que otra persona lo haga por ti. Cuando tengas que romper con alguien, piensa en los conceptos mostrados en la figura 9.9.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0101__image-alt__L230">
+        <source>List titled &quot;Breaking Up.&quot; Make sure you know what you want to say and how the other person might react. Will they be surprised or sad or mad or relieved, or will they have all of those feelings? Think about how you will deal with their reaction. Be honest, but not mean. Tell the person why you want to break up, but don&apos;t point out all the qualities you don&apos;t like about them. Keep the focus on what you need and why you have made this decision. Stick to your decision even if the other person promises to change. Change should have been part of a conversation long before you break up. Don&apos;t just avoid the person and hope they will get the hint you don&apos;t want to date any longer. That isn&apos;t fair to them, and you wouldn&apos;t like it if someone did it to you. Make time to have the breakup conversation. After the breakup, don&apos;t gossip about or be mean to the person. Even if you have to see them every day because they are in a class with you, you can still be respectful and say hi. If they don&apos;t respond, it&apos;s probably because they are hurt and maybe even embarrassed, so give them time. There is no reason to untag, delete, unfriend, or block your former partner after a breakup.</source>
+        <target>Lista titulada «La ruptura». Asegúrate de saber qué quieres decir y cómo puede reaccionar la otra persona. ¿Se sentirá sorprendido o triste o enojado o aliviado, o tendrá todos esos sentimientos? Piensa en cómo harás frente a su reacción. Sé honesto, pero no mezquino. Dile a la persona por qué quieres romper, pero no señales todas las cualidades que no te gustan de él o ella. Concéntrate en lo que tú necesitas y por qué has tomado esta decisión. Mantente firme en tu decisión, aun cuando la otra persona prometa cambiar. El cambio debió haber sido parte de una conversación mucho antes de la ruptura. No evites a la persona con la esperanza de que se dé cuenta de que ya no quieres seguir en esa relación. Esto no es justo y no te gustaría que te lo hicieran a ti. Dedica tiempo para tener la conversación que pondrá fin a la relación. Después de romper, no cuentes intimidades de la persona ni seas cruel con ella. Aunque tengan que verse a diario porque comparten una clase, igual puedes ser respetuoso y saludar. Si no te responde, probablemente se deba a que la persona se siente herida y tal vez hasta avergonzada, así que dale tiempo. No hay motivo para desetiquetar, eliminar, dejar de seguir o bloquear a tu ex pareja después de una ruptura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0102__figure-caption__L232">
+        <source>Figure 9.9 Breaking up with someone can be difficult, but following these concepts can make it easier.</source>
+        <target>Figura 9.9 Romper con alguien puede ser difícil, pero seguir estos conceptos puede hacerlo más fácil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0103__h3__L238">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0104__paragraph__L240">
+        <source>Chris and Harper have been dating for quite some time. Harper is ready to be sexually active, but Chris is not. One night Chris is at Harper&apos;s house, and Harper&apos;s guardians decide to go out with friends, leaving Chris and Harper alone. Harper begins pressuring Chris to have sex. Using the following refusal skills, write what you would say to Harper if you were Chris.</source>
+        <target>Chris y Harper salen hace bastante tiempo. Harper está lista para ser sexualmente activa, pero Chris no. Una noche, Chris está en la casa de Harper, y los tutores de Harper deciden salir con amigos, dejando solos a Chris y Harper. Harper comienza a presionar a Chris para tener relaciones sexuales. Usando las siguientes habilidades de rechazo, escribe lo que le dirías a Harper si fueras Chris.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0105__list-item__L242">
+        <source>Say no.</source>
+        <target>Di que no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0106__list-item__L243">
+        <source>Use an *I* message to state your reason for not wanting to have sex.</source>
+        <target>Exprésate* *en primera persona para explicar por qué no quieres tener sexo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0107__list-item__L244">
+        <source>Use an assertive voice and have your nonverbal body language match your verbal language.</source>
+        <target>Utiliza una voz asertiva y haz que tu lenguaje corporal no verbal coincida con tu lenguaje verbal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0108__list-item__L245">
+        <source>Stick with your position — state your reason in a different way to continue to get your point across.</source>
+        <target>Mantén tu postura: explica tu motivo de una manera diferente para seguir transmitiendo tu punto de vista.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0109__list-item__L246">
+        <source>If this does not work, remove yourself immediately from the situation.</source>
+        <target>Si esto no funciona, aléjate de inmediato de la situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0110__h3__L252">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0111__paragraph__L254">
+        <source>This lesson focused on interpersonal communication. You can improve health skills by completing the following skill activities.</source>
+        <target>Esta lección se centró en la comunicación interpersonal. Puedes mejorar las habilidades de salud completando las siguientes actividades sobre las habilidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0112__paragraph__L258">
+        <source>You learned in this lesson that abstinence is the only way to completely prevent pregnancy and STIs. You also realize that it may not always be easy to choose abstinence. Using the Analyzing Influences Skill Cues, identify the people or situations that would influence you to be abstinent and think about ways you may be influenced to be abstinent or not to be abstinent.</source>
+        <target>En esta lección aprendiste que la abstinencia es la única manera de prevenir completamente el embarazo y las ITS. También te diste cuenta de que no siempre puede ser fácil optar por la abstinencia. Utilizando los Pasos para la habilidad de analizar influencias, identifica las personas o las situaciones que podrían influenciar para que practiques la abstinencia y piensa en las formas en las que puedes estar influenciado para practicar la abstinencia o no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0113__paragraph__L262">
+        <source>You want to advocate for affirmative consent in all dating relationships and help teens to understand that affirmative consent is not a one-time agreement as well as an ongoing conversation in a relationship regardless of what may have happened a week ago, a day ago, or a minute ago. Use the Advocacy Skill Cue to advocate for affirmative consent.</source>
+        <target>Quieres abogar por el consentimiento afirmativo en todas las relaciones de pareja y ayudar a los adolescentes a comprender que el consentimiento afirmativo no es un acuerdo de una sola vez, sino una conversación constante en una relación, independientemente de lo que haya sucedido hace una semana, un día o un minuto. Utiliza los Pasos para la habilidad de apoyo y promoción para abogar por el consentimiento afirmativo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0114__h2__L268">
+        <source>Lesson Review: Dating Relationships</source>
+        <target>Revisión de la lección: Relaciones de pareja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">268</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0115__h3__L270">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0116__list-item__L272">
+        <source>A healthy dating relationship should consist of liking each other, being emotionally attracted to your partner, being able to keep your individuality, having a stable relationship, feeling safe with each other, and being equals in the relationship.</source>
+        <target>Una relación de pareja saludable debe consistir en gustarse mutuamente, sentirse atraído emocionalmente por tu pareja, poder mantener tu individualidad, tener una relación estable, sentirse seguros el uno con el otro y ser iguales en la relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">272</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0117__list-item__L273">
+        <source>Sexual orientation is a person&apos;s emotional, romantic, or sexual attraction to other people.</source>
+        <target>La orientación sexual es la atracción emocional, romántica o sexual hacia otras personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0118__list-item__L274">
+        <source>People who are attracted to people of a different sex identify as heterosexual or straight. Those attracted to the same sex may identify as gay or lesbian (gay may be used by both males and females while lesbian is only used by females). People who identify as bisexual are attracted to people of a different sex than they are as well as the same sex.</source>
+        <target>Las personas que se sienten atraídas por personas del sexo opuesto se identifican como heterosexuales. Las personas que se sienten atraídas por el mismo sexo se identifican como gays o lesbianas (gay puede usarse tanto para varones como para mujeres, mientras que lesbiana es sólo para mujeres). Las personas que se identifican como bisexuales se sienten atraídas tanto por personas del sexo opuesto como del mismo sexo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0119__list-item__L275">
+        <source>Some advantages of abstinence are you have no medical side effects, it is free, you can use it at any time, and it is 100 percent effective in protecting against pregnancy and sexually transmitted infections (STIs).</source>
+        <target>Algunas ventajas de la abstinencia son que no tiene efectos secundarios para la salud, es gratuita, se puede usar en cualquier momento y es 100 por ciento efectiva para proteger contra el embarazo y las infecciones de transmisión sexual (ITS).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0120__list-item__L276">
+        <source>It is important to know what your individual boundaries are if you are thinking about being physically intimate. Knowing what you will and will not do ahead of time will make it easier to use your refusal skills and set appropriate boundaries in your relationship.</source>
+        <target>Es importante saber cuáles son tus límites individuales si estás pensando en tener intimidad física. Saber lo que harás y lo que no harás con anticipación facilitará el uso de tus habilidades de rechazo y el establecimiento de límites adecuados en tu relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0121__list-item__L277">
+        <source>Affirmative consent is an agreement between two people to have physical contact with each other, and it should be asked for regardless of what it may be, such as holding hands, giving hugs, kissing, or touching in any way. Consent should be a clear yes, both physically and verbally. Regardless of how well people know each other or what they may have always done before, they should always ask for consent when it comes to any type of physical contact.</source>
+        <target>El consentimiento afirmativo es un acuerdo entre dos personas para tener contacto físico entre sí, y se debe pedir independientemente de lo que sea, como tomarse de la mano, darse abrazos, besarse o tocarse de cualquier manera. El consentimiento debe ser un claro sí, tanto física como verbalmente. Independientemente de lo bien que se conozcan las personas o de lo que ya hayan hecho antes, siempre deben pedir consentimiento cuando se trata de cualquier tipo de contacto físico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0122__h3__L279">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0123__list-item__L281">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is spending time with someone you are interested in romantically.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ significa pasar tiempo con alguien con quien tienes un interés romántico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">281</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0124__list-item__L282">
+        <source>Emotional \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a physical and emotional connection you feel with your partner.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ emocional es una conexión física y emocional que sientes con tu pareja.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0125__list-item__L283">
+        <source>A complex emotion that involves intense feelings of affection and is often explained as involving chemistry, closeness, and commitment with your partner is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una emoción compleja que implica sentimientos de afecto intensos y con frecuencia se explica como una mezcla de química, cercanía y compromiso con tu pareja se conoce como \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0126__list-item__L284">
+        <source>A person&apos;s emotional, romantic, or sexual attraction to other people is known as their \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La atracción emocional, romántica o sexual de una persona hacia otras personas se conoce como \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">284</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0127__list-item__L285">
+        <source>A person is \_\_\_\_\_\_\_\_\_\_\_\_\_\_ if they have emotional, romantic, or sexual attractions to members of a different sex.</source>
+        <target>Una persona es \_\_\_\_\_\_\_\_\_\_\_\_\__ si se siente atraída emocional, romántica o sexualmente a personas del sexo opuesto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0128__list-item__L286">
+        <source>The term \_\_\_\_\_\_\_\_\_\_\_\_\_\_ may be used by both males and females who are attracted to members of their same sex.</source>
+        <target>El término \_\_\_\_\_\_\_\_\_\_\_\_\__ puede utilizarse tanto por hombres como por mujeres que se sienten atraídos por personas de su mismo sexo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0129__list-item__L287">
+        <source>People who identify as \_\_\_\_\_\_\_\_\_\_\_\_\_\_ are attracted to people of a different sex than they are as well as the same sex.</source>
+        <target>Las personas que se identifican como \_\_\_\_\_\_\_\_\_\_\_\_\__ se sienten atraídas tanto por personas del sexo opuesto como del mismo sexo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">287</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0130__list-item__L288">
+        <source>Women who are attracted to other women may use the term \_\_\_\_\_\_\_\_\_\_\_\_\_\_ to describe themselves.</source>
+        <target>Las mujeres que se sienten atraídas por otras mujeres pueden utilizar el término \_\_\_\_\_\_\_\_\_\_\_\_\__ para describirse a sí mismas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">288</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0131__list-item__L289">
+        <source>Sending seminude or nude photos or videos electronically is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Enviar electrónicamente fotos o videos de desnudos o semidesnudos se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0132__list-item__L290">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ involves feelings of emotional closeness and connectedness with another person.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ implica sentimientos de cercanía y conexión emocional con otra persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">290</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0133__list-item__L291">
+        <source>Being able to tell your partner your deepest fears, dreams, and disappointments while feeling safe and understood is \_\_\_\_\_\_\_\_\_\_\_\_\_\_ intimacy.</source>
+        <target>Poder contarle a tu pareja tus miedos, sueños y decepciones más profundos y sentirte seguro y comprendido se conoce como intimidad \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0134__list-item__L292">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ intimacy is intimacy through physical touch.</source>
+        <target>La intimidad \_\_\_\_\_\_\_\_\_\_\_\_\__ es intimidad a través del contacto físico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0135__list-item__L293">
+        <source>Determining what behavior you will and will not accept from others is known as having \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Determinar qué conductas de los demás aceptarás o no aceptarás se conoce como tener \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0136__list-item__L294">
+        <source>An agreement between two people to have physical contact with each other, which may or may not be sexual contact, is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_ consent.</source>
+        <target>Un acuerdo entre dos personas para tener contacto físico, que puede ser contacto sexual o no, se conoce como consentimiento \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0137__list-item__L295">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is refraining from any type of sexual activity: vaginal, oral, anal, and outercourse.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ significa abstenerse de cualquier tipo de actividad sexual: vaginal, oral, anal y sexo sin penetración.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0138__h3__L297">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">297</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0139__paragraph__L299">
+        <source>Why do you think it would be important in a relationship to establish boundaries around physical intimacy?</source>
+        <target>¿Por qué crees que sería importante en una relación establecer los límites con respecto a la intimidad física?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0140__h3__L301">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-4__0141__paragraph__L303">
+        <source>Talk to a family member or trusted adult about expectations of dating. Are your expectations about dating and what rules apply to dating the same as those of your family member or trusted adult? Write a paragraph explaining your response.</source>
+        <target>Habla con un miembro de la familia o un adulto de confianza sobre las expectativas de salir con alguien. ¿Tus expectativas acerca de salir con alguien y las normas que se aplican a las citas son las mismas que las de tu familiar o adulto de confianza? Escribe un párrafo explicando tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-4.md</context>
+          <context context-type="linenumber">303</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

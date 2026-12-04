@@ -1,0 +1,46 @@
+{
+  "lesson": "6.4",
+  "title": "Plan de aptitud física",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "plan de aptitud física"
+      ],
+      "accepts": [
+        "plan de aptitud fisica"
+      ]
+    },
+    {
+      "answers": [
+        "frecuencia"
+      ]
+    },
+    {
+      "answers": [
+        "frecuencia"
+      ]
+    },
+    {
+      "answers": [
+        "tipo"
+      ]
+    },
+    {
+      "answers": [
+        "especificidad"
+      ]
+    },
+    {
+      "answers": [
+        "especificidad",
+        "progresión",
+        "sobrecarga"
+      ],
+      "accepts": [
+        [],
+        ["progresion"],
+        []
+      ]
+    }
+  ]
+}

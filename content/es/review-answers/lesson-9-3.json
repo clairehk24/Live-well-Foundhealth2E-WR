@@ -1,0 +1,45 @@
+{
+  "lesson": "9.3",
+  "title": "Amistades",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "emocional"
+      ]
+    },
+    {
+      "answers": [
+        "conocido"
+      ]
+    },
+    {
+      "answers": [
+        "virtual"
+      ]
+    },
+    {
+      "answers": [
+        "celos"
+      ]
+    },
+    {
+      "answers": [
+        "dramatismo"
+      ],
+      "accepts": [
+        "rumores o habladurías"
+      ]
+    },
+    {
+      "answers": [
+        "Chisme"
+      ],
+      "accepts": [
+        "chismear",
+        "rumores",
+        "habladurías",
+        "habladurias"
+      ]
+    }
+  ]
+}

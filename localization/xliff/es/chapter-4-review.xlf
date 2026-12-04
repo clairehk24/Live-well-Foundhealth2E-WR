@@ -1,0 +1,898 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-4-review.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-4-review__0001__h1__L8">
+        <source>Chapter 4 Review: Food and Your Health</source>
+        <target>Capítulo 4 Revisión: La alimentación y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0002__h2__L10">
+        <source>Action Plan: Eating for Good Health</source>
+        <target>Plan de acción: Comer para tener buena salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0003__paragraph__L12">
+        <source>Use the My Action Plan worksheet to set nutrition goals and practice good nutrition behaviors. Here is an example.</source>
+        <target>Utiliza la ficha Mi plan de acción para establecer metas de nutrición y practicar buenas conductas nutricionales. Aquí hay un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0004__h3__L16">
+        <source>My Action Plan: Nutrition</source>
+        <target>Mi plan de acción: Nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0005__paragraph__L18">
+        <source>**Step 1: Identify the health behavior you are going to work on.**</source>
+        <target>**Paso 1: Identifica la conducta de salud en la que vas a trabajar.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0006__figure-caption__L20">
+        <source>I am going to work on eating more fresh fruits and vegetables.</source>
+        <target>Trabajaré para comer más frutas y verduras frescas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0007__paragraph__L22">
+        <source>**Step 2: Write SMART goal(s).**</source>
+        <target>**Paso 2: Escribe la(s) meta(s) SMART.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0008__paragraph__L24">
+        <source>Write one or two short-term goals (one day to one month long).</source>
+        <target>Escribe una o dos metas a corto plazo (de un día a un mes).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0009__figure-caption__L26">
+        <source>I will eat two different fruits every day for one month.</source>
+        <target>Comeré dos frutas diferentes todos los días durante un mes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0010__figure-caption__L28">
+        <source>I will try one new vegetable this week.</source>
+        <target>Probaré una verdura nueva esta semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0011__paragraph__L30">
+        <source>Write a long-term goal (one to six months or more).</source>
+        <target>Escribe una meta a largo plazo (de uno a seis meses o más).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0012__figure-caption__L32">
+        <source>I will eat five servings of fruits and vegetables every day.</source>
+        <target>Comeré cinco porciones de frutas y verduras todos los días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0013__paragraph__L34">
+        <source>**Step 3: Make a plan.**</source>
+        <target>**Paso 3: Diseña un plan.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0014__paragraph__L36">
+        <source>Identify two to five action steps (strategies) you could do to meet your goal.</source>
+        <target>Identifica de dos a cinco pasos (estrategias) que podrías dar para cumplir tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0015__figure-caption__L38">
+        <source>I will eat an apple or a banana every day at lunch.</source>
+        <target>Voy a comer una manzana o un plátano todos los días en el almuerzo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0016__figure-caption__L40">
+        <source>I will try every vegetable my dad serves at dinner.</source>
+        <target>Voy a probar todos los vegetales que mi papá sirva en la cena.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0017__figure-caption__L42">
+        <source>I will drink orange juice at breakfast.</source>
+        <target>Voy a beber jugo de naranja en el desayuno.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0018__figure-caption__L44">
+        <source>I will talk to my parents about making sure we have fresh fruit and vegetables to eat at home.</source>
+        <target>Voy a hablar con mis padres para asegurarme de que tengamos frutas y verduras frescas para comer en casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0019__figure-caption__L46">
+        <source>I will go to the salad bar in the cafeteria at least two times each week.</source>
+        <target>Voy a ir a la barra de ensaladas en la cafetería al menos dos veces por semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0020__paragraph__L48">
+        <source>**Step 4: Do your plan and track your progress.**</source>
+        <target>**Paso 4: Implementa tu plan y lleva un registro de tu progreso.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0021__paragraph__L50">
+        <source>**Short-term goal 1**</source>
+        <target>**Meta a corto plazo 1**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0022__list-item__L51">
+        <source>[x] Met  [ ] Not met  Date: *April 12*</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: *12 de abril*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0023__paragraph__L53">
+        <source>**Short-term goal 2**</source>
+        <target>**Meta a corto plazo 2**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0024__list-item__L54">
+        <source>[x] Met  [ ] Not met  Date: *May 30*</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: *30 de mayo*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0025__paragraph__L56">
+        <source>**Long-term goal**</source>
+        <target>**Meta a largo plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0026__list-item__L57">
+        <source>[ ] Met  [x] Not met  Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>[ ] Cumplida [x] No cumplida Fecha: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0027__paragraph__L59">
+        <source>If you met your goal, what supports and actions helped you to be successful?</source>
+        <target>Si cumpliste tu meta, ¿qué apoyos y acciones te ayudaron a lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0028__figure-caption__L61">
+        <source>I kept track of which fruits and vegetables I ate every day for the first month. This helped to remind me of my goal and to stay on track.</source>
+        <target>Hice un seguimiento de las frutas y verduras que comí todos los días durante el primer mes. Esto me ayudó a recordar mi meta y a mantener el rumbo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0029__paragraph__L63">
+        <source>If you did not meet your goal, what barriers made it harder for you to be successful?</source>
+        <target>Si no cumpliste tu meta, ¿qué barreras hicieron que fuera más difícil lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0030__figure-caption__L65">
+        <source>I didn&apos;t meet my long-term goal. I didn&apos;t eat at the salad bar, and sometimes I forgot about my goal.</source>
+        <target>No cumplí mi meta a largo plazo. No comí en la barra de ensaladas y, a veces, me olvidé de mi meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0031__h2__L69">
+        <source>Test Your Knowledge</source>
+        <target>Evalúa tus conocimientos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0032__paragraph__L71">
+        <source>Select the best answer for each question.</source>
+        <target>Selecciona la mejor respuesta para cada pregunta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0033__list-item__L73">
+        <source>Which of the following nutrients provides your body with energy?</source>
+        <target>¿Cuál de los siguientes nutrientes proporciona energía a tu cuerpo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0034__list-item__L74">
+        <source>a. vitamins</source>
+        <target>a. vitaminas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0035__list-item__L75">
+        <source>b. minerals</source>
+        <target>b. minerales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0036__list-item__L76">
+        <source>c. water</source>
+        <target>c. agua</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0037__list-item__L77">
+        <source>d. carbohydrates</source>
+        <target>d. carbohidratos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0038__list-item__L79">
+        <source>Which of the following is not a good source of vitamins?</source>
+        <target>¿Cuál de las siguientes no es una buena fuente de vitaminas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0039__list-item__L80">
+        <source>a. popcorn</source>
+        <target>a. palomitas de maíz</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0040__list-item__L81">
+        <source>b. dark green vegetables</source>
+        <target>b. verduras de hoja verde</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0041__list-item__L82">
+        <source>c. beans</source>
+        <target>c. frijoles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0042__list-item__L83">
+        <source>d. citrus fruit</source>
+        <target>d. frutas cítricas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0043__list-item__L85">
+        <source>How much water should you drink each day?</source>
+        <target>¿Cuánta agua debes beber por día?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0044__list-item__L86">
+        <source>a. 2 cups</source>
+        <target>a. 2 vasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0045__list-item__L87">
+        <source>b. 4 cups</source>
+        <target>b. 4 vasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0046__list-item__L88">
+        <source>c. 6 cups</source>
+        <target>c. 6 vasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0047__list-item__L89">
+        <source>d. 8 cups</source>
+        <target>d. 8 vasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0048__list-item__L91">
+        <source>The relationship between the calories you eat and the calories you burn off is your</source>
+        <target>La relación entre las calorías que consumes y las calorías que quemas es tu</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0049__list-item__L92">
+        <source>a. energy balance</source>
+        <target>a. equilibrio energético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0050__list-item__L93">
+        <source>b. energy output</source>
+        <target>b. producción de energía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0051__list-item__L94">
+        <source>c. energy intake</source>
+        <target>c. consumo de energía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0052__list-item__L95">
+        <source>d. energy reserve</source>
+        <target>d. reserva de energía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0053__list-item__L97">
+        <source>A diet that gives you enough calories and nutrients to stay healthy is</source>
+        <target>Una dieta que te brinda suficientes calorías y nutrientes para mantenerte saludable es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0054__list-item__L98">
+        <source>a. balanced</source>
+        <target>a. equilibrio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0055__list-item__L99">
+        <source>b. varied</source>
+        <target>b. variada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0056__list-item__L100">
+        <source>c. moderate</source>
+        <target>c. moderada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0057__list-item__L101">
+        <source>d. adequate</source>
+        <target>d. adecuada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0058__list-item__L103">
+        <source>Which part of a food label shows you how much of the food is normally eaten?</source>
+        <target>¿Qué parte de la etiqueta de un alimento te muestra la cantidad del alimento que se come normalmente?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0059__list-item__L104">
+        <source>a. calories</source>
+        <target>a. calorías</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0060__list-item__L105">
+        <source>b. % DV</source>
+        <target>b. %VD</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0061__list-item__L106">
+        <source>c. serving size</source>
+        <target>c. tamaño de la porción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0062__list-item__L107">
+        <source>d. ingredients list</source>
+        <target>d. lista de ingredientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0063__list-item__L109">
+        <source>According to the Dietary Guidelines for Americans you should focus on</source>
+        <target>Según las Pautas Alimentarias para Estadounidenses, deberías concentrarte en</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0064__list-item__L110">
+        <source>a. avoiding meat at most meals</source>
+        <target>a. evitar la carne en la mayoría de las comidas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0065__list-item__L111">
+        <source>b. eliminating most fruit from the diet</source>
+        <target>b. eliminar la mayoría de las frutas de la dieta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0066__list-item__L112">
+        <source>c. eating processed grains for convenience</source>
+        <target>c. comer granos procesados para más comodidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0067__list-item__L113">
+        <source>d. choosing whole foods</source>
+        <target>d. eligir alimentos integrales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0068__list-item__L115">
+        <source>The breakdown of food in your body is called</source>
+        <target>La descomposición de los alimentos en tu cuerpo se llama</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0069__list-item__L116">
+        <source>a. digestion</source>
+        <target>a. digestión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0070__list-item__L117">
+        <source>b. absorption</source>
+        <target>b. absorción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0071__list-item__L118">
+        <source>c. elimination</source>
+        <target>c. eliminación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0072__list-item__L119">
+        <source>d. articulation</source>
+        <target>d. articulación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0073__list-item__L121">
+        <source>Hypertension, or high blood pressure, can be caused by eating too much</source>
+        <target>La hipertensión, o presión arterial alta, puede deberse a comer demasiado(a)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0074__list-item__L122">
+        <source>a. sugar</source>
+        <target>a. azúcar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0075__list-item__L123">
+        <source>b. fat</source>
+        <target>b. grasa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0076__list-item__L124">
+        <source>c. salt</source>
+        <target>c. sal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0077__list-item__L125">
+        <source>d. fiber</source>
+        <target>d. fibra</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0078__list-item__L127">
+        <source>Which is most likely to happen if you skip breakfast?</source>
+        <target>¿Qué es más probable que suceda si te saltas el desayuno?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0079__list-item__L128">
+        <source>a. You will have more energy.</source>
+        <target>a. Tendrás más energía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0080__list-item__L129">
+        <source>b. You will feel less hunger.</source>
+        <target>b. Sentirás menos hambre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0081__list-item__L130">
+        <source>c. You will improve your concentration.</source>
+        <target>c. Mejorarás tu concentración.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0082__list-item__L131">
+        <source>d. You will gain weight.</source>
+        <target>d. Aumentarás de peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0083__h2__L133">
+        <source>Project-Based Learning: Posting Healthy Meals on Social Media</source>
+        <target>Aprendizaje basado en proyectos: Publicar alimentos saludables en las redes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0084__h3__L135">
+        <source>What to Remember</source>
+        <target>Qué recordar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0085__paragraph__L137">
+        <source>There are many things that make a healthy meal. A healthy meal should be balanced, varied, moderate, and adequate. It should also provide plenty of fiber and include foods that are prepared in healthy ways. A healthy meal provides carbohydrates, fats, and proteins in appropriate proportions and includes a healthy drink. A healthy meal can also reflect your food preferences and traditions.</source>
+        <target>Existen muchos factores que hacen que una comida sea saludable. Una comida saludable debe ser equilibrada, variada, moderada y adecuada. También debe proporcionar mucha fibra e incluir alimentos preparados de manera saludable. Una comida saludable proporciona carbohidratos, grasas y proteínas en proporciones adecuadas e incluye una bebida saludable. Una comida saludable también puede reflejar tus preferencias y tradiciones alimentarias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0086__h3__L139">
+        <source>Who It Is For</source>
+        <target>Para quién es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0087__paragraph__L141">
+        <source>Your classmates</source>
+        <target>Tus compañeros</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0088__h3__L143">
+        <source>Why It Is Important</source>
+        <target>Por qué es importante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0089__paragraph__L145">
+        <source>It will help your peers see healthy food options that may be accessible to them.</source>
+        <target>Ayudará a tus compañeros a ver opciones de alimentos saludables que puedan ser accesibles para ellos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0090__h3__L147">
+        <source>What to Do</source>
+        <target>Qué hacer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0091__paragraph__L149">
+        <source>As a team, use a social media application to post photos of and share information about 10 healthy meals. Each meal should clearly demonstrate an important part of good nutrition. Make sure your post (maximum of 280 characters) explains what makes the meal healthy. If your team doesn&apos;t have access to social media, create a shareable Google document that features photos of healthy meals with your &quot;post&quot; typed underneath each photo. Your teacher may ask you to provide meals from different settings like home, school, and restaurants or from different mealtimes like breakfast, lunch, and dinner. Remember to include beverages with each meal.</source>
+        <target>Como equipo, usa una red social para publicar fotos y compartir información sobre 10 comidas saludables. Cada comida debe demostrar claramente una parte importante de una buena nutrición. Asegúrate de que tu publicación (máximo de 280 caracteres) explique qué hace que la comida sea saludable. Si tu equipo no tiene acceso a redes sociales, crea un documento compartido de Google que contenga fotos de comidas saludables con tu mensaje escrito debajo de cada foto. Tu maestro puede pedirte que incluyas comidas de diferentes entornos, como el hogar, la escuela y restaurantes o de diferentes horarios, como el desayuno, el almuerzo y la cena. Recuerda incluir bebidas con cada comida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0092__h3__L151">
+        <source>How to Do It</source>
+        <target>Cómo hacerlo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0093__list-item__L153">
+        <source>Use the information in this chapter to identify the 10 different features you want to highlight in your posts. Remember, each post must display a photo of a healthy meal and should highlight a specific part of good nutrition.</source>
+        <target>Utiliza la información de este capítulo para identificar las 10 características diferentes que deseas resaltar en tus publicaciones. Recuerda, cada publicación debe mostrar una foto de una comida saludable y debe resaltar una parte específica de una buena nutrición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0094__list-item__L154">
+        <source>Work collaboratively to create a final script for each post. Then decide who among your teammates will be responsible for posting.</source>
+        <target>Trabaja de forma colaborativa para crear un guion final para cada publicación. Luego decide quién de tus compañeros de equipo será el responsable de publicarlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0095__list-item__L155">
+        <source>Make sure you have the social media handle for each team member (if you have them) and for your teacher (if the teacher provides this). As you post your meals and comments, make sure to send them to your team and your teacher. Ask your teacher whether other students in the class should receive your posts.</source>
+        <target>Asegúrate de tener el identificador de las redes sociales de cada miembro del equipo (si los tienes) y de tu profesor (si el profesor lo proporciona). Cuando publiques tus comidas y comentarios, asegúrate de enviárselos a tu equipo y a tu maestro. Pregúntale a tu profesor si otros estudiantes de la clase deben recibir tus tuits.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0096__list-item__L156">
+        <source>If you don&apos;t have access to social media, work together to import photos into your Google document. Allow editing access and share the document with everyone in the class including your teacher. Use the Comments feature to post comments about the pictures and messages you developed.</source>
+        <target>Si no tienes acceso a redes sociales, trabajen juntos para importar fotos a tu documento de Google. Permite el acceso a la edición y comparte el documento con toda la clase, incluido el profesor. Usa la función de Comentarios para publicar comentarios sobre las fotos y los mensajes desarrollados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0097__h2__L158">
+        <source>Cross-Curricular Connections: Math</source>
+        <target>Conexiones intercurriculares: Matemáticas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0098__paragraph__L160">
+        <source>Part of eating a healthy diet is knowing how many calories of each nutrient to eat each day. Answer the following math questions to help you practice mastering this concept.</source>
+        <target>Parte de llevar una dieta saludable es saber cuántas calorías de cada nutriente comer cada día. Responde las siguientes preguntas de matemáticas para ayudarte a practicar este concepto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-review__0099__paragraph__L162">
+        <source>Jaime needs 2,300 calories per day. He has eaten 1,495 calories in carbohydrates. If his protein intake should be 5 percent more than his fat intake, how many calories should come from protein? How many from fat?</source>
+        <target>Jaime necesita 2300 calorías diarias. Ha comido 1495 calorías en carbohidratos. Si su ingesta de proteínas tuviera que ser 5 por ciento más que su ingesta de grasas, ¿cuántas calorías deberían provenir de proteínas? ¿Cuántas de grasas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-review.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

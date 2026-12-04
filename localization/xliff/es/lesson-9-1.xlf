@@ -1,0 +1,1042 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-9-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-9-1__0001__h1__L7">
+        <source>LESSON 9.1: Relationships and Communication Skills</source>
+        <target>LECCIÓN 9.1: Relaciones y habilidades de comunicación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0004__list-item__L15">
+        <source>active listening</source>
+        <target>escucha activa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0005__list-item__L16">
+        <source>aggressive communication</source>
+        <target>comunicación agresiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0006__list-item__L17">
+        <source>assertive communication</source>
+        <target>comunicación asertiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0007__list-item__L18">
+        <source>communication</source>
+        <target>comunicación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0008__list-item__L19">
+        <source>healthy relationships</source>
+        <target>relaciones saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0009__list-item__L20">
+        <source>nonverbal communication</source>
+        <target>comunicación no verbal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0010__list-item__L21">
+        <source>passive communication</source>
+        <target>comunicación pasiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0011__list-item__L22">
+        <source>passive-aggressive communication</source>
+        <target>comunicación pasivo-agresiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0012__list-item__L23">
+        <source>relationships</source>
+        <target>relaciones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0013__list-item__L24">
+        <source>social health</source>
+        <target>salud social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0014__list-item__L25">
+        <source>unhealthy relationship</source>
+        <target>relación tóxica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0015__list-item__L26">
+        <source>verbal communication</source>
+        <target>comunicación verbal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0016__h3__L28">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0017__paragraph__L30">
+        <source>You have many different types of relationships and connections with the different people in your life. Some of your relationships are healthy and others are unhealthy. Knowing which relationships are unhealthy will help you to be assertive and stand up for yourself and for others who need your support. Being able to communicate in person and through text messages and social media your needs from the healthy relationships in your life will help you continue to lead a positive, happy life.</source>
+        <target>Tienes muchos tipos de relaciones y conexiones diferentes con las distintas personas de tu vida. Algunas de tus relaciones son saludables y otras son tóxicas. Saber qué relaciones son tóxicas te ayudará a ser asertivo y a defenderte a ti mismo y a otros que necesiten tu apoyo. Poder comunicar lo que necesitas de las relaciones saludables en tu vida, en persona y a través de mensajes de texto y las redes sociales, te ayudará a continuar teniendo una vida positiva y feliz.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0018__h3__L32">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0019__list-item__L34">
+        <source>Evaluate similarities and differences between verbal and nonverbal communication.</source>
+        <target>Evaluar similitudes y diferencias entre la comunicación verbal y la comunicación no verbal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0020__list-item__L35">
+        <source>Compare and contrast characteristics of healthy and unhealthy relationships.</source>
+        <target>Comparar y diferenciar las características de las relaciones saludables y las relaciones tóxicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0021__list-item__L36">
+        <source>Evaluate your communication style using the four communication styles described.</source>
+        <target>Evaluar tu estilo de comunicación usando los cuatro estilos de comunicación descritos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0022__list-item__L37">
+        <source>Demonstrate how to use an *I* message and active listening properly.</source>
+        <target>Demostrar cómo usar un mensaje* *en primera persona y la escucha activa adecuadamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0023__list-item__L38">
+        <source>Analyze how a text message or a message on social media could be interpreted in different ways.</source>
+        <target>Analizar cómo un mensaje de texto o un mensaje en las redes sociales podría ser interpretado de formas diferentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0024__h3__L40">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0025__paragraph__L42">
+        <source>Skill-Building Challenge: Interpersonal Communication (Relationship Skills)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0026__h3__L44">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0027__paragraph__L46">
+        <source>Describe a text message, social media post, or conversation that was taken out of context from how you intended.</source>
+        <target>Describe un mensaje de texto, una publicación en las redes sociales o una conversación que se haya sacado de contexto de una forma distinta a la que querías.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0028__h3__L48">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0029__paragraph__L50">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0030__h2__L54">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0031__paragraph__L58">
+        <source>**Olivia** and Tatum enjoy spending time together and often go out for coffee together on Saturdays. Each Saturday, they tend to have the same conversation about where to go for coffee. Olivia and Tatum have three spots they both like, but neither of them is good at making a decision. Their reasoning for this is they want the other person to choose in an attempt to make them happy. What Olivia and Tatum don&apos;t realize is that neither of them are happy, and their Saturday time together is beginning to be something they both want to avoid rather than do. Tatum just sent a text message to Olivia asking where she wants to meet for coffee tomorrow. What should Olivia text back to Tatum?</source>
+        <target>Olivia y Tatum disfrutan pasar tiempo juntas y a menudo salen a tomar un café los sábados. Todos los sábados suelen tener la misma conversación sobre dónde ir a tomar un café. Olivia y Tatum tienen tres lugares que a ambas les gustan, pero ninguna de las dos es buena para tomar decisiones. Su razonamiento para esto es que quieren que la otra persona elija para que esté feliz. De lo que Olivia y Tatum no se dan cuenta es de que ninguna de las dos es feliz, y el tiempo que comparten el sábado comienza a ser algo que ambas quieren evitar en lugar de hacer. Tatum acaba de enviarle un mensaje de texto a Olivia preguntándole dónde quiere reunirse para tomar un café mañana. ¿Qué le debería contestar Olivia a Tatum?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0032__h2__L62">
+        <source>Relationships</source>
+        <target>Relaciones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0033__paragraph__L64">
+        <source>**Relationships** are connections between people. You can have different relationships with each person in your family. For instance, you might be very close to one sibling and are able to talk with them about anything, or you might have a sibling who you think is irritating. At school, you might be very close to a few of your friends and do a lot together, or you might sit by a certain person in your math class and talk to them during math, yet never hang out together outside of class. You also have relationships with different adults in your life, such as your teachers, coaches, grandparents, family friends, and neighbors. You might really be able to talk with some of them while you never talk with others. Romantic relationships will differ depending on how old you are and how long you have been dating.</source>
+        <target>Las **relaciones** son conexiones entre personas. Puedes tener distintas relaciones con cada persona de tu familia. Por ejemplo, es posible que seas muy cercano a uno de tus hermanos y puedas hablar con él sobre cualquier cosa, o que tengas un hermano que te parezca irritante. En la escuela puedes estar muy unido a algunos amigos y hacer muchas cosas juntos, o puedes sentarte al lado de alguien en la clase de matemáticas y hablar con esa persona durante la clase, pero nunca pasas tiempo con ella fuera de clases. También tienes relaciones con distintos adultos que forman parte de tu vida, como por ejemplo tus profesores, entrenadores, abuelos, amigos de la familia y vecinos. Es posible que puedas hablar con algunos mientras que con otros no hables nunca. Las relaciones de pareja irán cambiando según la edad que tengas y cuánto tiempo lleven juntos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0034__h3__L66">
+        <source>Healthy Relationships</source>
+        <target>Relaciones saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0035__paragraph__L68">
+        <source>**Healthy relationships**, regardless of whom they are with or how close or distant they are, allow people to feel supported and connected without losing their individuality. In addition to support, individuality, and connection, healthy relationships have other certain characteristics including mutual respect, trust, honesty, good communication, and empathy (see figure 9.1).</source>
+        <target>Las **relaciones saludables**, sin importar con quién se esté o cuán cercanos o distantes sean, permiten que las personas se sientan apoyadas y conectadas sin perder su individualidad. Además del apoyo, la individualidad y la conexión, las relaciones saludables tienen otras características determinadas, como el respeto mutuo, la confianza, la honestidad, la buena comunicación y la empatía (figura 9.1).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0036__image-alt__L72">
+        <source>Diagram showing healthy relationship characteristics arranged around a central label reading &quot;Healthy relationship characteristics.&quot; Seven labeled callouts surround the center: Honesty — Being honest with each other and sharing how you really feel is something you need to be able to do in a healthy relationship, even when it isn&apos;t easy. Mutual Respect — You both value each other and understand the other person&apos;s boundaries. Trust — You should be able to trust each other with big and little things. Individuality — Each of you is different and neither of you should have to change to keep your relationship. Good Communication — Being able to talk to each other allows you to get to know the other person&apos;s ideas and beliefs. Empathy — You are able to relate to how the other person is feeling. Support — You are able to be there for each other when things are going bad and able to celebrate each other when good things happen.</source>
+        <target>Diagrama que muestra las características de una relación saludable, dispuestas alrededor de una etiqueta central que dice &quot;Características de las relaciones saludables&quot;. Siete indicadores etiquetados rodean el centro: Honestidad — ser honesto con el otro y compartir cómo te sientes realmente es algo que debes poder hacer en una relación saludable, aun cuando no sea fácil. Respeto mutuo — ambos se valoran mutuamente y comprenden los límites de la otra persona. Confianza — deben poder confiar el uno en el otro en las cosas importantes y en las pequeñas. Individualidad — cada uno de ustedes es diferente y que ninguno de los dos debería tener que cambiar para mantener la relación. Buena comunicación — poder hablar con el otro te permite conocer las ideas y creencias de la otra persona. Empatía — puedes sentirte identificado con la forma en que se siente la otra persona. Apoyo — puedes estar ahí para el otro cuando las cosas salen mal y celebrar el uno con el otro cuando ocurren cosas buenas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0037__figure-caption__L74">
+        <source>Figure 9.1 Healthy relationship characteristics.</source>
+        <target>Figura 9.1 Características de las relaciones saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0038__paragraph__L78">
+        <source>**Social health** is your ability to interact and form meaningful relationships with others. The better you can get along with someone, the healthier your relationship with that person will be. Sometimes you must take risks to get to know people by stepping outside your comfort zone and taking a chance that the people you want to get to know and create a relationship with will reciprocate. Humans are social beings and therefore require interactions with others to be healthy. We enjoy relationships with people who are fun to be around, make us happy and laugh, and are supportive of who we are individually. In relationships, we learn more about ourselves — for example, what makes us happy, sad, angry, or bored. We also learn how to communicate better, listen better, and work through conflict. Knowing how interactions with others affect us emotionally is important for helping us to discover and cultivate the many relationships in our lives.</source>
+        <target>La **salud social** es tu capacidad para interactuar y formar relaciones significativas con otras personas. Cuanto mejor te lleves con una persona, más saludable será la relación que tengas con ella. A veces, debes correr riesgos para conocer personas saliendo de tu zona de confort y esperando que las personas que deseas conocer y con las que quieres formar una relación quieran lo mismo. Los seres humanos son seres sociales y por ende requieren interacciones con otras personas para estar saludables. Disfrutamos de las relaciones con personas con las que es divertido estar, que nos hacen felices y nos hacen reír y nos apoyan en lo que somos individualmente. En las relaciones aprendemos más acerca de nosotros mismos—por ejemplo, lo que nos hace felices, tristes, lo que nos enoja o aburre. También aprendemos a comunicarnos mejor, a escuchar mejor y a resolver conflictos. Saber cómo las interacciones con otras personas nos afectan emocionalmente es importante para ayudarnos a descubrir y cultivar las numerosas relaciones de nuestras vidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0039__paragraph__L80">
+        <source>Healthy relationships are also good for our physical health. They help you have less stress, have a healthier immune system, and help you heal faster from injuries or surgeries. Mental and emotional benefits of having healthy relationships include being happier, having less anxiety and depression, and sleeping better. The healthy relationships you have as a teen can influence lifelong friendships. Friends you have today may be kept throughout your life and you may also learn what qualities you want from a lifelong friend based on friendships you currently have.</source>
+        <target>Las relaciones saludables también son buenas para nuestra salud física. Te ayudan a tener menos estrés, a tener un sistema inmunológico más saludable y a sanar más rápido de lesiones o cirugías. Los beneficios mentales y emocionales de tener relaciones saludables incluyen ser más feliz, tener menos ansiedad y depresión y dormir mejor. Las relaciones saludables que tienes de adolescente pueden influir en las amistades para toda la vida. Los amigos que tienes hoy en día pueden conservarse durante toda tu vida y también puedes aprender qué cualidades quieres de un amigo para toda la vida en base a las amistades que tienes actualmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0040__image-alt__L83">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0041__h3__L86">
+        <source>Unhealthy Relationships</source>
+        <target>Relaciones tóxicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0042__paragraph__L88">
+        <source>An **unhealthy relationship** leaves you feeling uncomfortable, sad, or afraid. It&apos;s hard to think that someone important in your life may not be treating you well, but it does happen. Everyone has arguments and gets mad at their friends and family members from time to time. This isn&apos;t an automatic sign of an unhealthy relationship; these happen in healthy relationships also. Arguments in healthy relationships happen occasionally, and the people involved are mutually respectful and work to resolve the conflict. Arguments in unhealthy relationships occur frequently, and resolution is rarely a possibility because at least one of the people involved does not care to come to an agreement.</source>
+        <target>Una **relación tóxic**a te hace sentir incómodo, triste o asustado. Es difícil pensar que alguien importante en tu vida pueda no tratarte bien, pero ocurre. Todo el mundo tiene discusiones y se enoja con sus amigos y familiares de vez en cuando. Esto no es una señal automática de una relación tóxica; esto también sucede en las relaciones saludables. Las discusiones en las relaciones saludables ocurren de vez en cuando, y las personas involucradas se respetan mutuamente y trabajan para resolver el conflicto. Las discusiones en las relaciones tóxicas ocurren con frecuencia, y la resolución rara vez es una posibilidad porque al menos una de las personas involucradas no tiene interés en llegar a un acuerdo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0043__paragraph__L90">
+        <source>Relationships should never include disrespect, controlling behavior, dishonesty, lack of communication, and constant fighting (see figure 9.2). Sometimes it is difficult to recognize the signs of an unhealthy relationship, especially if you are in one. Making excuses for the other person is often the most telling sign of an unhealthy relationship. There is never a reason or an excuse for hurting someone you supposedly care about regardless of whether it is mentally, physically, sexually, or emotionally hurtful. Unhealthy relationships have negative effects on a person&apos;s health including increased stress levels, difficulty sleeping, loss of confidence, and anxiety or depression.</source>
+        <target>En las relaciones nunca debe existir la falta de respeto, las conductas controladoras, la deshonestidad, la falta de comunicación y las peleas constantes (figura 9.2). A veces es difícil reconocer las señales de una relación tóxica, especialmente si estás en una. Poner excusas por la otra persona suele ser la señal más contundente de una relación tóxica. Nunca hay una razón o una excusa para lastimar a alguien que supuestamente te importa, sin importar si es daño mental, físico, sexual o emocional. Las relaciones tóxicas tienen efectos negativos en la salud de la persona, incluidos niveles elevados de estrés, dificultad para dormir, pérdida de confianza y ansiedad o depresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0044__image-alt__L94">
+        <source>Diagram showing unhealthy relationship characteristics arranged around a central label reading &quot;Unhealthy relationship characteristics.&quot; Five labeled callouts surround the center: Disrespect — Can include name calling and constant criticism of your ideas and decisions. Dishonesty — Keep information from each other. Lacking Communication — Not being able to talk about important things with the person or there may be a lot of misunderstandings that never get worked out. Controlling Behavior — One person makes all of the decisions and tells the other person what they can and cannot do or see. May also be extremely jealous. Constant Fighting — Constant fighting over anything and everything shouldn&apos;t happen on a regular basis.</source>
+        <target>Diagrama que muestra las características de las relaciones tóxicas, dispuestas alrededor de una etiqueta central que dice &quot;Características de las relaciones tóxicas&quot;. Cinco indicadores etiquetados rodean el centro: Falta de respeto — puede incluir insultos y la crítica permanente de tus ideas y decisiones. Deshonestidad — ocultarse información uno al otro. Falta de comunicación — no poder hablar sobre cosas importantes con la otra persona o puede haber muchos malentendidos que nunca se resuelven. Comportamiento controlador — una persona toma todas las decisiones y le dice a la otra lo que puede y no puede hacer o ver. También puede ser extremadamente celosa. Peleas constantes — las peleas constantes por todas y cada una de las cosas no es algo que deba ocurrir sistemáticamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0045__figure-caption__L96">
+        <source>Figure 9.2 Unhealthy relationship characteristics.</source>
+        <target>Figura 9.2 Características de las relaciones tóxicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0046__h2__L100">
+        <source>Communication Is a Two-Way Street</source>
+        <target>La comunicación es una calle de dos vías</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0047__paragraph__L102">
+        <source>Whether you are hanging out with your family, friends, or dating partner, being able to communicate and share your feelings with them is the key to any relationship. **Communication** involves the exchange of information (thoughts, feelings, beliefs, etc.) between two or more people. In healthy relationships, effective communication is two-fold: You must be able to both talk and listen. Good communication involves verbal and nonverbal communication and active listening.</source>
+        <target>Ya sea que pases tiempo con tu familia, con amigos o con tu pareja, poder comunicarte y compartir tus sentimientos con ellos es la clave de cualquier relación. La **comunicación** implica intercambiar información (ideas, sentimientos, creencias, etc.) entre dos o más personas. En las relaciones saludables, la comunicación efectiva es doble: debes poder hablar y escuchar. Una buena comunicación involucra comunicación verbal y no verbal y una escucha activa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0048__h3__L104">
+        <source>Verbal and Nonverbal Communication</source>
+        <target>Comunicación verbal y no verbal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0049__paragraph__L106">
+        <source>**Verbal communication** is the spoken or written use of words to express the information you are sharing. In **nonverbal communication**, your body language expresses the information. Body language includes facial expressions, hand gestures, tone of voice, and how loud or soft your voice is. A person&apos;s facial expression or hand gesture can sometimes be more expressive than words alone. Sometimes verbal and nonverbal communication are used together. It is important to pay attention to your nonverbal communication because it may be giving a different message than you intend. If you tell someone you are really interested in what they are saying yet you are looking at your phone and not at them, you are sending a mixed message. In that situation, most people will stop talking or cut their story short because it is clear you aren&apos;t interested even though you said you were.</source>
+        <target>La **comunicación verbal** es el uso oral o escrito de palabras para expresar la información que compartes. En la **comunicación no verbal**, el lenguaje corporal expresa la información. El lenguaje corporal incluye las expresiones faciales, los gestos con las manos, el tono y el volumen de la voz. A veces, la expresión en la cara de una persona o el gesto con las manos pueden ser más expresivos que las palabras. A veces la comunicación verbal y la no verbal se usan conjuntamente. Es importante prestar atención a tu comunicación no verbal porque puede estar dando un mensaje contrario al que quieres. Si le dices a alguien que estás realmente interesado en lo que dice, pero estás mirando tu teléfono en lugar de a la persona, estás enviando un mensaje confuso. En esa situación, la mayoría de las personas dejarán de hablar o acortarán su historia porque está claro que no estás interesado aunque dijiste que sí lo estabas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0050__h3__L108">
+        <source>Active Listening</source>
+        <target>Escucha activa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0051__paragraph__L110">
+        <source>**Active listening** involves giving your full attention to the speaker and actively showing verbal and nonverbal signs you are listening. You can show your interest verbally by making comments such as &quot;yes, mmm hmm, go on&quot; or by asking questions or paraphrasing what you have heard. You can show your interest nonverbally with such actions as making eye contact, leaning toward the speaker, nodding your head, and smiling. Your nonverbal communication will make it clear whether you are really listening or not.</source>
+        <target>La **escucha activa** implica prestar toda la atención al orador y mostrar activamente señales verbales y no verbales de que se está escuchando. Puedes mostrar tu interés verbalmente haciendo comentarios como “sí, ajá, sigue” o haciendo preguntas o parafraseando lo que acabas de escuchar. Puedes mostrar tu interés de manera no verbal con acciones como hacer contacto visual, inclinarte hacia el orador, asentir con la cabeza y sonreír. Tu comunicación no verbal dejará claro si realmente estás escuchando o no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0052__h3__L112">
+        <source>*I* Messages</source>
+        <target>Mensajes* *en primera persona</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0053__paragraph__L116">
+        <source>*I* messages help express how you are feeling and what you need. They don&apos;t point blame at anyone, unlike *you* statements, which often result in a defensive or argumentative response. *I* messages are an excellent way to show empathy because they let you express your understanding of how someone else is feeling.</source>
+        <target>Los mensajes* *en primera persona ayudan a expresar cómo te sientes y qué necesitas. No culpan a nadie, a diferencia de las afirmaciones en segunda persona (tú), que a menudo dan como resultado una respuesta defensiva o argumentativa. Los mensajes* *en primera persona son una manera excelente de mostrar empatía porque te permiten expresar tu comprensión sobre cómo se siente la otra persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0054__paragraph__L118">
+        <source>An *I* message has four parts:</source>
+        <target>Un mensaje* *en primera persona tiene cuatro partes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0055__list-item__L120">
+        <source>&quot;I feel . . .&quot; (state your own feelings)</source>
+        <target>“Me siento . . .” (expresa tus propios sentimientos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0056__list-item__L121">
+        <source>&quot;when you . . .&quot; (describe what happened from your perspective)</source>
+        <target>“Cuando tú . . .” (describe lo que sucedió desde tu perspectiva)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0057__list-item__L122">
+        <source>&quot;because . . .&quot; (explain why you feel the way you do)</source>
+        <target>“Porque . . .” (explica por qué te sientes así)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0058__list-item__L123">
+        <source>&quot;I would really like it if . . .&quot; (ask for what you need)</source>
+        <target>“Realmente me gustaría si . . .” (pide lo que necesitas)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0059__image-alt__L126">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0060__paragraph__L131">
+        <source>An *I* message might sound like this:</source>
+        <target>Un mensaje* *en primera persona puede sonar así:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0061__list-item__L133">
+        <source>*I feel* like you don&apos;t really care about my day *when you* don&apos;t let me finish my story *because* you start telling me what I should do. *I would really like it if* you let me finish because sometimes, I don&apos;t need you to tell me what to do; I just want to vent about my day.</source>
+        <target>*Siento* que en verdad no te importa cómo estuvo mi día *cuando tú* no me dejas terminar mi historia *porque* empiezas a decirme qué es lo que tengo que hacer. *Me gustaría mucho que* me dejaras terminar porque a veces no necesito que me digas lo que tengo que hacer; simplemente quiero desahogarme contándote cómo fue mi día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0062__paragraph__L135">
+        <source>A response to an *I* message uses active listening:</source>
+        <target>Una respuesta a un mensaje* *en primera persona usa la escucha activa:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0063__list-item__L137">
+        <source>Make eye contact with the person.</source>
+        <target>Haz contacto visual con la persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0064__list-item__L138">
+        <source>Show you are interested in what they are saying by restating what you have heard or asking clarifying questions.</source>
+        <target>Muestra que estás interesado en lo que dice reformulando lo que oíste o haciendo preguntas aclaratorias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0065__list-item__L139">
+        <source>Respond to the person.</source>
+        <target>Responde a la persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0066__paragraph__L141">
+        <source>Communicating and listening effectively, both verbally and nonverbally, has an impact on the person you are speaking and listening to. How you communicate and listen to your friends, family, teachers, and others shows whether your relationship is healthy or unhealthy. Paying attention to others and caring about what they have to share are important characteristics of a healthy relationship.</source>
+        <target>Comunicar y escuchar efectivamente, tanto de manera verbal como no verbal, tiene un impacto en la persona con la que hablas y a la que escuchas. La forma en la que te comunicas y escuchas a tus amigos, tu familia, tus maestros y otras personas muestra si tu relación es saludable o tóxica. Prestar atención a los demás y mostrar interés por lo que tienen para compartir son características importantes de una relación saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0067__h2__L143">
+        <source>Communication Styles</source>
+        <target>Estilos de comunicación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0068__paragraph__L145">
+        <source>Communication styles are how you interact and exchange information with others. The four communication styles people use are passive, aggressive, passive-aggressive, and assertive (see figure 9.3).</source>
+        <target>Los estilos de comunicación son las formas de interactuar e intercambiar información con los demás. Los cuatro estilos de comunicación que usan las personas son pasivo, agresivo, pasivo-agresivo y asertivo (figura 9.3).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0069__list-item__L147">
+        <source>*Passive communication.* People who tend to avoid expressing their opinions or feelings use **passive communication**. They rarely refuse when asked to do something and often don&apos;t make eye contact when speaking or being spoken to. They are easy to get along with because they try to avoid confrontation and just follow what others are doing. They often have their feelings hurt and don&apos;t speak up for themselves when they really need to.</source>
+        <target>*Comunicación pasiva.* Las personas que tienden a evitar expresar sus opiniones o sentimientos utilizan la **comunicación pasiva**. Rara vez se niegan a hacer algo cuando se les pide y a menudo no hacen contacto visual cuando hablan o cuando les hablan. Es fácil llevarse bien con ellos porque tratan de evitar la confrontación y simplemente siguen lo que hacen los demás. Con frecuencia se sienten heridos en sus sentimientos y no se defienden cuando realmente tienen que hacerlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0070__list-item__L149">
+        <source>*Aggressive communication.* People who express their feelings and opinions in an intimidating manner without regard to how it makes others feel use **aggressive communication**. These types of communicators usually speak loudly, issue commands rather than ask people to do things, ask questions rudely, and often fail to listen to others.</source>
+        <target>*Comunicación agresiva.* Las personas que expresan sus sentimientos y opiniones de manera intimidante, sin considerar cómo hacen sentir a los demás utilizan la **comunicación agresiva**. Este tipo de comunicadores suele hablar en voz alta, da órdenes en lugar de pedir que se haga algo, hace preguntas de forma grosera y con frecuencia no escucha a los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0071__list-item__L151">
+        <source>*Passive-aggressive communication.* People who appear to be passive yet will act out in indirect ways such as spreading rumors or giving people the silent treatment rather than confronting the person use **passive-aggressive communication**. These types of communicators tend to build up resentment that leads to negative attitudes, causing others to give in to them rather than confront them often due to fear of retaliation.</source>
+        <target>*Comunicación pasivo-agresiva.* Las personas que aparentan ser pasivas pero actúan de maneras indirectas, por ejemplo difundiendo rumores o ignorando a alguien en lugar de confrontarlo, utilizan la **comunicación pasivo-agresiva**. Este tipo de comunicadores tiende a acumular resentimiento que lleva a actitudes negativas, haciendo que los demás se rindan ante ellos en lugar de confrontarlos, a menudo por temor a las represalias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0072__list-item__L153">
+        <source>*Assertive communication.* People who express their own needs, feelings, and goals while being respectful of others use **assertive communication**. These types of communicators often use *I* messages and take responsibility for their feelings without blaming anyone else. They are able to stay calm, use active listening skills, and ask questions to get the other person&apos;s input and to hear their feelings and needs. Assertive communication is the most effective form of communication.</source>
+        <target>*Comunicación asertiva.* Las personas que expresan sus propias necesidades, sentimientos y metas de manera respetuosa con los demás utilizan la **comunicación asertiva**. Estos tipos de comunicadores a menudo utilizan mensajes* *en primera persona y asumen la responsabilidad de sus sentimientos sin culpar a nadie más. Pueden mantener la calma, usan habilidades de escucha activa y hacen preguntas para conocer la opinión de la otra persona y escuchar sus sentimientos y necesidades. La comunicación asertiva es la forma más efectiva de comunicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0073__image-alt__L157">
+        <source>Two-by-two grid diagram showing the four communication styles. Top-left quadrant: Assertive — I care about myself. I care about you. Result: I win, you win. Top-right quadrant: Passive aggressive — I don&apos;t care about myself. I don&apos;t care about you. Result: I lose, you lose. Bottom-left quadrant: Aggressive — I care about myself. I don&apos;t care about you. Result: I win, you lose. Bottom-right quadrant: Passive — I don&apos;t care about myself. I care about you. Result: I lose, you win.</source>
+        <target>Diagrama de cuadrícula de dos por dos que muestra los cuatro estilos de comunicación. Cuadrante superior izquierdo: Asertivo significa que me preocupo por mí. Me preocupo por ti. Resultado: Yo gano, tú ganas. Cuadrante superior derecho: Pasivo agresivo significa que no me preocupo por mí. No me preocupo por ti. Resultado: Yo pierdo, tú pierdes. Cuadrante inferior izquierdo: Agresivo significa que me preocupo por mí. No me preocupo por ti. Resultado: Yo gano, tú pierdes. Cuadrante inferior derecho: Pasivo significa que no me preocupo por mí. Me preocupo por ti. Resultado: Yo pierdo, tú ganas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0074__figure-caption__L159">
+        <source>Figure 9.3 The four communication styles.</source>
+        <target>Figura 9.3 Los cuatro estilos de comunicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0075__h3__L165">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0076__paragraph__L167">
+        <source>When posting on any type of social media, consider asking yourself two questions: If I read this post about myself, how would I feel? If you would be upset or embarrassed by it, then don&apos;t post it. What would an adult I care about think about my post? If you think they would be disappointed or angry at you, then don&apos;t post it.</source>
+        <target>Cuando publiques algo en cualquier tipo de red social, considera hacerte dos preguntas: *Si leyera esta publicación sobre mí, ¿cómo me sentiría?* Si te molestaría o te avergonzaría, no lo publiques. *¿Qué pensaría un adulto que me importa sobre mi publicación?* Si crees que estarían decepcionados o enojados contigo, entonces no lo publiques.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0077__h2__L171">
+        <source>Text Messages and Social Media</source>
+        <target>Mensajes de texto y redes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0078__paragraph__L173">
+        <source>Today&apos;s social media platforms are great for short messages and posting things you want to share with everyone, but it doesn&apos;t always convey your message the way you intended it. When you text someone or post something on social media, much of the information is shared through emojis, GIFs, and texting language such as LOL, IDK, and IMO. This mixture of nonverbal emojis and verbal texting language can be misinterpreted. Pictures posted on social media can also tell a different story than what really happened or what you told others you were doing. Snapchat posts might seem perfectly harmless since they only appear for a short amount of time before disappearing, but all it takes is one person to take a screenshot, and that picture or post you wrote lives on forever. People on the receiving end of your social media and texts aren&apos;t privy to seeing all of your nonverbal language or hearing your tone of voice or the communication style you are using. To make sure there&apos;s no room for misinterpretation, which can be hurtful not only to others but also yourself down the road, make sure to write clearly and think carefully how your writing will be perceived before you post and send messages.</source>
+        <target>Las plataformas de redes sociales de hoy son fantásticas para los mensajes cortos y para publicar cosas que quieres compartir con todo el mundo, pero no siempre transmite el mensaje como tú lo querías decir. Cuando envías un mensaje de texto a alguien o publicas algo en las redes sociales, gran parte de la información se comparte mediante emojis, GIF y lenguaje SMS como TKM, GRAX y XQ TQ. Esta mezcla de emojis no verbales y el lenguaje verbal de los mensajes de texto puede malinterpretarse. Las fotos publicadas en las redes sociales también pueden contar una historia distinta a la que ocurrió en realidad o la que le contaste a los demás. Las publicaciones de Snapchat pueden parecer completamente inofensivas dado que están disponibles solo durante un breve período de tiempo, pero todo lo que se necesita es que una persona tome una captura de pantalla, y esa imagen o publicación que escribiste existirá para siempre. Las personas que están del otro lado en las redes sociales y en los mensajes de texto no están al tanto de tu lenguaje no verbal, no escuchan tu tono de voz o el estilo de comunicación que estás utilizando. Para asegurarte de que no haya lugar para malas interpretaciones, que pueden ser perjudiciales no solo para los demás sino también para ti en el futuro, asegúrate de escribir de manera clara y pensar detenidamente cómo los demás percibirán lo que escribes antes de publicar y enviar mensajes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0079__image-alt__L176">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0080__h3__L181">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0081__paragraph__L183">
+        <source>Isla and Kay have been best friends since grade school. Isla decided to get a job after school to earn money for a car. Kay&apos;s guardian says Kay needs to focus on their schoolwork more, so Kay can&apos;t get a job. Kay is happy Isla is making money to buy a car, but it also means they don&apos;t get to hang out much anymore. Isla works so much that she often has to finish her homework before school or at lunch, so Kay can&apos;t even talk with her then either. Kay is having some problems at home and really wants to talk with Isla, but every time they have tried, Isla tells them they don&apos;t have time.</source>
+        <target>Isla y Kay son mejores amigas desde la escuela primaria. Isla decidió conseguir un trabajo después de la escuela para ganar dinero para comprar un auto. El tutor de Kay dice que necesita enfocarse más en sus tareas escolares, por lo que Kay no puede conseguir un trabajo. Kay está feliz de que Isla esté ganando dinero para comprar un auto, pero eso también significa que ya no pueden pasar mucho tiempo juntas. Isla trabaja tanto que a menudo tiene que terminar su tarea antes de la escuela o durante el almuerzo, por lo que Kay tampoco puede ni hablar con ella en esos momentos. Kay está teniendo algunos problemas en casa y realmente quiere hablar con Isla, pero cada vez que lo intentan, Isla le dice que no tiene tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0082__list-item__L185">
+        <source>Use the four parts of an *I* message to explain how Kay feels.</source>
+        <target>Usa las cuatro partes de un mensaje* *en primera persona para explicar cómo se siente Kay.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0083__list-item__L186">
+        <source>Use the three parts of active listening to write a response Isla could make to Kay&apos;s *I* message, using active listening.</source>
+        <target>Usa las tres partes de la escucha activa para escribir una respuesta que Isla podría dar al mensaje* *en primera persona de Kay, usando la escucha activa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0084__list-item__L187">
+        <source>Act out your *I* message and active listening response with a partner from class. Make sure you effectively use verbal and nonverbal communication.</source>
+        <target>Actúa con un compañero de clase tu* *mensaje en primera persona y tu respuesta de escucha activa. Asegúrate de usar la comunicación verbal y no verbal de manera efectiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0085__h3__L193">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0086__paragraph__L195">
+        <source>This lesson focused on interpersonal communication. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la comunicación interpersonal. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0087__paragraph__L199">
+        <source>A healthy school environment requires that the students have healthy relationships with each other. Create a flyer, web page, poster, or other resource that advocates for healthy relationships in your school. Be sure to use your advocacy to educate people about healthy relationships and to give them tips on strategies for making and keeping healthy relationships. Use the Advocacy Skill Cue to put your plan into action.</source>
+        <target>Un entorno escolar saludable requiere que los estudiantes tengan relaciones saludables entre ellos. Crea un folleto, una página web, un póster u otro recurso que podría usarse para abogar por las relaciones saludables en tu escuela. Asegúrate de usar tu material para educar a las personas sobre las relaciones saludables y darles consejos sobre estrategias para entablar y mantener relaciones saludables. Utiliza los Pasos para la habilidad de apoyo y promoción para poner tu plan en acción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0088__paragraph__L203">
+        <source>Lately you have started using more abbreviations in your text messages and emails. In the last three days, you&apos;ve managed to get into three fights—one with your guardian and two with friends—because your abbreviations autocorrected to something different from what you were actually saying. You also realized that in an email you sent to your teacher, you used texting abbreviations *and* spelled some words wrong because you were in a hurry to send it and didn&apos;t read over it. You know you really need to pay more attention to what you are doing when you&apos;re texting and emailing so you don&apos;t offend people. You have already identified the behavior you need to change, now make a simple checklist for the next seven days to monitor your progress. At the end of each day, take three minutes and think about the texts and emails you sent that day and give yourself a checkmark for each time you used texting language, abbreviations, or misspelled words. Your goal by the end of the seven days is to have fewer checkmarks. If you don&apos;t text or email or if you do but don&apos;t use abbreviations, texting language, or misspell words, pay attention to messages and emails you get from people and see if you can help them to be more aware of what they are doing.</source>
+        <target>Últimamente empezaste a usar más abreviaturas en tus mensajes de texto y correos electrónicos. En los últimos tres días tuviste tres peleas, una con tu tutor y dos con amigos, porque las abreviaturas que usaste se corrigieron de manera automática a otra cosa distinta de la que realmente estabas diciendo. También te diste cuenta de que en un correo electrónico que le enviaste a tu profesor, usaste abreviaturas de mensajes de texto *y* escribiste mal algunas palabras porque estabas apurado por enviarlo y no lo volviste a leer. Sabes que realmente necesitas prestar más atención a lo que estás haciendo cuando envías mensajes de texto y correos electrónicos para no ofender a las personas. Ya identificaste la conducta que necesitas cambiar, ahora elabora una lista de verificación simple para los próximos siete días para monitorear tu progreso. Al final de cada día, tómate tres minutos y piensa en los mensajes de texto y correos electrónicos que enviaste ese día y coloca un tilde cada vez que hayas usado lenguaje de mensajes de texto, abreviaturas o palabras mal escritas. Tu objetivo al final de los siete días es tener menos tildes en la lista. Si no envías mensajes de texto ni correos electrónicos o si lo haces pero no usas abreviaturas, lenguaje de mensajes de texto ni palabras mal escritas, presta atención a los mensajes y a los correos electrónicos que recibes de otras personas y fíjate si puedes ayudarlos a ser más conscientes de lo que están haciendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0089__h2__L209">
+        <source>Lesson Review: Relationships and Communication Skills</source>
+        <target>Revisión de la lección: Relaciones y habilidades de comunicación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0090__h3__L211">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0091__list-item__L213">
+        <source>Characteristics of a healthy relationship include honesty, mutual respect, trust, individuality, good communication, empathy, and support.</source>
+        <target>Las características de una relación saludable incluyen honestidad, respeto mutuo, confianza, individualidad, buena comunicación, empatía y apoyo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0092__list-item__L214">
+        <source>Physical benefits of healthy relationships include having less stress and having a healthier immune system; emotional benefits include being happier and having less anxiety and depression.</source>
+        <target>Los beneficios físicos de las relaciones saludables incluyen tener menos estrés y tener un sistema inmunológico más saludable; los beneficios emocionales incluyen ser más feliz y tener menos ansiedad y depresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0093__list-item__L215">
+        <source>Healthy relationships should consist of good communication and active listening skills.</source>
+        <target>Las relaciones saludables deben tener una buena comunicación y habilidades de escucha activa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0094__list-item__L216">
+        <source>Characteristics of an unhealthy relationship include controlling behavior, disrespect, dishonesty, lack of communication, and constant fighting.</source>
+        <target>Las características de una relación tóxica incluyen una conducta controladora, falta de respeto, deshonestidad, falta de comunicación y peleas constantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0095__list-item__L217">
+        <source>Verbal communication uses words to express information, whereas nonverbal communication uses body language including facial expressions, hand gestures, tone of voice, and how loud or soft your voice is.</source>
+        <target>La comunicación verbal utiliza palabras para expresar información, mientras que la comunicación no verbal utiliza el lenguaje corporal, que incluye las expresiones faciales, los gestos con las manos, el tono y el volumen de la voz.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0096__list-item__L218">
+        <source>People use four communication styles to interact and exchange information with others: passive, aggressive, passive-aggressive, and assertive communication.</source>
+        <target>Las personas utilizan cuatro estilos de comunicación para interactuar e intercambiar información con otras personas: comunicación pasiva, agresiva, pasivo-agresiva y asertiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0097__list-item__L219">
+        <source>*I* messages consist of four parts and are used to express how you are feeling and what it is you need.</source>
+        <target>Los mensajes* *en primera persona constan de cuatro partes y se usan para expresar cómo te sientes y qué es lo que necesitas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0098__list-item__L220">
+        <source>The texting abbreviations and emojis you use may not mean the same to someone else as they do to you. If people don&apos;t understand your message, they may interpret it differently than you intended; such miscommunication can cause confusion and hurt feelings.</source>
+        <target>Las abreviaciones de los mensajes de texto y los emojis que usas pueden no significar lo mismo para otra persona que para ti. Si las personas no entienden tu mensaje, pueden interpretarlo de un modo distinto a lo que tú querías; esa mala comunicación puede causar confusión y herir sentimientos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0099__h3__L222">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0100__list-item__L224">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are connections between people.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ son conexiones entre las personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0101__list-item__L225">
+        <source>Your ability to get along with people is an example of your \_\_\_\_\_\_\_\_\_\_\_\_\_\_ health.</source>
+        <target>Tu capacidad de llevarte bien con las personas es un ejemplo de tu salud \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0102__list-item__L226">
+        <source>When two people feel supported and connected with each other without losing their individuality, they are in a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando dos personas se sienten apoyadas y conectadas entre sí sin perder su individualidad, están en un/una \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0103__list-item__L227">
+        <source>When someone you care about leaves you feeling uncomfortable, sad, or afraid, you are in a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ relationship.</source>
+        <target>Cuando alguien que te importa te hace sentir incómodo, triste o asustado estás en una relación \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0104__list-item__L228">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ involves the exchange of information (thoughts, feelings, beliefs, etc.) between two or more people.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ implica intercambiar información (ideas, sentimientos, creencias, etc.) entre dos o más personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0105__list-item__L229">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ communication uses words to express information.</source>
+        <target>La comunicación \_\_\_\_\_\_\_\_\_\_\_\_\__ utiliza palabras para expresar la información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0106__list-item__L230">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ communication uses your facial expressions, body language, hand gestures, tone of voice, and how loud or soft your voice is.</source>
+        <target>La comunicación \_\_\_\_\_\_\_\_\_\_\_\_\__ utiliza tus expresiones faciales, el lenguaje corporal, los gestos con las manos, y el tono y el volumen de tu voz.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0107__list-item__L231">
+        <source>When you are giving your full attention to the speaker and actively giving verbal and nonverbal signs, you are practicing \_\_\_\_\_\_\_\_\_\_\_\_\_\_ listening.</source>
+        <target>Cuando prestas toda tu atención al orador y activamente das señales verbales y no verbales, estás practicando la escucha \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0108__list-item__L232">
+        <source>People who don&apos;t like to express their feelings, who don&apos;t like to tell others no, and who don&apos;t make eye contact when speaking or being spoken to use \_\_\_\_\_\_\_\_\_\_\_\_\_\_ communication.</source>
+        <target>Las personas a las que no les gusta expresar sus sentimientos, ni decirles que no a los demás y que no hacen contacto visual cuando hablan o cuando se les habla utilizan la comunicación \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0109__list-item__L233">
+        <source>People who don&apos;t really care about other people&apos;s feelings are using \_\_\_\_\_\_\_\_\_\_\_\_\_\_ communication.</source>
+        <target>Las personas a las que no les importan los sentimientos de los demás utilizan la comunicación \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0110__list-item__L234">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ communicators may act as if they agree with the person but then give the person the silent treatment or spread rumors behind the person&apos;s back.</source>
+        <target>Los comunicadores \_\_\_\_\_\_\_\_\_\_\_\_\__ pueden actuar como si estuvieran de acuerdo con la otra persona, pero luego dejan de hablarle o difunden rumores a sus espaldas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0111__list-item__L235">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ communicators often use *I* messages, taking responsibility for their feelings without blaming anyone else.</source>
+        <target>Los comunicadores \_\_\_\_\_\_\_\_\_\_\_\_\__ a menudo utilizan mensajes en primera persona y asumen la responsabilidad de sus sentimientos sin culpar a nadie más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0112__h3__L237">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0113__paragraph__L239">
+        <source>A friend wants to copy your homework but you don&apos;t want her to. Write a conversation between the two of you that is aggressive and then rewrite it in an assertive way.</source>
+        <target>Una amiga quiere copiar tu tarea, pero tú no quieres que lo haga. Escribe una conversación entre ambos que sea agresiva, y luego escríbela de nuevo pero de modo asertivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0114__h3__L241">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-1__0115__paragraph__L243">
+        <source>Ask an adult family member or family friend how they communicated with their friends before there were cell phones and social media. Ask them how technology has affected their communication with their friends. Think about how you communicate with your friends compared to how your family member or friend did at your same age. Do you think communication with your friends would be better without smartphones and social media? Why or why not?</source>
+        <target>Pregúntale a un familiar adulto o a un amigo de la familia cómo se comunicaban con sus amigos antes de que existieran los teléfonos celulares y las redes sociales. Pregúntale cómo la tecnología afectó su comunicación con sus amigos. Piensa en cómo te comunicas con tus amigos en comparación con cómo se comunicaba tu familiar o amigo a tu misma edad. ¿Crees que la comunicación con tus amigos sería mejor sin los teléfonos inteligentes y las redes sociales? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-1.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

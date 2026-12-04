@@ -1,0 +1,1375 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-6-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-6-2__0001__h1__L7">
+        <source>LESSON 6.2: Health-Related and Skill-Related Fitness Components</source>
+        <target>LECCIÓN 6.2: Componentes de la aptitud física relacionada con la salud y con la habilidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0004__list-item__L15">
+        <source>cardiac muscles</source>
+        <target>músculos cardíacos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0005__list-item__L16">
+        <source>cardiorespiratory endurance</source>
+        <target>resistencia cardiorrespiratoria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0006__list-item__L17">
+        <source>cartilage</source>
+        <target>cartílago</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0007__list-item__L18">
+        <source>circulatory system</source>
+        <target>sistema circulatorio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0008__list-item__L19">
+        <source>dynamic stretching</source>
+        <target>estiramiento dinámico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0009__list-item__L20">
+        <source>flexibility</source>
+        <target>flexibilidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0010__list-item__L21">
+        <source>health-related fitness</source>
+        <target>aptitud física relacionada con la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0011__list-item__L22">
+        <source>joints</source>
+        <target>articulaciones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0012__list-item__L23">
+        <source>ligaments</source>
+        <target>ligamentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0013__list-item__L24">
+        <source>maximum heart rate</source>
+        <target>frecuencia cardíaca máxima</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0014__list-item__L25">
+        <source>muscular endurance</source>
+        <target>resistencia muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0015__list-item__L26">
+        <source>muscular strength</source>
+        <target>fuerza muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0016__list-item__L27">
+        <source>muscular system</source>
+        <target>sistema muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0017__list-item__L28">
+        <source>nervous system</source>
+        <target>sistema nervioso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0018__list-item__L29">
+        <source>rating of perceived exertion (RPE) scale</source>
+        <target>escala de índice de esfuerzo percibido (RPE)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0019__list-item__L30">
+        <source>respiratory system</source>
+        <target>sistema respiratorio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0020__list-item__L31">
+        <source>skeletal muscles</source>
+        <target>músculos esqueléticos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0021__list-item__L32">
+        <source>skeletal system</source>
+        <target>sistema esquelético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0022__list-item__L33">
+        <source>skill-related fitness</source>
+        <target>aptitud relacionada con la habilidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0023__list-item__L34">
+        <source>smooth muscles</source>
+        <target>músculos lisos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0024__list-item__L35">
+        <source>static stretching</source>
+        <target>estiramiento estático</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0025__list-item__L36">
+        <source>target heart rate zone</source>
+        <target>zona de frecuencia cardíaca deseada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0026__list-item__L37">
+        <source>tendons</source>
+        <target>tendones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0027__h3__L39">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0028__paragraph__L41">
+        <source>Health-related and skill-related fitness components are important aspects of physical fitness that positively contribute to your overall health and wellness. Health-related fitness components include cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, and body composition. Skill-related fitness components include coordination, agility, balance, speed, power, and reaction time. Both sets of components are related to multiple systems at work throughout your body such as the circulatory, respiratory, muscular, and nervous systems when you are physically active.</source>
+        <target>Los componentes de la aptitud física relacionada con la salud y con la habilidad son aspectos importantes de la aptitud física que contribuyen positivamente a tu salud y bienestar en general. Los componentes de la aptitud física relacionada con la salud incluyen resistencia cardiorrespiratoria, fuerza muscular, resistencia muscular, flexibilidad y composición corporal. Los componentes de la aptitud relacionada con la habilidad incluyen coordinación, agilidad, equilibrio, velocidad, potencia y tiempo de reacción. Ambos conjuntos de componentes están relacionados con múltiples sistemas que funcionan en todo el cuerpo cuando realizas actividad física, como los sistemas circulatorio, respiratorio, muscular y nervioso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0029__h3__L43">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0030__list-item__L45">
+        <source>Compare and contrast health-related fitness and skill-related fitness.</source>
+        <target>Comparar y contrastar aptitud física relacionada con la salud y aptitud física relacionada con la habilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0031__list-item__L46">
+        <source>Explain each of the five health-related fitness components.</source>
+        <target>Explicar cada uno de los cinco componentes de la aptitud física relacionada con la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0032__list-item__L47">
+        <source>Use the target heart rate calculation to determine your cardiorespiratory endurance intensity.</source>
+        <target>Usar el cálculo de la frecuencia cardíaca deseada para determinar la intensidad de tu resistencia cardiorrespiratoria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0033__list-item__L48">
+        <source>Summarize the benefits of regular muscular strength and muscular endurance exercise.</source>
+        <target>Resumir los beneficios del ejercicio regular de fuerza y resistencia muscular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0034__list-item__L49">
+        <source>Describe the benefits of regular flexibility exercises.</source>
+        <target>Describir los beneficios de ejercicios de flexibilidad regulares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0035__list-item__L50">
+        <source>Distinguish how at least four of the six skill-related fitness components can be used in sports and everyday life.</source>
+        <target>Distinguir cómo al menos cuatro de los seis componentes de la aptitud relacionada con la habilidad se pueden usar en los deportes y en la vida diaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0036__h3__L52">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0037__paragraph__L54">
+        <source>Skill-Building Challenge: Interpersonal Communication (Relationship Skills)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0038__h3__L56">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0039__paragraph__L58">
+        <source>This lesson discusses in detail the six skill-related fitness components: speed, balance, coordination, agility, power, and reaction time. List one way you think each skill could be used in a sport and one way it could also be used in everyday life.</source>
+        <target>Esta lección analiza en detalle los seis componentes de la aptitud física relacionados con las habilidades: velocidad, equilibrio, coordinación, agilidad, potencia y tiempo de reacción. Describe una forma en que crees que cada habilidad se puede usar en un deporte y una forma en que también se puede usar en la vida diaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0040__h3__L60">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0041__paragraph__L62">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0042__h2__L66">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0043__paragraph__L70">
+        <source>**River** enjoys their physical education class and being active overall. The class is currently doing fitness testing, which River usually does well at. This time, though, River doesn&apos;t pass the flexibility test and is surprised by that. Even though they haven&apos;t excelled at the test, they have always passed it until now. As River is reflecting on their fitness testing results, they realize they don&apos;t stretch much outside of class and decides they need to include more flexibility types of exercises into their fitness routine. What types of flexibility exercises could River do to become more flexible overall?</source>
+        <target>River disfruta de su clase de educación física y de ser activo en general. Actualmente la clase está haciendo pruebas de aptitud física, en las que River generalmente se desempeña bien. Sin embargo, esta vez River no pasa la prueba de flexibilidad y eso le causa sorpresa. Si bien hasta ahora no se destacó en la prueba, siempre la superó. Al reflexionar sobre los resultados de sus pruebas de aptitud física, River se da cuenta de que no hace suficiente estiramiento fuera de la clase y decide que debe incluir más ejercicios de flexibilidad en su rutina de aptitud física. ¿Qué tipos de ejercicios de flexibilidad podría hacer River para ser más flexible en general?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0044__h2__L74">
+        <source>Health-Related Fitness Components</source>
+        <target>Componentes de la aptitud física relacionada con la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0045__paragraph__L76">
+        <source>**Health-related fitness** is the physical fitness components that help you to stay healthy. As previously mentioned, the components of health-related fitness are cardiorespiratory endurance, muscular strength, muscular endurance, flexibility, and body composition.</source>
+        <target>**Aptitud física relacionada con la salud** se refiere a los componentes de la aptitud física que te ayudan a mantenerte saludable. Como se mencionó anteriormente, los componentes de la aptitud física relacionada con la salud son la resistencia cardiorrespiratoria, la fuerza muscular, la resistencia muscular, la flexibilidad y la composición corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0046__h3__L78">
+        <source>Cardiorespiratory Endurance</source>
+        <target>Resistencia cardiorrespiratoria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0047__paragraph__L80">
+        <source>**Cardiorespiratory endurance** is the ability to exercise for an extended period of time. Two systems that work with cardiorespiratory endurance activities are the circulatory system, which comprises your heart and blood vessels, and the respiratory system, which is primarily composed of your lungs, mouth, nose, trachea, and diaphragm. Some examples of cardiorespiratory endurance exercises are brisk walking, jogging, biking at a moderate pace, dancing, and swimming. These are aerobic exercises that are the foundation for being physically active. Your cardiorespiratory endurance improves as you become more physically active.</source>
+        <target>**Resistencia cardiorrespiratoria** es la capacidad de ejercitarse durante un período prolongado. Dos sistemas que trabajan con actividades de resistencia cardiorrespiratoria son el sistema circulatorio, conformado por tu corazón y vasos sanguíneos, y el sistema respiratorio, conformado principalmente por tus pulmones, boca, nariz, tráquea y diafragma. Algunos ejemplos de ejercicios de resistencia cardiorrespiratoria son caminar a paso ligero, trotar, andar en bicicleta a un ritmo moderado, bailar y nadar. Estos son ejercicios aeróbicos que son la base de ser físicamente activos. Tu resistencia cardiorrespiratoria mejora a medida que haces más actividad física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0048__paragraph__L82">
+        <source>Aerobic physical activities increase your heart rate and benefit your heart by improving cardiorespiratory endurance. When physical activity is done at a moderate intensity, your heart beats faster and you breathe faster than normal. At a moderate intensity, you still are able to carry on a conversation while exercising. Vigorous-intensity activities increase your heart rate even more and make you breathe faster than moderate-intensity activities do. Talking while exercising becomes more difficult as well. Benefits of regular aerobic exercise include improvements in sleep, mood, and self-esteem; reduced risk of type 2 diabetes; and maintenance of or decreases in weight and body fat percentage.</source>
+        <target>Las actividades físicas aeróbicas aumentan tu frecuencia cardíaca y benefician a tu corazón al mejorar la resistencia cardiorrespiratoria. Cuando la actividad física se realiza a una intensidad moderada, tu corazón late más rápido y respiras más rápido que lo normal. A una intensidad moderada, puedes seguir manteniendo una conversación mientras te ejercitas. Las actividades de intensidad vigorosa aumentan tu frecuencia cardíaca aún más y te hacen respirar más rápido que las actividades de intensidad moderada. Hablar mientras te ejercitas también se hace más difícil. Los beneficios del ejercicio aeróbico regular incluyen mejoras en el sueño, el estado de ánimo y la autoestima; la reducción del riesgo de diabetes tipo 2 y el mantenimiento o reducción del peso y el porcentaje de grasa corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0049__paragraph__L86">
+        <source>The **circulatory system** controls the blood flow in your body and consists of your heart, blood vessels, and blood (see figure 6.3). Your heart pumps blood to cells throughout your body through the four valves in your heart. These four valves open and close in perfect rhythm, pumping oxygen-rich blood through your arteries. The heart contracts, on average, 70 times per minute and pumps five quarts of blood each minute. The benefit of being physically active for your heart is that it becomes a stronger muscle, can pump more blood with fewer beats, and works more efficiently overall.</source>
+        <target>El **sistema circulatorio** controla el flujo de sangre en tu cuerpo y está formado por el corazón, los vasos sanguíneos y la sangre (figura 6.3). Tu corazón bombea sangre a las células de todo tu cuerpo a través de sus cuatro válvulas. Estas cuatro válvulas se abren y se cierran a un ritmo perfecto, bombeando sangre rica en oxígeno a través de las arterias. El corazón se contrae, en promedio, 70 veces por minuto y bombea cinco litros de sangre por minuto. El beneficio de estar físicamente activo para tu corazón es que se convierte en un músculo más fuerte, puede bombear más sangre con menos latidos y, en general, funciona de manera más eficiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0050__image-alt__L90">
+        <source>Illustrated diagram of the human body showing the circulatory system. Labels identify the Aorta at the top of the heart, the Right atrium, Arteries drawn in red to indicate more oxygen content running throughout the body, and Veins drawn in blue to indicate less oxygen content returning blood to the heart.</source>
+        <target>Diagrama ilustrado del cuerpo humano que muestra el sistema circulatorio. Las etiquetas identifican la aorta en la parte superior del corazón, la aurícula derecha, las arterias dibujadas en rojo para indicar mayor contenido de oxígeno que recorre todo el cuerpo, y las venas dibujadas en azul para indicar menor contenido de oxígeno que devuelve la sangre al corazón.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0051__figure-caption__L92">
+        <source>Figure 6.3 The circulatory system controls the flow of blood in your body and consists of your heart, blood vessels, and blood.</source>
+        <target>Figura 6.3 El sistema circulatorio controla el flujo de sangre en tu cuerpo y está formado por el corazón, los vasos sanguíneos y la sangre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0052__paragraph__L98">
+        <source>The **respiratory system** controls the flow of oxygen in your body. Its main components are your mouth, nose, trachea, diaphragm, and lungs (figure 6.4). The respiratory system primarily functions to supply your blood with oxygen and to get rid of carbon dioxide, the waste gas that is produced when carbon is combined with oxygen.</source>
+        <target>El **sistema respiratorio** controla el flujo de oxígeno en tu cuerpo. Sus principales componentes son tu boca, nariz, tráquea, diafragma y pulmones (figura 6.4). El sistema respiratorio funciona principalmente para suministrar oxígeno a la sangre y para eliminar dióxido de carbono, el gas de desecho que se produce cuando el carbono se combina con el oxígeno.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0053__image-alt__L102">
+        <source>Illustrated diagram of the respiratory system shown on a human figure. Labeled components include the Nasal cavity at the top, Pharynx and Larynx in the throat, Trachea extending downward, Primary bronchi branching into the chest, Bronchiole branching further within the lungs, and Lung on each side of the chest.</source>
+        <target>Diagrama ilustrado del sistema respiratorio mostrado en una figura humana. Los componentes etiquetados incluyen la cavidad nasal en la parte superior, la faringe y la laringe en la garganta, la tráquea que se extiende hacia abajo, los bronquios primarios que se ramifican en el pecho, los bronquiolos que se ramifican aún más dentro de los pulmones, y un pulmón a cada lado del pecho.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0054__figure-caption__L104">
+        <source>Figure 6.4 The respiratory system controls the flow of oxygen in your body and is made up of your mouth, nose, trachea, diaphragm, and lungs.</source>
+        <target>Figura 6.4 El sistema respiratorio controla el flujo de oxígeno en tu cuerpo y está formado por la boca, la nariz, la tráquea, el diafragma y los pulmones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0055__paragraph__L110">
+        <source>To gain the most benefit from being physically active, you should make sure you are working at the proper intensity. An easy way to determine if you are working at a moderate- or vigorous-intensity level is to use the **rating of perceived exertion (RPE) scale** (see figure 6.5). The numbers on the RPE scale correlate with how easy or difficult you feel your aerobic activity is. For moderate-intensity activity, your aim should be levels 4 to 5; for a vigorous-intensity activity, you need to work at levels 6 to 7. Your perceived exertion level might be quite different from that of someone else who is doing the exact same workout, based on each person&apos;s fitness level.</source>
+        <target>Para obtener el mayor beneficio de la actividad física, debes asegurarte de trabajar a la intensidad adecuada. Una manera fácil de determinar si estás ejercitándote a un nivel de intensidad moderada o vigorosa es utilizar la **escala de índice de esfuerzo percibido (RPE, por sus siglas en inglés)** (figura 6.5). Los números de la escala RPE están relacionados con lo fácil o difícil que sientes que es tu actividad aeróbica. Para actividad de intensidad moderada, tu objetivo debe ser niveles 4 a 5; para una actividad de intensidad vigorosa, debes trabajar a niveles de 6 a 7. Tu nivel de esfuerzo percibido puede ser bastante diferente al de otra persona que esté haciendo exactamente el mismo entrenamiento, según el estado físico de cada persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0056__image-alt__L114">
+        <source>Illustrated staircase diagram representing the rating of perceived exertion (RPE) scale. Steps ascend from left to right with a running figure at the top. Each step is labeled: 0 — No exertion, 1 (unlabeled), 2 — Easy, 3 (unlabeled), 4 — Moderately easy, 5 (unlabeled), 6 — Moderately hard, 7 (unlabeled), 8 — Hard, 9 (unlabeled), 10 — Maximum exertion. Steps 0–3 are blue, steps 4–5 are green, steps 6–7 are yellow/orange, and steps 8–10 are red, indicating increasing intensity.</source>
+        <target>Diagrama ilustrado en forma de escalera que representa la escala de índice de esfuerzo percibido (RPE). Los escalones ascienden de izquierda a derecha con una figura corriendo en la parte superior. Cada escalón está etiquetado: 0 — Sin esfuerzo, 1 (sin etiqueta), 2 — Suave, 3 (sin etiqueta), 4 — Moderadamente suave, 5 (sin etiqueta), 6 — Moderadamente intenso, 7 (sin etiqueta), 8 — Intenso, 9 (sin etiqueta), 10 — Esfuerzo máximo. Los escalones del 0 al 3 son azules, los escalones 4 y 5 son verdes, los escalones 6 y 7 son amarillos/naranjas, y los escalones del 8 al 10 son rojos, lo que indica una intensidad creciente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0057__figure-caption__L116">
+        <source>Figure 6.5 You can use the rating of perceived exertion (RPE) scale to determine the intensity level of your activity.</source>
+        <target>Figura 6.5 Puedes utilizar la escala de índice de esfuerzo percibido (RPE) para determinar el nivel de intensidad de tu actividad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0058__paragraph__L120">
+        <source>A second way to determine if you are working at a moderate- or vigorous-intensity level is to make sure you are working in your **target heart rate zone**—a range of two numbers that you stay in when exercising to get the most benefit from your workout. At a moderate-intensity level, your target heart rate should be at 60 to 75 percent of your maximum heart rate; for vigorous intensity, your target heart rate should be at 75 to 90 percent. Your **maximum heart rate** is the highest your heart rate should be when exercising. To determine your maximum heart rate and moderate- and vigorous-intensity target heart rates, complete the following steps:</source>
+        <target>Una segunda forma de determinar si estás trabajando a un nivel de intensidad moderada o vigorosa es asegurarte de que estás trabajando en tu **zona de frecuencia cardíaca deseada**, un rango de dos números en el que te mantienes para obtener el máximo beneficio de tu entrenamiento cuando te ejercitas. A un nivel de intensidad moderada, tu frecuencia cardíaca deseada debe estar entre el 60 y el 75 por ciento de tu frecuencia cardíaca máxima; para intensidad vigorosa, tu frecuencia cardíaca deseada debería estar entre el 75 y el 90 por ciento. Tu **frecuencia cardíaca máxima** es lo más alto que debe estar tu frecuencia cardíaca cuando haces ejercicio. Para determinar tu frecuencia cardíaca máxima y las frecuencias cardíacas deseadas de intensidad moderada y vigorosa, completa los siguientes pasos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0059__list-item__L122">
+        <source>220 − your age = maximum heart rate in beats per minute</source>
+        <target>220 – tu edad = frecuencia cardíaca máxima en latidos por minuto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0060__list-item__L123">
+        <source>Multiply your maximum heart rate by the low percentage (60 percent) and the high percentage (75 percent) for moderate intensity. Example:</source>
+        <target>Multiplica tu frecuencia cardíaca máxima por el porcentaje bajo (60 por ciento) y el porcentaje alto (75 por ciento) para la intensidad moderada. Ejemplo:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0061__list-item__L124">
+        <source>a. 220 − 16 = 204</source>
+        <target>a. 220 − 16 = 204</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0062__list-item__L125">
+        <source>b. 204 × 0.6 = 122.4</source>
+        <target>b. 204 × 0.6 = 122.4</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0063__list-item__L126">
+        <source>c. 204 × 0.75 = 153</source>
+        <target>c. 204 × 0.75 = 153</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0064__list-item__L127">
+        <source>d. Moderate-intensity target heart rate zone: 122 to 153 beats per minute</source>
+        <target>d. Zona de frecuencia cardíaca deseada de intensidad moderada: 122 a 153 latidos por minuto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0065__list-item__L128">
+        <source>Multiply your maximum heart rate by the low percentage (75 percent) and the high percentage (90 percent) for vigorous intensity. Example:</source>
+        <target>Multiplica tu frecuencia cardíaca máxima por el porcentaje bajo (75 por ciento) y el porcentaje alto (90 por ciento) para la intensidad vigorosa. Ejemplo:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0066__list-item__L129">
+        <source>a. 220 − 16 = 204</source>
+        <target>a. 220 − 16 = 204</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0067__list-item__L130">
+        <source>b. 204 × 0.75 = 153</source>
+        <target>b. 204 × 0.75 = 153</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0068__list-item__L131">
+        <source>c. 204 × 0.9 = 183.6</source>
+        <target>c. 204 × 0.9 = 183.6</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0069__list-item__L132">
+        <source>d. Vigorous intensity target heart rate zone: 153 to 184 beats per minute</source>
+        <target>d. Zona de frecuencia cardíaca deseada de intensidad vigorosa: 153 a 184 latidos por minuto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0070__paragraph__L136">
+        <source>The **muscular system** is responsible for all movement and consists of more than 650 muscles (see figure 6.6 a and b). There are three types of muscle tissue: skeletal, cardiac, and smooth (see figure 6.7). **Skeletal muscles** are attached to your bones and enable you to move your body. Skeletal muscles are voluntary muscles, meaning you control them. When you are developing muscular strength and muscular endurance, you are strengthening the skeletal muscles. **Cardiac muscles** are found only in the walls of the heart. They contract automatically and regularly so your heart can pump blood throughout your body. **Smooth muscles** are found in the walls of hollow organs such as your esophagus and stomach. Smooth muscles are involuntary, so they contract automatically in response to a command from your nervous system.</source>
+        <target>El **sistema muscular** es responsable de todos los movimientos y consta de más de 650 músculos (figura 6.6 a y b). Hay tres tipos de tejido muscular: esquelético, cardíaco y liso (figura 6.7). Los **músculos esqueléticos** están unidos a tus huesos y te permiten mover el cuerpo. Los músculos esqueléticos son músculos voluntarios, lo que significa que tú los controlas. Cuando desarrollas fuerza y resistencia muscular, estás fortaleciendo los músculos esqueléticos. Los **músculos cardíacos** se encuentran solo en las paredes del corazón. Se contraen automática y regularmente para que tu corazón pueda bombear sangre por todo tu cuerpo. Los **músculos lisos** se encuentran en las paredes de órganos huecos como el esófago y el estómago. Los músculos lisos son involuntarios, por lo que se contraen automáticamente en respuesta a una orden de tu sistema nervioso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0071__image-alt__L140">
+        <source>Illustrated diagram showing the major muscles of the body from the front. Labels include: Deltoid, Pectorals, Biceps, Abdominals, Wrist flexors, Finger flexors, Quadriceps, and Tibialis anterior.</source>
+        <target>Diagrama ilustrado que muestra los principales músculos del cuerpo desde el frente. Las etiquetas incluyen: Deltoides, Pectorales, Bíceps, Abdominales, Flexores de la muñeca, Flexores de los dedos, Cuádriceps y Tibial anterior.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0072__figure-caption__L142">
+        <source>Figure 6.6a Front view of the major muscles of the body.</source>
+        <target>Figura 6.6a Vista frontal de los principales músculos del cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0073__image-alt__L148">
+        <source>Illustrated diagram showing the major muscles of the body from the back. Labels include: Trapezius, Rhomboids, Deltoid, Triceps, Latissimus dorsi, Wrist extensors, Finger extensors, Gluteals, Hamstrings, Gastrocnemius, Soleus, and Achilles tendon.</source>
+        <target>Diagrama ilustrado que muestra los principales músculos del cuerpo desde la parte posterior. Las etiquetas incluyen: Trapecio, Romboides, Deltoides, Tríceps, Dorsal ancho, Extensores de la muñeca, Extensores de los dedos, Glúteos, Músculos isquiotibiales, Gastrocnemio, sóleo y tendón de Aquiles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0074__figure-caption__L150">
+        <source>Figure 6.6b Back view of the major muscles of the body.</source>
+        <target>Figura 6.6b Vista posterior de los principales músculos del cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0075__image-alt__L156">
+        <source>Three microscopic images of muscle tissue shown side by side. Panel a shows skeletal muscle with parallel striated fibers. Panel b shows cardiac muscle with branching striated fibers. Panel c shows smooth muscle with spindle-shaped cells lacking striations. Each panel is labeled accordingly.</source>
+        <target>Tres imágenes microscópicas de tejido muscular mostradas una al lado de la otra. El panel a muestra músculo esquelético con fibras estriadas paralelas. El panel b muestra músculo cardíaco con fibras estriadas ramificadas. El panel c muestra músculo liso con células fusiformes sin estriaciones. Cada panel está etiquetado en consecuencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0076__figure-caption__L158">
+        <source>Figure 6.7 The three types of muscle tissue.</source>
+        <target>Figura 6.7 Los tres tipos de tejido muscular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0077__h3__L162">
+        <source>Muscular Strength and Muscular Endurance</source>
+        <target>Fuerza muscular y resistencia muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0078__paragraph__L164">
+        <source>Muscular strength and muscular endurance exercises are activities that make your muscles work. Some examples are lifting weights, using resistance bands (which come in different strengths so you can find a resistance that is right for you), and using your own body weight when doing exercises like push-ups and sit-ups (see figure 6.8). **Muscular strength** is the amount of force a muscle can produce. **Muscular endurance** is the ability of the muscle to perform continuously without tiring. Benefits of regular muscular strength and muscular endurance exercise include keeping bones strong, increasing energy levels, helping maintain correct posture, increasing lean body mass, reducing the risk of injury, and helping perform everyday tasks such as climbing stairs more easily.</source>
+        <target>Los ejercicios de fuerza muscular y resistencia muscular son actividades que hacen trabajar tus músculos. Algunos ejemplos son levantar pesas, usar bandas de resistencia (que vienen en diferentes valores de fuerza para que puedas encontrar la resistencia adecuada para ti) y utilizar tu propio peso corporal al hacer ejercicios como flexiones y abdominales (figura 6.8). **Fuerza muscular** es la cantidad de fuerza que puede producir un músculo. **Resistencia muscular** es la capacidad de los músculos para funcionar continuamente sin cansarse. Los beneficios del ejercicio regular de fuerza y resistencia muscular incluyen mantener los huesos fuertes, aumentar los niveles de energía, ayudar a mantener una postura correcta, aumentar la masa corporal magra, reducir el riesgo de lesiones y ayudar a realizar tareas cotidianas como subir escaleras con más facilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0079__image-alt__L168">
+        <source>Photograph of a group of people doing sit-ups together in a fitness class setting. In the foreground, a smiling young man performs a sit-up on an exercise mat.</source>
+        <target>Fotografía de un grupo de personas haciendo abdominales juntos en una clase de fitness. En primer plano, un joven sonriente realiza un abdominal sobre una colchoneta de ejercicio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0080__figure-caption__L170">
+        <source>Figure 6.8 Sit-ups can improve your muscular endurance.</source>
+        <target>Figura 6.8 Las sentadillas pueden mejorar tu resistencia muscular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0081__paragraph__L176">
+        <source>The **nervous system** provides all the electrical signals that control your movements. You can run, jump, throw, stretch, and move in general because of your nervous system. It is organized into two parts: the central nervous system (CNS) and the peripheral nervous system (PNS), as seen in figure 6.9. The central nervous system comprises your brain and spinal cord, whereas the peripheral nervous system is a network of nerves that connect your brain and spinal cord to the rest of your body. Your brain receives and processes all the information you take in and sends messages to the other parts of the body. The spinal cord relays information to and from the brain and all parts of the body, which allows you to move.</source>
+        <target>El **sistema nervioso** proporciona todas las señales eléctricas que controlan tus movimientos. Puedes correr, saltar, lanzar, estirarte y moverte en general debido a tu sistema nervioso. Está organizado en dos partes: el sistema nervioso central (SNC) y el sistema nervioso periférico (SNP), como se ve en la figura 6.9. El sistema nervioso central está formado por el cerebro y la médula espinal, mientras que el sistema nervioso periférico es una red de nervios que conectan el cerebro y la médula espinal con el resto del cuerpo. Tu cerebro recibe y procesa toda la información que tú asimilas y envía mensajes a las otras partes del cuerpo. La médula espinal transmite información hacia y desde el cerebro y todas las partes del cuerpo, lo que te permite moverte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0082__image-alt__L180">
+        <source>Illustrated diagram of the nervous system shown on a human figure viewed from the back. The Central nervous system is labeled in a box on the right and includes the Brain and Spinal cord, shown highlighted in green running down the center of the body. The Peripheral nervous system is labeled in a box on the left and shows a network of nerves branching outward from the spinal cord throughout the entire body.</source>
+        <target>Diagrama ilustrado del sistema respiratorio mostrado en una figura humana. El sistema nervioso central está etiquetado en un recuadro a la derecha e incluye el cerebro y la médula espinal, mostrados resaltados en verde que descienden por el centro del cuerpo. El sistema nervioso periférico está etiquetado en un recuadro a la izquierda y muestra una red de nervios que se ramifican hacia afuera desde la médula espinal a lo largo de todo el cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0083__figure-caption__L182">
+        <source>Figure 6.9 The nervous system.</source>
+        <target>Figura 6.9 El sistema nervioso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0084__paragraph__L188">
+        <source>The **skeletal system** is made up of your bones and the tendons, ligaments, and cartilage that connect the bones together. The skeletal system gives your body support. It also protects other parts of your body—internal organs such as the brain, heart, and lungs—from injury and allows movement (see figure 6.10). **Tendons** are tough bands of tissue that connect bones to muscles and can shorten or lengthen just like muscles. **Ligaments** are strong bands of tissue that connect bones together. **Cartilage** is a connective tissue that cushions joints and helps them move smoothly and easily. The skeletal system can move due to **joints**, where two or more bones meet (see figure 6.11). There are four main types of joints based on the kind of movement they allow: hinge joints, gliding joints, pivot joints, and ball-and-socket joints (see table 6.2).</source>
+        <target>El **sistema esquelético** está formado por tus huesos y los tendones, ligamentos y cartílagos que conectan los huesos. El sistema esquelético le da soporte a tu cuerpo. También protege de lesiones a otras partes de tu cuerpo (los órganos internos como el cerebro, el corazón y los pulmones) y permite movimientos (figura 6.10). Los **tendones** son bandas resistentes de tejido que conectan los huesos con los músculos y pueden acortarse o alargarse al igual que los músculos. Los **ligamentos** son bandas fuertes de tejido que conectan los huesos. El **cartílago** es un tejido conectivo que amortigua las articulaciones y las ayuda a moverse con suavidad y facilidad. El sistema esquelético puede moverse gracias a las **articulaciones**, que es donde se unen dos o más huesos (figura 6.11). Existen cuatro tipos principales de articulaciones según el tipo de movimiento que permiten: articulaciones en bisagra, deslizantes, en pivote y esferoideas (tabla 6.2).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0085__image-alt__L192">
+        <source>Two illustrated diagrams showing the major bones of the skeletal system from the front (panel a) and side (panel b). Front view labels include: Skull, Clavicle, Scapula, Humerus, Sternum, Ribs, Vertebral column, Radius, Ulna, Carpals, Metacarpals, Phalanges (hand), Sacrum, Pelvic girdle, Femur, Patella, Tibia, Fibula, Tarsals, Metatarsals, and Phalanges (foot).</source>
+        <target>Dos diagramas ilustrados que muestran los principales huesos del sistema esquelético desde el frente (panel a) y desde el lado (panel b). Las etiquetas de la vista frontal incluyen: Cráneo, clavícula, escápula, húmero, esternón, costillas, columna vertebral, radio, cúbito, carpos, metacarpos, falanges (mano), sacro, cintura pélvica, fémur, rótula, tibia, peroné, tarsos, metatarsos y falanges (pie).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0086__figure-caption__L194">
+        <source>Figure 6.10 The major bones of the skeletal system.</source>
+        <target>Figura 6.10 Los huesos principales del sistema esquelético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0087__image-alt__L200">
+        <source>Illustrated close-up diagram of the knee joint showing the surrounding structures. Labels identify Muscle attaching above the joint, Tendon connecting muscle to bone, Ligament connecting bone to bone, Cartilage cushioning the joint surface, Bone forming the joint, and a label reading Knee joint at the center.</source>
+        <target>Diagrama ilustrado en primer plano de la articulación de la rodilla que muestra las estructuras circundantes. Las etiquetas identifican: músculo que se inserta por encima de la articulación, tendón que conecta el músculo con el hueso, ligamento que conecta hueso con hueso, cartílago que amortigua la superficie articular, hueso que forma la articulación y una etiqueta que dice ‘articulación de la rodilla’ en el centro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0088__figure-caption__L202">
+        <source>Figure 6.11 The knee joint showing tendons, ligaments, and cartilage.</source>
+        <target>Figura 6.11 La articulación de la rodilla donde se ven tendones, ligamentos y cartílago.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0089__figure-caption__L206">
+        <source>Table 6.2 Types of Joints</source>
+        <target>Tabla 6.2 Tipos de articulaciones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0090__table-cell__L208">
+        <source>Joint name and location</source>
+        <target>Nombre y ubicación de la articulación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0091__table-cell__L208">
+        <source>Joint function</source>
+        <target>Función de la articulación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0092__table-cell__L208">
+        <source>Image of joint</source>
+        <target>Imagen de la articulación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0093__table-cell__L210">
+        <source>Hinge joints: elbows and knees</source>
+        <target>Articulaciones de bisagra: codos y rodillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0094__table-cell__L210">
+        <source>To move in one direction only</source>
+        <target>Moverse en una sola dirección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0095__table-cell__L210">
+        <source>![IMAGE: hinge-joints.png</source>
+        <target>![IMAGE: hinge-joints.png</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0096__table-cell__L210">
+        <source>Alt: Illustration of a hinge joint.]()</source>
+        <target>Alt: Ilustración de una articulación de bisagra.]()</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0097__table-cell__L211">
+        <source>Gliding joints: wrists and ankles</source>
+        <target>Articulaciones deslizantes: muñecas y tobillos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0098__table-cell__L211">
+        <source>To allow bones to slide over each other</source>
+        <target>Permitir que los huesos se deslicen unos sobre otros</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0099__table-cell__L211">
+        <source>![IMAGE: gliding-joints.png</source>
+        <target>![IMAGE: gliding-joints.png</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0100__table-cell__L211">
+        <source>Alt: Illustration of a gliding joint.]()</source>
+        <target>Alt: Ilustración de una articulación deslizante.]()</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0101__table-cell__L212">
+        <source>Pivot joint: between neck and head</source>
+        <target>Articulación pivote: entre el cuello y la cabeza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0102__table-cell__L212">
+        <source>To allow movement from side to side, up and down; allows for limited rotation</source>
+        <target>Permitir el movimiento de lado a lado, arriba y abajo; permite una rotación limitada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0103__table-cell__L212">
+        <source>![IMAGE: pivot-joint.png</source>
+        <target>![IMAGE: pivot-joint.png</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0104__table-cell__L212">
+        <source>Alt: Illustration of a pivot joint.]()</source>
+        <target>Alt: Ilustración de una articulación pivote.]()</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0105__table-cell__L213">
+        <source>Ball-and-socket joints: hips and shoulders</source>
+        <target>Articulaciones esferoideas: caderas y hombros</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0106__table-cell__L213">
+        <source>To move in all directions, allowing rotation</source>
+        <target>Moverse en todas direcciones, permitiendo la rotación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0107__table-cell__L213">
+        <source>![IMAGE: ball-and-socket-joints.png</source>
+        <target>![IMAGE: ball-and-socket-joints.png</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0108__table-cell__L213">
+        <source>Alt: Illustration of a ball-and-socket joint.]()</source>
+        <target>Alt: Ilustración de una articulación esferoidea.]()</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0109__h3__L215">
+        <source>Flexibility</source>
+        <target>Flexibilidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0110__paragraph__L217">
+        <source>**Flexibility** is the ability to use your joints fully through a wide range of motion. Your range of motion is influenced by the mobility of the muscles and tendons that surround the joint. Injury, inactivity, or a lack of stretching causes loss of normal joint flexibility. In order to maintain and increase flexibility, stretching exercises should be done daily. There are several benefits of regular flexibility exercise: better performance in sports and activities (see figure 6.12), increased physical and mental relaxation, greater freedom of movement, improved posture, and reduced risk of injury.</source>
+        <target>**Flexibilidad** es la capacidad de utilizar tus articulaciones por completo en un amplio rango de movimientos. Tu amplitud de movimiento está influenciada por la movilidad de los músculos y tendones que rodean la articulación. Las lesiones, la inactividad o la falta de estiramiento causan la pérdida de la flexibilidad articular normal. Para mantener y aumentar la flexibilidad, los ejercicios de estiramiento deben hacerse a diario. Los ejercicios regulares de flexibilidad traen varios beneficios: mejor desempeño en deportes y actividades (figura 6.12), aumento de la relajación física y mental, mayor libertad de movimiento, mejor postura y menor riesgo de lesiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0111__image-alt__L221">
+        <source>Photograph of a woman performing a seated forward stretch on a gym floor, reaching toward her extended leg. A stability ball is visible in the background.</source>
+        <target>Fotografía de una mujer realizando un estiramiento hacia adelante en posición sentada sobre el suelo del gimnasio, alcanzando su pierna extendida. En el fondo se ve una pelota de estabilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0112__figure-caption__L223">
+        <source>Figure 6.12 Flexibility can improve your performance in sports and other activities.</source>
+        <target>Figura 6.12 La flexibilidad puede mejorar tu rendimiento en los deportes y otras actividades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0113__h3__L229">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0114__paragraph__L231">
+        <source>Develop a stretching routine that includes all the major muscle groups in your body. When you are feeling stressed, take a few minutes and, after a short warm-up, stretch the major muscle groups to relax.</source>
+        <target>Desarrolla una rutina de estiramiento que incluya todos los grupos principales de músculos de tu cuerpo. Cuando te sientas estresado, tómate unos minutos y, luego de un breve calentamiento, estira los principales grupos de músculos para relajarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0115__paragraph__L237">
+        <source>To develop flexibility, you should participate in both dynamic and static stretching. **Dynamic stretching** requires dynamic movements of the muscles through the full range of motion in the joints. Butt kicks, high knees, and lunges are examples of dynamic stretching. **Static stretching** is maintaining an extended stretching position. Hamstring and quad stretches are examples of static stretching. Before you begin dynamic or static stretching, it is important you warm your muscles up to increase blood flow throughout your body. By doing this, you increase your muscles&apos; range of motion and prevent muscle strain. Examples of other flexibility training activities besides stretching include yoga, Pilates, and tai chi.</source>
+        <target>Para desarrollar la flexibilidad, debes realizar tanto estiramientos dinámicos como estáticos. El **estiramiento dinámico** requiere movimientos dinámicos de los músculos en todo el rango de movimiento de las articulaciones. Los ejercicios como las patadas a tope, la elevación de rodillas y las estocadas son ejemplos de estiramientos dinámicos. **Estiramiento estático** es mantener una posición de estiramiento extendida. Los estiramientos de isquiotibiales y de cuádriceps son ejemplos de estiramientos estáticos. Antes de comenzar el estiramiento dinámico o estático, es importante que calientes los músculos para aumentar el flujo sanguíneo en todo el cuerpo. Al hacerlo, aumentas la amplitud de movimiento de los músculos y evitas la distensión muscular. Ejemplos de otras actividades de entrenamiento de flexibilidad además del estiramiento incluyen yoga, Pilates y tai chi.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0116__h3__L239">
+        <source>Body Composition</source>
+        <target>Composición corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0117__paragraph__L241">
+        <source>Body composition refers to the ratio of lean (muscle) tissue to fat tissue in your body (see figure 6.13). Different types of tissue that make up your body include fat, muscle, bone, and organs. Two people can weigh the same amount yet look quite different due to their body composition. A teen who regularly exercises may have more lean tissue, resulting in a lower body composition compared to the teen who doesn&apos;t regularly exercise and may have more fat tissue, resulting in a higher body composition. While all the other health-related fitness components have specific exercises and different ways to train, body composition is affected by your cardiorespiratory endurance, muscular strength, muscular endurance, and flexibility.</source>
+        <target>Composición corporal se refiere a la proporción de tejido magro (músculo) con respecto al tejido graso de tu cuerpo (figura 6.13). Los diferentes tipos de tejido que componen tu cuerpo incluyen grasa, músculo, hueso y órganos. Dos personas pueden pesar lo mismo pero verse muy diferentes debido a su composición corporal. Un adolescente que hace ejercicio con regularidad puede tener más tejido magro, lo que resulta en una composición corporal más baja en comparación con el adolescente que no hace ejercicio con regularidad y puede tener más tejido graso, lo que resulta en una composición corporal más alta. Si bien todos los demás componentes de la aptitud física relacionada con la salud tienen ejercicios específicos y diferentes formas de entrenar, la composición corporal se ve afectada por tu resistencia cardiorrespiratoria, fuerza muscular, resistencia muscular y flexibilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0118__image-alt__L245">
+        <source>Photograph of a health professional using skinfold calipers to measure body composition on a person&apos;s arm.</source>
+        <target>Fotografía de un profesional de la salud utilizando calibradores de pliegues cutáneos para medir la composición corporal en el brazo de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0119__figure-caption__L247">
+        <source>Figure 6.13 Body composition can be estimated by using skinfold calipers.</source>
+        <target>Figura 6.13 La composición corporal se puede estimar utilizando calibradores de pliegues cutáneos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0120__h2__L251">
+        <source>Skill-Related Fitness</source>
+        <target>Aptitud relacionada con la habilidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0121__paragraph__L253">
+        <source>**Skill-related fitness** helps you perform well in sports and other activities that require specific skills. The components of skill-related fitness are speed, agility, balance, power, coordination, and reaction time (see figure 6.14). Health- and skill-related fitness components are important to both your overall daily living activities and sports. Some of the skill-related fitness components you use in other parts of your life have nothing to do with sports—for example, driving a car, which uses coordination and reaction time; walking up and down stairs, which uses balance and coordination; and moving quickly to get out of the way of something, which uses agility and possibly speed. Just as you may not be great at all the health-related fitness components, you may find some of the skill-related fitness components to be more challenging than others.</source>
+        <target>La **aptitud relacionada con la habilidad** te ayuda a desempeñarte bien en los deportes y otras actividades que requieren habilidades o destrezas específicas. Los componentes de la aptitud relacionada con la habilidad son velocidad, agilidad, equilibrio, potencia, coordinación y tiempo de reacción (figura 6.14). Los componentes de la aptitud física relacionada con la salud y con la habilidad son importantes tanto para tus actividades generales de la vida diaria como para los deportes. Algunos de los componentes de la aptitud física relacionados con las habilidades que utilizas en otras partes de tu vida no tienen nada que ver con los deportes, por ejemplo, cuando conduces un automóvil utilizas la coordinación y el tiempo de reacción; al subir y bajar escaleras utilizas el equilibrio y la coordinación; y al moverte rápidamente para esquivar algo utilizas la agilidad y posiblemente la velocidad. Así como puede que no seas excelente en todos los componentes de la aptitud física relacionada con la salud, es posible que algunos de los componentes de la aptitud relacionada con la habilidad te resulten más difíciles que otros.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0122__image-alt__L257">
+        <source>Six-panel illustrated spread titled &quot;Six Components of Skill-Related Fitness.&quot; Each panel contains a photograph and a definition. Speed panel shows sprinters at a track meet; text states speed is the ability to perform a movement or cover a distance in a short period of time, with leg speed used to run fast and arm speed to throw fast. Balance panel shows a person standing on a skateboard on a sidewalk; text states balance is the ability to keep an upright posture while standing still or moving, and that skateboarding, ice-skating, and surfboarding require many quick movements and require balance for staying upright and changing direction. Coordination panel shows a football player catching a pass; text states coordination is the ability to use your senses together with your body parts or to use two or more body parts together, and describes hand-eye and foot-eye coordination. Agility panel shows a player diving low to return a shot in a racket sport; text states agility is the ability to change the position of your body quickly and to control your body&apos;s movements, used in tennis, badminton, football, and soccer. Power panel shows an athlete mid-jump in a field event; text states power is the ability to use strength quickly and involves both strength and speed, and is needed for jumping. Reaction Time panel shows swimmers on starting blocks in a racing pool; text states reaction time is the amount of time it takes you to move once you realize you need to move, and is needed when leaving the blocks in a sprint or swimming race.</source>
+        <target>Difusión ilustrada de seis paneles titulada ‘Seis componentes de la aptitud relacionada con la habilidad’. Cada panel contiene una fotografía y una definición. El panel de velocidad muestra a velocistas en una competencia de pista; la velocidad es la capacidad de realizar un movimiento o cubrir una distancia en un período breve, con la velocidad de las piernas utilizada para correr rápido y la velocidad de los brazos para lanzar rápido. El panel de equilibrio muestra a una persona de pie sobre una patineta en la acera; el equilibrio es la capacidad de mantener una postura erguida mientras estás quieto o en movimiento, y el monopatinaje, el patinaje sobre hielo y el surf requieren muchos movimientos rápidos y equilibrio para mantenerse erguido y cambiar de dirección. El panel de coordinación muestra a un jugador de fútbol americano atrapando un pase; la coordinación es la capacidad de usar tus sentidos junto con las partes de tu cuerpo o de utilizar dos o más partes del cuerpo juntas, y describe la coordinación mano‑ojo y pie‑ojo. El panel de agilidad muestra a un jugador lanzándose bajo para devolver un tiro en un deporte de raqueta; la agilidad es la capacidad de cambiar la posición de tu cuerpo rápidamente y de controlar los movimientos de tu cuerpo, utilizada en tenis, bádminton, fútbol americano y fútbol. El panel de potencia muestra a un atleta en pleno salto en una prueba de campo; la potencia es la capacidad de usar la fuerza rápidamente e involucra tanto la fuerza como la velocidad, y se necesita para saltar. El panel de tiempo de reacción muestra a nadadores en los bloques de salida de una piscina de competición; el tiempo de reacción es la cantidad de tiempo que tardas en moverte una vez que te das cuenta de que necesitas hacerlo, y se necesita al salir de los bloques en una carrera de velocidad o en una competencia de natación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0123__figure-caption__L259">
+        <source>Figure 6.14 The six components of skill-related fitness.</source>
+        <target>Figura 6.14 Los seis componentes de la aptitud relacionada con la habilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0124__h3__L265">
+        <source>Career Connection: Personal Trainer</source>
+        <target>Orientación vocacional: Entrenador personal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0125__paragraph__L267">
+        <source>A personal trainer usually works with one person at a time and helps them to achieve their personal fitness goals. Personal trainers typically design an exercise program specific for their client. They demonstrate exercises, spot as needed, help with technique, and monitor the client&apos;s progress. There are no requirements for becoming a personal trainer, but certified personal trainers tend to make more money than those who are not certified, and reputable fitness centers and health clubs tend to hire certified trainers over individuals who lack certification. To become certified as a personal trainer, you should research the requirements through the professional organizations of the National Academy of Sports Medicine (NASM), American Council on Exercise (ACE), and the American College of Sports Medicine (ACSM).</source>
+        <target>Un entrenador personal generalmente trabaja con una persona a la vez y la ayuda a alcanzar sus metas personales de aptitud física. Los entrenadores personales normalmente diseñan un programa específico de ejercicios para su cliente. Muestran cómo realizar los ejercicios, los corrigen según sea necesario, ayudan con la técnica y monitorean el progreso del cliente. No existen requisitos para convertirse en entrenador personal, pero los entrenadores personales certificados tienden a ganar más dinero que aquellos que no están certificados y los gimnasios y clubes de salud reconocidos tienden a contratar entrenadores certificados en lugar de personas que carecen de certificación. Para obtener una certificación como entrenador personal, debes investigar los requisitos a través de las organizaciones profesionales de la Academia Nacional de Medicina Deportiva (NASM, por sus siglas en inglés), del Consejo Americano de Ejercicio (ACE, por sus siglas en inglés) y del Colegio Americano de Medicina del Deporte (ACSM, por sus siglas en inglés).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0126__image-alt__L271">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0127__h3__L279">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0128__paragraph__L281">
+        <source>Meghan&apos;s grandma Ruth is 65 and wants Meghan to help her work on getting in better shape. Ruth no longer jogs because of her bad knees but otherwise seems healthy. Ruth told Meghan she only wants to focus on cardiorespiratory endurance because that is most important. Meghan learned in her physical education class that cardiorespiratory endurance is important but so are muscular strength, muscular endurance, and flexibility.</source>
+        <target>La abuela de Meghan, Ruth, tiene 65 años y quiere que Meghan la ayude a trabajar para ponerse en mejor forma. Ruth ya no sale a trotar debido al mal estado de sus rodillas, pero por lo demás, parece saludable. Ruth le dijo a Meghan que solo quiere enfocarse en la resistencia cardiorrespiratoria porque es lo más importante. Meghan aprendió en su clase de educación física que la resistencia cardiorrespiratoria es importante pero también lo son la fuerza muscular, la resistencia muscular y la flexibilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">281</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0129__paragraph__L283">
+        <source>Write an I message to Meghan stating how she could tell her grandma the benefits of incorporating flexibility, muscular strength, and muscular endurance exercises into her workout. Make sure to use facts from the lesson to write your I message. Then write a response to Meghan&apos;s I message from her grandma using active-listening skills.</source>
+        <target>Escríbele un mensaje en primera persona a Meghan en el que le indiques cómo podría señalarle a su abuela los beneficios de incorporar ejercicios de flexibilidad, fuerza muscular y resistencia muscular en su entrenamiento. Asegúrate de usar datos de la lección para escribir tu mensaje en primera persona. Luego escribe una respuesta de su abuela al mensaje en primera persona de Meghan en el que uses habilidades de escucha activa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0130__h3__L289">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0131__paragraph__L291">
+        <source>This lesson focused on interpersonal communication. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la comunicación interpersonal. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0132__paragraph__L295">
+        <source>You have decided you are going to exercise more and want to focus on lifting weights. Your teacher has told you there are free exercise apps you can use as well as subscription-based exercise apps that fitness experts have created. Many of the apps are valid and reliable, but you have to do some research to make sure the &quot;fitness expert&quot; really is a fitness expert. Find an app that has the type of workout you want to do and determine if it is a valid and reliable resource.</source>
+        <target>Has decidido que harás más ejercicio y quieres concentrarte en levantar pesas. Tu profesor te ha dicho que hay aplicaciones gratuitas de ejercicios que puedes usar, además de aplicaciones creadas por expertos a las que te puedes suscribir. Muchas de las aplicaciones son válidas y confiables, pero debes investigar un poco para asegurarte de que el “experto en aptitud física” sea realmente un experto. Encuentra una aplicación que tenga el tipo de entrenamiento que quieres hacer y determina si es un recurso válido y confiable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0133__paragraph__L299">
+        <source>You know the importance of cardiorespiratory endurance activities and you regularly bike, jog, and kickbox. You think you&apos;re getting a good workout, but you aren&apos;t entirely sure. You&apos;ve decided it&apos;s time to be more intentional in your workouts, so you&apos;ll need to determine what your target heart rate zone is. That way you will know if you are getting the most out of your cardiorespiratory workouts. Use the information in this lesson to determine your target heart rate and then monitor your cardiorespiratory endurance workouts to see if you are consistently working in your target heart rate zone.</source>
+        <target>Sabes de la importancia de las actividades de resistencia cardiorrespiratoria y andas en bicicleta, sales a trotar y practicas kickbox con regularidad. Crees que estás haciendo un buen entrenamiento pero no estás del todo seguro. Has decidido que es hora de ser más intencional en tus ejercicios, así que deberás determinar cuál es tu zona de frecuencia cardíaca deseada. De esa forma sabrás si estás obteniendo el máximo beneficio de tus ejercicios cardiorrespiratorios. Usa la información de esta lección para determinar tu frecuencia cardíaca deseada y luego monitorea tu entrenamiento de resistencia cardiorrespiratoria para ver si estás trabajando constantemente en tu zona de frecuencia cardíaca deseada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0134__h2__L305">
+        <source>Lesson Review: Health-Related and Skill-Related Fitness Components</source>
+        <target>Revisión de la lección: Componentes de la aptitud física relacionada con la salud y con la habilidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">305</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0135__h3__L307">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">307</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0136__list-item__L309">
+        <source>Health-related fitness refers to engaging regularly in physical activity to be healthy, whereas skill-related fitness develops your performance in sports that require specific skills. Each type of fitness is important to maintaining good health.</source>
+        <target>La aptitud física relacionada con la salud se refiere a practicar regularmente actividad física para estar saludable, mientras que la aptitud relacionada con la habilidad desarrolla tu rendimiento en deportes que requieren habilidades específicas. Los dos tipos de aptitud física son importantes para mantener la buena salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">309</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0137__list-item__L310">
+        <source>The five health-related fitness components are: (1) cardiorespiratory endurance—being able to exercise for extended periods of time, (2) muscular strength—how much force a muscle can produce, (3) muscular endurance—continuous muscle performance without tiring, (4) flexibility—using your joints fully through their range of motion, and (5) body composition—your body&apos;s lean tissue to fat tissue ratio.</source>
+        <target>Los cinco componentes de la aptitud física relacionada con la salud son: (1) resistencia cardiorrespiratoria: poder ejercitarse durante un período largo, (2) fuerza muscular: cuánta fuerza puede producir un músculo, (3) resistencia muscular: desempeño constante del músculo sin cansarse, (4) flexibilidad: usar tus articulaciones por completo en un amplio rango de movimientos, y (5) composición corporal: la proporción del tejido magro con respecto al tejido graso de tu cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">310</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0138__list-item__L311">
+        <source>Use the RPE scale and your target heart rate calculation to determine your cardiorespiratory endurance intensity.</source>
+        <target>Usa la escala RPE y el cálculo de tu frecuencia cardíaca deseada para determinar la intensidad de tu resistencia cardiorrespiratoria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">311</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0139__list-item__L312">
+        <source>Regular muscular strength and muscular endurance exercises help maintain correct posture and bone strength, increase energy levels and lean body mass, and reduce risk of injury.</source>
+        <target>Los ejercicios regulares de fuerza muscular y resistencia muscular ayudan a mantener la postura correcta y la fuerza de los huesos, aumentan los niveles de energía y la masa corporal magra y reducen el riesgo de lesiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">312</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0140__list-item__L313">
+        <source>Regularly doing flexibility exercises will enhance your performance, increase physical and mental relaxation, provide greater freedom of movement, improve posture, and reduce injury risks.</source>
+        <target>Hacer ejercicios de flexibilidad regularmente mejorará tu rendimiento, aumentará la relajación física y mental, te dará mayor libertad de movimiento, mejorará tu postura y reducirá los riesgos de lesiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">313</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0141__list-item__L314">
+        <source>Skill-related fitness components that relate to everyday life or sports are balance and coordination (for walking up and down stairs), reaction time and coordination (for driving), and agility (for moving quickly to avoid getting hit by someone or something). The other skill-related fitness components are speed and power.</source>
+        <target>Los componentes de la aptitud relacionada con la habilidad conectados con la vida diaria o los deportes son el equilibrio y la coordinación (para subir y bajar escaleras), el tiempo de reacción y la coordinación (para conducir), y la agilidad (para moverte rápidamente y evitar que algo o alguien te golpee). Los otros componentes de la aptitud física relacionados con las habilidades son la velocidad y la potencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">314</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0142__h3__L316">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">316</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0143__list-item__L318">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ fitness components refer to fitness activities you need to do regularly to keep healthy.</source>
+        <target>Los componentes de la aptitud física \_\_\_\_\_\_\__ se refieren a las actividades de aptitud física que se deben realizar con regularidad para mantenerse sano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">318</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0144__list-item__L319">
+        <source>The ability to exercise your entire body for a long time without stopping is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La capacidad de ejercitar todo el cuerpo durante mucho tiempo sin parar se conoce como \_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">319</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0145__list-item__L320">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is used to measure the intensity of your exercise based on a description of how you would be feeling at a certain level.</source>
+        <target>El/la \_\_\_\_\_\_\__ se utiliza para medir la intensidad de tu ejercicio en base a una descripción de cómo te sentirías en un cierto nivel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">320</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0146__list-item__L321">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ system is responsible for all movement.</source>
+        <target>El sistema \_\_\_\_\_\_\_\_\_\_\_\_\__ es responsable de todos los movimientos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">321</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0147__list-item__L322">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the ability to use your joints fully through a wide range of motion.</source>
+        <target>\_\_\_\_\_\_\__ es la capacidad de utilizar plenamente las articulaciones en un amplio rango de movimiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">322</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0148__list-item__L323">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ fitness components help you perform well in sports and other activities that require specific skills.</source>
+        <target>Los componentes de la aptitud física \_\_\_\_\_\_\__ te ayudan a desempeñarte bien en los deportes y otras actividades que requieren habilidades o destrezas específicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">323</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0149__h3__L325">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">325</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0150__paragraph__L327">
+        <source>Discuss with a classmate how you know you are at a 4 to 5 level or at a 6 to 7 level when using the RPE scale. How do these two levels feel different to you?</source>
+        <target>Conversa con un compañero de clase sobre cómo sabes que estás en un nivel de 4 a 5 o de 6 a 7 cuando usas la escala RPE. ¿En qué se diferencian esos dos niveles?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">327</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0151__h3__L329">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">329</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-2__0152__paragraph__L331">
+        <source>Create either a health- or a skill-related fitness program for a family member or family friend that incorporates as many of the components as possible. Talk to the person so you can pick components they like and can successfully do.</source>
+        <target>Crea un programa de aptitud física relacionada con la salud o con la habilidad para un familiar o un amigo de la familia que incorpore la mayor cantidad de componentes posible. Habla con la persona para que puedas elegir componentes que le gusten y pueda hacer con éxito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-2.md</context>
+          <context context-type="linenumber">331</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

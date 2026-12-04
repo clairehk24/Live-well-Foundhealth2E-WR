@@ -1,0 +1,41 @@
+{
+  "lesson": "8.3",
+  "title": "Depresión y trastornos del estado de ánimo",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "felicidad",
+        "tristeza"
+      ]
+    },
+    {
+      "answers": [
+        "genética"
+      ],
+      "accepts": [
+        "genetica"
+      ]
+    },
+    {
+      "answers": [
+        "Tristeza"
+      ]
+    },
+    {
+      "answers": [
+        "Depresión"
+      ],
+      "accepts": [
+        "Depresion"
+      ]
+    },
+    {
+      "answers": [
+        "depresión"
+      ],
+      "accepts": [
+        "depresion"
+      ]
+    }
+  ]
+}

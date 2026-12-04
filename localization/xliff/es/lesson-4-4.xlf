@@ -1,0 +1,1330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-4-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-4-4__0001__h1__L7">
+        <source>LESSON 4.4: The Digestive and Urinary Systems</source>
+        <target>LECCIÓN 4.4: Los sistemas digestivo y urinario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0004__list-item__L15">
+        <source>absorption</source>
+        <target>absorción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0005__list-item__L16">
+        <source>bile</source>
+        <target>bilis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0006__list-item__L17">
+        <source>chyme</source>
+        <target>quimo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0007__list-item__L18">
+        <source>digestion</source>
+        <target>digestión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0008__list-item__L19">
+        <source>elimination</source>
+        <target>eliminación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0009__list-item__L20">
+        <source>esophagus</source>
+        <target>esófago</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0010__list-item__L21">
+        <source>gastroenterologist</source>
+        <target>gastroenterólogo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0011__list-item__L22">
+        <source>gut health</source>
+        <target>salud intestinal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0012__list-item__L23">
+        <source>kidney dialysis</source>
+        <target>diálisis renal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0013__list-item__L24">
+        <source>kidney disease</source>
+        <target>enfermedad renal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0014__list-item__L25">
+        <source>large intestine</source>
+        <target>intestino grueso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0015__list-item__L26">
+        <source>prebiotics</source>
+        <target>prebióticos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0016__list-item__L27">
+        <source>probiotics</source>
+        <target>probióticos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0017__list-item__L28">
+        <source>small intestine</source>
+        <target>intestino delgado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0018__list-item__L29">
+        <source>stomach</source>
+        <target>estómago</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0019__h3__L31">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0020__paragraph__L33">
+        <source>In order to understand how food gets from your plate to the cells in your body, you need to know about the digestive system. When this system is functioning well, you probably don&apos;t give it much thought. But when it is not, you may experience a wide range of problems that can be physically, socially, and emotionally uncomfortable. Learning to take care of this system can help you benefit from the nutrition choices you make.</source>
+        <target>Para comprender cómo los alimentos pasan de tu plato a las células de tu cuerpo, necesitas conocer el sistema digestivo. Cuando este sistema está funcionando bien, probablemente no le prestas mucha atención. Pero cuando no lo está, es posible que experimentes una amplia gama de problemas que pueden ser física, social y emocionalmente incómodos. Aprender a cuidar este sistema puede ayudarte a beneficiarte de las elecciones nutricionales que realices.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0021__h3__L35">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0022__list-item__L37">
+        <source>Explain how the organs of the digestive system work together to get nutrients out of food and to the body.</source>
+        <target>Explicar cómo trabajan juntos los órganos del sistema digestivo para extraer los nutrientes de un alimento y llevarlos al cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0023__list-item__L38">
+        <source>Identify the main organs and functions of the urinary system.</source>
+        <target>Identificar los principales órganos y funciones del sistema urinario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0024__list-item__L39">
+        <source>Explain common problems associated with the digestive system.</source>
+        <target>Explicar problemas comunes asociados con el sistema digestivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0025__list-item__L40">
+        <source>Describe what prebiotics and probiotics are and explain how they relate to gut health.</source>
+        <target>Describir qué son los prebióticos y probióticos y explicar cómo se relacionan con la salud intestinal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0026__list-item__L41">
+        <source>Explain the long-term risks of poor kidney health.</source>
+        <target>Explicar los riesgos a largo plazo de una mala salud renal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0027__list-item__L42">
+        <source>Describe how to maintain good digestive and urinary health.</source>
+        <target>Describir cómo mantener una buena salud digestiva y urinaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0028__h3__L44">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0029__paragraph__L46">
+        <source>Healthy Living Skills: Goal Setting (Self-Management)</source>
+        <target>Habilidades para una vida saludable: Establecer metas (automanejo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0030__h3__L48">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0031__paragraph__L50">
+        <source>Which common digestive problems do you think most people experience at some point in their lives? Describe a time you experienced one of these problems. What did you do to feel better?</source>
+        <target>¿Cuáles crees que son los problemas digestivos comunes que experimenta la mayoría de las personas en algún momento de sus vidas? Describe un momento en el que experimentaste uno de estos problemas. ¿Qué hiciste para sentirte mejor?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0032__h3__L52">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0033__paragraph__L54">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0034__h2__L58">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0035__paragraph__L62">
+        <source>**Kenyan** experiences anxiety whenever he has to give a class presentation. It physically manifests itself in his stomach, where he feels sharp pains in his gut that come and go. Lately they&apos;ve become much more frequent. The pain gets worse when he doesn&apos;t eat, which happens a lot when he&apos;s anxious. Eating only intensifies the cramps. Kenyan learned about ulcers in a unit in health class and has started to wonder if he&apos;s developed them. When he told his grandma what was wrong, she worried it was something more serious and made an appointment for Kenyan to see the doctor. What do you think might be happening with Kenyan?</source>
+        <target>Kenyan siente ansiedad cada vez que tiene que hacer una presentación en clase. Se manifiesta físicamente en su estómago, donde siente dolores agudos que van y vienen. Últimamente se han hecho mucho más frecuentes. El dolor empeora cuando no come, lo que ocurre mucho cuando está ansioso. Comer solo intensifica los retorcijones. Kenyan aprendió sobre las úlceras en una unidad en la clase de salud y ha empezado a preguntarse si eso es lo que lo aqueja. Cuando le dijo a su abuela lo que le sucedía, ella se preocupó de que fuera algo más grave y pidió una cita para que Kenyan viera al médico. ¿Qué crees que podría estar sucediendo con Kenyan?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0036__h2__L66">
+        <source>The Digestive System</source>
+        <target>El sistema digestivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0037__paragraph__L68">
+        <source>You cannot live without food for very long. Food gives your body the nourishment it needs to survive and to thrive. Usually we think about how food tastes or smells, or we are aware that we feel full and content after eating. We don&apos;t typically think about what happens to food after we chew it and swallow it. The reality is that your body has just begun the work of digesting your food when you finish eating. The digestive system is the group of organs that break down the food you eat and get it to the cells for fuel (see figure 4.20).</source>
+        <target>No se puede vivir mucho tiempo sin comida. La comida le da a tu cuerpo la nutrición que necesita para sobrevivir y funcionar. Por lo general, pensamos en cómo sabe o huele la comida, o somos conscientes de que nos sentimos llenos y satisfechos después de comer. Comúnmente, no pensamos en lo que le sucede a la comida después de masticarla y tragarla. La realidad es que cuando terminas de comer, tu cuerpo acaba de comenzar el trabajo de digerir la comida. El sistema digestivo es el grupo de órganos que descomponen los alimentos que ingieres y los llevan a las células como combustible (figura 4.20).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0038__image-alt__L72">
+        <source>Illustrated diagram of the human torso showing the organs that comprise the digestive system with labeled callouts: Esophagus, Liver, Gallbladder, Stomach, Pancreas, Large intestine, Small intestine, Appendix, Rectum, and Anus.</source>
+        <target>Diagrama ilustrado del torso humano en el que se muestran los órganos que componen el sistema digestivo, con leyendas identificativas: Esófago, hígado, vesícula biliar, estómago, páncreas, intestino grueso, intestino delgado, apéndice, recto y ano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0039__figure-caption__L74">
+        <source>Figure 4.20 The organs that comprise the digestive system.</source>
+        <target>Figure 4.20 Los órganos que conforman el sistema digestivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0040__h2__L78">
+        <source>How Digestion Works</source>
+        <target>Cómo funciona la digestión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0041__paragraph__L80">
+        <source>Digestion is a complex process that involves many organs and actions. This system is involved in **digestion**, **absorption**, and **elimination** (see figure 4.21).</source>
+        <target>La digestión es un proceso complejo que involucra muchos órganos y acciones. Este sistema participa en la **digestión**, la **absorción** y la **eliminación** (figura 4.21).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0042__image-alt__L84">
+        <source>Three-part circular diagram illustrating the digestive functions. Digestion — Mechanical and chemical breakdown of food. Absorption — Moving digested food from the digestive system into the cardiovascular system. Elimination — Getting rid of undigested food and body waste.</source>
+        <target>Diagrama circular dividido en tres partes que ilustra las funciones digestivas. Digestión — la descomposición mecánica y química de los alimentos. Absorción — mueve los alimentos digeridos del sistema digestivo al sistema cardiovascular. Eliminación — deshacerse de los alimentos no digeridos y los desechos corporales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0043__figure-caption__L86">
+        <source>Figure 4.21 The digestive functions.</source>
+        <target>Figura 4.21 Las funciones digestivas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0044__h3__L90">
+        <source>Chewing and Swallowing</source>
+        <target>Masticación y deglución</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0045__paragraph__L92">
+        <source>Digestion begins with the mechanical breakdown of food: chewing. When you chew your food, your teeth break the food into smaller pieces and prepare them for swallowing. Your salivary glands produce saliva, which begins to break down some carbohydrates and helps to moisten the food. Your tongue helps move food around inside the mouth and helps with swallowing your food safely and properly. Once swallowed, food travels down the **esophagus**, a muscular tube that is about 10 inches (25 cm) long. The esophagus uses small muscle contractions to help move the food toward the stomach. After food enters the stomach, a small valve at the base of the esophagus closes to prevent food from traveling back up.</source>
+        <target>La digestión comienza con la descomposición mecánica de los alimentos: la masticación. Cuando masticas tu comida, tus dientes rompen la comida en trozos más pequeños y los preparan para la deglución. Tus glándulas salivales producen saliva, que comienza a descomponer algunos carbohidratos y ayuda a humedecer la comida. Tu lengua ayuda a mover la comida dentro de la boca y te ayuda a deglutir o tragar la comida de manera segura y adecuada. Una vez deglutida, la comida baja por el **esófago**, un tubo muscular que mide unas 10 pulgadas (25 cm) de largo. El esófago utiliza pequeñas contracciones musculares para ayudar a mover la comida hacia el estómago. Una vez que la comida ingresa al estómago, se cierra una pequeña válvula en la base del esófago para evitar que la comida vuelva a subir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0046__h3__L94">
+        <source>Mixing, Storing, and Moving Food</source>
+        <target>Mezclar, almacenar y mover alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0047__paragraph__L96">
+        <source>The **stomach** is a hollow organ that functions like a small sack. Your stomach mixes foods with gastric juices like hydrochloric acid and pepsin. These juices begin the process of chemically breaking down the food you eat. The stomach can also act like a temporary storage vessel for the broken-down food. Eventually, the stomach will release the **chyme**, or partially digested and mixed-up food, into your small intestine.</source>
+        <target>El **estómago** es un órgano hueco que funciona como un pequeño saco. Tu estómago mezcla alimentos con jugos gástricos como ácido clorhídrico y pepsina. Estos jugos comienzan el proceso de descomponer químicamente los alimentos que consumes. El estómago también puede actuar como un recipiente de almacenamiento temporal para los alimentos descompuestos. Finalmente, el estómago liberará el **quimo**, o los alimentos parcialmente digeridos y mezclados, al intestino delgado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0048__paragraph__L98">
+        <source>Your pancreas, liver, and gallbladder also contribute to the chemical digestion of your food. The liver makes **bile**, a yellow-green fluid that helps you break down and absorb the fat from food. Bile is stored in the gallbladder and is released as the food you&apos;ve eaten leaves the stomach and heads to the small intestine.</source>
+        <target>Tu páncreas, tu hígado y tu vesícula biliar también contribuyen a la digestión química de tus alimentos. El hígado produce **bilis**, un líquido de color amarillo verdoso que te ayuda a descomponer y absorber la grasa de los alimentos. La bilis se almacena en la vesícula y se libera cuando los alimentos que comiste salen del estómago y se dirigen al intestino delgado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0049__h3__L100">
+        <source>Absorbing Nutrients</source>
+        <target>Absorción de nutrientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0050__paragraph__L102">
+        <source>The **small intestine** is where most of the actual work of the digestive process occurs (see figure 4.22). The small intestine is 20 to 23 feet (6 to 7 m) long and an inch (about 3 cm) in diameter. It has three different parts: the duodenum, the jejunum, and the ilium. About 90 percent of all nutrients are absorbed as food travels through the small intestine. In addition to being quite long, the small intestine&apos;s interior surface is covered in small projections called villi, which create more surface area for absorption to occur.</source>
+        <target>El **intestino delgado** es donde ocurre la mayor parte del verdadero trabajo del proceso digestivo (figura 4.22). El intestino delgado mide entre 20 y 23 pies de largo (6 a 7 m) y una pulgada (unos 3 cm) de diámetro. Tiene tres partes diferentes: el duodeno, el yeyuno y el íleon. Aproximadamente el 90 por ciento de todos los nutrientes se absorben a medida que los alimentos viajan por el intestino delgado. Además de ser bastante largo, la superficie interior del intestino delgado está cubierta de pequeñas protuberancias llamadas vellosidades, que crean más superficie para que se produzca la absorción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0051__image-alt__L106">
+        <source>Illustrated diagram of the small intestine showing its three sections with labeled lengths. Duodenum — 10 inches. Jejunum — 8 feet. Ileum — 12 feet. A bracket labels all three as &quot;3 sections of the small intestine.&quot;</source>
+        <target>Diagrama ilustrado del intestino delgado en el que se muestran sus tres secciones con las longitudes indicadas. Duodeno — 10 pulgadas. Yeyuno — 8 pies. Íleon — 12 pies. Una llave indica que las tres son &quot;3 secciones del intestino delgado&quot;.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0052__figure-caption__L108">
+        <source>Figure 4.22 The small intestine.</source>
+        <target>Figura 4.22 El intestino delgado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0053__h3__L112">
+        <source>Absorbing Water and Eliminating Waste</source>
+        <target>Absorción del agua y eliminación de los desechos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0054__paragraph__L114">
+        <source>Once the food has passed through the small intestine, the body begins to prepare what is left for removal. The **large intestine** is a muscular tube about two and a half inches (6 cm) wide and five to six feet (2 m) long (see figure 4.23). Its primary job is to absorb and eliminate the remaining water, salts, and vitamins — in other words, waste. A small fingerlike projection called the appendix is at the start of the large intestine; its role is not fully understood. If this organ becomes swollen and infected by bacteria, it&apos;s important to seek medical attention right away. Treatment for this condition — appendicitis — requires a surgical procedure to remove the appendix.</source>
+        <target>Una vez que la comida ha pasado por el intestino delgado, el cuerpo comienza a preparar lo que queda para su eliminación. El **intestino grueso** es un tubo muscular de unas dos pulgadas y media (6 cm) de ancho y cinco a seis pies (2 m) de largo (figura 4.23). Su función principal es absorber y eliminar el agua, las sales y las vitaminas restantes (en otras palabras, los desechos). Al comienzo del intestino grueso hay una pequeña protuberancia en forma de dedo llamada apéndice; su función no se conoce del todo. Si este órgano se inflama y se infecta con bacterias, es importante buscar atención médica de inmediato. El tratamiento para esta afección (apendicitis) requiere una intervención quirúrgica para extraer el apéndice.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0055__image-alt__L118">
+        <source>Illustrated diagram of the large intestine with labeled parts: Right hepatic flexure, Ascending colon, Cecum, Appendix, Rectum, Sigmoid colon, Descending colon, Left splenic flexure, and Transverse colon.</source>
+        <target>Diagrama ilustrado del intestino grueso con las partes identificadas: Flexura hepática derecha, colon ascendente, ciego, apéndice, recto, colon sigmoide, colon descendente, flexura esplénica izquierda y colon transverso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0056__figure-caption__L120">
+        <source>Figure 4.23 The large intestine.</source>
+        <target>Figura 4.23 El intestino grueso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0057__h2__L124">
+        <source>Your Gut Bacteria</source>
+        <target>Tus bacterias intestinales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0058__paragraph__L126">
+        <source>Your digestive system is home to about 100 trillion (100,000,000,000,000) bacteria of which a majority are good. Good bacteria help break down the nutrients you eat and provide protection from infections. They also produce vitamin K and help make some important proteins. Research shows that gut bacteria can play an important role in overall health. Cancers, cardiovascular disease, and even your brain&apos;s health are linked to the balance of good and bad bacteria in your digestive system. The overall state of your digestive system, including the balance of your stomach acid and your good and bad intestinal bacteria, is called your **gut health**.</source>
+        <target>Tu sistema digestivo alberga alrededor de 100 billones (100 000 000 000 000) de bacterias, la mayor parte de las cuales son buenas. Las bacterias buenas ayudan a descomponer los nutrientes que consumes y te protegen de las infecciones. También producen vitamina K y ayudan a producir algunas proteínas importantes. Hay investigaciones que muestran que las bacterias intestinales pueden desempeñar un papel importante en la salud en general. El cáncer, las enfermedades cardiovasculares e incluso la salud de tu cerebro están relacionados con el equilibrio de bacterias buenas y malas en tu sistema digestivo. El estado general de su sistema digestivo, incluido el equilibrio del ácido gástrico y las bacterias intestinales buenas y malas, se denomina **salud intestinal**.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0059__h3__L128">
+        <source>Prebiotics and Probiotics</source>
+        <target>Prebióticos y probióticos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0060__paragraph__L130">
+        <source>Bacteria in your system are living organisms and, like you, need fuel to survive. Some foods, including bananas, garlic, onions, radishes, carrots, and tomatoes, can feed the bacteria in your gut. These foods are called **prebiotics**.</source>
+        <target>Las bacterias de tu sistema son organismos vivos y, al igual que tú, necesitan combustible para sobrevivir. Algunos alimentos, incluidas las bananas, el ajo, las cebollas, los rábanos, las zanahorias y los tomates, pueden alimentar tus bacterias intestinales. Estos alimentos se denominan **prebióticos**.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0061__paragraph__L132">
+        <source>**Probiotics**, on the other hand, are the living bacteria found in food. Eating these live bacteria helps keep your gut healthy. Foods high in probiotics include fermented foods and drinks like some pickles and sauerkraut, tempeh, kefir, and kombucha, as well as Greek yogurt.</source>
+        <target>Los **probióticos**, por otra parte, son las bacterias vivas que se encuentran en los alimentos. Comer estas bacterias vivas ayuda a mantener tu intestino sano. Los alimentos ricos en probióticos incluyen alimentos y bebidas fermentados como algunos encurtidos y chucrut, tempeh, kéfir y kombucha, así como yogur griego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0062__h3__L136">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0063__paragraph__L138">
+        <source>To get more probiotics in your diet, try eating yogurt on top of fresh fruit for a snack or dessert instead of choosing ice cream or other foods that are high in sugars and saturated fat.</source>
+        <target>Para incluir más probióticos en tu dieta, intenta comer yogur sobre fruta fresca como refrigerio o postre en lugar de elegir helado u otros alimentos con alto contenido de azúcar y grasas saturadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0064__image-alt__L144">
+        <source>Illustrated grocery list titled &quot;Feed My Gut Grocery List&quot; divided into two sections. Prebiotics (with checkboxes): Bananas, Berries, Tomatoes, Fresh vegetables, Oatmeal, Flaxseed, Beans. Probiotics (with checkboxes): Greek yogurt, Aged cheese, Pickled beets, Pickles, Sauerkraut, Miso, Tempeh, Sourdough bread, Kombucha.</source>
+        <target>Lista de compras ilustrada titulada &quot;Lista de compras para mi flora intestinal&quot;, dividida en dos secciones. Prebióticos (con casillas de selección): Bananas, bayas, tomates, verduras frescas, avena, linaza, frijoles. Probióticos (con casillas de selección): Yogur griego, queso madurado, remolacha en conserva, pepinillos, chucrut, miso, tempeh, pan de masa madre, kombucha.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0065__h2__L148">
+        <source>Short-Term Challenges to Your Digestive Health</source>
+        <target>Desafíos a corto plazo para tu salud digestiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0066__paragraph__L150">
+        <source>Upset digestion can result from a host of factors. You may experience short-term problems with how your system functions. You may also develop a problem in one of the organs of the digestive system. Some of these conditions include</source>
+        <target>Las molestias digestivas pueden obedecer a una serie de factores. Puedes experimentar problemas a corto plazo con el funcionamiento de tu sistema. También puedes desarrollar un problema en uno de los órganos del sistema digestivo. Algunos de estos problemas incluyen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0067__list-item__L152">
+        <source>indigestion (a general feeling of stomach discomfort),</source>
+        <target>indigestión (una sensación general de malestar estomacal),</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0068__list-item__L153">
+        <source>constipation (when the movement of stool in the large intestine slows down),</source>
+        <target>constipación (cuando el movimiento de las heces en el intestino grueso se ralentiza),</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0069__list-item__L154">
+        <source>gas (air entering the intestines when certain foods are digested),</source>
+        <target>gases (aire que ingresa a los intestinos cuando se digieren ciertos alimentos),</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0070__list-item__L155">
+        <source>vomiting (food exiting the body through the mouth),</source>
+        <target>vómitos (comida que sale del cuerpo por la boca),</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0071__list-item__L156">
+        <source>heartburn (pain occurring from acid in your stomach moving up into the esophagus),</source>
+        <target>acidez estomacal (dolor que ocurre cuando el ácido del estómago sube al esófago),</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0072__list-item__L157">
+        <source>diarrhea (runny stool from not fully absorbing liquid in your large intestine),</source>
+        <target>diarrea (heces líquidas por no absorber completamente el líquido en el intestino grueso),</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0073__list-item__L158">
+        <source>ulcers (small sores that occur inside your digestive tract), and</source>
+        <target>úlceras (pequeñas llagas que se producen dentro de tu tracto digestivo) y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0074__list-item__L159">
+        <source>hemorrhoids (swollen and painful veins in your anus and lower rectum).</source>
+        <target>hemorroides (venas hinchadas y dolorosas en el ano y la parte inferior del recto).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0075__h2__L161">
+        <source>Long-Term Challenges to Your Digestive Health</source>
+        <target>Desafíos a largo plazo para tu salud digestiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0076__paragraph__L163">
+        <source>Other, more serious conditions that can harm the health of your digestive system are genetic or relate to eating habits, other diseases, or medications (see table 4.4). A doctor will diagnose and treat these conditions.</source>
+        <target>Otras afecciones más graves que pueden causar daños a la salud de tu sistema digestivo son genéticas o están relacionadas con hábitos alimentarios, otras enfermedades o medicamentos (tabla 4.4). Un médico diagnosticará y tratará estas afecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0077__figure-caption__L165">
+        <source>Table 4.4 Digestive System Conditions</source>
+        <target>Tabla 4.4 Afecciones del sistema digestivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0078__table-cell__L167">
+        <source>Condition or disease</source>
+        <target>Afección o enfermedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0079__table-cell__L167">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0080__table-cell__L167">
+        <source>Cause</source>
+        <target>Causa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0081__table-cell__L169">
+        <source>Colitis and Crohn&apos;s disease</source>
+        <target>Colitis y enfermedad de Crohn</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0082__table-cell__L169">
+        <source>Swollen colon or small intestine</source>
+        <target>Colon o intestino delgado inflamado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0083__table-cell__L169">
+        <source>Unknown; could be partly genetic and made worse by stress or diet</source>
+        <target>Desconocida; podría ser en parte genético y empeorar por el estrés o la dieta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0084__table-cell__L170">
+        <source>Cirrhosis</source>
+        <target>Cirrosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0085__table-cell__L170">
+        <source>Damage and scarring of the liver</source>
+        <target>Daño y cicatrización del hígado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0086__table-cell__L170">
+        <source>Alcoholism or diseases that damage the liver</source>
+        <target>Alcoholismo o enfermedades que dañan el hígado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0087__table-cell__L171">
+        <source>Colon cancer</source>
+        <target>Cáncer de colon</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0088__table-cell__L171">
+        <source>Cancer in the large intestine; often begins as polyps, or noncancerous growths, in the colon</source>
+        <target>Cáncer en el intestino grueso; a menudo comienza como pólipos o tumores no cancerosos en el colon</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0089__table-cell__L171">
+        <source>Genetics or unknown cause; diet and lifestyle play a role</source>
+        <target>La genética o una causa desconocida; la dieta y el estilo de vida juegan un papel</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0090__table-cell__L172">
+        <source>Lactose intolerance</source>
+        <target>Intolerancia a la lactosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0091__table-cell__L172">
+        <source>Inability to fully digest lactose (a form of sugar in milk)</source>
+        <target>Incapacidad para digerir completamente la lactosa (una forma de azúcar en la leche)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0092__table-cell__L172">
+        <source>Occurs when the small intestine does not make the enzyme needed to digest lactose</source>
+        <target>Ocurre cuando el intestino delgado no produce la enzima necesaria para digerir la lactosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0093__table-cell__L173">
+        <source>Irritable bowel syndrome (IBS)</source>
+        <target>Síndrome de colon irritable (SCI)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0094__table-cell__L173">
+        <source>Abnormality in colon function resulting in severe cramping, gas, diarrhea, and constipation</source>
+        <target>Anomalía en el funcionamiento del colon que provoca calambres severos, gases, diarrea y constipación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0095__table-cell__L173">
+        <source>Could be caused by disruptions to muscle or nervous system in the colon or by infection</source>
+        <target>Podría ser causado por alteraciones en los músculos o el sistema nervioso en el colon o por una infección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0096__h2__L175">
+        <source>The Urinary System</source>
+        <target>El sistema urinario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0097__paragraph__L177">
+        <source>The urinary system removes liquid from the body. Two kidneys and two ureters, the bladder, and the urethra make up this system (see figure 4.24). The primary purpose of the urinary system is filtering and cleaning. You have two bean-shaped kidneys that are located in the lower back part of your torso. The kidneys&apos; primary role is to filter waste from the blood. Excess fluid that needs to be removed from the body becomes urine and travels from the ureters to the bladder. The bladder stores urine until you can conveniently remove it from the body. A small donutlike muscle called a sphincter keeps urine in the bladder. When young children are trained to use the toilet, they are being trained to control this muscle.</source>
+        <target>El sistema urinario elimina el líquido del cuerpo. Este sistema está compuesto por dos riñones y dos uréteres, la vejiga y la uretra (figura 4.24). El propósito principal del sistema urinario es filtrar y limpiar. Tienes dos riñones en forma de frijol que se encuentran en la parte inferior trasera de tu torso. La función principal de los riñones es filtrar los desechos de la sangre. El exceso de líquido que debe extraerse del cuerpo se convierte en orina y viaja desde los uréteres hasta la vejiga. La vejiga almacena la orina hasta que puedas eliminarla convenientemente del cuerpo. Un pequeño músculo parecido a una rosquilla llamado esfínter retiene la orina en la vejiga. Cuando se enseña a los niños pequeños a usar el baño, se les enseña a controlar este músculo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0098__image-alt__L181">
+        <source>Illustrated diagram of the urinary system showing the labeled organs: Kidneys (two bean-shaped organs in the upper portion), Ureters (tubes connecting the kidneys to the bladder), Bladder (storage organ in the lower pelvis), and Urethra (tube leading out of the bladder).</source>
+        <target>Diagrama ilustrado del sistema urinario en el que se muestran los órganos identificados: Riñones (dos órganos con forma de alubia situados en la parte superior), uréteres (conductos que conectan los riñones con la vejiga), vejiga (órgano de almacenamiento situado en la parte inferior de la pelvis) y uretra (conducto que sale de la vejiga).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0099__figure-caption__L183">
+        <source>Figure 4.24 The urinary system.</source>
+        <target>Figura 4.24 El sistema urinario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0100__h2__L187">
+        <source>When Things Go Wrong With Urinary Health</source>
+        <target>Cuando hay problemas con la salud urinaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0101__paragraph__L189">
+        <source>For the most part, urinary health is not a major issue. However, some serious conditions can occur. The next section discusses some of these issues.</source>
+        <target>En su mayor parte, la salud urinaria no es un problema importante. Sin embargo, pueden producirse algunas afecciones graves. La sección siguiente analiza algunos de estos problemas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0102__h3__L191">
+        <source>Urinary Tract Infections</source>
+        <target>Infecciones del tracto urinario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0103__paragraph__L193">
+        <source>A urinary tract infection (UTI) is an infection to any part of the urinary system. UTIs are most common in the bladder or the urethra. Females are more likely than males to get these infections. Most people with UTIs experience a burning pain when urinating. They may also feel that they need to go to the bathroom often. It is important to see a doctor and to get antibiotics to treat the infection.</source>
+        <target>Una infección del tracto urinario (ITU) es una infección en cualquier parte del sistema urinario. Estas infecciones son más comunes en la vejiga o la uretra. Las mujeres tienen más probabilidades que los hombres de contraer estas infecciones. La mayoría de las personas con infecciones urinarias experimentan un ardor al orinar. También pueden sentir que necesitan ir al baño con frecuencia. Es importante consultar a un médico y recibir antibióticos para tratar la infección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0104__h3__L195">
+        <source>Kidney Stones</source>
+        <target>Cálculos renales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0105__paragraph__L197">
+        <source>Some people develop small stonelike deposits in their urinary system that consist of minerals and salts that have been removed from the blood (see figure 4.25). In most cases, kidney stones will pass out of the body in the urine, but they are often very painful. Drinking plenty of water and taking over-the-counter pain medication helps. Sometimes, however, kidney stones are serious and require surgery.</source>
+        <target>Algunas personas desarrollan pequeños depósitos que parecen piedras en su sistema urinario, que consisten en minerales y sales eliminados de la sangre (figura 4.25). En la mayoría de los casos los cálculos renales se eliminan a través de la orina, pero suelen ser muy dolorosos. Beber mucha agua y tomar analgésicos de venta libre es de ayuda. Algunas veces, no obstante, los cálculos renales son graves y requieren cirugía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0106__image-alt__L201">
+        <source>Two photographs showing kidney stones alongside a ruler and a coin for scale. The stones are small, rough, irregularly shaped pieces resembling gravel.</source>
+        <target>Dos fotografías en las que se muestran cálculos renales junto a una regla y una moneda para dar una idea de su tamaño. Las piedras son piezas pequeñas, rugosas y de forma irregular que se asemejan a la grava.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0107__figure-caption__L203">
+        <source>Figure 4.25 Kidney stones look like small pieces of gravel.</source>
+        <target>Figura 4.25 Los cálculos renales parecen pequeños trozos de grava.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0108__h3__L207">
+        <source>Kidney Disease</source>
+        <target>Enfermedad renal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0109__paragraph__L209">
+        <source>**Kidney disease** is when a person&apos;s kidneys gradually lose function. Often a person does not realize they have kidney disease until it has become serious. Kidney disease can&apos;t be cured, but treatment can prevent it from getting worse. People with advanced cases of kidney disease require **kidney dialysis**, a process in which artificial machines filter their blood for them. Without kidney function and dialysis, a person cannot survive long.</source>
+        <target>La **enfermedad renal** se produce cuando los riñones de una persona pierden gradualmente su función. A menudo, una persona no se da cuenta de que tiene una enfermedad renal hasta que se agrava. La enfermedad renal no se cura, pero el tratamiento puede impedir que empeore. Las personas con casos avanzados de enfermedad renal requieren **diálisis renal**, un proceso en el que máquinas artificiales les filtran la sangre. Sin función renal y diálisis, una persona no puede sobrevivir mucho tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0110__h3__L213">
+        <source>Career Connection: Gastroenterologist</source>
+        <target>Orientación vocacional: Gastroenterólogo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0111__paragraph__L215">
+        <source>A **gastroenterologist** is a medical doctor who either treats any part of the digestive tract or specializes in one area or on one disease. Gastroenterologists are trained to perform specialized procedures. To become a gastroenterologist, you must first earn a four-year college degree and then complete medical school. Postgraduate work requires an additional three years during which you learn this specialty at a teaching hospital.</source>
+        <target>Un **gastroenterólogo** es un profesional médico que trata cualquier parte del tracto digestivo o se especializa en un área o en una enfermedad. Los gastroenterólogos están capacitados para realizar procedimientos especializados. Para convertirte en gastroenterólogo, primero debes obtener un título universitario de cuatro años y luego debes completar la escuela de medicina. El trabajo de posgrado requiere tres años adicionales durante los cuales aprendes esta especialidad en un hospital escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0112__h2__L219">
+        <source>Maintaining Good Digestive and Urinary Health</source>
+        <target>Mantener una buena salud digestiva y urinaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0113__paragraph__L221">
+        <source>The following list presents ways to avoid experiencing digestive and urinary system problems.</source>
+        <target>La siguiente lista presenta formas de evitar sufrir problemas en los sistemas digestivo y urinario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0114__list-item__L223">
+        <source>Eat foods higher in fiber like fruits, vegetables, beans, and whole grains.</source>
+        <target>Consume alimentos con alto contenido de fibra como frutas, verduras, frijoles y cereales integrales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0115__list-item__L224">
+        <source>Stay hydrated by drinking plenty of water.</source>
+        <target>Mantente hidratado bebiendo mucha agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0116__list-item__L225">
+        <source>Exercise regularly.</source>
+        <target>Hacer ejercicio regularmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0117__list-item__L226">
+        <source>Eat on a regular schedule.</source>
+        <target>Comer a horarios regulares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0118__list-item__L227">
+        <source>Eat prebiotic and probiotic foods regularly.</source>
+        <target>Consumir alimentos prebióticos y probióticos con regularidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0119__list-item__L228">
+        <source>Manage your stress.</source>
+        <target>Maneja tu estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0120__h3__L232">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0121__paragraph__L234">
+        <source>Most people don&apos;t enjoy discussing their digestive health with others, and many find the topic too embarrassing when terms like vomiting, gas, and diarrhea creep up in conversation. But understanding these bodily functions and realizing they are common can help you feel more comfortable and generally less afraid of them. More importantly, having a sense of whether it is normal can make it easier to ask informed questions and seek medical help when you need it.</source>
+        <target>A la mayoría de las personas no les gusta hablar sobre su salud digestiva con los demás, y muchos encuentran el tema embarazoso cuando surgen términos como vómitos, gases y diarrea en la conversación. Pero entender estas funciones corporales y darse cuenta de que son comunes puede ayudar a que te sientas más cómodo y, en general, a tenerles menos miedo. Lo que es más importante, tener una idea de si es normal o no puede hacer que sea más fácil formular preguntas informadas y buscar ayuda médica cuando la necesites.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0122__paragraph__L236">
+        <source>Imagine you are suffering from a digestive issue and are having a conversation with your doctor about it. Write a script between you and the doctor that demonstrates good interpersonal communication in this situation. Include the use of I messages in your script.</source>
+        <target>Imagina que padeces un problema digestivo y estás conversando con tu doctor al respecto. Escribe un guion entre ti y el doctor que demuestre buena comunicación interpersonal en esta situación. Incluye el uso de mensajes en primera persona en tu guion.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0123__h3__L242">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0124__paragraph__L244">
+        <source>This lesson focused on advocacy. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el apoyo y la promoción. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0125__paragraph__L248">
+        <source>Conduct online research of kidney disease. Visit the website of the National Kidney Foundation when doing your research. Try to answer these questions: How common is kidney disease? Who is most likely to get kidney disease? How do you know whether you have kidney disease? How is it treated?</source>
+        <target>Realiza una investigación en línea sobre la enfermedad renal. Visita el sitio web de la National Kidney Foundation cuando realices tu investigación. Intenta responder estas preguntas: ¿Qué tan común es la enfermedad renal? ¿Quién tiene más probabilidades de padecer una enfermedad renal? ¿Cómo saber si tienes una enfermedad renal? ¿Cómo se trata?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0126__paragraph__L252">
+        <source>Identify one thing you could do differently that might improve your digestive health now or in the future. Write out your goal. What are the supports and barriers you would face if you pursued this goal? What would the outcomes be if you achieved this goal? What if you didn&apos;t?</source>
+        <target>Identifica una cosa que podrías hacer diferente y que podría mejorar tu salud digestiva ahora o en el futuro. Escribe tu meta. ¿Cuáles son los apoyos y barreras que enfrentarías si persiguieras esta meta? ¿Cuáles serían los resultados si alcanzaras esta meta? ¿Cuáles si no lo hicieras?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0127__h2__L258">
+        <source>Lesson Review: The Digestive and Urinary Systems</source>
+        <target>Revisión de la lección: Los sistemas digestivo y urinario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0128__h3__L260">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0129__list-item__L262">
+        <source>The digestive system includes the mouth, tongue, esophagus, stomach, pancreas, liver, small intestine, and large intestine. The digestive system is involved in the breakdown, transport, and absorption of food.</source>
+        <target>El sistema digestivo incluye la boca, la lengua, el esófago, el estómago, el páncreas, el hígado, el intestino delgado y el intestino grueso. El sistema digestivo está involucrado en la descomposición, transporte y absorción de los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0130__list-item__L263">
+        <source>The urinary system includes the kidneys, ureters, bladder, and urethra. The system extracts, holds, and eliminates unused fluid from the body.</source>
+        <target>El sistema urinario incluye los riñones, los uréteres, la vejiga y la uretra. El sistema extrae, retiene y elimina del cuerpo el líquido no utilizado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0131__list-item__L264">
+        <source>Having a good balance of healthy and unhealthy bacteria in your body can help prevent digestive and other health problems.</source>
+        <target>Tener un buen equilibrio de bacterias saludables y no saludables en tu cuerpo puede ayudar a prevenir problemas digestivos y otros problemas de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0132__list-item__L265">
+        <source>The digestive system can experience problems like diarrhea, nausea, gas, constipation, and heartburn.</source>
+        <target>El sistema digestivo puede experimentar problemas como diarrea, náuseas, gases, constipación y acidez estomacal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0133__list-item__L266">
+        <source>Kidney disease can occur over time if the kidneys gradually begin to lose their function. When kidney disease is serious, people must have their blood cleaned through the process of kidney dialysis.</source>
+        <target>La enfermedad renal puede ocurrir con el tiempo si los riñones comienzan a perder su función gradualmente. Cuando una enfermedad renal es grave, las personas deben purificar su sangre mediante el proceso de diálisis renal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0134__list-item__L267">
+        <source>To maintain good digestive health and urinary health, eat foods higher in fiber, drink plenty of water, exercise regularly, eat regularly, eat probiotic foods, and manage your stress.</source>
+        <target>Para mantener una buena salud digestiva y urinaria, come alimentos con alto contenido de fibra, bebe mucha agua, hace ejercicio con regularidad, come regularmente, come alimentos probióticos y controla tu estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0135__h3__L269">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0136__list-item__L271">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the mechanical and chemical breakdown of foods.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es la descomposición mecánica y química de los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0137__list-item__L272">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the movement of digested food from the digestive system into the cardiovascular system.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es el movimiento de alimentos digeridos del sistema digestivo al sistema cardiovascular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">272</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0138__list-item__L273">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the process of getting rid of undigested food and body waste.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es el proceso de deshacerse de los alimentos no digeridos y los desechos corporales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0139__list-item__L274">
+        <source>Food that you eat travels from the mouth to the \_\_\_\_\_\_\_\_\_\_\_\_\_\_ to the stomach.</source>
+        <target>Los alimentos que ingieres viajan desde la boca al \_\_\_\_\_\_\_\_\_\_\_\_\__ y al estómago.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0140__list-item__L275">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ secretes bile to help you digest fats.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ secreta bilis para ayudarte a digerir las grasas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0141__list-item__L276">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ intestine absorbs water before food is eliminated from the body.</source>
+        <target>El intestino \_\_\_\_\_\_\_\_\_\_\_\_\__ absorbe agua antes de que la comida se elimine del cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0142__list-item__L277">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_&apos;s primary role is to filter waste from the body into the urine.</source>
+        <target>La función primaria del/de la \_\_\_\_\_\_\_\_\_\_\_\_\__ es filtrar los desechos del cuerpo hacia la orina.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0143__list-item__L278">
+        <source>Kefir, yogurt, and tempeh are foods that have many \_\_\_\_\_\_\_\_\_\_\_\_\_\_ in them.</source>
+        <target>El kéfir, el yogurt y el tempeh son alimentos que contienen gran cantidad de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">278</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0144__h3__L280">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0145__paragraph__L282">
+        <source>What happens to a bite of a hamburger as it travels through your digestive system? In one or two paragraphs, describe its journey by providing details of the bite&apos;s route and what it might experience or encounter along the way. Be sure to consider the nutrients in the hamburger and bun in your response.</source>
+        <target>¿Qué le sucede a un bocado de una hamburguesa mientras viaja a través de tu sistema digestivo? En uno o dos párrafos, describe su trayectoria y brinda detalles de la ruta del bocado y qué puede experimentar o encontrar en el camino. En tu respuesta, asegúrate de tener en cuenta los nutrientes de la hamburguesa y del pan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0146__h3__L284">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">284</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-4__0147__paragraph__L286">
+        <source>Conduct a digestive health inventory of your home by surveying which over-the-counter medicines are stocked for common digestive problems as well as any foods that support good digestive health. Pay attention to prebiotics and fiber (from fresh fruits and vegetables, beans, and whole grains) and probiotics (from yogurt, kefir, and fermented foods like sauerkraut and pickles) in your inventory. Make a list of your findings and identify areas in need of improvement to better support digestive health. Share your ideas with an adult member of your household.</source>
+        <target>Realiza un inventario de salud digestiva de tu hogar estudiando qué medicamentos de venta libre tienen para problemas digestivos comunes, además de cualquier alimento que favorezca la buena salud digestiva. Presta atención a los prebióticos y la fibra (de frutas y verduras frescas, frijoles y granos integrales) y probióticos (de yogur, kéfir y alimentos fermentados como chucrut y encurtidos) en tu inventario. Elabora una lista de tus conclusiones e identifica áreas que necesiten mejorar para favorecer la salud digestiva. Comparte tus ideas con un miembro adulto de tu hogar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-4.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

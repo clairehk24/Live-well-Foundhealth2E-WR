@@ -1,0 +1,1015 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-12-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-12-2__0001__h1__L7">
+        <source>LESSON 12.2: Regulations and Influences on Tobacco Product Use</source>
+        <target>LECCIÓN 12.2: Regulaciones e influencias en el consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0004__list-item__L15">
+        <source>external influence</source>
+        <target>influencia externa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0005__list-item__L16">
+        <source>Food and Drug Administration</source>
+        <target>Administración de Alimentos y Medicamentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0006__list-item__L17">
+        <source>internal influence</source>
+        <target>influencia interna</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0007__list-item__L18">
+        <source>marketing</source>
+        <target>comercialización</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0008__h3__L20">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0009__paragraph__L22">
+        <source>We are surrounded by a constant presence of internal and external influences. Knowing how you might respond to influences ahead of time will help you make better decisions when faced with situations that involve tobacco products and their usage. Teens in particular experience a constant barrage of messaging from the advertising and marketing industry—a major type of external influence—through social media, streaming media, magazines, and much more.</source>
+        <target>Estamos rodeados por una presencia constante de influencias internas y externas. Saber cómo podrías responder a las influencias con anticipación te ayudará a tomar mejores decisiones cuando te encuentres en situaciones que involucren productos de tabaco y su consumo. Los adolescentes en particular experimentan un bombardeo constante de mensajes de la industria de la publicidad y la comercialización, un tipo importante de influencia externa, a través de las redes sociales, los medios de streaming, las revistas y mucho más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0010__paragraph__L24">
+        <source>As previously discussed teen e-cigarette use has had a tremendous increase. Multiple federal, state, and local agencies are now working on ways to regulate the overall marketing and selling of tobacco products, requiring companies to provide warning labels on all products that contain nicotine, and holding companies accountable whenever they fail to meet these new standards. Setting higher restrictions aims to limit teen access to and prevent and reduce teen use of tobacco products.</source>
+        <target>Como discutimos anteriormente, el uso de cigarrillos electrónicos por parte de los adolescentes ha tenido un aumento tremendo. Muchas agencias federales, estatales y locales están ahora trabajando en formas de regular la comercialización y venta general de productos de tabaco, exigiendo a las empresas que coloquen etiquetas de advertencia en todos los productos que contienen nicotina y responsabilizando a las empresas cada vez que no cumplan con estos nuevos estándares. Establecer restricciones más altas tiene como objetivo limitar el acceso de los adolescentes y prevenir y reducir el consumo de productos de tabaco por parte de los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0011__h3__L26">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0012__list-item__L28">
+        <source>Analyze why teens vape.</source>
+        <target>Analizar por qué los adolescentes vapean.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0013__list-item__L29">
+        <source>Interpret the effectiveness of online vaping advertising.</source>
+        <target>Interpretar la eficacia de la publicidad sobre vapeo en Internet.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0014__list-item__L30">
+        <source>Analyze how the bans and restrictions on e-cigarettes by the FDA can reduce their use by minors.</source>
+        <target>Analizar cómo las prohibiciones y restricciones de los cigarrillos electrónicos por parte de la FDA pueden reducir su uso por parte de menores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0015__list-item__L31">
+        <source>Describe how school policies can have an impact on teen use of tobacco products.</source>
+        <target>Describir cómo las políticas escolares pueden tener un impacto sobre el consumo de productos de tabaco en los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0016__list-item__L32">
+        <source>Formulate a plan to advocate for community vaping laws.</source>
+        <target>Elaborar un plan para abogar por las leyes de vapeo comunitarias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0017__h3__L34">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0018__paragraph__L36">
+        <source>Healthy Living Skills: Decision Making (Responsible Decision Making)</source>
+        <target>Habilidades para una vida saludable: Tomar decisiones (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0019__h3__L38">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0020__paragraph__L40">
+        <source>Vaping has become popular with high school students. What do you think influences teens to vape? Try to brainstorm three to five influences.</source>
+        <target>Vapear se ha vuelto popular entre los estudiantes de la escuela preparatoria. ¿Qué crees que influye en los adolescentes para vapear? Trata de pensar en tres a cinco influencias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0021__h3__L42">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0022__paragraph__L44">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0023__h2__L48">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0024__paragraph__L52">
+        <source>**Tommy** and Brandon are friends and have two classes together. As Tommy is riding the bus home, he sees Brandon walking down the street vaping with a couple of other guys from school. Tommy is really surprised to see Brandon vaping because he always seemed against it when it was talked about at school. The next day, Tommy asks him about it, and Brandon says he only vapes once in a while. He goes on to tell Tommy that he should try it because there really isn&apos;t anything wrong with it. Tommy is supposed to go to Brandon&apos;s house tomorrow after school to work on a school project, but now he is a little worried about going there. Tommy wonders if Brandon is going to try to pressure him into vaping. What refusal skills could Tommy practice before going to Brandon&apos;s house?</source>
+        <target>Tommy y Brandon son amigos y tienen dos clases juntos. Cuando Tommy está volviendo a casa, ve desde el autobús a Brandon caminando y vapeando con un par de chicos de la escuela. Se sorprende de ver a Brandon vapeando porque siempre le pareció que estaba en contra cuando se hablaba del tema en la escuela. Al día siguiente, Tommy le pregunta al respecto y Brandon dice que solo vapea de vez en cuando. A continuación le dice a Tommy que debería probarlo porque realmente no tiene nada de malo. Tommy tiene que ir a la casa de Brandon mañana después de la escuela para trabajar en un proyecto escolar, pero ahora le preocupa un poco ir. Se pregunta si Brandon va a tratar de presionarlo para que vapee. ¿Qué habilidades de rechazo podría practicar Tommy antes de ir a la casa de Brandon?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0025__image-alt__L55">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0026__h2__L60">
+        <source>Factors That Influence Tobacco Product Use</source>
+        <target>Factores que influyen en el consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0027__paragraph__L62">
+        <source>Vaping is the most common method of tobacco product use among U.S. high school students. E-cigarettes are discreet, they look high tech, and teens commonly think they are safer than other tobacco products, especially cigarettes. Many teens may think the e-cigarettes they vape don&apos;t contain nicotine, but they often are mistaken—many e-cigarettes do in fact contain this highly addictive chemical. Teens whose first e-cigarette had flavoring and teens who vape with flavored liquids vape longer than teens who do not use flavored e-liquid. A CDC study showed the most common reasons for trying e-cigarettes:</source>
+        <target>El vapeo es el método más común de consumo de productos de tabaco entre los estudiantes de preparatoria de los EE. UU. Los cigarrillos electrónicos son discretos, parecen de alta tecnología y los adolescentes normalmente piensan que son menos peligrosos que otros productos de tabaco, especialmente los cigarrillos. Muchos adolescentes pueden pensar que los cigarrillos electrónicos que usan para vapear no contienen nicotina, pero a menudo se equivocan: de hecho muchos cigarrillos electrónicos contienen esta sustancia química altamente adictiva. Los adolescentes cuyo primer cigarrillo electrónico tenía saborizantes y los adolescentes que vapean con líquidos saborizados vapean por más tiempo que los adolescentes que no usan e-líquido con saborizantes. Un estudio de los CDC mostró las razones más comunes para probar los cigarrillos electrónicos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0028__list-item__L64">
+        <source>Curiosity.</source>
+        <target>**Curiosidad.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0029__list-item__L65">
+        <source>Use by friends or family members.</source>
+        <target>**Uso por parte de amigos o miembros de la familia.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0030__list-item__L66">
+        <source>Availability of flavors.</source>
+        <target>**Disponibilidad de sabores.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0031__list-item__L67">
+        <source>Tricks like creating big clouds and cloud shapes.</source>
+        <target>**Trucos como crear nubes grandes y formas de nubes.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0032__paragraph__L69">
+        <source>Teens are at a critical age in which they have more freedom to make choices independently and they begin to establish their own identity. It&apos;s a time to figure out who and what influences them. Everyone is influenced by someone or something. Your friends and family may influence you because they are usually a part of the decisions you make in your life. Celebrities or athletes may influence you to buy certain brands of clothing or spend money at a certain store because they tell you it&apos;s the brand they endorse or the store they shop at. The ways tobacco products are marketed and advertised can also influence decisions you may make about using tobacco products.</source>
+        <target>Los adolescentes están en una edad crítica en la que tienen más libertad para tomar decisiones de forma independiente y comienzan a establecer su propia identidad. Es un momento para descubrir quién y qué los influye. Todos están influenciados por alguien o por algo. Tus amigos y tu familia pueden influirte porque suelen formar parte de las decisiones que tomas en tu vida. Las celebridades o los deportistas pueden influenciarte para que compres ciertas marcas de ropa o gastes el dinero en determinadas tiendas porque te dicen que es la marca que promocionan o es la tienda en la que ellos compran. Las formas en que se comercializan y publicitan los productos de tabaco también pueden influir en las decisiones que puedas tomar sobre el consumo de productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0033__paragraph__L73">
+        <source>The two types of influences that will affect the decisions you make are internal and external. **Internal influences** come from within; they are your own thoughts and opinions that guide, persuade, or motivate your decision making. **External influences**, on the other hand, are from the outside and include the environment you live in, your family, your friends, clubs and organizations you belong to, and all types of media. Internal and external influences are guided by your values—the beliefs you have about what is important to you. The values you have about tobacco products will influence your decision to use or not. Using or not using tobacco products will also influence your friends and the social situations you find yourself in. Table 12.2 features some internal and external influences on use of tobacco products.</source>
+        <target>Los dos tipos de influencias que afectarán las decisiones que tomes son internas y externas. Las **influencias internas** vienen desde dentro tuyo; son tus propios pensamientos y opiniones que guían, persuaden o motivan tu toma de decisiones. Las **influencias externas**, por el otro lado, vienen de afuera e incluyen el entorno en el que vives, tu familia, tus amigos, los clubes y organizaciones a los que perteneces y todos los tipos de medios. Las influencias internas y externas se guían por tus valores: las creencias que tienes sobre lo que es importante para ti. Los valores que tienes respecto de los productos de tabaco influirán sobre tu decisión de consumir o no. Consumir o no productos de tabaco también influenciará en tus amigos y en las situaciones sociales en las que te encuentres. La tabla 12.2 muestra algunas influencias internas y externas en el consumo de productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0034__image-alt__L76">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0035__figure-caption__L81">
+        <source>Table 12.2 Internal and External Influences on Using Tobacco Products</source>
+        <target>Tabla 12.2 Influencias internas y externas en el consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0036__table-cell__L83">
+        <source>Internal influences</source>
+        <target>Influencias internas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0037__table-cell__L83">
+        <source>External influences</source>
+        <target>Influencias externas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0038__table-cell__L85">
+        <source>*Your knowledge.* Your knowledge about tobacco products can influence your decision.</source>
+        <target>*Tus conocimientos.* Tus conocimientos sobre los productos de tabaco pueden influenciar en tu decisión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0039__table-cell__L85">
+        <source>*Your friends.* Research shows tobacco product use is strongly linked to a person&apos;s peer influence. Peer pressure from your friends can definitely influence the choices you make: If your friends don&apos;t use tobacco products, you will be less likely to use them as well; however, if they do use tobacco products, you may be influenced to use them also.</source>
+        <target>*Tus amigos.* La investigaciones muestran que el consumo de productos de tabaco está estrechamente vinculado con la influencia de los pares. La presión de tus amigos definitivamente puede influenciar en las elecciones que hagas. Si tus amigos no consumen productos de tabaco, será menos probable que tú también consumas; sin embargo, si consumen productos de tabaco, es posible que te veas influenciado para que también consumas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0040__table-cell__L86">
+        <source>*Your values.* Do you think using tobacco products is a good or a bad idea for you? Your answer to this question is about your value system.</source>
+        <target>*Tus valores.* ¿Crees que consumir productos de tabaco es una buena o mala idea? Tu respuesta a esta pregunta es sobre tu sistema de valores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0041__table-cell__L86">
+        <source>*Your environment.* If the adults in your life use tobacco products, you will be more likely to use them; if they don&apos;t use them, then you are less likely to use them as well.</source>
+        <target>*Tu entorno.* Si los adultos en tu vida consumen productos de tabaco, es más probable que tú también lo hagas; si no lo hacen, entonces es menos probable que tú lo hagas también.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0042__table-cell__L87">
+        <source>*Your self-esteem.* How confident you feel can influence the way you may react to external influences—lower self-esteem may cause you to experience pressure to use tobacco products.</source>
+        <target>*Tu autoestima.* La confianza que sientas puede influenciar en la forma en que puedes reaccionar a las influencias externas; la autoestima más baja puede hacer que te sientas presionado para consumir productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0043__table-cell__L87">
+        <source>*Accessibility of tobacco products.* If tobacco products are easy for you to get, you may be more likely to use them.</source>
+        <target>*Accesibilidad de los productos de tabaco.* Si los productos de tabaco te resultan fáciles de conseguir, es más probable que los consumas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0044__table-cell__L88">
+        <source>*Your view of social norms.* Social norms are how a group of people function together based on what they think is normal for their group.</source>
+        <target>*Tu visión de las normas sociales.* Las normas sociales son la forma en que un grupo de personas funciona en conjunto basados en lo que consideran que es normal para su grupo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0045__table-cell__L88">
+        <source>*Your media choices.* Media may influence your decision whether to use tobacco products, primarily e-cigarettes. Much of the media portray the use of e-cigarettes as being fashionable and carefree rather than emphasizing the negative health problems that come with using or even being around e-cigarettes.</source>
+        <target>*Tus elecciones con respecto a los medios.* Los medios pueden influenciar sobre tu decisión de consumir productos de tabaco, principalmente cigarrillos electrónicos. Gran parte de los medios representa el consumo de cigarrillos electrónicos como algo moderno y despreocupado, en lugar de enfatizar los problemas negativos para la salud derivados del consumo o incluso de estar cerca de los cigarrillos electrónicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0046__h3__L92">
+        <source>General Factors That May Determine Whether Teens Use Tobacco Products</source>
+        <target>Factores generales que pueden determinar si los adolescentes consumen productos de tabaco o no</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0047__list-item__L94">
+        <source>*Age.* Teens are more willing to take risks and are more influenced by what others are doing than adults are. The age teens start vaping tends to be eighth or ninth grade but may even be younger. In the United States, a person must be 21 years of age in order to buy tobacco products.</source>
+        <target>*Edad.* Los adolescentes están más dispuestos a correr riesgos y están más influenciados por lo que hacen los demás que los adultos. La edad a la que los adolescentes comienzan a vapear suele ser cuando están en octavo o noveno grado, pero puede ser incluso antes. En los Estados Unidos, una persona debe ser mayor de 21 años para comprar productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0048__list-item__L95">
+        <source>*Sex.* Women tend to smoke or vape less than men. Men are more likely to vape than smoke cigarettes.</source>
+        <target>*Sexo.* Las mujeres tienden a fumar o vapear menos que los hombres. Los hombres se inclinan más a vapear que a fumar cigarrillos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0049__list-item__L96">
+        <source>*Stressful events.* The more a teen experiences stressful events, the greater risk they are at of smoking or vaping.</source>
+        <target>*Eventos estresantes.* Cuanto más experimenta un adolescente situaciones de estrés, mayor es el riesgo que corre de fumar o vapear.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0050__list-item__L97">
+        <source>*Perception of risk.* Teens who see smoking as a great risk are less likely to smoke traditional cigarettes.</source>
+        <target>*Percepción del riesgo.* Los adolescentes que consideran el tabaquismo como un gran riesgo tienen menos probabilidades de fumar cigarrillos convencionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0051__list-item__L98">
+        <source>*Media.* Movies, social media, magazines, and streaming content may portray tobacco products, especially e-cigarettes, as cool and sophisticated.</source>
+        <target>*Medios.* Las películas, las redes sociales, las revistas y el contenido de plataformas de *streaming* pueden mostrar los productos de tabaco, especialmente los cigarrillos electrónicos, como geniales y sofisticados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0052__h3__L104">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0053__paragraph__L106">
+        <source>Practice saying &quot;no&quot; to tobacco products before you are offered them.</source>
+        <target>Practica decir “no” a los productos de tabaco antes de que te los ofrezcan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0054__h2__L110">
+        <source>Tobacco Norming in Society</source>
+        <target>Normalización del tabaco en la sociedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0055__paragraph__L112">
+        <source>In the entertainment industry, tobacco product use continues to be portrayed as positive, socially acceptable, and rebellious and edgy. The entertainment industry contributes to the normalization of tobacco product use through various forms of pop culture and entertainment. The five ways tobacco product use is normalized and idealized are the following:</source>
+        <target>En la industria del entretenimiento, el consumo de productos de tabaco se sigue presentando como positivo, socialmente aceptable, rebelde y vanguardista. La industria del entretenimiento contribuye a la normalización del consumo de productos de tabaco mediante diversas formas de cultura pop y entretenimiento. Estas son las cinco formas en las que el consumo de productos de tabaco es normalizado e idealizado:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0056__list-item__L114">
+        <source>*Streaming media.* Tobacco product use is prevalent and more prominent on streaming shows compared to broadcast TV shows. In popular Netflix shows, there were 319 depictions of tobacco compared to 139 depictions in seven broadcast shows, with 79 percent of the shows depicting smoking prominently.</source>
+        <target>*Medios de streaming.* El uso de productos de tabaco es frecuente y más prominente en los programas por *streaming* en comparación con los programas de TV. En programas populares de Netflix, hubo 319 representaciones del consumo de tabaco, frente a 139 representaciones en siete programas emitidos por TV, con un 79 por ciento de los programas mostrando el hábito de fumar de forma destacada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0057__list-item__L115">
+        <source>*Video games.* Video game players reported that 94 percent of video games show tobacco product use portrayed in a positive or neutral light. Many gamers say the use of tobacco products by a character made them seem cooler, tougher, or grittier.</source>
+        <target>*Video juegos.* Los jugadores de video juegos informaron que 94 % de los video juegos muestran al consumo de productos de tabaco de un modo positivo o neutral. Muchos jugadores afirman que el consumo de productos de tabaco por parte de un personaje lo hizo parecer más genial, más fuerte o más valiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0058__list-item__L116">
+        <source>*Celebrities.* Celebrities who pose with cigarettes or are vaping and then post on social media are giving the tobacco industry free advertising and helping to normalize tobacco product use.</source>
+        <target>*Celebridades.* Las celebridades que posan con cigarrillos o vapean y luego lo publican en las redes sociales le están dando publicidad gratis a la industria tabacalera y contribuyen a normalizar el consumo de productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0059__list-item__L117">
+        <source>*Movies.* Youth and young adults who are heavily exposed to tobacco product imagery in movies are twice as likely to begin smoking as those with less exposure. More than one-third of movies rated PG-13 continue to include tobacco product imagery.</source>
+        <target>*Películas.* Los jóvenes y los adultos jóvenes que están muy expuestos a las imágenes de productos de tabaco en películas tienen dos veces más probabilidades de empezar a fumar que aquellos con menor exposición. Más de un tercio de las películas clasificadas para mayores de 13 años siguen incluyendo imágenes de productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0060__list-item__L118">
+        <source>*Sports.* Smokeless tobacco continues to have a cultural association with sports, especially baseball. Tobacco in general is banned in 17 Major League Baseball stadiums across the United States. The collective bargaining agreement in the MLB prohibits new players from using smokeless tobacco, and it has been banned in the minor leagues of the MLB since 1993.</source>
+        <target>*Deportes.* El tabaco sin humo sigue teniendo una asociación cultural con los deportes, especialmente con el béisbol. El tabaco en general está prohibido en 17 estadios de las grandes ligas de béisbol de los Estados Unidos. El convenio colectivo de trabajo de la MLB (Grandes Ligas de Béisbol, por sus siglas en inglés) prohíbe que los nuevos jugadores consuman tabaco sin humo, y está prohibido en las ligas menores de la MLB desde 1993.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0061__h2__L120">
+        <source>Advertising and Marketing Techniques on Tobacco Product Use</source>
+        <target>Técnicas de comercialización y publicidad en el consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0062__paragraph__L122">
+        <source>E-cigarette advertising continues to increase and takes many different forms—store signs, streaming media ads, television ads, movies, Internet sites, social media, and magazines—all to get teens to notice their brand. Advertising is used to promote a particular company and its products. Two highly effective conduits for advertising e-cigarettes to teens have been brick-and-mortar stores and online. The U.S. tobacco industry spends billions on **marketing** each year to promote, sell, and distribute tobacco products in retail stores and online. E-cigarette ads purposely target teens through themes of independence, rebellion, celebrity figures, kid-friendly flavors, and convenience. Appealing to teen independence and rebellion is one of the most commonly used types of marketing because of its emotional influence on teens.</source>
+        <target>La publicidad de los cigarrillos electrónicos va en aumento y adopta muchas formas diferentes: carteles en tiendas, anuncios en los medios de streaming, anuncios en televisión, películas, sitios de Internet, redes sociales y revistas; todo para conseguir que los adolescentes se fijen en su marca. La publicidad se utiliza para promocionar una empresa en particular y sus productos. Dos canales altamente efectivos para publicitar cigarrillos electrónicos para adolescentes son las tiendas tradicionales e Internet. La industria tabacalera de los EE. UU. gasta miles de millones en **comercialización** cada año para promocionar, vender y distribuir productos de tabaco en tiendas minoristas y en Internet. Los anuncios de los cigarrillos electrónicos apuntan intencionalmente a los adolescentes a través de temas como la independencia, la rebeldía, las celebridades, los sabores aptos para menores y la conveniencia. Apelar a la independencia y rebeldía de los adolescentes es uno de los tipos de comercialización más utilizados debido a su influencia emocional en los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0063__paragraph__L124">
+        <source>Using social media and streaming media with celebrity endorsements and animation is also a highly effective marketing strategy. Teens who see pro-tobacco advertising on social and streaming media tend to think more positively about using tobacco products. Tobacco product companies have used colorful packaging of their products for years, and the vaping industry has mimicked this with its packaging, colorful products, and flavored e-liquid. In addition, flavors specifically designed for youth increase the popularity of vaping and its acceptance among teens. Marketing by the tobacco product industry is intentional in how its products are promoted, where they are placed in stores, and how they are priced.</source>
+        <target>El uso de las redes sociales y los medios de streaming con la promoción de celebridades y la animación también es una estrategia de comercialización altamente eficaz. Los adolescentes que ven publicidades a favor del tabaco en las redes sociales y en los medios de streaming tienden a pensar de manera más positiva sobre el consumo de productos de tabaco. Las compañías de productos de tabaco han usado envoltorios coloridos en sus productos durante años, y la industria del vapeo ha imitado esto en sus envoltorios, productos coloridos y e-líquido saborizado. Además, los sabores diseñados específicamente para jóvenes aumentan la popularidad del vapeo y su aceptación entre los adolescentes. La comercialización de la industria de los productos de tabaco es intencional en cuanto a la forma de promocionar sus productos, el lugar donde se los ubica en las tiendas y cómo se fijan sus precios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0064__list-item__L126">
+        <source>*Promotion.* In one year, the tobacco product industry spent over $270 million to promote its products through branded signs, displays, and shelving units. Convenience stores have more tobacco product marketing and sell more tobacco products than any other type of retail store. Seventy percent of youth tend to shop in a convenience store at least once a week.</source>
+        <target>*Promoción.* En un año, la industria de los productos de tabaco gastó más de $270 millones para promocionar sus productos a través de carteles de marca, exhibidores y estanterías. Las tiendas de conveniencia tienen más comercialización de productos de tabaco y venden más productos de tabaco que cualquier otro tipo de tienda minorista. El 70 % de los jóvenes tiende a comprar en una tienda de conveniencia al menos una vez por semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0065__list-item__L127">
+        <source>*Placement.* The checkout counter is the best strategical place for tobacco products and marketing materials to maximize exposure and to increase sales. When people stand in line, they are more likely to pick something up they may have otherwise avoided when shopping throughout the store.</source>
+        <target>*Ubicación.* El sector de cajas de la tienda es el mejor lugar estratégico para los productos de tabaco y el material de comercialización para tener mayor exposición y aumentar las ventas. Cuando las personas están en la fila para pagar, es más probable que elijan algo que tal vez evitaron comprar cuando estaban recorriendo la tienda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0066__list-item__L128">
+        <source>*Price.* Higher tobacco prices resulting from tax increases benefit public health, not the tobacco companies. The industry is well aware of this, and to keep prices affordable, companies drop the wholesale prices, offer coupons, or have multipack discounts.</source>
+        <target>*Precio.* El aumento de los precios del tabaco debido a aumentos en los impuestos beneficia a la salud pública, no a las empresas tabacaleras. La industria es consciente de esto, y para mantener los precios razonables, las empresas bajan los precios mayoristas, ofrecen cupones o tienen descuentos en compras de muchos paquetes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0067__paragraph__L130">
+        <source>Tobacco product companies also market e-cigarettes on social media sites, portraying vaping as a stylish and cool thing to do. Many ads for e-cigarettes feature young models in trendy clothes, which attract teens and young adults who want to emulate what they see. To gain more customers, e-cigarette companies have also sponsored music festivals with device charging stations, interactive social media photo booths, and samples of e-cigarettes.</source>
+        <target>Las empresas de productos de tabaco también promocionan los cigarrillos electrónicos en la redes sociales retratando el vapeo como algo elegante y genial para hacer. Muchos anuncios de cigarrillos electrónicos tienen modelos jóvenes con ropa de moda, lo que atrae a adolescentes y adultos jóvenes que quieren imitar lo que ven. Para ganar más clientes, las empresas de cigarrillos electrónicos también han patrocinado festivales de música con estaciones de recarga para los dispositivos, cabinas de fotos interactivas para las redes sociales y muestras de cigarrillos electrónicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0068__paragraph__L132">
+        <source>While gains are being made to decrease e-cigarette advertising and marketing, teens are still gaining access to tobacco products. Convenience stores often sell to minors, and older friends and siblings often buy for younger friends and siblings. These are two of the most well-known examples of how teens and young adults under the age of 21 are getting tobacco products.</source>
+        <target>Si bien se están haciendo avances para disminuir la publicidad y comercialización de los cigarrillos electrónicos, los adolescentes siguen teniendo acceso a los productos de tabaco. Las tiendas locales con frecuencia les venden a menores de edad, y los hermanos y amigos mayores a menudo compran para los más jóvenes. Estos son dos de los ejemplos más conocidos de cómo los adolescentes y los adultos jóvenes menores de 21 obtienen productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0069__image-alt__L135">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0070__h2__L138">
+        <source>Preventing the Use of Tobacco Products</source>
+        <target>Prevenir el consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0071__paragraph__L140">
+        <source>You will read about the different federal and local government regulations as well as school bans aimed at preventing the use of tobacco products in the following section. Yet we also know that peers and influential adults who do not use tobacco products significantly reduce the temptation teens would otherwise experience. Preventing tobacco product use among teens must begin with their decisions of with whom they surround themselves and with the environments they occupy.</source>
+        <target>En la siguiente sección, leerás sobre las diferentes normas gubernamentales federales y locales, así como sobre las prohibiciones escolares que apuntan a prevenir el consumo de productos de tabaco. Sin embargo, también sabemos que los pares y los adultos influyentes que no consumen productos de tabaco reducen significativamente la tentación que los adolescentes experimentarían de otro modo. La prevención del consumo de productos de tabaco entre los adolescentes debe comenzar con sus decisiones sobre con quiénes se rodean y los ambientes en los que se encuentran.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0072__h3__L142">
+        <source>Food and Drug Administration&apos;s Role</source>
+        <target>El rol de la Administración de Alimentos y Medicamentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0073__paragraph__L144">
+        <source>The **Food and Drug Administration** (FDA) is responsible for regulating the manufacturing, marketing, and distribution of tobacco products to protect public health and to reduce tobacco product use by minors. The FDA has banned the sale of tobacco products to minors, free samples of tobacco products, and vending machine sales of tobacco products except in adult-only facilities. It has also restricted sales of flavored e-cigarettes without prior authorization. Companies must submit an application for approval of flavored products before the products are placed on the market.</source>
+        <target>La **Administración de Alimentos y Medicamentos** (FDA) es responsable de regular la fabricación, comercialización y distribución de los productos de tabaco para proteger la salud pública y reducir el consumo de productos de tabaco entre los menores. La FDA ha prohibido la venta de productos de tabaco a menores, las muestras gratis y la venta a través de máquinas expendedoras excepto en establecimientos exclusivos para adultos. También ha restringido la venta de cigarrillos electrónicos saborizados sin autorización previa. Las empresas deben presentar una solicitud de aprobación de productos saborizados antes de colocar los productos en el mercado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0074__paragraph__L146">
+        <source>Regarding advertisements for all tobacco products, including e-cigarettes, the FDA has announced that companies must include the following addictiveness warning statement: &quot;WARNING: This product contains nicotine. Nicotine is an addictive chemical.&quot; Companies are now required to place this warning label on packaging, billboards, and magazines and at online retailers.</source>
+        <target>Con respecto a los anuncios de todos los productos de tabaco, incluidos los cigarrillos electrónicos, la FDA dispuso que las empresas deben incluir la siguiente frase de advertencia sobre la adicción: “ADVERTENCIA: Este producto contiene nicotina. La nicotina es una sustancia química adictiva”. Ahora se requiere que las empresas coloquen esta etiqueta de advertencia en envoltorios, vallas publicitarias y revistas y en tiendas minoristas en Internet.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0075__h3__L148">
+        <source>Government and Communities Role in Decreasing Tobacco Use</source>
+        <target>El rol del gobierno y las comunidades en la disminución del consumo de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0076__paragraph__L150">
+        <source>The CDC&apos;s Office on Smoking and Health (OSH) helps states and communities implement tobacco product control programs through various campaigns and events (see figure 12.7). The OSH created the National Tobacco Control Program (NTCP) to coordinate national efforts to reduce tobacco-related diseases and deaths. The NTCP provides funding and support to state and territorial health departments. Each state has access to the CDC&apos;s OSH and NTCP resources to help inform and implement effective tobacco prevention and cessation best practices.</source>
+        <target>La Oficina de Tabaquismo y Salud (OSH, por sus siglas en inglés) de los CDC ayuda a los estados y las comunidades a implementar programas para el control de productos de tabaco a través de diversas campañas y eventos (figura 12.7). La OSH creó el Programa Nacional de Control del Tabaco (NTCP, por sus siglas en inglés) para coordinar los esfuerzos nacionales para reducir las enfermedades y muertes relacionadas con el tabaco. El NTCP brinda financiamiento y apoyo a los departamentos de salud estaduales y territoriales. Cada estado tiene acceso a la Oficina de Tabaquismo y Salud de los CDC y a los recursos del NTCP para ayudar a informar e implementar las mejores prácticas de prevención y abandono del tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0077__image-alt__L154">
+        <source>Diagram listing the roles of different groups in decreasing e-cigarette use. States, Local Governments, and Communities: fund tobacco prevention and control programs to prevent youth e-cigarette use; work to limit where and how all tobacco products are sold to reduce youth e-cigarette use and ad exposure; require age verification to enter tobacco product vendor websites, make purchases, and accept delivery of e-cigarettes; restrict the number of stores that sell tobacco products and regulate how close they can be to schools; support efforts to implement and continue proven youth tobacco product prevention approaches, including tobacco product price increases, comprehensive smoke-free laws, and high-impact mass media campaigns. Health Care Providers, School Personnel, and Family Members: help teens understand the dangers of tobacco products; ask teens whether they use tobacco products, and encourage those who do to quit and provide help with quitting; teach teens how to analyze media and Internet use to be able to tell what is truthful and what is not; set a good example by not using tobacco products. Federal Government: tracks e-cigarette use and supports research on the health effects and factors contributing to youth e-cigarette use; provides information to the public, including health care providers, on the health effects of e-cigarette use by teens; develops regulations for e-cigarettes to reduce/prevent teen tobacco use; funds and promotes campaigns that inform people about the dangers of tobacco product use.</source>
+        <target>Diagrama que muestra las funciones de los diferentes grupos en la reducción del uso de cigarrillos electrónicos. Estados, gobiernos locales y comunidades: financian programas de prevención y control del tabaco, para prevenir el uso de los cigarrillos electrónicos entre los jóvenes; trabajan para limitar cuándo y cómo se venden todos los productos de tabaco, incluidos los cigarrillos electrónicos, para reducir el uso del cigarrillo electrónico entre los jóvenes y su exposición a los anuncios; exigen verificación de edad para entrar en sitios web de proveedores de cigarrillos electrónicos, hacer compras y aceptar entregas de cigarrillos electrónicos; restringen la cantidad de tiendas que venden productos de tabaco y regulan la distancia a la que pueden estar de las escuelas; apoyan iniciativas para implementar y continuar estrategias comprobadas de prevención del tabaquismo juvenil, incluido el aumento del precio del tabaco, leyes integrales de lugares libres de tabaco y campañas de alto impacto en los medios de comunicación masiva. Prestadores de atención médica, personal de las escuelas y miembros de la familia: ayudan a los adolescentes a comprender los peligros de la nicotina, los cigarrillos electrónicos y otros productos de tabaco; preguntan a los adolescentes si consumen productos de tabaco; a los que lo hacen les recomiendan que dejen y les ofrecen ayuda para dejar de fumar; enseñan a los adolescentes a analizar el uso de los medios y de internet para poder determinar qué es cierto y qué no; no consumen productos de tabaco para dar un buen ejemplo. Gobierno federal: monitorea el uso de cigarrillos electrónicos y apoya la investigación sobre los efectos sanitarios y los factores que contribuyen al uso de cigarrillos electrónicos en los jóvenes; brinda información al público, incluidos los prestadores de atención médica, sobre los efectos sanitarios del uso del cigarrillo electrónico en adolescentes; desarrolla normas para los cigarrillos electrónicos a los efectos de reducir/prevenir el consumo de tabaco en adolescentes; financia y promueve campañas que informan a las personas acerca de los peligros del consumo de productos de tabaco, incluido el cigarrillo electrónico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0078__figure-caption__L156">
+        <source>Figure 12.7 The roles of federal, state, and local governments; communities; health care providers; school personnel; and family members for decreasing e-cigarette use.</source>
+        <target>Figura 12.7 El rol de los gobiernos federales, estaduales y locales, las comunidades, los prestadores de atención médica, el personal escolar y los miembros de la familia para disminuir el consumo de cigarrillos electrónicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0079__h3__L160">
+        <source>State Smoking Bans</source>
+        <target>Prohibiciones de fumar en los estados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0080__paragraph__L162">
+        <source>Twenty-eight U.S. states and the District of Columbia currently have comprehensive smoke-free laws covering workplaces, restaurants, and bars, which means those locations are 100 percent smoke-free. Two states have 100 percent smoke-free restaurants and bars and six states have either smoke-free workplaces or smoke-free workplaces and restaurants. Only 14 states do not have any smoke-free indoor areas; by taking no action to implement smoking ban requirements on indoor establishments, these states are choosing not to protect the general population from secondhand or thirdhand smoke or secondhand aerosol and subsequent illnesses.</source>
+        <target>Veintiocho estados de los EE. UU. y el Distrito de Columbia cuentan actualmente con leyes integrales libres de humo que incluyen lugares de trabajo, restaurantes y bares, lo que significa que esos lugares son 100 por ciento libres de humo. Dos estados tienen restaurantes y bares 100 por ciento libres de humo y seis estados tienen lugares de trabajo libres de humo o lugares de trabajo y restaurantes libres de humo. Solo 14 estados no tienen áreas interiores libres de humo; al no tomar ninguna medida para implementar los requisitos de prohibición de fumar en los establecimientos cerrados, estos estados eligen no proteger a la población en general del humo indirecto o de tercera mano o del aerosol de segunda mano y las enfermedades derivadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0081__h3__L164">
+        <source>Tobacco Products and School Policies</source>
+        <target>Productos de tabaco y políticas escolares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0082__paragraph__L166">
+        <source>School policies should positively influence students to continue to abstain from using tobacco products and also help students who are current users to quit. School policies prohibit the use of tobacco products on school property by students and adults. Schools need to send a clear message that tobacco product use of any kind by any person is not permitted on school grounds and then enforce that message when necessary.</source>
+        <target>Las políticas escolares deben influir positivamente a los estudiantes a seguir absteniéndose de consumir productos de tabaco y también ayudarlos a dejar de consumir si lo hacen actualmente. Las políticas escolares prohíben el consumo de productos de tabaco en las instalaciones de la escuela por parte de estudiantes y adultos. Las escuelas deben enviar un mensaje claro de que el consumo de productos de tabaco de cualquier tipo por parte de cualquier persona no está permitido en el predio escolar y luego hacer cumplir ese mensaje cuando sea necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0083__paragraph__L168">
+        <source>Many state education departments and local school districts are adopting comprehensive tobacco-free policies that ban all tobacco products on school property in both indoor and outdoor areas. While states are adopting these policies, the local school enforcement of the policy varies when it comes to adult community members who are on school grounds to watch a football game or band concert for example. Schools are in a unique position to set a standard for students when it comes to tobacco product use. Yet for students to understand the complete ramifications of their actions—from using to breaking the law—they must see adults being held accountable for their actions as well if they are found smoking, chewing, or vaping on school grounds, indoors or outdoors. Schools that effectively educate their students and staff about the dangers of all types of tobacco products and enforce the rules and laws of their community on the students as well as the community members find a decrease in the overall use of tobacco products.</source>
+        <target>Muchos departamentos de educación estaduales y distritos escolares locales están adoptando políticas integrales antitabaco que prohíben todos los productos de tabaco en el predio escolar, tanto en áreas interiores como exteriores. Si bien los estados están adoptando estas políticas, la aplicación de la política por parte de las escuelas locales varía cuando se trata por ejemplo de miembros adultos de la comunidad que se encuentran en el predio escolar para ver un partido de fútbol o un concierto de una banda. Las escuelas están en una posición única para establecer un estándar para los estudiantes en lo que respecta al consumo de productos de tabaco. No obstante, para que los estudiantes comprendan todas las consecuencias de sus acciones, desde el consumo de tabaco hasta la infracción de la ley, deben ver que los adultos también tienen que responder por sus acciones si se los descubre fumando, mascando tabaco o vapeando en el predio escolar, tanto en el interior como al aire libre. Las escuelas que educan eficazmente a sus alumnos y al personal respecto de los peligros de todos los tipos de productos de tabaco y hacen cumplir las reglas y leyes de su comunidad tanto entre los estudiantes como entre los miembros de la comunidad, observan una disminución en el consumo general de productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0084__h3__L172">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0085__paragraph__L174">
+        <source>Advocate for your community to create a law that prohibits vaping in community parks. Search online for other communities that already have vaping laws in place that you can get information from.</source>
+        <target>Haz una campaña para que tu comunidad cree una ley que prohíba el vapeo en los parques comunitarios. Usa Internet para buscar otras comunidades que ya tengan leyes anti vapeo de las que puedas obtener información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0086__paragraph__L176">
+        <source>Once you have your information, explain how you would advocate for this new law in your community. Present your advocacy project to your class and take it to the next town council meeting to begin the process.</source>
+        <target>Una vez que tengas la información, explica cómo podrías apoyar y promover esta nueva ley en tu comunidad. Presenta tu proyecto de campaña frente a tu clase y llévalo a la siguiente reunión del consejo municipal para comenzar el proceso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0087__h3__L182">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0088__paragraph__L184">
+        <source>This lesson focused on advocacy. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en las actividades de apoyo y promoción (*advocacy*). Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0089__paragraph__L188">
+        <source>Find an online vaping ad to answer the following questions.</source>
+        <target>Busca un anuncio sobre vapeo en Internet para responder las siguientes preguntas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0090__list-item__L190">
+        <source>What product is being advertised?</source>
+        <target>¿Cuál es el producto que se publicita?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0091__list-item__L191">
+        <source>Who appears to be the target audience of this advertisement?</source>
+        <target>¿Cuál es el público al que parece apuntar este anuncio?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0092__list-item__L192">
+        <source>What is the message this ad is sending?</source>
+        <target>¿Cuál es el mensaje que transmite este anuncio?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0093__list-item__L193">
+        <source>Why do you think the message would or would not have an influence on its target audience?</source>
+        <target>¿Por qué crees que el mensaje tendría o no una influencia en su audiencia objetivo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0094__paragraph__L197">
+        <source>Using the information from your school handbook, help a friend make a healthy decision not to vape during lunch. Help your friend to understand other options they have besides vaping and the consequences they will face if they do vape at school. Based on the information in your school handbook, help your friend make a healthy decision. Write out your answers to each of the steps in the Decision Making Skill Cue and share your decision with a classmate.</source>
+        <target>Utilizando la información de tu manual escolar, ayuda a un amigo a tomar la decisión saludable de no vapear durante el almuerzo. Ayuda a tu amigo a entender que tiene otras opciones además de vapear y las consecuencias a las que se enfrentará si vapea en la escuela. En base a la información del manual de la escuela, ayuda a tu amigo a tomar una decisión saludable. Escribe tus respuestas a cada de los Pasos para la habilidad de tomar decisiones y comparte tu decisión con un compañero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0095__h2__L203">
+        <source>Lesson Review: Regulations and Influences on Tobacco Product Use</source>
+        <target>Revisión de la lección: Regulaciones e influencias en el consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0096__h3__L205">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0097__list-item__L207">
+        <source>Friends, family, peers, celebrities, and advertising are all examples of who and what influences teens to vape.</source>
+        <target>Los amigos, la familia, los pares, las celebridades y la publicidad son ejemplos de quién y qué influye en los adolescentes para vapear.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0098__list-item__L208">
+        <source>The FDA has banned sales of e-cigarettes to minors, free samples of e-cigarettes, and vending machine sales of e-cigarettes except in adult-only facilities and restricted the sale of flavored e-cigarettes in an attempt to reduce the use of tobacco products by minors.</source>
+        <target>La FDA ha prohibido la venta de cigarrillos electrónicos a menores, las muestras gratis y la venta a través de máquinas expendedoras excepto en establecimientos exclusivos para adultos y restringió la venta de cigarrillos electrónicos saborizados para reducir el consumo de productos de tabaco en menores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0099__list-item__L209">
+        <source>Tobacco product companies advertise through store signs, in streaming media ads and shows, in movies, the Internet, social media, and in magazines. The advertisements are then intentionally marketed in how the products are promoted, where they are placed in stores, and how they are priced.</source>
+        <target>Las empresas de productos de tabaco hacen publicidad a través de carteles en tiendas, en comerciales y programas de streaming, películas, Internet, redes sociales y revistas. Luego, los anuncios se comercializan intencionalmente en cuanto a la forma de promocionar los productos, el lugar donde se los ubica en las tiendas y cómo se fijan sus precios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0100__list-item__L210">
+        <source>Some states have comprehensive smoke-free laws in workplaces, restaurants, and bars and other states have only smoke-free workplaces or combinations of smoke-free workplaces and restaurants. Fourteen states currently have no laws requiring smoke-free indoor areas.</source>
+        <target>Algunos estados tienen leyes antitabaco integrales en los lugares de trabajo, restaurantes y bares, y otros estados solo tienen lugares de trabajo libres de humo o combinaciones de lugares de trabajo y restaurantes libres de humo. Actualmente catorce estados no tienen leyes que exijan áreas interiores libres de humo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0101__list-item__L211">
+        <source>School policies that positively reinforce continued abstinence from tobacco product use and help users quit, along with equally enforcing these policies for teens and adults alike, lead to a decrease in teen vaping.</source>
+        <target>Las políticas escolares que refuerzan de manera positiva la abstinencia continua del uso de productos de tabaco y ayudan a los consumidores a dejar de fumar, además de hacer cumplir estas políticas por igual para adolescentes y adultos, llevan a una disminución del vapeo entre los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0102__h3__L213">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0103__list-item__L215">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ influences come from your values and what you believe in.</source>
+        <target>Las influencias \_\_\_\_\_\_\_\_\_\_\_\_\__ provienen de tus valores y de lo que crees.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0104__list-item__L216">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ influences are learned by the environment you live in, such as your family and friends.</source>
+        <target>Las influencias \_\_\_\_\_\_\_\_\_\_\_\_\__ se aprenden del entorno en el que vives, como tu familia y tus amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0105__list-item__L217">
+        <source>Five general factors that determine whether teens use tobacco products include age, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, stressful events, perception of \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cinco factores generales que determinan si los adolescentes consumen productos de tabaco son edad, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, eventos estresantes, percepción del \_\_\_\_\_\_\_\_\_\_\_\_\__ y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0106__list-item__L218">
+        <source>The promotion, selling, and distribution of tobacco products in retail stores and online is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La promoción, venta y distribución de productos de tabaco en tiendas minoristas y en Internet se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0107__list-item__L219">
+        <source>The FDA is responsible for regulating the manufacturing, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and \_\_\_\_\_\_\_\_\_\_\_\_\_\_ of tobacco products.</source>
+        <target>La FDA es responsable de regular la fabricación, \_\_\_\_\_\_\_\_\_\_\_\_\__ y distribución de productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0108__list-item__L220">
+        <source>Marketing by the tobacco industry is intentional in how products are \_\_\_\_\_\_\_\_\_\_\_\_\_\_, where they are in stores, and how they are \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La comercialización de la industria tabacalera es intencional con respecto a cómo sus productos se \_\_\_\_\_\_\_\_\_\_\_\_\_\_, el lugar donde se los ubica en las tiendas y cómo se fijan sus \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0109__h3__L222">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0110__paragraph__L224">
+        <source>Write five examples of possible social media posts that you could use to discourage your friends from using tobacco products. Think about the dangers and consequences of tobacco products as you create your posts. Include an appropriate hashtag with each example.</source>
+        <target>Escribe cinco ejemplos de posibles publicaciones en las redes sociales que podrías usar para desalentar que tus amigos consuman productos de tabaco. Piensa en los peligros y las consecuencias de los productos de tabaco cuando creas tus publicaciones. Incluye un *hashtag* adecuado con cada ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0111__h3__L226">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-2__0112__paragraph__L228">
+        <source>Find out whether your state has a comprehensive smoke-free law and if it does, what exactly it covers. Talk to a family member about what you found and decide if you agree or disagree with the law in your state. Explain why.</source>
+        <target>Averigua si tu estado tiene una ley integral antitabaco y si la tiene, qué es lo que cubre exactamente. Habla con un miembro de tu familia sobre lo que has averiguado y decide si estás de acuerdo o no con la ley de tu estado. Explica por qué.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-2.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

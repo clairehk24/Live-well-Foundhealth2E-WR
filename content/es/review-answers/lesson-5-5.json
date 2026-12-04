@@ -1,0 +1,46 @@
+{
+  "lesson": "5.5",
+  "title": "Tu plan de nutrición",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "3"
+      ],
+      "accepts": [
+        "tres"
+      ]
+    },
+    {
+      "answers": [
+        "tamaño"
+      ],
+      "accepts": [
+        "tamano"
+      ]
+    },
+    {
+      "answers": [
+        "estrategia"
+      ]
+    },
+    {
+      "answers": [
+        "apoyo"
+      ]
+    },
+    {
+      "answers": [
+        "reflexionar"
+      ]
+    },
+    {
+      "answers": [
+        "ciencia de la alimentación"
+      ],
+      "accepts": [
+        "ciencia de los alimentos",
+        "ciencia de la alimentacion"
+      ]
+    }
+  ]
+}

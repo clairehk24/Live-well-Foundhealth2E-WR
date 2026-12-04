@@ -1,0 +1,39 @@
+{
+  "lesson": "2.1",
+  "title": "Hábitos de salud personal",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "Higiene"
+      ]
+    },
+    {
+      "answers": [
+        "epidermis"
+      ]
+    },
+    {
+      "answers": [
+        "dermis"
+      ]
+    },
+    {
+      "answers": [
+        "acné"
+      ],
+      "accepts": [
+        "acne"
+      ]
+    },
+    {
+      "answers": [
+        "deterioro"
+      ]
+    },
+    {
+      "answers": [
+        "gingivitis"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-9-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-9-2__0001__h1__L7">
+        <source>LESSON 9.2: Family Relationships</source>
+        <target>LECCIÓN 9.2: Relaciones familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0004__list-item__L15">
+        <source>cultural norms</source>
+        <target>normas culturales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0005__list-item__L16">
+        <source>emotional awareness</source>
+        <target>conciencia emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0006__list-item__L17">
+        <source>emotional needs</source>
+        <target>necesidades emocionales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0007__list-item__L18">
+        <source>family</source>
+        <target>familia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0008__list-item__L19">
+        <source>gender</source>
+        <target>género</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0009__list-item__L20">
+        <source>gender expression</source>
+        <target>expresión de género</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0010__list-item__L21">
+        <source>gender roles</source>
+        <target>roles de género</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0011__list-item__L22">
+        <source>gender socialization</source>
+        <target>socialización de género</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0012__list-item__L23">
+        <source>mental needs</source>
+        <target>necesidades mentales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0013__list-item__L24">
+        <source>physical needs</source>
+        <target>necesidades físicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0014__list-item__L25">
+        <source>sex</source>
+        <target>sexo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0015__list-item__L26">
+        <source>sibling rivalry</source>
+        <target>rivalidad entre hermanos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0016__list-item__L27">
+        <source>social needs</source>
+        <target>necesidades sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0017__list-item__L28">
+        <source>social norm</source>
+        <target>norma social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0018__h3__L30">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0019__paragraph__L32">
+        <source>The word *family* has many different meanings because of the different types of family we have in our society. As you grow up, you realize each family member is expected to live by certain family, social, and cultural norms, and that some of them are easier to adhere to than others. You have a unique relationship with each member of your family that influences the interactions and conflicts within your relationships.</source>
+        <target>La palabra *familia* tiene muchos significados diferentes debido a los distintos tipos de familia que tenemos en nuestra sociedad. A medida que creces, te das cuenta de que se espera que cada miembro de la familia viva de acuerdo con ciertas normas familiares, sociales y culturales, y que algunas de ellas son más fáciles de cumplir que otras. Tienes una relación única con cada miembro de tu familia que influye en las interacciones y en los conflictos dentro de tus relaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0020__h3__L34">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0021__list-item__L36">
+        <source>Explain the differences between the terms *sex* and *gender*.</source>
+        <target>Explicar las diferencias entre los términos *sexo* y *género*.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0022__list-item__L37">
+        <source>Evaluate influences on gender roles.</source>
+        <target>Evaluar las influencias en los roles de género.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0023__list-item__L38">
+        <source>Describe five types of families in today&apos;s society.</source>
+        <target>Describir cinco tipos de familias en la sociedad actual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0024__list-item__L39">
+        <source>Distinguish three benefits of a healthy relationship with your guardian in your life.</source>
+        <target>Señalar tres beneficios de una relación saludable con tu tutor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0025__list-item__L40">
+        <source>Examine your relationship with your siblings.</source>
+        <target>Examinar la relación con tus hermanos y hermanas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0026__list-item__L41">
+        <source>Analyze two changes that occur within families and ways to adjust to them.</source>
+        <target>Analizar dos cambios que se producen en las familias y las formas de adaptarse a ellos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0027__h3__L43">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0028__paragraph__L45">
+        <source>Skill-Building Challenge: Analyzing Influences (Social Awareness)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias (Conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0029__h3__L47">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0030__paragraph__L49">
+        <source>If you have a sibling, do you think you have a healthy or an unhealthy relationship with them? Explain why. If you don&apos;t have a sibling, do you wish you did? Explain why you do or do not.</source>
+        <target>Si tienes un hermano o una hermana, ¿crees que tienes una relación saludable o tóxica con ellos? Explica por qué. Si no tienes hermanos, ¿te gustaría tenerlos? Explica por qué o por qué no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0031__h3__L51">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0032__paragraph__L53">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0033__h2__L57">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0034__paragraph__L61">
+        <source>**Gracie** and Latisha are twins and come from a tight-knit family. Now in their senior year of high school, Gracie is an accomplished athlete, and Latisha is a talented actor. Two universities have offered them scholarships, but neither school seems the best fit. Gracie is set on attending a university in the Pacific Northwest, while Latisha wants to go to New York to further her studies in drama. To add to their dilemma, their parents are pushing for them to go to the same university to help make paying multiple tuitions and being able to visit easier and more affordable. The constant tension has turned what should be an exciting time for Gracie and Latisha into a really stressful situation, and it&apos;s begun to affect their relationships with not only their parents but also each other. What compromises could Gracie and Latisha make that would both alleviate their parents&apos; concerns and also fulfill their own needs without too much sacrifice?</source>
+        <target>Gracie y Latisha son mellizas y provienen de una familia muy unida. Ahora en su último año de preparatoria, Gracie es una gran deportista y Latisha es una actriz talentosa. Dos universidades les han ofrecido becas, pero ninguna parece la más adecuada. Gracie está decidida a asistir a una universidad en el noroeste del Pacífico, mientras que Latisha quiere ir a Nueva York para continuar sus estudios de teatro. Para complicar más el dilema, sus padres las están presionando para que vayan a la misma universidad y así sería más fácil y asequible visitarlas y pagar dos matrículas. La tensión constante convirtió lo que debería ser un momento emocionante para Gracie y Latisha en una situación realmente estresante, y esto comenzó a afectar sus relaciones no solo con sus padres sino también entre ellas. ¿Qué concesiones podrían hacer Gracie y Latisha para aliviar las preocupaciones de sus padres y también satisfacer sus propias necesidades sin demasiado sacrificio?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0035__paragraph__L63">
+        <source>Note that in this lesson, the word *guardian* refers to your mother, father, grandmother, grandfather, aunt, uncle, or other significant adult in your life who is responsible for your care.</source>
+        <target>Ten en cuenta que en esta lección la palabra *tutor* se refiere a tu madre, padre, abuela, abuelo, tía, tío u otro adulto importante en tu vida que sea responsable de tu cuidado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0036__h2__L67">
+        <source>Family</source>
+        <target>Familia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0037__paragraph__L69">
+        <source>**Family** comprises the people you are related to by blood, marriage, adoption, or other emotional and social ties. However, the term *family* is not limited to those with whom you live; it can also be used to describe a group of people you feel very connected to, such as a team you play on or a group you are a part of. In this sense, family is less about the people you are related to or live with and more about those you consider significant.</source>
+        <target>La **familia** comprende las personas con las que estás emparentado por sangre, matrimonio, adopción u otros lazos emocionales y sociales. Sin embargo, el término *familia* no se limita a aquellos con quienes vives; también se puede usar para describir un grupo de personas con las que te sientes muy conectado, como por ejemplo un equipo en el que juegas o un grupo del que formas parte. En este sentido, la familia se refiere no tanto a las personas con las que estás emparentado o con las que vives sino más bien a aquellas que consideras significativas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0038__paragraph__L73">
+        <source>There are many different types of families.</source>
+        <target>Existen muchos tipos distintos de familias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0039__list-item__L75">
+        <source>A nuclear family consists of two parents and their biological children.</source>
+        <target>Una familia nuclear está formada por dos padres y sus hijos biológicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0040__list-item__L76">
+        <source>A single-parent family consists of one adult and at least one child.</source>
+        <target>Una familia monoparental está formada por un adulto y al menos un hijo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0041__list-item__L77">
+        <source>A multigenerational family consists of three or more generations living together.</source>
+        <target>Una familia multigeneracional está formada por tres o más generaciones que viven juntas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0042__list-item__L78">
+        <source>An extended family includes close relatives such as grandparents, aunts, or uncles in addition to the parents and children.</source>
+        <target>Una familia ampliada incluye a parientes cercanos como abuelos, tías o tíos, además de padres e hijos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0043__list-item__L79">
+        <source>An adoptive family includes adults and at least one child who was adopted.</source>
+        <target>Una familia adoptiva está formada por adultos y al menos un niño que fue adoptado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0044__list-item__L80">
+        <source>A foster family includes adults and at least one child who is living with the adults on a temporary basis.</source>
+        <target>Una familia de acogida está formada por adultos y al menos un niño que vive con los adultos temporalmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0045__list-item__L81">
+        <source>A never-married family consists of two adults who are not married but who live together and have at least one child.</source>
+        <target>Una familia de hecho está formada por dos adultos que no están casados pero viven juntos y tienen al menos un hijo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0046__list-item__L82">
+        <source>A blended family includes the children from a previous marriage of one or both spouses.</source>
+        <target>Una familia ensamblada incluye a los hijos de un matrimonio anterior de uno o ambos cónyuges.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0047__list-item__L83">
+        <source>A grandparents-as-parents family is one in which grandparents take over the primary role of raising a child or children.</source>
+        <target>Una familia de abuelos-padres es aquella en la que los abuelos asumen el rol principal de criar a uno o varios niños.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0048__list-item__L84">
+        <source>A childless family consists of two adults who do not have children.</source>
+        <target>Una familia sin hijos está formada por dos adultos que no tienen niños.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0049__list-item__L85">
+        <source>Same-sex parent families have two parents of the same sex raising a child or children.</source>
+        <target>Las familias homoparentales están formadas por dos padres del mismo sexo que crían a uno o varios hijos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0050__image-alt__L88">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0051__h2__L93">
+        <source>Family Needs</source>
+        <target>Necesidades familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0052__paragraph__L95">
+        <source>Families work together to try to meet the physical, emotional, mental, and social needs of everyone in the family. **Physical needs** are met when families have shelter, food, clothing, and medical care. These are the basic things that every person needs to survive. Guardians are usually the ones responsible for providing these basic needs. Children may help contribute by doing chores and possibly even getting a job. **Emotional needs** are met when family members have emotional security so they feel accepted, supported, and loved by their family. Attending events, spending time with you, helping to work through disappointments, encouraging you to be yourself, and just letting you know you are loved and valued are just some of the many ways emotional needs are met. **Mental needs** are supported when family members help you develop self-esteem and confidence in your abilities. Finally, **social needs** are met when family members can communicate with each other, get along, accept responsibility, and respect each other&apos;s rights and individuality.</source>
+        <target>Las familias trabajan conjuntamente para intentar satisfacer las necesidades físicas, emocionales, mentales y sociales de todos los miembros de la familia. Las **necesidades físicas** se satisfacen cuando las familias tienen vivienda, alimento, ropa y atención médica. Estas son las cosas básicas que todas las personas necesitan para sobrevivir. Los tutores suelen ser los responsables de cubrir estas necesidades básicas. Los hijos pueden ayudar haciendo tareas domésticas y posiblemente hasta consiguiendo un empleo. Las **necesidades emocionales** se satisfacen cuando los miembros de la familia tienen seguridad emocional y se sienten aceptados, apoyados y queridos por su familia. Asistir a eventos, pasar tiempo contigo, ayudarte a superar las decepciones, alentarte a ser tú mismo y simplemente hacerte saber que eres amado y valorado son solo algunas de las muchas formas en que se satisfacen las necesidades emocionales. Las **necesidades mentales** se apoyan cuando los miembros de la familia te ayudan a desarrollar autoestima y confianza en tus capacidades. Finalmente, las **necesidades sociales** se ven satisfechas cuando los miembros de la familia pueden comunicarse entre sí, se llevan bien, aceptan la responsabilidad y respetan los derechos y la individualidad de los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0053__paragraph__L99">
+        <source>You began learning about physical, emotional, mental, and social needs when you were a baby. As you grew up, some responsibilities were shifted from family members to you; for example, doing the laundry or dishes, caring for younger siblings, and running errands to meet not only your own physical needs but those of other family members as well. Your emotional, mental, and social needs have all been nurtured and developed by family members and other significant people helping you to be more confident and resilient as you try new activities, challenge yourself in different classes and projects, and open yourself up to meeting new people and making new friends.</source>
+        <target>Comenzaste a aprender sobre las necesidades físicas, emocionales, mentales y sociales cuando eras un bebé. A medida que creciste, algunas responsabilidades se trasladaron de algunos miembros de la familia a ti; como por ejemplo lavar la ropa o los platos, cuidar hermanos menores y hacer trámites para satisfacer no sólo tus propias necesidades físicas sino también las de otros miembros de la familia. Tus necesidades emocionales, mentales y sociales han sido nutridas y desarrolladas por miembros de la familia y otras personas significativas que te ayudaron a tener más confianza en ti mismo y a ser más resiliente al probar nuevas actividades, al desafiarte en distintas clases y proyectos y al abrirte a conocer nuevas personas y hacer nuevos amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0054__image-alt__L102">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0055__h2__L107">
+        <source>Social and Cultural Norms</source>
+        <target>Normas sociales y culturales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0056__paragraph__L109">
+        <source>A **social norm** is a rule that guides your behavior as a member of society or of a specific group. Your family provided you with your first set of norms when you were learning the difference between acceptable and unacceptable behaviors in your family. Your family may also have cultural norms that influence how you live and act. **Cultural norms** are the standards you live by; they are the shared expectations and rules that guide the behavior of people within a specific culture.</source>
+        <target>Una **norma social** es una regla que guía tu comportamiento como miembro de la sociedad o de un grupo específico. Tu familia te dio tu primer conjunto de normas al enseñarte la diferencia entre conductas aceptables y no aceptables en tu familia. Tu familia también puede tener normas culturales que influyen en cómo vives y actúas. Las **normas culturales** son los estándares que te rigen; son las expectativas y reglas compartidas que guían el comportamiento de las personas dentro de una cultura específica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0057__paragraph__L111">
+        <source>When you started school, you had to learn new norms. In elementary school, you learned to follow directions and be respectful to your teacher, who was a new authority figure; you may also have learned how to share, work together, and wait your turn. In middle school, you also learned new norms, such as getting to class before the bell rings and turning assignments in on time. You had different teachers for multiple classes; these teachers each had their own set of norms they expected you to follow in their class. Now in high school there may be new clubs, groups, and teams to be a part of with possibly new leadership roles. You may also be working at a job that may have its own set of social and cultural norms you will have to adapt to in order to meet the expectations of employment.</source>
+        <target>Cuando comenzaste a ir a la escuela, tuviste que aprender nuevas normas. En la escuela primaria aprendiste a seguir instrucciones y a ser respetuoso con tu maestro, que era una nueva figura de autoridad; puede que también hayas aprendido a compartir, a trabajar en grupo y a esperar tu turno. En la escuela media, también aprendiste normas nuevas, como llegar a clase antes de que suene el timbre y entregar las tareas a tiempo. Tuviste diferentes profesores para las diversas clases; cada uno de estos profesores tenía su propio conjunto de normas que esperaban que respetaras en su clase. Ahora en la escuela preparatoria puede haber nuevos clubes, grupos y equipos de los cuales puedes formar parte posiblemente con nuevos roles de liderazgo. También puedes estar trabajando en un empleo que puede tener su propio conjunto de normas sociales y culturales a las que tendrás que adaptarte para cumplir con las expectativas del empleo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0058__paragraph__L113">
+        <source>Social norms dictate people&apos;s behavior — most people do what&apos;s expected of them to avoid potential embarrassment or being labeled an outcast. It&apos;s important, however, to be aware of problems that stem from norms and to understand that following precedent, or what others have done before you, can be limiting and potentially oppressive. Gender socialization is one such example in which norms are specifically assigned to boys and girls to distinguish these two genders. In the past, it was perfectly acceptable and expected that girls were supposed to act feminine by wearing dresses and being calm and quiet. The color pink and toys such as dolls were considered feminine. Boys, on the other hand, were supposed to wear pants, be loud and rowdy, and play with masculine toys such as trucks; blue was the color assigned to boys.</source>
+        <target>Las normas sociales establecen la conducta de las personas: la mayoría de las personas hacen lo que se espera de ellas para evitar una posible vergüenza o ser etiquetadas como marginadas. Sin embargo, es importante ser consciente de los problemas que se derivan de las normas y comprender que seguir un precedente, o lo que otros han hecho antes que tú, puede ser limitante y potencialmente opresivo. La socialización de género es uno de esos ejemplos en los que se asignan normas específicamente a niños y niñas para distinguir estos dos géneros. Antes, era perfectamente aceptable y se esperaba que las niñas actuaran de manera femenina usando vestidos y que fueran tranquilas y calladas. El color rosa y los juguetes como las muñecas se consideraban femeninos. Los niños, por otro lado, debían usar pantalones, ser ruidosos y alborotadores, y jugar con juguetes masculinos como camiones; el azul era el color asignado a los niños.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0059__h2__L115">
+        <source>Gender Socialization</source>
+        <target>Socialización de género</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0060__paragraph__L117">
+        <source>**Gender socialization** is how you learn your gender-related rules, norms, and expectations. Family, friends, schools, and media have the most significant influence over your gender socialization. Children learn at a young age about gender socialization, including which toys, activities, and behaviors are associated with each gender. **Gender roles** involve how you are expected to act, speak, dress, and conduct yourself; the type of job you should have; and many other facets as decided by society.</source>
+        <target>La **socialización de género** es la forma en que se aprenden las reglas, normas y expectativas relacionadas con el género. La familia, los amigos, la escuela y los medios tienen la influencia más significativa en tu socialización de género. Los niños aprenden a una temprana edad acerca de la socialización de género, incluidos qué juguetes, actividades y comportamientos están asociados a cada género. Los **roles de género** implican cómo se espera que actúes, hables, te vistas y se comportes; el tipo de empleo que debes tener; y muchas otras facetas que decida la sociedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0061__paragraph__L119">
+        <source>It is important that you understand the difference between sex and gender when discussing gender roles and socialization. **Sex** refers to the biological factors — primarily a person&apos;s reproductive system — that make a person male, female, or intersex at birth. *Intersex* refers to a person who is born with a reproductive system that doesn&apos;t fit the traditional definition of male or female. **Gender** refers to the social norms related to behaviors, attitudes, and roles associated with a particular sex. Gender can be fluid and is often divided into two categories: binary (male or female) and nonbinary (individuals who do not identify exclusively as male or female).</source>
+        <target>Es importante que entiendas la diferencia entre sexo y género a la hora de discutir los roles y la socialización de género. El **sexo** se refiere a los factores biológicos, principalmente al sistema reproductor, que hace a la persona hombre, mujer, o intersexual al nacer. *Intersexual* se refiere a una persona que nace con un sistema reproductor que no se ajusta a la definición tradicional de hombre o mujer. El **género** se refiere a las normas sociales relacionadas con las conductas, las actitudes y los roles asociados con un sexo en particular. El género puede ser fluido y a menudo se divide en dos categorías: binario (masculino o femenino) y no binario (individuos que no se identifican exclusivamente como masculino o femenino).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0062__paragraph__L121">
+        <source>**Gender expression** is how you express your gender through the presentation of yourself and your behaviors. This is often expressed through physical appearance, such as hair or clothing styles, your mannerisms, and the activities you participate in.</source>
+        <target>**Expresión de género** es cómo expresas tu género a través de tu presentación y tu conducta. Con frecuencia esto se expresa a través de la apariencia física, como el estilo del peinado o de la ropa, tus gestos y las actividades en las que participas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0063__paragraph__L123">
+        <source>In today&apos;s society, you will continue to see expectations of traditional gender roles or gender stereotyping. Examples may include personality traits, such as stereotyping women as supportive and emotional and men as self-confident and aggressive. The jobs considered appropriate for a specific gender have also changed over the years; there really aren&apos;t &quot;male&quot; or &quot;female&quot; jobs anymore. People can have any job regardless of their gender. Traditionally, not many men were nurses, elementary teachers, or flight attendants, while today a lot of men are doing such jobs. Similarly, not many women were CEOs, airline pilots, or construction workers, while today many women work in these traditionally male-dominated careers. Such gender stereotyping can be repressive for both men and women, keeping them from expressing emotions the way they want to, making career choices they want to pursue, and forming the type of personal relationships they choose. Although we have a long way to go, we are beginning to learn ways to limit the significance that assigned gender roles and stereotypes have on our society. More and more, we see men taking more responsibility in the home and pursuing careers in fields once deemed for women only, while women are running their own businesses and being CEOs of major companies. However, there are still inequities particularly in salaries, with women being paid less than their male counterparts for doing the same work.</source>
+        <target>En la sociedad actual, continuarás viendo expectativas de roles de género tradicionales o estereotipos de género. Los ejemplos pueden incluir rasgos de personalidad, como estereotipar a las mujeres como comprensivas y emocionales y a los hombres como seguros de sí mismos y agresivos. Los trabajos que se consideran apropiados para un género específico también han cambiado con los años; en realidad ya no hay más trabajos “masculinos” o “femeninos”. Las personas pueden tener cualquier trabajo, independientemente de su género. Tradicionalmente, no había muchos varones que fueran enfermeros, maestros de escuela primaria o auxiliares de vuelo, y hoy en día muchos varones realizan esos trabajos. De igual modo, no muchas mujeres eran directoras de empresas, pilotos de avión, o trabajadoras de la construcción, cuando hoy en día muchas mujeres trabajan en estas carreras tradicionalmente dominadas por varones. Estos estereotipos de género pueden reprimir tanto a los hombres como a las mujeres impidiéndoles expresar sus emociones de la manera que quieran, elegir las carreras que quieran seguir y formar el tipo de relaciones personales que deseen. Aunque tenemos un largo camino por recorrer, estamos comenzando a aprender formas de limitar la importancia que tienen los estereotipos y roles de género asignados en nuestra sociedad. Cada vez más, vemos que los hombres asumen más responsabilidades en el hogar y siguen carreras en áreas que alguna vez se consideraron solo para mujeres, mientras que las mujeres dirigen sus propios negocios y son directoras ejecutivas de grandes empresas. Sin embargo, todavía existen desigualdades particularmente en los salarios, ya que a las mujeres se les paga menos que a los colegas hombres por hacer el mismo trabajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0064__paragraph__L125">
+        <source>Over time, our social and cultural norms regarding gender have changed. That shift has influenced how the media portray gender roles. While fewer Americans now think, for example, that women don&apos;t belong in traditionally male-dominated careers, our society still needs to make progressive strides toward true gender equality.</source>
+        <target>Con el tiempo, nuestras normas sociales y culturales con respecto al género han cambiado. Ese cambio ha influido en cómo los medios representan los roles de género. Si bien ahora menos estadounidenses piensan, por ejemplo, que las mujeres no pertenecen a carreras tradicionalmente dominadas por hombres, nuestra sociedad aún necesita avanzar de manera progresiva hacia una verdadera igualdad de género.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0065__image-alt__L128">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0066__h2__L131">
+        <source>Family Roles</source>
+        <target>Roles familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0067__paragraph__L133">
+        <source>The traditional nuclear family model, where one parent (typically male) is the single provider while the other parent (typically female) is the nurturer who rears the children and organizes the family has evolved. In many present-day families, both parents share these responsibilities. Often the father stays at home when children get sick, while the mother goes to work. In single-parent or multigenerational households, all the adults in the family may be out in the workforce.</source>
+        <target>El modelo de familia nuclear tradicional donde uno de los padres (por lo general el hombre) es el único proveedor mientras que el otro padre (por lo general la mujer) es el que cría a los niños y organiza la familia ha evolucionado. En muchas familias actuales, ambos padres comparten estas responsabilidades. A menudo el padre es quien se queda en casa cuando los hijos están enfermos, mientras que la madre va a trabajar. En los hogares monoparentales o multigeneracionales, todos los adultos de la familia pueden estar en el mercado laboral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0068__paragraph__L135">
+        <source>Regardless of gender, guardians in all types of families now share the family responsibilities and work together to clean the house, do the laundry, and care for the children. Their roles are changing alongside the changing norms of society. A father who provides financially for the family is an example of both a family role and a gender role. A mother who provides financially for the family is now also an example of both a family role and a gender role. This overlap between the two terms can occur due to societal changes. Gender roles focus on how you are expected to act, speak, dress, and conduct yourself, as well as the type of job you should have, and many other things as decided by society. This is different than family roles, which may or may not be based on your gender.</source>
+        <target>Independientemente del género, los tutores en todos los tipos de familias ahora comparten las responsabilidades familiares y trabajan juntos para limpiar la casa, lavar la ropa y cuidar a los niños. Sus roles están cambiando junto con el cambio de normas de la sociedad. Un padre que mantiene económicamente a la familia es un ejemplo tanto de un rol familiar como de un rol de género. Una madre que mantiene económicamente a la familia ahora también es un ejemplo de un rol familiar y un rol de género. Esta superposición entre los dos términos puede ocurrir debido a cambios en la sociedad. Los roles de género hacen foco en cómo se espera que actúes, hables, te vistas y te comportes; así como también el tipo de empleo que debes tener; y muchas otras cosas que decida la sociedad. Esto es diferente a los roles familiares, que pueden estar basados en tu género o no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0069__image-alt__L138">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0070__h2__L141">
+        <source>Guardian Relationships</source>
+        <target>Relaciones con los tutores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0071__paragraph__L143">
+        <source>Your relationship with the guardian in your life is one of the most important relationships you can have and often lasts well into adulthood. At your current age, you may notice changes occurring in your relationship with your guardian. Right now, you&apos;re at that in-between stage — no longer a child, you are more self-sufficient, yet you aren&apos;t quite ready to make all of your own decisions without guidance from your family.</source>
+        <target>La relación con el tutor de tu vida es una de las relaciones más importantes que puedes tener y con frecuencia dura hasta bien entrada la edad adulta. A tu edad actual, puedes notar que se producen cambios en tu relación con tu tutor. En este momento, estás en esa etapa intermedia: ya no eres un niño, eres más autosuficiente, pero aún no estás listo para tomar todas tus propias decisiones sin la guía de tu familia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0072__paragraph__L145">
+        <source>This is a time when conflicts between you and your guardian may arise, primarily because you want more independence from your family to make your own decisions. Independence can be difficult for your guardian to give; they want you to make your own choices, but they also want to make sure those choices are safe. Your guardian may allow you to make some choices on your own, while other choices will be up for debate. You will both need to compromise at times. See table 9.1 for common problems, solutions, and benefits of guardian relationships.</source>
+        <target>Este es un momento en el que pueden surgir conflictos entre tú y tu tutor, principalmente porque quieres más independencia de tu familia para tomar tus propias decisiones. Para tu tutor puede ser difícil darte independencia; desea que tomes tus propias decisiones, pero también quiere asegurarse de que esas decisiones sean seguras. Tu tutor puede permitirte tomar algunas decisiones por tu cuenta, mientras que otras estarán sujetas a debate. Ambos tendrán que hacer concesiones a veces. Consulta la tabla 9.1 para conocer problemas comunes, soluciones y beneficios de las relaciones con los tutores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0073__figure-caption__L147">
+        <source>TABLE 9.1 Barriers, Solutions, and Benefits of Relationships Between Teens and Guardians</source>
+        <target>Tabla 9.1 Barreras, soluciones y beneficios de las relaciones entre los adolescentes y los tutores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0074__table-cell__L149">
+        <source>Barriers</source>
+        <target>Barreras</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0075__table-cell__L149">
+        <source>Solutions</source>
+        <target>Soluciones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0076__table-cell__L149">
+        <source>Benefits</source>
+        <target>Beneficios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0077__table-cell__L151">
+        <source>Arguing more than usual</source>
+        <target>Discutir más de lo habitual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0078__table-cell__L151">
+        <source>Talk to your guardian on a daily basis, even if it&apos;s just about random things that happened at school. Your guardian really does want to know what you are doing.</source>
+        <target>Habla con tu tutor a diario, aunque sea de cosas sin importancia que ocurrieron en la escuela. Tu tutor realmente quiere saber lo que estás haciendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0079__table-cell__L151">
+        <source>You may feel more open and comfortable talking about difficult subjects.</source>
+        <target>Puedes sentirte más abierto y cómodo hablando de temas difíciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0080__table-cell__L152">
+        <source>Feeling like your guardian isn&apos;t listening to you</source>
+        <target>Sientes que tu tutor no te escucha</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0081__table-cell__L152">
+        <source>Spend time with your family because they still want to be part of your life.</source>
+        <target>Pasa tiempo con tu familia porque ellos todavía quieren ser parte de tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0082__table-cell__L152">
+        <source>You develop independence, confidence, optimism, and identity from having the support of your family.</source>
+        <target>Desarrollas independencia, confianza, optimismo e identidad a partir del apoyo de tu familia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0083__table-cell__L153">
+        <source>Having friends your guardian may think are negative influences</source>
+        <target>Tener amigos que tu tutor puede pensar que son influencias negativas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0084__table-cell__L153">
+        <source>Let your guardian know the truth about what you will be doing, even if you think they might tell you that you can&apos;t go. Being honest up front is better than lying to them at any time.</source>
+        <target>Cuéntale a tu tutor la verdad de lo que vas a hacer, aunque creas que pueda decirte que no te dejará ir. Ser sincero de entrada siempre es mejor que mentirle.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0085__table-cell__L153">
+        <source>You are overall happier and healthier because your healthy relationship acts as a buffer against negative influences. It reduces risky teen behavior such as alcohol and other drug use.</source>
+        <target>En general estarás más contento y te sentirás más saludable debido a que tu relación saludable actúa de amortiguador contra las influencias negativas. Esto reduce los comportamientos de riesgo adolescente como el consumo de alcohol y de otras drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0086__table-cell__L154">
+        <source>Thinking certain restrictions are unfair, such as curfew or cell phone use</source>
+        <target>Pensar que determinadas restricciones son injustas, como los límites en los horarios o el uso del celular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0087__table-cell__L154">
+        <source>If you are going to disagree with your guardian about something, do so calmly and explain why you disagree. Know what you want from the conversation before you start it.</source>
+        <target>Si vas a estar en desacuerdo con tu tutor sobre algo, hazlo con calma y explica por qué no estás de acuerdo. Debes saber lo que quieres obtener de la conversación antes de iniciarla.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0088__table-cell__L154">
+        <source>You will have a sense of consistency and predictability knowing the rules and expectations of your behavior.</source>
+        <target>Tendrás un sentido de coherencia y previsibilidad al conocer las reglas y las expectativas hacia tu comportamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0089__h2__L156">
+        <source>Sibling Relationships</source>
+        <target>Relaciones con los hermanos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0090__paragraph__L158">
+        <source>A healthy and positive relationship with a sibling increases your ability to make and maintain friendships, to get along with people from different backgrounds, and to comfort and help others. It also increases your **emotional awareness**, which is the ability to recognize and make sense of both your own and others&apos; emotions. Being emotionally aware and having empathy for your sibling are similar; both are about the ability to understand the emotions of someone else. Siblings provide emotional, social, and psychological support to each other.</source>
+        <target>Una relación saludable y positiva con un hermano o una hermana aumenta tu capacidad de hacer y conservar amigos, de llevarte bien con personas de distintos entornos y de consolar y ayudar a los demás. También aumenta tu **conciencia emocional**, que es la capacidad de reconocer y entender tus propias emociones y las de los demás. Tener conciencia emocional y tener empatía por tus hermanos son cosas parecidas; ambas se tratan de tener la capacidad de entender las emociones de otra persona. Los hermanos se dan apoyo emocional, social y psicológico entre sí.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0091__paragraph__L160">
+        <source>The quality of your sibling relationships is one of the most important predictors of mental health in older adults. People who have healthy sibling relationships are known to have higher life satisfaction and lower rates of depression later in life. Your relationship with your sibling is often one of the longest relationships you will ever have. Your experience with your sibling is completely authentic because you usually grow up in the same environment, have the same parents, and have common memories and similar experiences. Your sibling is a part of who you are with a shared history that makes your relationship unique and very valuable.</source>
+        <target>La calidad de las relaciones con los hermanos es uno de los factores más importantes para predecir la salud mental de los adultos mayores. Se sabe que las personas que tienen relaciones saludables con sus hermanos tienen una mayor satisfacción en la vida y menores tasas de depresión más adelante. La relación con tus hermanos es con frecuencia una de las relaciones más largas que tendrás en tu vida. La experiencia con tus hermanos es totalmente auténtica porque normalmente crecen en el mismo entorno, tienen los mismos padres, recuerdos comunes y experiencias parecidas. Tus hermanos son una parte de quien eres, con una historia compartida que hace que esa relación sea única y muy valiosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0092__paragraph__L162">
+        <source>Sibling relationships can also be difficult, and you may not always get along, which is actually quite normal. Just as in any relationship, you have to work on having a healthy relationship with your sibling because there will be bad times as well as good times. Some reasons you may not get along with your sibling include the following:</source>
+        <target>Las relaciones entre hermanos también pueden ser difíciles, y puede que no siempre se lleven bien, lo que es bastante normal. Como en cualquier otra relación, tienes que trabajar en tener una relación saludable con tus hermanos porque habrá momentos buenos y momentos malos. Algunas de las razones por las que puedes no llevarte bien con tus hermanos pueden ser las siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0093__list-item__L164">
+        <source>You have different personalities.</source>
+        <target>Tienen personalidades distintas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0094__list-item__L165">
+        <source>There may be an age difference.</source>
+        <target>Hay una diferencia de edad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0095__list-item__L166">
+        <source>You enjoy different activities.</source>
+        <target>Disfrutan actividades diferentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0096__list-item__L167">
+        <source>You might be competing against each other. The competition between siblings is known as **sibling rivalry**, which can lead to anger or jealousy between siblings.</source>
+        <target>Pueden estar compitiendo entre sí. La competencia entre hermanos se conoce como **rivalidad entre hermanos**, que puede derivar en ira o celos entre hermanos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0097__paragraph__L169">
+        <source>You might not get along with your sibling at this point in your life, but keep working on your relationship with them because they may turn out to be one of your very closest friends.</source>
+        <target>Puede que no te lleves bien con tus hermanos en este momento de tu vida, pero continúa trabajando en tu relación con ellos porque ellos pueden convertirse en uno de tus mejores amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0098__h3__L173">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0099__paragraph__L175">
+        <source>Be kind to or compliment a family member with whom you have had conflict. Apologize by explaining how you want to work on building a healthy relationship.</source>
+        <target>Sé amable o felicita a un miembro de la familia con quien hayas tenido un conflicto. Dile que lo sientes explicándole que quieres trabajar en construir una relación saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0100__h2__L179">
+        <source>Changes to the Family</source>
+        <target>Cambios en la familia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0101__paragraph__L181">
+        <source>Just as you have changed over the years, your family structure may undergo periodic transitions, and such changes affect everyone in the family in some way. If guardians decide to get a divorce, a restructuring may occur in which children may need to live primarily with one parent. A single guardian may decide to get married or remarry, so you become part of a blended family. A blended family consists of a guardian, a step-guardian, and the child or children of one or both guardians. Regardless of their nature, these changes will affect you — some more positively than negatively and vice versa.</source>
+        <target>Así como cambiaste a lo largo de los años, la estructura de tu familia puede sufrir transiciones periódicas y tales cambios afectan a todos los miembros de la familia de alguna manera. Si los tutores deciden divorciarse, puede ocurrir una reestructuración en la que los niños deban vivir principalmente con uno de los padres. Un tutor soltero puede decidir casarse o volver a casarse, en cuyo caso pasarás a ser parte de una familia ensamblada. Una familia ensamblada está formada por un tutor, un padrastro o madrastra y el hijo o hijos de uno o ambos tutores. Independientemente de su naturaleza, estos cambios te afectarán, algunos de forma más positiva que negativa y viceversa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0102__paragraph__L183">
+        <source>Family situations may also change. At times, this may be more challenging to work through than changes to the family structure. Here are some situations that families may encounter.</source>
+        <target>Las situaciones familiares también pueden cambiar. A veces esto puede ser más difícil de atravesar que los cambios en la estructura familiar. Estas son algunas situaciones que las familias pueden afrontar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0103__list-item__L185">
+        <source>*Moving.* This can be stressful regardless of the distance you move. Sometimes you may also have to change schools and will need to make new friends, which can be both sad and exciting. Moving can be part of something positive, such as a promotion for your guardian. Even though it&apos;s a positive situation, it can still be difficult if you have to physically leave friends.</source>
+        <target>*Mudanza.* Esto puede ser estresante sin importar cuán lejos te mudes. A veces también tendrás que cambiar de escuela y hacerte de nuevos amigos, lo que puede ser triste y emocionante a la vez. Mudarse puede ser parte de algo positivo, como un ascenso para tu tutor. Aunque es una situación positiva, igual puede ser difícil si tienes que alejarte físicamente de tus amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0104__list-item__L187">
+        <source>*Financial problems.* Unexpected bills can make other financial problems even worse. Sometimes a guardian may lose a job, and the whole family must cut back their spending; in some instances, others in the family may need to get jobs if they are able.</source>
+        <target>*Problemas financieros.* Los gastos inesperados pueden empeorar otros problemas financieros. A veces un tutor puede perder el trabajo y toda la familia deberá reducir sus gastos; en algunos casos los demás miembros de la familia tendrán que conseguir trabajos si están en condiciones de hacerlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0105__list-item__L189">
+        <source>*Illness and disability.* A family member may be diagnosed with a serious illness or disability. Other family members may need to take on a new role as caregiver and have other, new household responsibilities.</source>
+        <target>*Enfermedad y discapacidad.* Un miembro de la familia puede ser diagnosticado con una enfermedad o discapacidad grave. Es posible que otros miembros de la familia deban asumir un nuevo rol como cuidadores y tener otras responsabilidades nuevas del hogar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0106__list-item__L191">
+        <source>*Death of a family member.* A family member may pass away suddenly and unexpectedly or due to an ongoing or terminal illness. Family members may need to take on new responsibilities due to the death. A family member who had been serving as a caregiver may experience their diminished role and responsibility equally as stressful as a family member with new responsibilities.</source>
+        <target>*Muerte de un familiar.* Un miembro de la familia puede fallecer repentina e inesperadamente o debido a una enfermedad crónica o terminal. Es posible que como consecuencia de esta muerte los miembros de la familia deban asumir nuevas responsabilidades. El miembro de la familia que se había desempeñado como cuidador puede sufrir la disminución de su rol y su responsabilidad de manera tan estresante como un miembro de la familia con nuevas responsabilidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0107__list-item__L193">
+        <source>*Substance use disorder.* A family member may have a substance use disorder involving alcohol or other drugs. The other family members may feel added stress of taking care of the person.</source>
+        <target>*Trastorno por consumo de sustancias tóxicas.* Un miembro de la familia puede tener un trastorno por consumo de sustancias, tales como alcohol o drogas. Los demás miembros de la familia pueden sentir el estrés adicional de tener que cuidar de la persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0108__paragraph__L195">
+        <source>Remember that families can be difficult at times and not everyone will always get along. Keep working on communicating how you feel and what you need from your family members. While your relationship will change with everyone in your family at different times, it is important to keep working on getting along with your family to get through the challenging times.</source>
+        <target>Recuerda que a veces las familias pueden ser difíciles y no todo el mundo se va a llevar bien siempre. Sigue trabajando en comunicar cómo te sientes y qué es lo que necesitas de los miembros de tu familia. Si bien la relación con los miembros de tu familia cambiará en distintos momentos, es importante seguir trabajando en llevarte bien con ellos para poder atravesar los momentos difíciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0109__image-alt__L198">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0110__h3__L203">
+        <source>Career Connection: Marriage and Family Therapist</source>
+        <target>Orientación vocacional: Terapeuta de pareja y familiar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0111__paragraph__L205">
+        <source>A licensed marriage and family therapist (LMFT) counsels people who are straight, gay, young, old, dating, engaged, or married or who want to improve their relationship. A couple seeking counseling may have a specific problem they want to work on or may be experiencing a time of increased stress or transition; perhaps they have financial problems, health issues, or parenting conflicts. The LMFT helps them find solutions and make changes.</source>
+        <target>Un terapeuta de pareja y familiar matriculado atiende a personas que son heterosexuales, gay, jóvenes, mayores, que salen con alguien, comprometidas o casadas o que desean mejorar su relación. Una pareja que busca terapia puede tener un problema específico que quiera resolver, o puede estar atravesando un momento de mayor estrés o de transición; tal vez tienen problemas financieros, de salud o conflictos por la crianza de los hijos. El terapeuta los ayuda a encontrar soluciones y a implementar cambios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0112__paragraph__L207">
+        <source>This career can be emotionally difficult and stressful because of the personal investment in the clients&apos; lives. To become an LMFT, you will need to earn a master&apos;s degree, complete a set amount of experience hours, as established by each state, working as a therapist intern, take and pass a licensing exam, and continue with education as part of the licensure renewal process.</source>
+        <target>Esta carrera puede ser emocionalmente difícil y estresante debido al involucramiento personal en la vida de los pacientes. Para convertirse en terapeuta de pareja y familiar, debes obtener una maestría, completar una cantidad de horas de práctica como pasante según lo establecido por cada estado, luego aprobar un examen que te otorga la matrícula y seguir educándote como parte del proceso de renovación de la matrícula.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0113__h3__L213">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0114__paragraph__L215">
+        <source>Gender roles involve how we are expected to act, speak, and conduct ourselves according to society. Spend some time thinking about the following questions and write a brief response to each. When you have finished, share your answers with a partner. Remember to be respectful of your partner&apos;s opinions.</source>
+        <target>Los roles de género implican cómo se espera que actuemos, hablemos y nos comportemos de acuerdo con la sociedad. Piensa en las siguientes preguntas y escribe una breve respuesta para cada una de ellas. Cuando hayas terminado, comparte tus preguntas con un compañero. Recuerda ser respetuoso de las opiniones de tu compañero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0115__list-item__L217">
+        <source>How does your culture influence your perceptions of gender roles?</source>
+        <target>¿Cómo influye tu cultura en tus percepciones de los roles de género?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0116__paragraph__L218">
+        <source>a. Who or what is the greatest influence from your culture?</source>
+        <target>a. ¿Quién o cuál es la influencia más importante de tu cultura?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0117__paragraph__L219">
+        <source>b. Is the influence valid, or is it time for change? (With culture, different generations may not change with the times, so generational cultural influence is challenged with regard to whether it is still a valid response in today&apos;s society.)</source>
+        <target>b. ¿Es la influencia válida o es hora de cambiar? (Con la cultura, es posible que las diferentes generaciones no cambien con los tiempos, por lo que se cuestiona la influencia cultural generacional con respecto a si sigue siendo una respuesta válida en la sociedad actual).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0118__paragraph__L220">
+        <source>c. Do you agree with the influence your culture has on your perceptions of gender roles?</source>
+        <target>c. ¿Estás de acuerdo con la influencia que tiene tu cultura en tus percepciones de los roles de género?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0119__list-item__L221">
+        <source>How does media influence your perceptions of gender roles?</source>
+        <target>¿Cómo influyen los medios en tus percepciones de los roles de género?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0120__paragraph__L222">
+        <source>a. Who or what is the greatest influence from the media on your perception of gender roles?</source>
+        <target>a. ¿Quién o qué es la mayor influencia de los medios en tu percepción de los roles de género?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0121__paragraph__L223">
+        <source>b. Is the media influence valid? Does it represent the current society you live in, or is it time for change?</source>
+        <target>b. ¿Es válida la influencia de los medios? ¿Representa la sociedad actual en la que vives o es hora de un cambio?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0122__paragraph__L224">
+        <source>c. Do you agree with the influence media have on people&apos;s perceptions of gender roles?</source>
+        <target>c. ¿Estás de acuerdo con la influencia que tienen los medios en las percepciones de las personas con respecto a los roles de género?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0123__list-item__L225">
+        <source>How do important people in your life influence your perceptions of gender roles?</source>
+        <target>¿Cómo influyen las personas importantes de tu vida en tus percepciones de los roles de género?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0124__paragraph__L226">
+        <source>a. Of the important people in your life, who has the greatest influence?</source>
+        <target>a. De las personas importantes de tu vida, ¿quién tiene la mayor influencia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0125__paragraph__L227">
+        <source>b. Do you agree with the influence this person has on your perceptions of gender roles?</source>
+        <target>b. ¿Estás de acuerdo con la influencia que tiene esta persona en tus percepciones de los roles de género?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0126__h3__L233">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0127__paragraph__L235">
+        <source>This lesson focused on analyzing influences. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en analizar influencias. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0128__paragraph__L239">
+        <source>Many cultures have different traditions, customs, and expectations when it comes to gender roles. Using the Accessing Valid and Reliable Resources Skill Cue, find information about gender roles for two other cultures different from your own.</source>
+        <target>Muchas culturas tienen diferentes tradiciones, costumbres y expectativas en lo que respecta a los roles de género. Usando los Pasos para la habilidad de acceder a recursos válidos y confiables, encuentra información sobre los roles de género para otras dos culturas diferentes a la tuya.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0129__paragraph__L243">
+        <source>Getting along with family can be difficult, and conflict is inevitable, especially with siblings. Think of a situation in which you and a sibling had an argument. If you don&apos;t have siblings or you do not argue with your sibling, choose a family member or close friend with whom you have had an argument. Use the Interpersonal Communication Skill Cue to write about how you could resolve your conflict if that same argument happened again. Make sure to include *I* messages and active listening as a part of your response.</source>
+        <target>Llevarse bien con la familia puede ser difícil y el conflicto es inevitable, especialmente con los hermanos. Piensa en una situación en la que discutiste con alguno de tus hermanos. Si no tienes hermanos o no discutes con ellos, elige a un familiar o a un amigo cercano con quien hayas tenido una discusión. Usa los Pasos para la habilidad de comunicación interpersonal para escribir sobre cómo podrías resolver tu conflicto si la misma discusión volviera a ocurrir. Asegúrate de incluir mensajes* *en primera persona y escucha activa como parte de tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0130__h2__L249">
+        <source>Lesson Review: Family Relationships</source>
+        <target>Revisión de la lección: Relaciones familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0131__h3__L251">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0132__list-item__L253">
+        <source>There are many different types of families: never married, blended, grandparents as parents, same-sex parents, childless, nuclear, single parent, multigenerational, extended, adoptive, and foster. All have similarities and differences that make each family type unique.</source>
+        <target>Hay muchos tipos diferentes de familias: de hecho, ensambladas, de abuelos-padres, homoparentales, sin hijos, nucleares, monoparentales, multigeneracionales, ampliadas, adoptivas y familias de acogida. Todas tienen similitudes y diferencias que hacen que cada tipo de familia sea única.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0133__list-item__L254">
+        <source>Sex comprises the biological factors, primarily a person&apos;s reproductive system, that make a person male, female, or intersex at birth. Gender refers to the social norms related to behaviors, attitudes, and roles associated with a particular sex. Gender can be fluid and is often divided into two categories: binary (male or female) and nonbinary (individuals who do not identify exclusively as male or female).</source>
+        <target>El sexo comprende los factores biológicos, principalmente el sistema reproductor, que hace a la persona hombre, mujer, o intersexual al nacer. El género se refiere a las normas sociales relacionadas con las conductas, las actitudes y los roles asociados con un sexo en particular. El género puede ser fluido y a menudo se divide en dos categorías: binario (masculino o femenino) y no binario (individuos que no se identifican exclusivamente como masculino o femenino).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0134__list-item__L255">
+        <source>Gender roles are influenced by our family, culture, media, and society. A child&apos;s family and culture have a primary influence on them. Children soon take on roles of the adults in their family and replicate what they see. As they grow up and mature, children are influenced by gender roles they see in the media and society. People&apos;s environments shape and influence people&apos;s perceptions of gender roles.</source>
+        <target>Los roles de género están influenciados por nuestra familia, nuestra cultura, los medios y la sociedad. La familia y la cultura de un niño tienen una influencia principal en él. Los niños pronto asumen los roles de los adultos en su familia y repiten lo que ven. A medida que crecen y maduran, los niños están influenciados por los roles de género que ven en los medios y la sociedad. Los entornos de las personas dan forma e influyen en las percepciones de las personas con respecto a los roles de género.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0135__list-item__L256">
+        <source>Having a healthy relationship with your guardian results in many benefits such as being able to talk to your guardian openly and honestly about difficult subjects, having a buffer against negative influences, and having a sense of consistency and predictability because you know the rules and expectations of your behavior.</source>
+        <target>Tener una relación saludable con tu tutor genera muchos beneficios tales como poder hablar con él o ella abiertamente y con sinceridad sobre temas difíciles, tener una barrera contra las influencias negativas y tener un sentido de coherencia y previsibilidad porque conoces las reglas y las expectativas de tu conducta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0136__list-item__L257">
+        <source>Having a positive relationship with your siblings increases your ability to make and maintain friendships and also increases your emotional awareness.</source>
+        <target>Tener una relación positiva con tus hermanos aumenta tu capacidad de hacer y conservar amigos y también aumenta tu conciencia emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0137__list-item__L258">
+        <source>Several changes can occur within a family that everyone must learn to adjust to. Families may have to move because a guardian&apos;s job changes, or an illness in the family may require family members to help take care of the person or take on other household responsibilities.</source>
+        <target>En una familia pueden ocurrir varios cambios a los que todos deberán aprender a adaptarse. Las familias pueden tener que mudarse debido a cambios en el trabajo de un tutor, o una enfermedad en la familia puede hacer que los demás miembros tengan que ayudar a cuidar a la persona o tengan que asumir otras responsabilidades domésticas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0138__h3__L260">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0139__list-item__L262">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is less about who you are related to or live with and more about the people whom you include and consider significant to you.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ no tiene tanto que ver con el parentesco o la convivencia sino con las personas que consideras importantes para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0140__list-item__L263">
+        <source>Shelter, food, clothing, and medical care are basic needs everyone needs to survive and are known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_ needs.</source>
+        <target>Vivienda, comida, ropa y atención médica son necesidades básicas que todos necesitan para sobrevivir y se conocen como necesidades \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0141__list-item__L264">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ needs are met when family members feel accepted, supported, and loved by their family.</source>
+        <target>Las necesidades \_\_\_\_\_\_\_\_\_\_\_\_\__ se ven satisfechas cuando los miembros de la familia se sienten aceptados, apoyados y queridos por su familia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0142__list-item__L265">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ needs are supported when family members help you develop self-esteem and confidence in your abilities.</source>
+        <target>Las necesidades \_\_\_\_\_\_\_\_\_\_\_\_\__ se apoyan cuando los miembros de la familia te ayudan a desarrollar autoestima y confianza en tus capacidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0143__list-item__L266">
+        <source>When families have good communication, get along, and respect each other&apos;s rights and individuality, a person&apos;s \_\_\_\_\_\_\_\_\_\_\_\_\_\_ needs are met.</source>
+        <target>Cuando las familias tienen una buena comunicación, se llevan bien y respetan los derechos y la individualidad de cada uno, se satisfacen las necesidades \_\_\_\_\_\_\_\_\_\_\_\_\__ de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0144__list-item__L267">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a rule that guides your behavior as a member of society or of a specific group.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es una regla que guía tu conducta como miembro de la sociedad o de un grupo específico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0145__list-item__L268">
+        <source>The standards you live by and that are shared expectations and rules that guide the behavior of people within a specific culture are called \_\_\_\_\_\_\_\_\_\_\_\_\_\_ norms.</source>
+        <target>Los estándares que te rigen y que son expectativas y reglas compartidas que guían el comportamiento de las personas dentro de una cultura específica se denominan normas \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">268</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0146__list-item__L269">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ socialization is how you learn your gender-related rules, norms, and expectations.</source>
+        <target>La socialización de \_\_\_\_\_\_\_\_\_\_\_\_\__ es la forma en que se aprenden las reglas, normas y expectativas relacionadas con el género.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0147__list-item__L270">
+        <source>How we are expected to act, speak, and conduct ourselves as decided by society is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_ roles.</source>
+        <target>Cómo se espera que actuemos, hablemos y nos comportemos según lo que decide la sociedad se conoce como roles de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0148__list-item__L271">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ refers to the biological and physiological factors of a person&apos;s anatomy (male, female, or intersex) at birth.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ se refiere a las características biológicas y fisiológicas de la anatomía de una persona (varón, mujer o intersexual) al nacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0149__list-item__L272">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ refers to the social norms related to behaviors, attitudes, and roles associated with a particular sex.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ se refiere a las normas sociales relacionadas con las conductas, las actitudes y los roles asociados con un sexo en particular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">272</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0150__list-item__L273">
+        <source>Competition between siblings is referred to as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La competencia entre hermanos se conoce como \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0151__list-item__L274">
+        <source>Emotional \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the ability to recognize and make sense of your own emotions and those of others.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ emocional es la capacidad de reconocer y entender no sólo tus propias emociones sino también las de los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0152__h3__L276">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0153__paragraph__L278">
+        <source>Write a paragraph that explains your family structure. Identify how each family member is connected to you (what relationship you have) and how gender roles influence your family norms.</source>
+        <target>Escribe un párrafo que explique tu estructura familiar. Identifica cómo cada miembro de la familia se relaciona contigo (qué parentesco tienen) y cómo los roles de género influyen en tus normas familiares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">278</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0154__h3__L280">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-2__0155__paragraph__L282">
+        <source>Talk to an adult family member about how when they were growing up, their family may have encountered some of the changes discussed in this lesson or other changes not discussed here. Ask how they adjusted to the changes and what they would do differently if they went through them again. If you have experienced any of the changes to the family in this lesson, discuss with the family member what your experience was like and what you would do differently, if anything.</source>
+        <target>Habla con un miembro adulto de la familia sobre cómo, durante su niñez, su familia pudo haber pasado por algunos de los cambios que se analizan en esta lección u otros cambios que no se analizan aquí. Pregúntale cómo se adaptó a los cambios y qué haría de manera diferente si volviera a pasar por ellos. Si pasaste por alguno de los cambios en la familia que se analizan en esta lección, habla con el miembro de la familia sobre cómo fue tu experiencia y qué harías de manera diferente, en tal caso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-2.md</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

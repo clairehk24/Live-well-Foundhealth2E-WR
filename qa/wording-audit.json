@@ -1,0 +1,1709 @@
+{
+  "method": "Independent Python source extraction and HTML text/emphasis audit; not browser rendering",
+  "chapters": 15,
+  "lessons": 61,
+  "lessonQuestions": 398,
+  "chapterQuestions": 150,
+  "choices": 601,
+  "vocabularyCards": 454,
+  "approvedAlternatives": 153,
+  "coverage": [
+    {
+      "id": "lesson-1-1",
+      "source": "content/es/lessons/lesson-1-1.md",
+      "questions": 8,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-1-2",
+      "source": "content/es/lessons/lesson-1-2.md",
+      "questions": 7,
+      "vocabulary": 11,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-1-3",
+      "source": "content/es/lessons/lesson-1-3.md",
+      "questions": 8,
+      "vocabulary": 8,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-1-4",
+      "source": "content/es/lessons/lesson-1-4.md",
+      "questions": 7,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-1-5",
+      "source": "content/es/lessons/lesson-1-5.md",
+      "questions": 7,
+      "vocabulary": 17,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-1",
+      "sources": [
+        "content/es/lessons/chapter-1-introduction.md",
+        "content/es/lessons/chapter-1-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-2-1",
+      "source": "content/es/lessons/lesson-2-1.md",
+      "questions": 6,
+      "vocabulary": 14,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-2-2",
+      "source": "content/es/lessons/lesson-2-2.md",
+      "questions": 6,
+      "vocabulary": 8,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-2-3",
+      "source": "content/es/lessons/lesson-2-3.md",
+      "questions": 6,
+      "vocabulary": 5,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-2-4",
+      "source": "content/es/lessons/lesson-2-4.md",
+      "questions": 7,
+      "vocabulary": 9,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-2",
+      "sources": [
+        "content/es/lessons/chapter-2-introduction.md",
+        "content/es/lessons/chapter-2-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-3-1",
+      "source": "content/es/lessons/lesson-3-1.md",
+      "questions": 5,
+      "vocabulary": 3,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-3-2",
+      "source": "content/es/lessons/lesson-3-2.md",
+      "questions": 5,
+      "vocabulary": 5,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-3-3",
+      "source": "content/es/lessons/lesson-3-3.md",
+      "questions": 6,
+      "vocabulary": 7,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-3",
+      "sources": [
+        "content/es/lessons/chapter-3-introduction.md",
+        "content/es/lessons/chapter-3-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-4-1",
+      "source": "content/es/lessons/lesson-4-1.md",
+      "questions": 7,
+      "vocabulary": 18,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-4-2",
+      "source": "content/es/lessons/lesson-4-2.md",
+      "questions": 7,
+      "vocabulary": 9,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-4-3",
+      "source": "content/es/lessons/lesson-4-3.md",
+      "questions": 7,
+      "vocabulary": 9,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-4-4",
+      "source": "content/es/lessons/lesson-4-4.md",
+      "questions": 8,
+      "vocabulary": 15,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-4-5",
+      "source": "content/es/lessons/lesson-4-5.md",
+      "questions": 7,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-4",
+      "sources": [
+        "content/es/lessons/chapter-4-introduction.md",
+        "content/es/lessons/chapter-4-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-5-1",
+      "source": "content/es/lessons/lesson-5-1.md",
+      "questions": 6,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-5-2",
+      "source": "content/es/lessons/lesson-5-2.md",
+      "questions": 5,
+      "vocabulary": 10,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-5-3",
+      "source": "content/es/lessons/lesson-5-3.md",
+      "questions": 7,
+      "vocabulary": 8,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-5-4",
+      "source": "content/es/lessons/lesson-5-4.md",
+      "questions": 5,
+      "vocabulary": 8,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-5-5",
+      "source": "content/es/lessons/lesson-5-5.md",
+      "questions": 6,
+      "vocabulary": 1,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-5",
+      "sources": [
+        "content/es/lessons/chapter-5-introduction.md",
+        "content/es/lessons/chapter-5-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-6-1",
+      "source": "content/es/lessons/lesson-6-1.md",
+      "questions": 5,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-6-2",
+      "source": "content/es/lessons/lesson-6-2.md",
+      "questions": 6,
+      "vocabulary": 23,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-6-3",
+      "source": "content/es/lessons/lesson-6-3.md",
+      "questions": 8,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-6-4",
+      "source": "content/es/lessons/lesson-6-4.md",
+      "questions": 6,
+      "vocabulary": 9,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-6",
+      "sources": [
+        "content/es/lessons/chapter-6-introduction.md",
+        "content/es/lessons/chapter-6-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-7-1",
+      "source": "content/es/lessons/lesson-7-1.md",
+      "questions": 5,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-7-2",
+      "source": "content/es/lessons/lesson-7-2.md",
+      "questions": 5,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-7-3",
+      "source": "content/es/lessons/lesson-7-3.md",
+      "questions": 7,
+      "vocabulary": 10,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-7-4",
+      "source": "content/es/lessons/lesson-7-4.md",
+      "questions": 7,
+      "vocabulary": 7,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-7-5",
+      "source": "content/es/lessons/lesson-7-5.md",
+      "questions": 6,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-7",
+      "sources": [
+        "content/es/lessons/chapter-7-introduction.md",
+        "content/es/lessons/chapter-7-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-8-1",
+      "source": "content/es/lessons/lesson-8-1.md",
+      "questions": 6,
+      "vocabulary": 3,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-8-2",
+      "source": "content/es/lessons/lesson-8-2.md",
+      "questions": 6,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-8-3",
+      "source": "content/es/lessons/lesson-8-3.md",
+      "questions": 5,
+      "vocabulary": 3,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-8-4",
+      "source": "content/es/lessons/lesson-8-4.md",
+      "questions": 5,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-8",
+      "sources": [
+        "content/es/lessons/chapter-8-introduction.md",
+        "content/es/lessons/chapter-8-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-9-1",
+      "source": "content/es/lessons/lesson-9-1.md",
+      "questions": 12,
+      "vocabulary": 12,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-9-2",
+      "source": "content/es/lessons/lesson-9-2.md",
+      "questions": 8,
+      "vocabulary": 9,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-9-3",
+      "source": "content/es/lessons/lesson-9-3.md",
+      "questions": 6,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-9-4",
+      "source": "content/es/lessons/lesson-9-4.md",
+      "questions": 9,
+      "vocabulary": 11,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-9",
+      "sources": [
+        "content/es/lessons/chapter-9-introduction.md",
+        "content/es/lessons/chapter-9-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-10-1",
+      "source": "content/es/lessons/lesson-10-1.md",
+      "questions": 7,
+      "vocabulary": 9,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-10-2",
+      "source": "content/es/lessons/lesson-10-2.md",
+      "questions": 5,
+      "vocabulary": 5,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-10-3",
+      "source": "content/es/lessons/lesson-10-3.md",
+      "questions": 4,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-10-4",
+      "source": "content/es/lessons/lesson-10-4.md",
+      "questions": 5,
+      "vocabulary": 3,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-10-5",
+      "source": "content/es/lessons/lesson-10-5.md",
+      "questions": 7,
+      "vocabulary": 11,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-10",
+      "sources": [
+        "content/es/lessons/chapter-10-introduction.md",
+        "content/es/lessons/chapter-10-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-11-1",
+      "source": "content/es/lessons/lesson-11-1.md",
+      "questions": 12,
+      "vocabulary": 12,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-11-2",
+      "source": "content/es/lessons/lesson-11-2.md",
+      "questions": 5,
+      "vocabulary": 3,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-11-3",
+      "source": "content/es/lessons/lesson-11-3.md",
+      "questions": 6,
+      "vocabulary": 7,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-11",
+      "sources": [
+        "content/es/lessons/chapter-11-introduction.md",
+        "content/es/lessons/chapter-11-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-12-1",
+      "source": "content/es/lessons/lesson-12-1.md",
+      "questions": 8,
+      "vocabulary": 9,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-12-2",
+      "source": "content/es/lessons/lesson-12-2.md",
+      "questions": 6,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-12-3",
+      "source": "content/es/lessons/lesson-12-3.md",
+      "questions": 5,
+      "vocabulary": 2,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-12",
+      "sources": [
+        "content/es/lessons/chapter-12-introduction.md",
+        "content/es/lessons/chapter-12-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-13-1",
+      "source": "content/es/lessons/lesson-13-1.md",
+      "questions": 8,
+      "vocabulary": 7,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-13-2",
+      "source": "content/es/lessons/lesson-13-2.md",
+      "questions": 10,
+      "vocabulary": 14,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-13-3",
+      "source": "content/es/lessons/lesson-13-3.md",
+      "questions": 4,
+      "vocabulary": 2,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-13-4",
+      "source": "content/es/lessons/lesson-13-4.md",
+      "questions": 6,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-13",
+      "sources": [
+        "content/es/lessons/chapter-13-introduction.md",
+        "content/es/lessons/chapter-13-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-14-1",
+      "source": "content/es/lessons/lesson-14-1.md",
+      "questions": 6,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-14-2",
+      "source": "content/es/lessons/lesson-14-2.md",
+      "questions": 8,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-14-3",
+      "source": "content/es/lessons/lesson-14-3.md",
+      "questions": 7,
+      "vocabulary": 6,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-14-4",
+      "source": "content/es/lessons/lesson-14-4.md",
+      "questions": 7,
+      "vocabulary": 9,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-14",
+      "sources": [
+        "content/es/lessons/chapter-14-introduction.md",
+        "content/es/lessons/chapter-14-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    },
+    {
+      "id": "lesson-15-1",
+      "source": "content/es/lessons/lesson-15-1.md",
+      "questions": 7,
+      "vocabulary": 8,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-15-2",
+      "source": "content/es/lessons/lesson-15-2.md",
+      "questions": 5,
+      "vocabulary": 4,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "lesson-15-3",
+      "source": "content/es/lessons/lesson-15-3.md",
+      "questions": 5,
+      "vocabulary": 7,
+      "checked": [
+        "title",
+        "review heading",
+        "prompts",
+        "primary answers",
+        "alternatives",
+        "HTML text and emphasis",
+        "vocabulary labels and definitions",
+        "audio mapping"
+      ]
+    },
+    {
+      "id": "chapter-15",
+      "sources": [
+        "content/es/lessons/chapter-15-introduction.md",
+        "content/es/lessons/chapter-15-review.md"
+      ],
+      "chapterQuestions": 10,
+      "checked": [
+        "TOC title",
+        "review heading",
+        "directions",
+        "questions",
+        "choices",
+        "HTML text and emphasis",
+        "answer associations in validate.mjs",
+        "Spanish video in validate.mjs"
+      ]
+    }
+  ],
+  "sourceDifferences": [
+    {
+      "source": "content/es/lessons/chapter-1-review.md:H1",
+      "text": "Capítulo 1 Revisión: Entender mi salud",
+      "otherSource": "content/es/toc.json:chapter-1-review.title",
+      "otherText": "Entender mi salud — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-2.md:15",
+      "text": "advocacy",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 15 term_es",
+      "otherText": "apoyo",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-2.md:17",
+      "text": "mala información",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 281 term_es",
+      "otherText": "información errónea",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-2.md:19",
+      "text": "alfabetización en salud",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 216 term_es",
+      "otherText": "conocimientos sobre la salud",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-2.md:20",
+      "text": "metas a largo plazo",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 262 term_es",
+      "otherText": "meta a largo plazo",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-2.md:24",
+      "text": "metas a corto plazo",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 389 term_es",
+      "otherText": "meta a corto plazo",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-3.md:16",
+      "text": "anticuerpos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 30 term_es",
+      "otherText": "anticuerpo",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-3.md:17",
+      "text": "bacterias",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 42 term_es",
+      "otherText": "bacteria",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-4.md:15",
+      "text": "contagiosa",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 97 term_es",
+      "otherText": "contagioso",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-4.md:16",
+      "text": "hongos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 186 term_es",
+      "otherText": "hongo",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-1-4.md:19",
+      "text": "toxinas",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 439 term_es",
+      "otherText": "toxina",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-2-review.md:H1",
+      "text": "Capítulo 2 Revisión: Salud personal y del consumidor",
+      "otherSource": "content/es/toc.json:chapter-2-review.title",
+      "otherText": "Salud personal y del consumidor — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-2-3.md:18",
+      "text": "privado de sueño",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 398 term_es",
+      "otherText": "privado del sueño",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-3-review.md:H1",
+      "text": "Capítulo 3 Revisión: Equidad en salud y salud pública",
+      "otherSource": "content/es/toc.json:chapter-3-review.title",
+      "otherText": "Equidad en salud y salud pública — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-3-1.md:15",
+      "text": "disparidades de salud",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 214 term_es",
+      "otherText": "disparidad de salud",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-3-3.md:16",
+      "text": "epidemiólogos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 154 term_es",
+      "otherText": "epidemiólogo",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-4-review.md:H1",
+      "text": "Capítulo 4 Revisión: La alimentación y tu salud",
+      "otherSource": "content/es/toc.json:chapter-4-review.title",
+      "otherText": "La alimentación y tu salud — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:16",
+      "text": "calorías",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 65 term_es",
+      "otherText": "caloría",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:17",
+      "text": "carbohidratos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 67 term_es",
+      "otherText": "carbohidrato",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:18",
+      "text": "proteínas completas",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 89 term_es",
+      "otherText": "proteína completa",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:20",
+      "text": "grasas",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 164 term_es",
+      "otherText": "grasa",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:22",
+      "text": "proteínas incompletas",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 240 term_es",
+      "otherText": "proteína incompleta",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:25",
+      "text": "bebidas no nutritivas",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 301 term_es",
+      "otherText": "bebida no nutritiva",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:26",
+      "text": "nutrientes",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 304 term_es",
+      "otherText": "nutriente",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:27",
+      "text": "bebidas nutritivas",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 306 term_es",
+      "otherText": "bebida nutritiva",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-1.md:31",
+      "text": "alimentos integrales",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 465 term_es",
+      "otherText": "alimento integral",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-4.md:26",
+      "text": "prebióticos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 337 term_es",
+      "otherText": "prebiótico",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-4-4.md:27",
+      "text": "probióticos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 342 term_es",
+      "otherText": "probiótico",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-5-review.md:H1",
+      "text": "Capítulo 5 Revisión: Manejo de una buena nutrición",
+      "otherSource": "content/es/toc.json:chapter-5-review.title",
+      "otherText": "Manejo de una buena nutrición — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-5-2.md:21",
+      "text": "alimentos genéticamente modificados",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 195 term_es",
+      "otherText": "alimento genéticamente modificado",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-5-2.md:24",
+      "text": "pesticidas",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 325 term_es",
+      "otherText": "pesticida",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-5-4.md:17",
+      "text": "trastornos alimentarios",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 134 term_es",
+      "otherText": "trastorno alimentario",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-6-review.md:H1",
+      "text": "Capítulo 6 Revisión: Mantenerse activo y saludable",
+      "otherSource": "content/es/toc.json:chapter-6-review.title",
+      "otherText": "Mantenerse activo y saludable — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-6-2.md:15",
+      "text": "músculos cardíacos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 70 term_es",
+      "otherText": "músculo cardíaco",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-6-2.md:22",
+      "text": "articulaciones",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 253 term_es",
+      "otherText": "articulación",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-6-2.md:29",
+      "text": "escala de índice de esfuerzo percibido (RPE)",
+      "otherSource": "content/es/vocab-card-labels.json:6.2.rating of perceived exertion (RPE) scale",
+      "otherText": "escala de índice de esfuerzo percibido",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-6-2.md:34",
+      "text": "músculos lisos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 401 term_es",
+      "otherText": "músculo liso",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-6-3.md:17",
+      "text": "deportes duales",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 132 term_es",
+      "otherText": "deporte dual",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-6-3.md:18",
+      "text": "deportes individuales",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 241 term_es",
+      "otherText": "deporte individual",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-6-3.md:19",
+      "text": "deportes en equipo",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 429 term_es",
+      "otherText": "deporte en equipo",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-7-review.md:H1",
+      "text": "Capítulo 7 Revisión: Bienestar emocional",
+      "otherSource": "content/es/toc.json:chapter-7-review.title",
+      "otherText": "Bienestar emocional — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-7-5.md:15",
+      "text": "costumbres",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 102 term_es",
+      "otherText": "costumbre",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-7-5.md:18",
+      "text": "rituales",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 363 term_es",
+      "otherText": "ritual",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-8-review.md:H1",
+      "text": "Capítulo 8 Revisión: Salud mental",
+      "otherSource": "content/es/toc.json:chapter-8-review.title",
+      "otherText": "Salud mental — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-8-2.md:16",
+      "text": "trastornos de ansiedad",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 34 term_es",
+      "otherText": "trastorno de ansiedad",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-8-3.md:16",
+      "text": "trastornos del estado de ánimo",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 284 term_es",
+      "otherText": "trastorno del estado de ánimo",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-9-review.md:H1",
+      "text": "Capítulo 9 Revisión: Relaciones y salud social",
+      "otherSource": "content/es/toc.json:chapter-9-review.title",
+      "otherText": "Relaciones y salud social — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-9-1.md:19",
+      "text": "relaciones saludables",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 218 term_es",
+      "otherText": "relación saludable",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-9-1.md:23",
+      "text": "relaciones",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 355 term_es",
+      "otherText": "relación",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-9-2.md:15",
+      "text": "normas culturales",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 101 term_es",
+      "otherText": "norma cultural",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-10-review.md:H1",
+      "text": "Capítulo 10 Revisión Violencia y conflicto",
+      "otherSource": "content/es/toc.json:chapter-10-review.title",
+      "otherText": "Violencia y conflicto — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/chapter-11-review.md:H1",
+      "text": "Capítulo 11 Revisión: Alcohol",
+      "otherSource": "content/es/toc.json:chapter-11-review.title",
+      "otherText": "Alcohol — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-11-1.md:16",
+      "text": "consumo excesivo",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 49 term_es",
+      "otherText": "consumo excesivo de alcohol",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-11-1.md:17",
+      "text": "contenido de alcohol en sangre (BAC)",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 53 term_es",
+      "otherText": "contenido de alcohol en sangre (en inglés BAC)",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-11-1.md:21",
+      "text": "trastorno del espectro alcohólico fetal (TEAF)",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 167 term_es",
+      "otherText": "trastornos del espectro alcohólico fetal (TEAF)",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-11-1.md:24",
+      "text": "menor en posesión (MIP)",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 280 term_es",
+      "otherText": "menor en posesión (en inglés MIP)",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-11-1.md:25",
+      "text": "consumo moderado",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 282 term_es",
+      "otherText": "beber con moderación",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-12-review.md:H1",
+      "text": "Capítulo 12 Revisión: Tabaco y cigarrillos electrónicos",
+      "otherSource": "content/es/toc.json:chapter-12-review.title",
+      "otherText": "Tabaco y cigarrillos electrónicos — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-12-2.md:16",
+      "text": "Administración de Alimentos y Medicamentos",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 177 term_es",
+      "otherText": "Administración de Alimentos y Medicamentos (Food and Drug Administration—FDA)",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/lesson-12-3.md:16",
+      "text": "terapia de reemplazo de nicotina",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 298 term_es",
+      "otherText": "terapia de reemplazo de nicotina (en inglés NRT)",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-13-review.md:H1",
+      "text": "Capítulo 13 Revisión: Drogas legales e ilegales",
+      "otherSource": "content/es/toc.json:chapter-13-review.title",
+      "otherText": "Drogas legales e ilegales — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/chapter-14-review.md:H1",
+      "text": "Capítulo 14 Revisión: Prevención de lesiones, seguridad y primeros auxilios",
+      "otherSource": "content/es/toc.json:chapter-14-review.title",
+      "otherText": "Prevención de lesiones, seguridad y primeros auxilios — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    },
+    {
+      "source": "content/es/lessons/lesson-14-3.md:19",
+      "text": "software malicioso",
+      "otherSource": "content/data/health_glossary_bilingual.xlsx:sheet1 row 266 term_es",
+      "otherText": "software malicioso (malware)",
+      "handling": "Retained IWT glossary/override card label, as its renderer does. Neither source changed; wording decision pending."
+    },
+    {
+      "source": "content/es/lessons/chapter-15-review.md:H1",
+      "text": "Capítulo 15 Revisión: Salud ambiental",
+      "otherSource": "content/es/toc.json:chapter-15-review.title",
+      "otherText": "Salud ambiental — Revisión del capítulo",
+      "handling": "Retained IWT parser selection of TOC title. Markdown heading remains unchanged in snapshot; decision pending if a different display title is wanted."
+    }
+  ],
+  "discrepancies": []
+}

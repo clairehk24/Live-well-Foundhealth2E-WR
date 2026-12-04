@@ -1,0 +1,880 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-4-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-4-3__0001__h1__L7">
+        <source>LESSON 4.3: Tips and Tools for Eating Well</source>
+        <target>LECCIÓN 4.3: Consejos y herramientas para comer bien</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0004__list-item__L15">
+        <source>adequacy</source>
+        <target>adecuación nutricional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0005__list-item__L16">
+        <source>balance</source>
+        <target>equilibrio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0006__list-item__L17">
+        <source>biased information</source>
+        <target>información sesgada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0007__list-item__L18">
+        <source>diet</source>
+        <target>dieta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0008__list-item__L19">
+        <source>Dietary Guidelines for Americans</source>
+        <target>Pautas Alimentarias para Estadounidenses</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0009__list-item__L20">
+        <source>dietitian</source>
+        <target>dietista</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0010__list-item__L21">
+        <source>moderation</source>
+        <target>moderación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0011__list-item__L22">
+        <source>nutrition facts label</source>
+        <target>etiqueta de información nutricional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0012__list-item__L23">
+        <source>variety</source>
+        <target>variedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0013__h3__L25">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0014__paragraph__L27">
+        <source>A healthy diet can come in many forms if it follows a few basic key ideas like balance, variety, moderation, and adequacy, and if it follows general guidelines for calorie and nutrient intake.</source>
+        <target>Una dieta saludable puede adoptar muchas formas si sigue algunas ideas clave básicas como equilibrio, variedad, moderación y adecuación y si sigue las pautas generales para la ingesta de calorías y nutrientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0015__h3__L29">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0016__list-item__L31">
+        <source>Explain the four keys to a healthy diet.</source>
+        <target>Explicar las cuatro claves para una dieta saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0017__list-item__L32">
+        <source>Explain what biased information is.</source>
+        <target>Explicar qué es la información sesgada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0018__list-item__L33">
+        <source>Demonstrate the ability to read a nutrition facts label.</source>
+        <target>Demostrar la capacidad de leer una etiqueta de información nutricional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0019__list-item__L34">
+        <source>Explain how to use the Dietary Guidelines for Americans to plan a healthy diet.</source>
+        <target>Explicar cómo utilizar las Pautas Alimentarias para Estadounidenses para planificar una dieta saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0020__list-item__L35">
+        <source>Demonstrate how to access valid and reliable nutrition information.</source>
+        <target>Demostrar cómo acceder a información nutricional válida y confiable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0021__h3__L37">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0022__paragraph__L39">
+        <source>Healthy Living Skills: Decision Making (Responsible Decision Making)</source>
+        <target>Habilidades para una vida saludable: Tomar decisiones (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0023__h3__L41">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0024__paragraph__L43">
+        <source>How often do you read a food label when you are choosing what to eat? Have you ever asked to see the nutrition information when eating at a restaurant? Why do you think you do or do not use these tools to help you make decisions?</source>
+        <target>¿Con qué frecuencia lees la etiqueta de un alimento cuando eliges qué comer? ¿Alguna vez has pedido ver la información nutricional al comer en un restaurante? ¿Por qué crees que utilizas o no estas herramientas para ayudarte a tomar decisiones?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0025__h3__L45">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0026__paragraph__L47">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0027__h2__L51">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0028__paragraph__L55">
+        <source>**Samantha** is always looking for information about how to eat. Her friends tease her because she seems to change her beliefs and her diet all the time. Last year, she was eating paleo because she thought eating lots of meat and protein was the best choice. Now Sam is a vegetarian. She used to avoid all bread and potatoes too, but now she eats potatoes all the time since she doesn&apos;t eat meat. Yesterday she told her friend Raul that she is thinking about adding cold-water fish to her diet because she heard fish oil is healthy. Raul just shook his head and asked Sam, &quot;Why don&apos;t you just eat a balanced diet?&quot; Have you ever noticed that nutrition advice doesn&apos;t always make sense? Who do you think has a healthier understanding of nutrition, Sam or Raul? Learning how to find trustworthy nutrition information is important.</source>
+        <target>Samantha siempre está buscando información sobre cómo comer. Sus amigos se burlan de ella porque parece cambiar sus creencias y su dieta todo el tiempo. El año pasado seguía una dieta paleo porque pensaba que comer mucha carne y proteínas era la mejor opción. Ahora Sam es vegetariana. También solía evitar todo el pan y las papas, pero ahora come papas todo el tiempo porque no come carne. Ayer le dijo a su amigo Raúl que está pensando en agregar pescados de agua fría a su dieta porque escuchó que el aceite de pescado es saludable. Raúl simplemente negó con la cabeza y le preguntó a Sam: &quot;¿Por qué no sigues una dieta balanceada?&quot; ¿Has notado alguna vez que los consejos sobre nutrición no siempre tienen sentido? ¿Quién crees que tiene un concepto más saludable de la nutrición, Sam o Raúl? Aprender a encontrar información nutricional confiable es importante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0029__h2__L59">
+        <source>Building a Healthy Diet</source>
+        <target>Desarrollar una dieta saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0030__paragraph__L61">
+        <source>There is more than one way to eat healthy. You and your friends may like different types of foods and may eat meals that seem different from each other. The combinations of nutrients you eat and the way you eat is called your **diet**. While your diet may differ from that of your friends, some things are common to all healthy diets. You can think of **balance**, **variety**, **moderation**, and **adequacy** as the four keys to unlocking a healthy diet (see figure 4.15).</source>
+        <target>Hay más de una forma de comer sano. A ti y a tus amigos les pueden gustar diferentes tipos de alimentos y pueden comer comidas que parecen diferentes entre sí. La combinación de nutrientes que consumes y la forma en que comes se llama **dieta**. Si bien tu dieta puede diferir de la de tus amigos, algunas cosas son comunes a todas las dietas saludables. Puedes pensar en **equilibrio**, **variedad**, **moderación** y **adecuación** como las cuatro claves para seguir una dieta saludable (figura 4.15).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0031__image-alt__L65">
+        <source>Four-panel illustrated diagram showing the four keys to a healthy diet, each numbered and labeled. 1 — Balanced: A diet has balance if it has enough carbohydrate, fat, and protein in it to meet your body&apos;s needs. 2 — Varied: A diet has variety if it has lots of different foods in it. Even if you ate fruits and vegetables every day your diet would not be varied if you ate the same two fruits and the same two vegetables your entire life. 3 — Moderate: Not eating too much of one thing is the idea of moderation. You want to eat the right amount of calories (not too many), the right amounts of carbohydrates, fats, and proteins (not too much of one and not enough of another), and the right combination of vitamins and minerals in your diet. You can also think of moderation as telling you that it is okay to eat desserts or other treats if you only do it some of the time. 4 — Adequate: Your diet has adequacy if you get enough calories and enough nutrients to stay healthy. If your diet is not adequate you may not have enough energy to do daily tasks, and your health may suffer from diseases related to poor nutrition like osteoporosis.</source>
+        <target>Diagrama ilustrado de cuatro paneles que muestra las cuatro claves para una dieta saludable, cada una numerada y etiquetada. 1 — Equilibrada: Una dieta es equilibrada si incluye suficientes carbohidratos, grasas y proteínas para satisfacer las necesidades de tu organismo. 2 — Variada: Una dieta tiene variedad si contiene muchos alimentos diferentes. Aunque comieras frutas y verduras todos los días, tu dieta no sería variada si comieras las mismas dos frutas y las mismas dos verduras toda tu vida. 3 — Moderada: No comer demasiado de una cosa es la idea de la moderación. Debes incorporar la cantidad adecuada de calorías (no demasiadas), la cantidad adecuada de carbohidratos, grasas y proteínas (no demasiado de uno y poco de otro), y la combinación correcta de vitaminas y minerales en tu dieta. También puedes pensar en la moderación como algo que te dice que está bien comer postres o alguna golosina si solo lo haces algunas veces. 4 — Adecuada: Tu dieta es adecuada si incorporas suficientes calorías y nutrientes para mantenerte saludable. Si tu dieta no es adecuada podrías no tener suficiente energía para realizar las tareas diarias y tu salud podría sufrir enfermedades relacionadas con la mala nutrición, como la osteoporosis.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0032__figure-caption__L67">
+        <source>Figure 4.15 The four keys to a healthy diet.</source>
+        <target>Figura 4.15 Las cuatro claves para una dieta saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0033__h2__L71">
+        <source>Accessing and Using Nutrition Information</source>
+        <target>Acceso y uso de información nutricional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0034__paragraph__L73">
+        <source>The Internet is filled with information about nutrition, some of which is biased or wrong. **Biased information** is based on feelings and opinions more than on facts alone. Biased information sometimes uses only part of a fact and does not tell you the full story. Several websites want to sell you products like vitamin and mineral supplements and often misuse information to get you to buy the product. These profit-driven websites are more interested in making money than in helping you be healthy. However, there are other sources of information that provide more valid and reliable information.</source>
+        <target>Internet está lleno de información sobre nutrición, parte de la cual es sesgada o errónea. La **información sesgada** se basa en sentimientos y opiniones más que solo en hechos. La información sesgada a veces utiliza solo una parte de un hecho y no te cuenta la historia completa. Varios sitios web quieren venderte productos como suplementos vitamínicos o minerales y a menudo hacen un mal uso de la información para hacer que compres el producto. Estos sitios con fines de lucro están más interesados en ganar dinero que en ayudarte a estar saludable. No obstante, existen otras fuentes de información que brindan datos más válidos y confiables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0035__h3__L75">
+        <source>Dietary Guidelines for Americans</source>
+        <target>Pautas Alimentarias para Estadounidenses</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0036__paragraph__L77">
+        <source>The **Dietary Guidelines for Americans** help us understand what we need to do to eat healthy (see figure 4.16). These guidelines are updated every five years:</source>
+        <target>Las **Pautas Alimentarias para Estadounidenses** nos ayudan a comprender lo que debemos hacer para comer de manera saludable (figura 4.16). Estas pautas se actualizan cada cinco años:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0037__list-item__L79">
+        <source>Follow a healthy dietary pattern at every life stage.</source>
+        <target>Sigue un patrón de dieta saludable en cada etapa de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0038__list-item__L80">
+        <source>Customize and enjoy nutrient-dense food and beverage choices to reflect personal preferences, cultural traditions, and budgetary considerations.</source>
+        <target>Personaliza y disfruta de opciones de alimentos y bebidas ricos en nutrientes que reflejen tus preferencias personales, tradiciones culturales y consideraciones presupuestarias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0039__list-item__L81">
+        <source>Focus on meeting food group needs with nutrient-dense foods and beverages, and stay within calorie limits.</source>
+        <target>Concéntrate en cubrir las necesidades de los grupos alimentarios con comidas y bebidas ricas en nutrientes y mantente dentro de los límites calóricos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0040__list-item__L82">
+        <source>Limit foods and beverages higher in added sugars, saturated fat, and sodium, and limit alcoholic beverages.</source>
+        <target>Limita alimentos y bebidas con altos contenidos de azúcares agregados, grasas saturadas y sodio y limita las bebidas alcohólicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0041__image-alt__L86">
+        <source>Illustrated timeline graphic showing figures at various life stages moving from Birth on the left to Adult on the right, with the central label &quot;Eat healthy at all stages of life.&quot; Four callout labels describe the key ideas in the 2025-2030 Dietary Guidelines for Americans: Follow a healthy dietary pattern at every life stage; Customize and enjoy nutrient-dense food and beverage choices to reflect personal preferences, cultural traditions, and budgetary considerations; Focus on meeting food group needs with nutrient-dense foods and beverages, and stay within calorie limits; Limit foods and beverages higher in added sugars, saturated fat, and sodium, and limit alcoholic beverages.</source>
+        <target>Gráfico cronológico ilustrado que muestra figuras en diferentes etapas de la vida, desde el nacimiento a la izquierda hasta la edad adulta a la derecha, con la etiqueta central &quot;Come sano en todas las etapas de la vida&quot;. Cuatro etiquetas destacadas describen las ideas clave de las Guías Alimentarias para los Estadounidenses 2025-2030: Sigue un patrón de dieta saludable en todas las etapas de la vida; Personaliza y disfruta de opciones de alimentos y bebidas ricos en nutrientes que reflejen tus preferencias personales, tradiciones culturales y consideraciones presupuestarias; Concéntrate en cubrir las necesidades de los grupos de alimentos con alimentos y bebidas ricos en nutrientes y mantente dentro de los límites calóricos; Limita los alimentos y bebidas con alto contenido de azúcares añadidos, grasas saturadas y sodio, y limita las bebidas alcohólicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0042__figure-caption__L88">
+        <source>Figure 4.16 Key ideas in the 2025-2030 Dietary Guidelines for Americans.</source>
+        <target>Figura 4.16 Ideas clave de las Pautas Alimentarias para Estadounidenses 2025-2030.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0043__h3__L92">
+        <source>Reading Food Labels</source>
+        <target>Leer las etiquetas de los alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0044__paragraph__L94">
+        <source>Another great tool you can use to choose healthy foods is the **nutrition facts label**, which is found on all food products. This label provides you with important nutrition information (see figure 4.17). The label can help you make healthy choices by showing exactly what is inside the package, such as the amount of protein, fiber, and vitamins a food has. The information is based on a standard 2,000 kcal diet and is intended to serve as a guide when making food choices. For example, when reading the label, pay close attention to the serving size and the added sugars section. The guidelines recommend that one meal should contain no more than 10 grams of added sugars.</source>
+        <target>Otra gran herramienta que puedes utilizar para elegir alimentos saludables es la **etiqueta de información nutricional** que se encuentra en todos los productos alimentarios. Esta etiqueta te brinda información nutricional importante (figura 4.17). La etiqueta puede ayudarte a tomar decisiones saludables al mostrar exactamente qué hay dentro del paquete, como la cantidad de proteína, fibra y vitaminas que contiene un alimento. La información se basa en una dieta estándar de 2000 calorías y está pensada para servir como guía al momento de elegir alimentos. Por ejemplo, al leer la etiqueta, presta mucha atención al tamaño de la porción y a la sección de azúcares añadidos. Las recomendaciones indican que una comida no debe contener más de 10 gramos de azúcares añadidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0045__image-alt__L98">
+        <source>Annotated nutrition facts label with seven explanatory callouts. The label shows: 4 servings per container; Serving size 1 1/2 cup (208g); Calories 240 per serving; Total Fat 4g (5% DV); Saturated Fat 1.5g (8% DV); Trans Fat 0g; Cholesterol 5mg (2% DV); Sodium 430mg (19% DV); Total Carbohydrate 46g (17% DV); Dietary Fiber 7g (25% DV); Total Sugars 4g including 2g Added Sugars; Protein 11g; Vitamin D 2mcg (10%); Calcium 260mg (20%); Iron 6mg (35%); Potassium 240mg (6%). Callouts explain: Serving size — shows how much of this food is normally eaten; it is not a recommendation but is designed to be realistic and used to compare similar products. Servings per container — shows the total number of servings in the entire package; some packages are single servings and others have many. % Daily Value (%DV) — shows how much each nutrient listed contributes to the daily diet; 5% DV or less is considered low and 20% or more is considered high. Calories — tells you how many total calories are in one serving; if you eat the whole container you have eaten more calories than shown. Added sugars — all labels are required to list added sugars; try not to have more than 10% of your total daily calories come from added sugars. Vitamin D and potassium — required on the label because many Americans do not get the recommended amounts. Ingredients list — not part of the Nutrition Facts label but also a helpful tool; ingredients are listed by weight with the most common ingredient listed first; some people use it to eat a clean diet with as few added chemicals and preservatives as possible.</source>
+        <target>Etiqueta de información nutricional con siete explicaciones adicionales. La etiqueta muestra: 4 porciones por envase; Tamaño de la porción 1 1/2 taza (208 g); Calorías 240 por porción; Grasa total 4 g (5 % VD); Grasa saturada 1.5 g (8 % VD); Grasas trans 0 g; Colesterol 5 mg (2 % VD); Sodio 430 mg (19 % VD); Carbohidratos totales 46 g (17 % VD); Fibra dietética 7 g (25 % VD); Azúcares totales 4 g, incluidos 2 g de azúcares agregados; Proteína 11 g; Vitamina D 2 mcg (10 %); Calcio 260 mg (20 %); Hierro 6 mg (35 %); Potasio 240 mg (6 %). Las leyendas explican: Tamaño de la porción — indica qué cantidad de este alimento se come normalmente; el tamaño de la porción no es una recomendación; está diseñado para ser realista; puedes usar esta sección para comparar productos similares. Porciones por envase — indica la cantidad total de porciones en todo el envase o recipiente; algunos paquetes son porciones individuales y otros contienen varias. % Valor Diario (%VD) — muestra cuánto contribuye cada nutriente listado a la dieta diaria; 5% VD o menos se considera bajo y 20% o más se considera alto. Calorías — indica cuántas calorías totales hay en una porción de ese alimento; recuerda que, si hay más de una porción en el envase y comes todo el contenido, has consumido más calorías de las que se indican aquí. Azúcares agregados — todas las etiquetas deben indicar la cantidad de azúcares agregados que contiene el producto; procura que no más del 10% de tus calorías diarias totales provengan de azúcares añadidos. Vitamina D y Potasio — se debe indicar en la etiqueta ya que muchos estadounidenses no ingieren las cantidades recomendadas. Lista de ingredientes — no es parte de la etiqueta de información nutricional, pero también es una herramienta útil; los ingredientes se detallan por peso, el ingrediente que es más común se detalla primero; algunas personas usan la lista de ingredientes para comer una dieta “limpia” con la menor cantidad posible de sustancias químicas y conservantes agregados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0046__figure-caption__L100">
+        <source>Figure 4.17 The nutrition facts label is a valid source of nutrition information.</source>
+        <target>Figura 4.17 La etiqueta de información nutricional es una fuente válida de información nutricional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0047__paragraph__L104">
+        <source>The ingredients list is another valuable tool. It lists items from largest to smallest by weight. To follow the guidelines, look for whole foods such as meats, vegetables, or grains at the top of the list. Watch for chemical additives and hidden sugars, such as high-fructose corn syrup. By using these packaging clues, you can avoid highly processed items and choose nutrient-dense foods that fuel your body.</source>
+        <target>La lista de ingredientes es otra herramienta valiosa. Enumera los ingredientes del mayor al menor según su peso. Para seguir las recomendaciones, busca alimentos integrales como carnes, verduras o granos al principio de la lista. Presta atención a los aditivos químicos y los azúcares ocultos, como el jarabe de maíz de alta fructosa. Al usar estas pistas del empaque, puedes evitar productos altamente procesados y elegir alimentos ricos en nutrientes que aporten energía a tu cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0048__paragraph__L106">
+        <source>See figure 4.18 for healthy eating tips and figure 4.19 for recommended daily servings from each food group.</source>
+        <target>Consulta la figura 4.18 para obtener consejos sobre alimentación saludable y la figura 4.19 para conocer las porciones diarias recomendadas de cada grupo de alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0049__image-alt__L110">
+        <source>Photograph of a plate filled with fruits, vegetables, grains, and protein foods beside a glass of milk</source>
+        <target>Fotografía de un plato lleno de frutas, verduras, cereales y alimentos proteicos junto a un vaso de leche</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0050__list-item__L112">
+        <source>**Make half your plate fruits and vegetables**. Choose whole fruits—fresh, frozen, dried, or canned in 100 percent juice. Enjoy fruit with meals, as snacks, or as a dessert. Vary your veggies—choose a variety of colorful vegetables prepared in healthful ways: steamed, sautéed, roasted, or raw.</source>
+        <target>**Asegúrate de que la mitad de tu plato sean frutas y verduras.** Elige frutas enteras: frescas, congeladas, secas o enlatadas en jugo 100 por ciento natural. Incorpora frutas en las comidas, como refrigerio o como postre. Varía tus verduras: elige una variedad de verduras coloridas preparadas de manera saludable: al vapor, salteadas, asadas o crudas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0051__list-item__L114">
+        <source>**Make half your grains whole**. Look for whole grains listed first or second on the ingredients list. Try oatmeal, popcorn, whole grain bread, and brown rice. Limit grain-based desserts and snacks, such as cakes, cookies, and pastries.</source>
+        <target>**Procura que la mitad de los cereales sean integrales.** Busca cereales integrales que aparezcan en primer o segundo lugar en la lista de ingredientes. Prueba avena, palomitas de maíz, pan integral y arroz integral. Limita los postres y bocadillos a base de granos, como tortas, galletas y pasteles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0052__list-item__L116">
+        <source>**Vary your protein routine**. Mix up your protein foods to include seafood, beans and peas, unsalted nuts and seeds, soy products, eggs, and lean meats and poultry. Try main dishes made with beans or seafood like tuna salad or bean chili.</source>
+        <target>**Varía tu rutina de proteínas.** Mezcla sus alimentos proteicos para que incluyan mariscos, frijoles y guisantes, frutos secos y semillas sin sal, productos de soja, huevos y carnes magras y aves de corral. Prueba platos principales hechos con frijoles o mariscos, como ensalada de atún o chile de frijoles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0053__list-item__L118">
+        <source>**Choose a range of dairy products**. Products that contain probiotics such as yogurt and kefir help maintain a healthy gut.</source>
+        <target>**Elige una variedad de productos lácteos.** Los productos que contienen probióticos como el yogur y el kefir ayudan a mantener intestinos sanos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0054__list-item__L120">
+        <source>**Drink water** instead of sugary drinks.</source>
+        <target>**Bebe agua** en lugar de bebidas azucaradas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0055__list-item__L122">
+        <source>**Limit sodium, fat, and added sugar**. Use the nutrition facts label and ingredients list to limit items high in sodium, unsaturated fat, and added sugar.</source>
+        <target>**Limita el sodio, las grasas y los azúcares agregados.** Consulta la etiqueta de información nutricional y la lista de ingredientes para limitar productos con alto contenido de sodio, grasas insaturadas y azúcares agregados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0056__figure-caption__L124">
+        <source>Figure 4.18 Healthy eating tips.</source>
+        <target>Figura 4.18 Consejos para una alimentación saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0057__image-alt__L130">
+        <source>Illustrated graphic showing recommended daily servings for five food groups based on a 2,000-calorie diet. Each group is shown with a photograph of representative foods and a list of what counts as one serving. Dairy — 3 servings per day; 1 serving counts as: 1 cup milk; or 1 cup yogurt; or 1 cup fortified soy beverage; or 1 1/2 ounces natural cheese or 2 ounces processed cheese. Grains — 2 to 4 servings per day; 1 serving counts as: 1 slice bread; or 1 ounce ready-to-eat cereal; or 1/2 cup cooked rice, pasta, or cereal. Protein foods — 5 ounces or more per day; 1 ounce counts as: 1 ounce cooked/canned lean meats, poultry, or seafood; or 1 egg; or 1 Tbsp peanut butter; or 1/4 cup cooked beans or peas; or 1/2 ounce nuts or seeds. Fruit — 2 servings per day; 1 serving counts as: 1 cup raw, frozen, or cooked/canned fruit; or 1/2 cup dried fruit; or 1 cup 100% fruit juice. Vegetables — 3 servings per day; 1 serving counts as: 1 cup raw or cooked/canned vegetables; or 2 cups leafy salad greens; or 1 cup 100% vegetable juice.</source>
+        <target>Gráfico ilustrado que muestra las raciones diarias recomendadas para cinco grupos de alimentos, basado en una dieta de 2000 calorías. Cada grupo se muestra con una fotografía de alimentos representativos y una lista de lo que constituye una porción. Lácteos: 3 porciones por día; 1 porción cuenta como: 1 taza de leche; o 1 taza de yogur; o 1 taza de bebida de soja fortificada; o 1 1/2 onzas de queso natural o 2 onzas de queso procesado. Cereales: de 2 a 4 porciones por día; 1 porción cuenta como: 1 rebanada de pan; o 1 onza de cereal listo para consumir; o 1/2 taza de arroz, pasta o cereal cocidos. Alimentos proteicos: 5 onzas o más por día; 1 onza cuenta como: 1 onza de carne de res, ave o mariscos magra cocida/enlatada; o 1 huevo; o 1 cda. de mantequilla de maní; o 1/4 taza de frijoles o guisantes cocidos; o 1/2 onza de frutos secos o semillas. Fruta: 2 porciones por día; 1 porción cuenta como: 1 taza de fruta cruda, congelada o cocida/enlatada; o 1/2 taza de fruta deshidratada; o 1 taza de jugo 100 % de fruta Verduras: 3 porciones por día; 1 porción cuenta como: 1 taza de verduras crudas o cocidas/enlatadas; o 2 tazas de verduras de hoja; o 1 taza de jugo 100 % de verduras</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0058__figure-caption__L132">
+        <source>Figure 4.19 Recommended daily servings for each food group.</source>
+        <target>Figura 4.19 Cantidades diarias recomendadas para cada grupo de alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0059__h3__L138">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0060__paragraph__L140">
+        <source>Visit a market or corner store and practice reading labels. Choose similar foods, such as two different boxes of cereals, cookies, or crackers, and compare their nutrition labels and ingredient lists. Practicing how to read labels and compare products will help you make quick, healthy choices.</source>
+        <target>Visita un mercado o tienda de barrio y practica la lectura de las etiquetas. Elige alimentos similares, como dos cajas diferentes de cereales, galletitas o galletas, y compara sus etiquetas nutricionales y las listas de ingredientes. Practicar cómo leer las etiquetas y comparar productos te ayudará a tomar decisiones rápidas y saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0061__h3__L144">
+        <source>Other Sources of Nutrition Information</source>
+        <target>Otras fuentes de información nutricional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0062__paragraph__L146">
+        <source>Just as some online sources of information may not be accurate, some people who provide nutrition advice may not be correct either. A **dietitian** is a nutrition expert who has completed their university education in nutrition and has a professional license. Seek out a licensed dietitian for nutrition guidance when you can.</source>
+        <target>Así como algunas fuentes de información en línea pueden no ser precisas, es posible que algunas personas que brindan consejos sobre nutrición tampoco estén en lo cierto. Un **dietista** es un experto en nutrición que ha completado su educación universitaria en nutrición y tiene una licencia profesional. Busca a un dietista certificado para obtener orientación nutricional cuando sea posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0063__paragraph__L148">
+        <source>Some people call themselves nutritionists. A nutritionist is someone who claims to have knowledge in nutrition. They are not always educated about, or trained in, nutrition. Be careful when asking for nutrition advice from nutritionists, personal trainers, or others who are not dietitians. When getting nutrition advice from others, find out whether they have had college or university classes in nutrition. Be careful taking nutrition advice from anyone who is trying to sell you a diet product or service. They may be more interested in making money than in actually helping you. Medical doctors, school nurses, and health and physical education teachers are other reliable sources of nutrition information.</source>
+        <target>Algunas personas se hacen llamar nutricionistas. Un nutricionista es alguien que afirma tener conocimientos en nutrición. No siempre están educados o capacitados en nutrición. Tienes que ser cuidadoso al pedir consejos nutricionales a nutricionistas, entrenadores personales u otras personas que no sean dietistas. Cuando recibas consejos sobre nutrición de otras personas, averigua si han tenido clases de nutrición en la universidad. Tienes que ser cuidadoso al pedir consejos nutricionales de cualquier persona que intente venderte un producto o servicio dietético. Puede que estén más interesados en ganar dinero que en ayudarte. Los médicos, enfermeros escolares y profesores de salud y educación física son otras fuentes confiables de información nutricional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0064__h3__L152">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0065__paragraph__L154">
+        <source>Since there is so much bad nutrition information available to you, it is important to learn how to find information that is accurate. You could go see a dietitian, but not everyone can afford to pay for nutrition advice. Instead, we often get our information online. Learning where to go for the best information is important.</source>
+        <target>Dado que hay tanta mala información nutricional disponible para ti, es importante aprender a encontrar información que sea precisa. Podrías ir a ver a un dietista, pero no todo el mundo puede pagar por un consejo nutricional. En cambio, a menudo obtenemos nuestra información en línea. Aprender a dónde acudir para obtener la mejor información es importante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0066__paragraph__L156">
+        <source>Conduct online research on the following types of diets and answer the questions provided. Make sure the sources you identify are valid and reliable.</source>
+        <target>Lleva a cabo una investigación en Internet sobre los siguientes tipos de dietas y responde las preguntas provistas. Asegúrate de que las fuentes que identificas sean válidas y confiables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0067__list-item__L160">
+        <source>What is a lacto-ovo vegetarian?</source>
+        <target>¿Qué es un ovo-lacto-vegetariano?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0068__list-item__L161">
+        <source>Plan a lacto-ovo vegetarian diet for one day. Be sure the diet you plan demonstrates balance, variety, moderation, and adequacy.</source>
+        <target>Planifica una dieta ovo-lacto-vegetariana para un día. Asegúrate de que la dieta que planificas tenga equilibrio, variedad, moderación y adecuación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0069__list-item__L165">
+        <source>What is a vegan diet?</source>
+        <target>¿Qué es una dieta vegana?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0070__list-item__L166">
+        <source>What are the primary nutritional concerns about vegan diets when it comes to providing a balanced and varied diet?</source>
+        <target>¿Cuáles son las principales inquietudes nutricionales sobre las dietas veganas a la hora de brindar una dieta equilibrada y variada?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0071__list-item__L167">
+        <source>Modify your lacto-ovo vegetarian diet to a vegan diet. Be sure that it demonstrates balance, variety, moderation, and adequacy.</source>
+        <target>Convierte tu dieta ovo-lacto-vegetariana en una dieta vegana. Asegúrate de que tenga equilibrio, variedad, moderación y adecuación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0072__list-item__L171">
+        <source>How does a pesco-vegetarian differ from a vegan or lacto-ovo vegetarian?</source>
+        <target>¿En qué difiere una dieta pesco-vegetariana de una dieta vegana u ovo-lacto-vegetariana?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0073__list-item__L172">
+        <source>Are there any known health benefits or risks to this type of diet?</source>
+        <target>¿Este tipo de dieta tiene algún tipo de beneficio o riesgo conocido para la salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0074__h3__L178">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0075__paragraph__L180">
+        <source>This lesson focused on accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el acceso a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0076__paragraph__L184">
+        <source>Learning to eat a healthy diet includes knowing how much to eat. Portion size refers to how much food you eat at one time. For example, based on the nutrition facts label, a whole bag of potato chips may be six or seven servings. If you eat the whole bag at one time, you are consuming a large portion size. Are you influenced by the recommended serving size of a food when you are eating? Do you look at the nutrition facts label when choosing foods? Why or why not? Write your response in one paragraph.</source>
+        <target>Aprender a llevar una dieta saludable incluye saber cuánto comer. El tamaño de la porción se refiere a la cantidad de comida que consumes de una vez. Por ejemplo, según la etiqueta de información nutricional, una bolsa entera de papas fritas puede tener seis o siete porciones. Si comes toda la bolsa a la vez, estás consumiendo una porción grande. ¿Estás influenciado por el tamaño de porción recomendado de un alimento cuando estás comiendo? ¿Miras la etiqueta de información nutricional al elegir alimentos? ¿Por qué o por qué no? Escribe tu respuesta en un párrafo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0077__paragraph__L188">
+        <source>Talk with a friend or relative about your eating habits. Share what you do well and what you need to improve. Work together to come up with some actions you can take to improve in the areas you identified.</source>
+        <target>Habla con un amigo o familiar sobre tus hábitos alimenticios. Comparte lo que haces bien y lo que necesitas mejorar. Trabajen juntos para identificar algunas acciones que pueden realizar para mejorar en las áreas que identificaron.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0078__paragraph__L192">
+        <source>Compare the nutrition facts labels of two packaged foods or snacks that you like to eat. Choose the food that you think is healthier for you and write down three reasons for your choice. The next time you are deciding between the two foods or snacks, remember this analysis and use it to make a healthier choice.</source>
+        <target>Compara las etiquetas de información nutricional de dos alimentos envasados o bocadillos que te guste comer. Elige la comida que creas que es más saludable para ti y escribe tres razones para tu elección. La próxima vez que decidas entre los dos alimentos o bocadillos, recuerda este análisis y utilízalo para tomar una decisión más saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0079__paragraph__L196">
+        <source>Create a series of social media posts that demonstrate the four keys to a healthy diet. Tag your posts according to the key they represent (e.g., #eatvariety or #bebalanced).</source>
+        <target>Crea una serie de publicaciones en redes sociales que demuestren las cuatro claves de una dieta saludable. Etiqueta tus publicaciones de acuerdo con la clave que representan (por ejemplo, #comervariado o #serequilibrado).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0080__h2__L202">
+        <source>Lesson Review: Tips and Tools for Eating Well</source>
+        <target>Revisión de la lección: Consejos y herramientas para comer bien</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0081__h3__L204">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0082__list-item__L206">
+        <source>A healthy diet is balanced (has enough carbohydrate, fat, and protein to meet your body&apos;s needs), varied (has lots of different foods in it), moderate (does not include too much of any one nutrient or food), and adequate (has enough calories and enough nutrients to keep you healthy).</source>
+        <target>Una dieta saludable es equilibrada (tiene suficientes carbohidratos, grasas y proteínas para satisfacer las necesidades de tu cuerpo), variada (tiene muchos alimentos diferentes), moderada (no incluye demasiado de un nutriente o alimento) y adecuada (tiene suficientes calorías y suficientes nutrientes para mantenerte saludable).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0083__list-item__L207">
+        <source>Biased information is based on feelings and opinions more than on facts.</source>
+        <target>La información sesgada se basa en sentimientos y opiniones más que en hechos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0084__list-item__L208">
+        <source>Use the serving size, servings per container, calories, percent daily values (%DV), and added sodium and sugar on a nutrition facts label to help you make a healthy choice.</source>
+        <target>Utiliza el tamaño de la porción, las porciones por envase, las calorías, los valores porcentuales diarios (% VD) y el sodio y el azúcar agregados que se indican en la etiqueta de información nutricional para ayudarte a tomar una decisión saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0085__list-item__L209">
+        <source>Registered dietitians are the best source of accurate nutrition information.</source>
+        <target>Los dietistas registrados son la mejor fuente de información nutricional precisa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0086__h3__L211">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0087__list-item__L213">
+        <source>The combinations of nutrients you eat and the way you eat is called your \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Las combinaciones de nutrientes que consumes y la forma en que comes se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0088__list-item__L214">
+        <source>A diet that has enough carbohydrate, fat, and protein in it to meet your body&apos;s needs has \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una dieta que incluye suficientes carbohidratos, grasas y proteínas para satisfacer las necesidades de tu cuerpo tiene \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0089__list-item__L215">
+        <source>A diet has \_\_\_\_\_\_\_\_\_\_\_\_\_\_ if it has lots of different foods in it.</source>
+        <target>Una dieta tiene \_\_\_\_\_\_\_\_\_\_\_\_\__ si contiene muchos alimentos diferentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0090__list-item__L216">
+        <source>A diet has \_\_\_\_\_\_\_\_\_\_\_\_\_\_ if it gives you enough calories.</source>
+        <target>Una dieta es \_\_\_\_\_\_\_\_\_\_\_\_\__ si te aporta suficientes calorías.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0091__list-item__L217">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ provides information such as how much added sugar is in a food product.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ brinda información como la cantidad de azúcares agregados que contiene un alimento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0092__list-item__L218">
+        <source>The percent daily value shows how much each \_\_\_\_\_\_\_\_\_\_\_\_\_\_ listed contributes to the daily diet.</source>
+        <target>El valor porcentual diario indica cuánto contribuye cada \_\_\_\_\_\_\_\_\_\_\_\_\__ mencionado a la dieta diaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0093__list-item__L219">
+        <source>A licensed \_\_\_\_\_\_\_\_\_\_\_\_\_\_ provides expert guidance about nutrition.</source>
+        <target>Un \_\_\_\_\_\_\_\_\_\_\_\_\__ licenciado ofrece orientación experta sobre nutrición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0094__h3__L221">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0095__paragraph__L223">
+        <source>You and your classmates have been asked to visit a class at the local elementary school to help kids younger than you understand how to eat a healthier diet. Outline the key points you would make to the class and then write three questions you could ask the young students to see whether they understood your message.</source>
+        <target>Se les ha pedido a ti y a tus compañeros de clase que visiten una clase en la escuela primaria local para ayudar a los niños más pequeños a entender cómo llevar una dieta más saludable. Resume los puntos clave que le explicarías a la clase y luego escribe tres preguntas que podrías hacer a los estudiantes para ver si entendieron tu mensaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0096__h3__L225">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-3__0097__paragraph__L227">
+        <source>Look at the foods in your kitchen or pantry at home. Pick out three boxed, canned, or packaged foods and use the nutrition facts label to compare the calories, fat, sodium, and added sugar in each item. Decide which of the foods is the healthiest for you and your family. Explain your findings to a sibling, parent, or guardian.</source>
+        <target>Mira los alimentos en la cocina o la despensa de tu casa. Elige tres alimentos en caja, enlatados o envasados y utiliza la etiqueta de información nutricional para comparar las calorías, la grasa, el sodio y los azúcares agregados de cada artículo. Decide cuál de los alimentos es el más saludable para ti y tu familia. Explica tus conclusiones a un hermano, padre o tutor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-3.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,1042 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-5-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-5-2__0001__h1__L7">
+        <source>LESSON 5.2: Food Access and Safety</source>
+        <target>LECCIÓN 5.2: Acceso e inocuidad de los alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0004__list-item__L15">
+        <source>food additive</source>
+        <target>aditivo alimentario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0005__list-item__L16">
+        <source>food chain</source>
+        <target>cadena alimentaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0006__list-item__L17">
+        <source>food insecurity</source>
+        <target>inseguridad alimentaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0007__list-item__L18">
+        <source>food preservative</source>
+        <target>conservante alimentario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0008__list-item__L19">
+        <source>food recall</source>
+        <target>retiro de alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0009__list-item__L20">
+        <source>foodborne illnesses</source>
+        <target>intoxicación alimentaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0010__list-item__L21">
+        <source>genetically modified foods</source>
+        <target>alimentos genéticamente modificados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0011__list-item__L22">
+        <source>malnutrition</source>
+        <target>desnutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0012__list-item__L23">
+        <source>organic food</source>
+        <target>alimento orgánico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0013__list-item__L24">
+        <source>pesticides</source>
+        <target>pesticidas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0014__h3__L26">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0015__paragraph__L28">
+        <source>Not everyone has access to the same amount of food or to food that is healthy and safe to eat. Understanding issues like food insecurity and foodborne illnesses can help you advocate for accessible, healthy, and safe foods for yourself and your community.</source>
+        <target>No todo el mundo tiene acceso a la misma cantidad de alimentos o a alimentos sanos y seguros para comer. Comprender temas como la inseguridad alimentaria y la intoxicación alimentaria puede ayudarte a abogar por alimentos accesibles, saludables y seguros para ti y tu comunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0016__h3__L30">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0017__list-item__L32">
+        <source>Explain influences on food insecurity.</source>
+        <target>Explicar influencias en la inseguridad alimentaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0018__list-item__L33">
+        <source>Describe the food chain and identify ways that foods become contaminated.</source>
+        <target>Describir la cadena alimentaria e identificar las formas en que se contaminan los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0019__list-item__L34">
+        <source>Explain the four steps to food safety.</source>
+        <target>Explicar los cuatro pasos para la inocuidad de los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0020__list-item__L35">
+        <source>Practice advocating for food access and food safety.</source>
+        <target>Practicar cómo abogarías por el acceso a los alimentos y la inocuidad de los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0021__h3__L37">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0022__paragraph__L39">
+        <source>Skill-Building Challenge: Advocacy (Social Awareness)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción (conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0023__h3__L41">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0024__paragraph__L43">
+        <source>How does the location of where a person lives influence food supply? Which social and environmental factors make it more challenging to eat a healthy diet?</source>
+        <target>¿Cómo influye el lugar donde vive una persona en la provisión de alimentos? ¿Qué factores sociales y ambientales hacen más difícil seguir una dieta saludable?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0025__h3__L45">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0026__paragraph__L47">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0027__h2__L51">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0028__paragraph__L55">
+        <source>**Zara** and her family live in an immigrant community in an urban area. Her parents immigrated to the United States from Iran, and both work in unskilled jobs that pay minimum wage. They usually have enough money to buy some food each day. Sometimes their power is turned off because they&apos;ve fallen behind on their monthly bills.</source>
+        <target>Zara y su familia viven en una comunidad de inmigrantes en un área urbana. Sus padres inmigraron a los Estados Unidos desde Irán, y ambos realizan trabajos poco calificados donde ganan un salario mínimo. Generalmente tienen dinero suficiente para comprar algo de comida todos los días. A veces les cortan la luz porque se atrasaron con las facturas mensuales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0029__paragraph__L57">
+        <source>Zara&apos;s parents work hard to provide for their family. Zara&apos;s dad is a landscaper at a local business park, and her mom works as a night janitor at a downtown business office. Even though they are both working full time, they struggle to pay rent and buy food and other supplies. The apartment they live in is near a lot of restaurants and a couple of grocery stores, but they still often struggle to find food they can afford. It is common for the family to eat off of the dollar menu at one of the local fast food places for dinner. Zara qualifies for free breakfast and lunch at school, but the choices are often things she doesn&apos;t like or they aren&apos;t fresh or healthy choices. Whenever there is a good banana or apple in the cafeteria, she will try to bring it home to eat later. Most of her friends don&apos;t really know that Zara&apos;s family struggles to buy food and can&apos;t really afford healthier options. How might Zara&apos;s situation be affecting her health? What factors are influencing Zara&apos;s access to healthy food?</source>
+        <target>Los padres de Zara trabajan mucho para mantener a su familia. El padre de Zara es jardinero en un parque comercial local y su madre trabaja como conserje nocturna en una oficina comercial del centro. Si bien ambos trabajan a tiempo completo, tienen dificultades para pagar el alquiler y comprar alimentos y otros artículos. El departamento donde viven está cerca de muchos restaurantes y un par de tiendas de comestibles, pero igualmente les cuesta encontrar alimentos que puedan pagar. Es común que la familia cene el menú de un dólar en uno de los lugares locales de comida rápida. Zara califica para recibir desayuno y almuerzo gratuito en la escuela, pero las opciones suelen ser cosas que a ella no le gustan o que no son frescas o saludables. Cada vez que encuentra una buena banana o manzana en la cafetería, trata de traerla a casa para comerla más tarde. La mayoría de sus amigas realmente no sabe que la familia de Zara tiene dificultades para comprar comida y que no puede permitirse opciones más saludables. ¿Cómo podría esta situación estar afectando la salud de Zara? ¿Qué factores influyen en el acceso de Zara a alimentos saludables?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0030__image-alt__L61">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0031__h2__L67">
+        <source>Does Everyone Have Access to Enough Food?</source>
+        <target>¿Todos tienen acceso a suficientes alimentos?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0032__paragraph__L69">
+        <source>If you shop at a big grocery store or drive down a street crowded with fast-food restaurants, you might think that food is abundant and available to all people. The truth is, not everyone has regular access to affordable, healthy foods that are properly handled, stored, and cooked.</source>
+        <target>Si compras en una gran tienda de comestibles o conduces por una calle llena de restaurantes de comida rápida, podrías pensar que la comida es abundante y está disponible para todas las personas. La verdad es que no todo el mundo tiene acceso regular a alimentos asequibles y saludables que se manipulen, almacenen y cocinen adecuadamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0033__paragraph__L71">
+        <source>It is estimated that about one in every eight people in the United States experiences **food insecurity**—not having access to enough healthy food to support an active, healthy life. Some people may be food insecure because they don&apos;t have enough money to buy the food they need. Others may not be able to get to food supplies because they don&apos;t have access to transportation, or they are unable to move independently and must rely on friends, neighbors, or social services to bring them food. People who are food insecure are more likely to suffer from **malnutrition**, which means having inadequate (not enough) or unbalanced nutrition.</source>
+        <target>Se estima que alrededor de una de cada ocho personas en los Estados Unidos sufre **inseguridad alimentaria**, es decir, no tiene acceso a suficientes alimentos saludables para apoyar una vida sana y activa. Algunas personas pueden sufrir inseguridad alimentaria porque no tienen suficiente dinero para comprar los alimentos que necesitan. Es posible que otros no puedan llegar a los suministros de alimentos porque no tienen acceso a transporte, o no pueden moverse de forma independiente y deben depender de amigos, vecinos o servicios sociales para que les traigan alimentos. Las personas que viven con inseguridad alimentaria tienen más probabilidades de sufrir **desnutrición**, que significa tener una nutrición inadecuada (insuficiente) o no equilibrada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0034__paragraph__L73">
+        <source>Having free breakfast and lunch programs in schools is a critical component for addressing food insecurity and malnutrition in many communities. Some high school campuses allow students to leave for lunch. In some cases, this creates a hostile environment in which students are stigmatized, or judged negatively, for staying on campus to eat. It is important to support others who need or want to eat a free meal on campus. For some, a meal at school may be the only balanced, hot meal they have in a day.</source>
+        <target>Los programas de desayuno y almuerzo gratuito en las escuelas son un componente crítico para abordar la inseguridad alimentaria y la desnutrición en muchas comunidades. Algunos campus de escuelas preparatorias permiten que los estudiantes salgan para almorzar. En algunos casos, esto crea un ambiente hostil en que los estudiantes resultan estigmatizados o juzgados negativamente por quedarse en el campus a almorzar. Es importante apoyar a otros que necesitan o quieren comer una comida gratuita en el campus. Para algunos, una comida en la escuela puede ser la única comida caliente y equilibrada que reciben en todo el día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0035__h3__L75">
+        <source>School and Community Gardens</source>
+        <target>Huertas escolares y comunitarias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0036__paragraph__L77">
+        <source>Schools have begun incorporating gardens on their campuses that grow healthy, nutritious foods for students. Some gardens are traditional, whereas other grow fruits and vegetables in a nutrient-rich solution without any soil. School gardens help teach students about nutrition, agriculture, food safety, and cooking.</source>
+        <target>Algunas escuelas han empezado a incorporar huertas en sus campus donde cultivan alimentos saludables y nutritivos para los estudiantes. Algunas huertas son tradicionales, mientras que otras cultivan frutas y verduras en una solución rica en nutrientes, sin tierra. Las huertas escolares pueden ayudar a enseñar a los estudiantes sobre nutrición, agricultura, inocuidad de los alimentos y cocina.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0037__paragraph__L79">
+        <source>With community gardens, local communities set aside plots of land for shared use, where people can rent a portion of the garden to grow fresh produce. Community gardens are beneficial at both the individual and community levels. They provide healthy, outdoor, socially engaging recreational activity to members of a community who otherwise might not have access to their own yard or garden space.</source>
+        <target>Con las huertas comunitarias, las comunidades locales reservan parcelas para uso compartido, donde las personas pueden alquilar una parte de la huerta para cultivar frutas y verduras frescas. Las huertas comunitarias son un beneficio a nivel individual y comunitario. Ofrecen una actividad recreativa sana, al aire libre y socialmente atractiva a los miembros de una comunidad que, de otra manera, tal vez no tendrían acceso a un patio o jardín propio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0038__h2__L81">
+        <source>Food Safety</source>
+        <target>Inocuidad de los alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0039__paragraph__L83">
+        <source>There are several reasons why food may not always be safe to eat. Food can carry pathogens that cause **foodborne illnesses**, which people get from eating or drinking contaminated food.</source>
+        <target>Existen varios motivos por los que los alimentos no siempre son seguros para consumir. Los alimentos pueden contener patógenos que causan **intoxicación alimentaria**, que las personas contraen por comer o beber alimentos contaminados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0040__h3__L85">
+        <source>How Foods Get Contaminated</source>
+        <target>Cómo se contaminan los alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0041__paragraph__L87">
+        <source>Food goes through several steps, known as a **food chain**, before it gets to your plate (see figure 5.4). This food chain includes the production, processing, distribution, and preparation of food. Foods can become contaminated with pathogens at any point along this process. When people become ill from food in this scenario, a **food recall** is issued. This means that food from a particular supplier is pulled from store shelves and restaurants in order to keep more people from becoming sick. It is important not to eat any food that has been recalled.</source>
+        <target>Antes de llegar a tu plato, la comida pasa por varios pasos, conocidos como la **cadena alimentaria** (figura 5.4). Esta cadena alimentaria incluye la producción, el procesamiento, la distribución y la preparación de los alimentos. Los alimentos pueden contaminarse con patógenos en cualquier punto de este proceso. Cuando las personas se enferman a raíz de alimentos en esta situación, se ordena un **retiro de alimentos**. Esto significa que los alimentos de un proveedor en particular se retiran de los estantes de las tiendas y de los restaurantes para evitar que más personas se enfermen. Es importante no comer ningún alimento que haya sido retirado del mercado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0042__image-alt__L91">
+        <source>Illustrated four-step diagram showing how food can become contaminated anywhere along the food chain. Production — Growing plants and raising animals. Contamination may come from irrigation water or illness in fish or animals. Processing — Preparing foods and food ingredients. Contamination may come from water, dirty equipment, or infected fish and animals. Distribution — Transporting from the processing plant to the consumer. Contamination may come from lack of refrigeration or dirty equipment. Preparation — Preparing, cooking, and serving food. Contamination may come from sick employees, dirty equipment and surfaces, cross contamination, and improper cooking.</source>
+        <target>Diagrama ilustrado de cuatro pasos que muestra cómo los alimentos pueden contaminarse en cualquier punto de la cadena alimentaria. Producción: Cultivo de plantas y cría de animales. La contaminación puede provenir del agua de riego o de enfermedades en peces o animales Procesamiento: Preparación de alimentos y sus ingredientes. La contaminación puede provenir del agua, de equipos sucios o de peces o animales infectados Distribución: Transporte desde la planta procesadora hasta el consumidor. La contaminación puede provenir de la falta de refrigeración o de equipos sucios Preparación: Preparación, cocción y entrega de alimentos. La contaminación puede provenir de empleados enfermos, equipos y superficies sucias, contaminación cruzada y cocción inadecuada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0043__figure-caption__L93">
+        <source>Figure 5.4 Food can become contaminated anywhere along the food chain.</source>
+        <target>Figura 5.4 Los alimentos pueden contaminarse en cualquier parte de la cadena alimentaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0044__h3__L97">
+        <source>Common Foodborne Illnesses and Symptoms</source>
+        <target>Síntomas y intoxicaciónes alimentarias comunes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0045__paragraph__L99">
+        <source>Viruses and bacteria are the most common pathogens that cause foodborne illnesses (see table 5.2). Other sources of contamination include parasites and fungi. Some foodborne illnesses make you sick soon after you eat, while others can take weeks to show symptoms. In general, foodborne illnesses cause nausea, stomach cramps, vomiting, and diarrhea that will last from one to three days. The most serious foodborne illnesses, like salmonella, can be deadly.</source>
+        <target>Los virus y las bacterias son los patógenos más comunes que causan intoxicación alimentaria (tabla 5.2). Otras fuentes de contaminación incluyen parásitos y hongos. En algunos casos de intoxicación alimentaria te puedes sentir mal inmediatamente después de comer, mientras que en otros casos los síntomas pueden tardar semanas en aparecer. En general, la intoxicación alimentaria provoca náuseas, calambres estomacales, vómitos y diarrea que duran de uno a tres días. Los tipos más graves de intoxicación alimentaria, como la salmonela, pueden ser mortales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0046__paragraph__L101">
+        <source>Foods most commonly infected include chicken, beef, pork, and turkey; fruits and vegetables; raw milk; eggs; and seafood and raw shellfish.</source>
+        <target>Los alimentos que se infectan con mayor frecuencia incluyen pollo, ternera, cerdo y pavo; frutas y verduras; leche cruda; huevos; y mariscos y crustáceos crudos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0047__figure-caption__L103">
+        <source>Table 5.2 Common Foodborne Illnesses</source>
+        <target>Tabla 5.2 Intoxicaciónes alimentarias comunes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0048__table-cell__L105">
+        <source>Pathogen</source>
+        <target>Patógeno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0049__table-cell__L105">
+        <source>Symptoms</source>
+        <target>Síntomas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0050__table-cell__L105">
+        <source>Source</source>
+        <target>Fuente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0051__table-cell__L107">
+        <source>Norovirus (the most common foodborne illness)</source>
+        <target>Norovirus (la intoxicación alimentaria más común)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0052__table-cell__L107">
+        <source>Diarrhea, vomiting, nausea, stomach pain</source>
+        <target>Diarrea, vómitos, náuseas, dolor de estómago</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0053__table-cell__L107">
+        <source>A contagious virus that can live on surfaces and foods</source>
+        <target>Un virus contagioso que puede vivir en superficies y alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0054__table-cell__L108">
+        <source>Salmonella</source>
+        <target>Salmonela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0055__table-cell__L108">
+        <source>Diarrhea, stomach pain, chills, fever, vomiting, dehydration; requires medical care</source>
+        <target>Diarrea, dolor de estómago, escalofríos, fiebre, vómitos, deshidratación; requiere atención médica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0056__table-cell__L108">
+        <source>Raw eggs, contaminated irrigation water, animal feces</source>
+        <target>Huevos crudos, agua de riego contaminada, heces de animales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0057__table-cell__L109">
+        <source>E. coli</source>
+        <target>E. coli</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0058__table-cell__L109">
+        <source>Diarrhea, stomach cramps, nausea; can cause kidney damage</source>
+        <target>Diarrea, calambres abdominales, náuseas; puede causar daño renal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0059__table-cell__L109">
+        <source>Contaminated water, raw milk, cow manure</source>
+        <target>Agua contaminada, leche sin pasteurizar, estiércol de vaca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0060__table-cell__L110">
+        <source>Listeria</source>
+        <target>Listeria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0061__table-cell__L110">
+        <source>Fever, muscle aches, diarrhea, headache, confusion; requires medical care</source>
+        <target>Fiebre, dolores musculares, diarrea, dolor de cabeza, confusión; requiere atención médica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0062__table-cell__L110">
+        <source>Animal feces, manure, raw milk</source>
+        <target>Heces de animales, estiércol, leche sin pasteurizar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0063__table-cell__L111">
+        <source>C. perfringens</source>
+        <target>C. perfringens</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0064__table-cell__L111">
+        <source>Stomach cramps, diarrhea</source>
+        <target>Calambres abdominales, diarrea</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0065__table-cell__L111">
+        <source>Naturally occurring in the environment; killed with proper cooking</source>
+        <target>Se encuentra naturalmente en el ambiente; se destruye con una cocción adecuada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0066__table-cell__L112">
+        <source>Campylobacter</source>
+        <target>Campylobacter</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0067__table-cell__L112">
+        <source>Fever, headache, muscle pain</source>
+        <target>Fiebre, dolor de cabeza, dolor muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0068__table-cell__L112">
+        <source>Contaminated water, animal feces, raw milk</source>
+        <target>Agua contaminada, heces de animales, leche sin pasteurizar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0069__table-cell__L113">
+        <source>Mold and fungus</source>
+        <target>Moho y hongos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0070__table-cell__L113">
+        <source>Diarrhea</source>
+        <target>Diarrea</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0071__table-cell__L113">
+        <source>Moldy foods</source>
+        <target>Alimentos mohosos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0072__table-cell__L114">
+        <source>C. botulinum</source>
+        <target>C. botulinum</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0073__table-cell__L114">
+        <source>Weakness in muscles, including those used for breathing and swallowing; requires immediate medical care</source>
+        <target>Debilidad en los músculos, incluidos los que se utilizan para respirar y tragar; requiere atención médica inmediata</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0074__table-cell__L114">
+        <source>Home-canned, preserved, or fermented foods as well as honey and corn syrup</source>
+        <target>Alimentos enlatados, conservados o fermentados de preparación doméstica, así como miel y jarabe de maíz</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0075__h3__L116">
+        <source>Safe Food Handling and Preparation</source>
+        <target>Manipulación y preparación segura de alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0076__paragraph__L118">
+        <source>How you handle and prepare your foods will affect how likely they are to become contaminated. This means that you need to pay attention to the foods you select and what happens to them once you leave the grocery store. It is important not to eat food that is moldy or has a foul odor. You should also check the best-by dates on food packages. Expired food is more likely to be contaminated and might be dangerous or unpleasant to eat. Once you have purchased food, the most important thing you can do when handling and preparing your food is to follow the four steps to food safety: clean, separate, cook, and chill (see figure 5.5).</source>
+        <target>La forma en que manipulas y preparas tus alimentos afectará la probabilidad de que se contaminen. Esto significa que debes prestar atención a los alimentos que selecciones y a lo que les sucede una vez que sales de la tienda. Es importante no ingerir alimentos enmohecidos o con mal olor. También debes verificar las fechas de vencimiento en los paquetes de alimentos. Los alimentos vencidos tienen más probabilidades de estar contaminados y pueden ser peligrosos o desagradables de comer. Una vez que hayas comprado los alimentos, lo más importante que puedes hacer al manipularlos y prepararlos es seguir los cuatro pasos para la inocuidad de los alimentos: limpiar, separar, cocinar y enfriar (figura 5.5).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0077__image-alt__L122">
+        <source>Illustrated four-panel diagram showing the four steps to food safety. Clean — Always begin any food handling and preparation by washing your hands with warm, soapy water for at least 20 seconds. Make sure all utensils, cutting boards, and surfaces are clean. Wash all fruits and vegetables—even those you peel or cut—in order to keep bacteria from spreading. Once you are done preparing food, clean all surfaces and supplies thoroughly. Use a mild bleach-based cleaner on kitchen surfaces to kill any lingering bacteria. Separate — While shopping for food or when storing food in the refrigerator, separate produce from meats, eggs, and poultry. Use separate cutting boards, surfaces, and utensils to prepare meat, eggs, and poultry. Using the same surface or utensils can easily result in cross-contamination of bacteria and pathogens. For example, if raw chicken is placed on the cutting board and then the same board is used for making a salad, the bacteria from the uncooked chicken will get on the raw vegetables and could cause illness. Cook — Cook foods to their proper temperature to kill known pathogens. Always serve food immediately or make sure to keep cooked foods above 140° F if they are not being eaten right away. If you are eating at a buffet restaurant or a party, make sure the food is being kept warm. If the food does not seem hot, avoid eating it. Chill — As soon as you are done eating, place all leftover food into the refrigerator. Use shallow dishes to allow foods to cool evenly. Foods that require refrigeration should not be left out at room temperature for more than two hours. When food is left out, colonies of bacteria can grow quickly. This is especially important at potluck parties and picnics, where food is often left out in warm environments for long periods of time.</source>
+        <target>Diagrama ilustrado de cuatro paneles que muestra los cuatro pasos para la seguridad alimentaria. Limpiar — Empieza siempre por lavarte las manos durante al menos 20 segundos con agua tibia jabonosa antes de manipular y preparar alimentos. Asegúrate de que todos los utensilios, tablas de cortar y superficies estén limpias. Lava todas las frutas y verduras, incluso las que pelas o cortas, para impedir la propagación de bacterias. Una vez que hayas terminado de preparar la comida, limpia minuciosamente todas las superficies y utensilios. Usa un limpiador suave a base de lejía sobre las superficies de la cocina para eliminar cualquier bacteria residual. Separar — Cuando compres alimentos o cuando los almacenes en el refrigerador, separa los productos frescos de las carnes, los huevos y las aves de corral. Usa tablas de cortar, superficies y utensilios diferentes para preparar carnes, huevos y aves de corral. Usar la misma superficie o los mismos utensilios puede fácilmente provocar contaminación cruzada de bacterias y patógenos. Por ejemplo, si se coloca pollo crudo sobre la tabla de cortar y luego se usa la misma tabla para preparar una ensalada, las bacterias del pollo crudo entrarán en las verduras crudas y podrían causar enfermedades. Cocinar — Cocina los alimentos a la temperatura adecuada para eliminar los patógenos conocidos. Siempre sirve la comida de inmediato o asegúrate de mantener los alimentos cocidos por encima de los 140 °F si no se van a comer pronto. Si estás comiendo en un restaurante buffet o una fiesta, asegúrate de que los alimentos se mantengan calientes. Si no parecen estar calientes, evita comerlos. Enfriar — Apenas termines de comer, guarda todas las sobras de comida en el refrigerador. Usa platos playos para que los alimentos se enfríen de manera uniforme. Los alimentos que requieren refrigeración no deben permanecer a temperatura ambiente durante más de dos horas. Cuando los alimentos quedan afuera, pueden crecer colonias de bacterias rápidamente. Esto es especialmente importante en comidas a la canasta y picnics, donde los alimentos suelen dejarse afuera en ambientes cálidos durante períodos prolongados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0078__figure-caption__L124">
+        <source>Figure 5.5 Four steps to food safety.</source>
+        <target>Figura 5.5 Cuatro pasos para la inocuidad de los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0079__h3__L130">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0080__paragraph__L132">
+        <source>Avoid eating at buffet restaurants that don&apos;t put fresh food out often. Trust your instinct if foods look old or are not kept at the proper temperature.</source>
+        <target>Evita comer en restaurantes buffet que a menudo no ofrecen comida fresca. Confía en tu instinto si te parece que los alimentos se ven viejos o no se mantienen a la temperatura adecuada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0081__h3__L136">
+        <source>Food Additives and Preservatives</source>
+        <target>Aditivos y conservantes alimentarios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0082__paragraph__L138">
+        <source>Following the steps to food safety helps us keep our food safe. Another way we try to keep food safe is by using food additives and preservatives. A **food additive** is a substance added to food to add nutrition, or to improve freshness, taste, texture, or appearance.</source>
+        <target>Seguir los pasos para la inocuidad de los alimentos nos ayuda a mantener nuestros alimentos seguros. Otra forma en que tratamos de mantener la inocuidad de los alimentos es mediante el uso de aditivos y conservantes alimentarios. Un **aditivo alimentario** es una sustancia que se agrega a los alimentos para agregar nutrición o para mejorar la frescura, el sabor, la textura o la apariencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0083__paragraph__L140">
+        <source>When an additive is specifically designed to help a food last longer without spoiling, it is called a **food preservative**. While these substances might prevent food from spoiling too quickly, some may also bring their own risks. Antioxidant vitamins (like vitamin E) can act like a preservative in foods while also increasing the nutritional value of the food. Other preservatives include chemicals like nitrates, nitrites, and sulfites, which may be dangerous to your health. Food manufacturers today are offering more foods processed without dangerous additives. Check the ingredients list on foods you eat to make sure there are no dangerous additives listed.</source>
+        <target>Cuando un aditivo está diseñado específicamente para ayudar a que un alimento dure más tiempo sin estropearse, se denomina **conservante alimentario**. Si bien estas sustancias pueden evitar que los alimentos se echen a perder con demasiada rapidez, algunas también pueden conllevar sus propios riesgos. Las vitaminas antioxidantes (como la vitamina E) pueden actuar como conservantes en los alimentos al mismo tiempo que aumentan su valor nutricional. Otros conservantes incluyen sustancias químicas como nitratos, nitritos y sulfitos, que pueden ser peligrosas para tu salud. En la actualidad, los fabricantes de alimentos ofrecen más alimentos procesados sin aditivos peligrosos. Verifica la lista de ingredientes de los alimentos que consumes para asegurarte de que no incluyan aditivos peligrosos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0084__h3__L142">
+        <source>Pesticides</source>
+        <target>Pesticidas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0085__paragraph__L144">
+        <source>**Pesticides** are chemicals used in the food production process in order to prevent damage to a crop from insects, weeds, and infections. Most pesticides are considered toxic on some level.</source>
+        <target>Los **pesticidas** son sustancias químicas que se utilizan en el proceso de producción de alimentos para evitar daños a un cultivo provocados por insectos, malezas e infecciones. La mayoría de los pesticidas se consideran tóxicos en cierta medida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0086__paragraph__L146">
+        <source>Some people choose to eat organic foods in order to avoid pesticides. **Organic food** is grown or produced without chemical pesticides on an organic-certified farm and contains no synthetic ingredients, bioengineering, or radiation. While they have not been proven to be more nutritious than traditionally farmed foods, organic foods have fewer dangerous chemicals. Some foods are more likely to absorb chemicals than others. The USDA maintains a list of fruits and vegetables that absorb the most chemicals and are best bought organic, called the *dirty dozen*, and those that absorb the least, called the *clean 15* (see figure 5.6).</source>
+        <target>Algunas personas optan por comer alimentos orgánicos para evitar los pesticidas. Los **alimentos orgánicos** se cultivan o producen sin pesticidas químicos en una granja orgánica certificada y no contienen ingredientes sintéticos, bioingeniería ni radiación. Si bien no se ha demostrado que sean más nutritivos que los alimentos cultivados tradicionalmente, los alimentos orgánicos contienen menos sustancias químicas peligrosas. Algunos alimentos tienen más probabilidades de absorber sustancias químicas que otros. El Departamento de Agricultura de los Estados Unidos (USDA, por sus siglas en inglés) mantiene una lista de las frutas y verduras que absorben más sustancias químicas y que es mejor comprar orgánicas, conocidas como la *docena sucia*, y de las que absorben menos, conocidas como los *15 limpios* (figura 5.6).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0087__image-alt__L150">
+        <source>Two-section illustrated list graphic showing the dirty dozen and the clean 15. The dirty dozen (produce that absorbs the most pesticides, illustrated with a strawberry): 1. strawberries, 2. spinach, 3. kale, 4. nectarines, 5. apples, 6. grapes, 7. peaches, 8. cherries, 9. pears, 10. tomatoes, 11. celery, 12. potatoes. The clean 15 (produce with the fewest pesticides, illustrated with broccoli): 1. avocados, 2. sweet corn, 3. pineapples, 4. frozen sweet peas, 5. onions, 6. papayas, 7. eggplants, 8. asparagus, 9. kiwis, 10. cabbages, 11. cauliflower, 12. cantaloupes, 13. broccoli, 14. mushrooms, 15. honeydew melons.</source>
+        <target>Gráfico ilustrado en dos secciones que muestra la docena sucia y los 15 limpios. La docena sucia (productos que absorben la mayor cantidad de pesticidas, ilustrado con una fresa): 1\. fresas, 2\. espinacas, 3\. kale, 4\. nectarinas, 5\. manzanas, 6\. uvas, 7\. duraznos, 8\. cerezas, 9\. peras, 10\. tomates, 11\. apio, 12\. papas. Los 15 productos más limpios (productos con la menor cantidad de pesticidas, ilustrados con un brócoli): 1\. aguacates, 2\. maíz dulce, 3\. piñas, 4\. arvejas congeladas, 5\. cebollas, 6\. papayas, 7\. berenjenas, 8\. espárragos, 9\. kiwis, 10\. repollo, 11\. coliflor, 12\. melones cantalupo, 13\. brócoli, 14\. setas, 15\. melones rocío de miel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0088__figure-caption__L152">
+        <source>Figure 5.6 Produce that absorbs the most pesticides (the dirty dozen) and produce that has the fewest pesticides (the clean 15).</source>
+        <target>Figura 5.6 Frutas y verduras que absorben la mayor cantidad de pesticidas (la docena sucia) y frutas y verduras que tienen la menor cantidad de pesticidas (los 15 limpios).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0089__h3__L158">
+        <source>STEM in Health: Genetically Modified Foods</source>
+        <target>CTIM en salud: Alimentos genéticamente modificados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0090__paragraph__L160">
+        <source>The term *genetic engineering* refers to the use of biotechnology to modify plants or animals. The goal of genetically engineering food is to create plants with better flavor that grow better, have greater resistance to insect damage and plant diseases, or are able to last longer without spoiling or needing preservatives. In this process, scientists make targeted changes to a plant&apos;s genetic makeup to give the plant a new desirable trait. Most typically, genes from another plant or animal are added to the item being modified. Most of the soybeans and corn grown in the United States are genetically modified. Tomatoes, rice, and potatoes are also commonly modified. While **genetically modified foods** are generally considered safe to eat, controversy exists about their economic and environmental impacts.</source>
+        <target>El término *ingeniería genética* se refiere al uso de la biotecnología para modificar plantas o animales. El objetivo de la ingeniería genética aplicada a los alimentos es crear plantas con mejor sabor que crezcan mejor, tengan una mayor resistencia al daño de los insectos y las enfermedades de las plantas o que puedan durar más tiempo sin estropearse ni necesitar conservantes. En este proceso, los científicos realizan cambios específicos en la composición genética de una planta para darle un nuevo rasgo deseable. Por lo general, se agregan los genes de otra planta o animal al elemento que se está modificando. La mayoría de la soja y el maíz que se cultivan en los Estados Unidos están modificados genéticamente. Normalmente, los tomates, el arroz y las papas también se modifican. Si bien los **alimentos genéticamente modificados** se consideran en general seguros para comer, existe controversia sobre sus impactos económicos y ambientales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0091__h3__L166">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0092__paragraph__L168">
+        <source>Part of the challenge people face in eating healthy on a regular basis has to do with their access to affordable, safe, and healthy foods and water. No matter where you live, you can advocate for improved access to one or more of the items in the following list. For this project, select one of the items from the list to help you practice your advocacy skills. Try to pick an item that affects you, your school, or your community.</source>
+        <target>Parte del desafío que enfrentan las personas para comer de manera saludable en forma regular tiene que ver con su acceso a agua y alimentos asequibles, seguros y saludables. No importa dónde vivas, puedes abogar por un mejor acceso a uno o más de los elementos de la siguiente lista. Para este proyecto, selecciona uno de los elementos de la lista para ayudarte a practicar tus habilidades de apoyo y promoción. Trata de elegir un elemento que te afecte a ti, a tu escuela o a tu comunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0093__list-item__L170">
+        <source>[ ] Access to affordable, healthy, and organic food options</source>
+        <target>[ ] Acceso a opciones de alimentos asequibles, saludables y orgánicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0094__list-item__L171">
+        <source>[ ] Access to safe drinking water</source>
+        <target>[ ] Acceso a agua potable segura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0095__list-item__L172">
+        <source>[ ] Access to a school garden or community garden plots</source>
+        <target>[ ] Acceso a parcelas de huerta escolar o comunitaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0096__list-item__L173">
+        <source>[ ] Access to safe food preparation</source>
+        <target>[ ] Acceso a la preparación segura de los alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0097__paragraph__L175">
+        <source>Use the steps to community advocacy to develop a campaign for your selected issue. Create a short speech and supporting materials to present to community or school leaders who might help change the situation you are addressing. These could include school officials, county or city council members, or business bureaus in your area.</source>
+        <target>Usa los pasos hacia el activismo comunitario para desarrollar una campaña para el punto seleccionado. Crea un discurso breve y material de respaldo para presentar a dirigentes de la escuela o la comunidad que podrían ayudar a cambiar la situación que estás abordando. Estos podrían incluir funcionarios de la escuela, miembros del consejo del condado o de la ciudad u oficinas de negocios de tu zona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0098__h3__L181">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0099__paragraph__L183">
+        <source>This lesson focused on advocacy. Here is one more way you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el apoyo y la promoción. Aquí hay otra manera en la que puedes desarrollar habilidades para una vida saludable relacionada con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0100__paragraph__L187">
+        <source>Conduct online research for bioengineered food, and make a list of three websites that provide accurate and valid information on your topic. Use the Accessing Valid and Reliable Resources Skill Cue to help you identify valid and reliable sources of information. Form an opinion based on your research about the safety and value of bioengineered foods in relation to food safety.</source>
+        <target>Realiza una investigación en línea sobre alimentos elaborados mediante bioingeniería y prepara una lista de tres sitios web que ofrezcan información precisa y válida sobre tu tema. Utiliza los Pasos para la habilidad de acceder a recursos válidos y confiables para ayudarte a identificar fuentes de información válidas y confiables. Forma una opinión basada en tu investigación sobre la seguridad y el valor de los alimentos elaborados mediante bioingeniería en relación con la inocuidad de los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0101__h2__L193">
+        <source>Lesson Review: Food Access and Safety</source>
+        <target>Revisión de la lección: Acceso e inocuidad de los alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0102__h3__L195">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0103__list-item__L197">
+        <source>Food insecurity refers to not having enough food to support an active, healthy life.</source>
+        <target>Inseguridad alimentaria se refiere a no tener suficientes alimentos para mantener una vida activa y saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0104__list-item__L198">
+        <source>The food chain includes the production, processing, distribution, and preparation of food. Foods can become contaminated with pathogens at any point along this process. Contaminated water supplies, dirty equipment, lack of proper refrigeration, and sick employees are common causes.</source>
+        <target>La cadena alimentaria incluye la producción, procesamiento, distribución y preparación de alimentos. Los alimentos pueden contaminarse con patógenos en cualquier punto de este proceso. Los suministros de agua contaminados, la suciedad en los equipos, la falta de refrigeración adecuada y los empleados enfermos son causas comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0105__list-item__L199">
+        <source>Food safety involves keeping hands, surfaces, and cooking utensils clean. Raw meats and fish should always be stored and transported separately from other foods. Foods should also be cooked to the proper internal temperature; leftover foods should be refrigerated promptly after eating.</source>
+        <target>La inocuidad de los alimentos implica mantener limpias las manos, las superficies y los utensilios de cocina. Las carnes y pescados crudos siempre deben almacenarse y transportarse separados de otros alimentos. Los alimentos también deben cocinarse a la temperatura interna adecuada; los alimentos sobrantes deben refrigerarse inmediatamente después de comer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0106__h3__L201">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0107__list-item__L203">
+        <source>Not having access to enough food to sustain an active, healthy life is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>No tener acceso a comida suficiente para mantener una vida activa y saludable se llama \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0108__list-item__L204">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a term used to include any symptom or disorder that happens from eating or drinking contaminated food.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es un término que se utiliza para incluir cualquier síntoma o trastorno que se produce al comer o beber alimentos contaminados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0109__list-item__L205">
+        <source>A \_\_\_\_\_\_\_\_\_\_\_\_\_\_ includes the production, processing, distribution, and preparation of food.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ incluye la producción, procesamiento, distribución y preparación de alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0110__list-item__L206">
+        <source>Food \_\_\_\_\_\_\_\_\_\_\_\_\_\_ are used to improve freshness, add nutrition, or improve the taste, texture, or appearance of food.</source>
+        <target>Los/las \_\_\_\_\_\_\_\_\_\_\_\_\__ alimentarios/as se usan para mejorar la frescura, agregar nutrición o mejorar el sabor, la textura o la apariencia de los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0111__list-item__L207">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ foods are grown without normal pesticides and contain no synthetic ingredients, bioengineering, or radiation.</source>
+        <target>Los alimentos \_\_\_\_\_\_\_\_\_\_\_\_\__ se cultivan sin pesticidas normales y no contienen ingredientes sintéticos, bioingeniería ni radiación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0112__h3__L209">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0113__paragraph__L211">
+        <source>You have a budget of $40 to spend on food for you and one other person for a day. Determine how much food and the types of foods you can afford to buy in your neighborhood. Write down all of your selections and then compare your list with another student from your class.</source>
+        <target>Tienes un presupuesto de $40 para gastar en alimentos para ti y otra persona para un día. Determina cuánta comida y los tipos de alimentos que puedes permitirte comprar en tu vecindario. Anota todas tus selecciones y luego compara tu lista con la de otro estudiante de tu clase.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0114__h3__L213">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-2__0115__paragraph__L215">
+        <source>Create a drawing or digital image that illustrates the four steps to food safety. Include words or phrases as needed to ensure that all key points in the steps are clear and easily understood.</source>
+        <target>Realiza un dibujo o una imagen digital que ilustre los cuatro pasos de la inocuidad de los alimentos. Incluye las palabras o frases necesarias para asegurarte de que todos los puntos clave de los pasos sean claros y fáciles de entender.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

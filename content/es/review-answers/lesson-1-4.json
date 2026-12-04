@@ -1,0 +1,47 @@
+{
+  "lesson": "1.4",
+  "title": "Enfermedades transmisibles",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "transmisible"
+      ]
+    },
+    {
+      "answers": [
+        "aérea"
+      ],
+      "accepts": [
+        "aerea"
+      ]
+    },
+    {
+      "answers": [
+        "precauciones universales"
+      ]
+    },
+    {
+      "answers": [
+        "toxinas"
+      ]
+    },
+    {
+      "answers": [
+        "síntomas"
+      ],
+      "accepts": [
+        "sintomas"
+      ]
+    },
+    {
+      "answers": [
+        "hongo"
+      ]
+    },
+    {
+      "answers": [
+        "transmitidas por vectores"
+      ]
+    }
+  ]
+}

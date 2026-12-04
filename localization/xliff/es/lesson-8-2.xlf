@@ -1,0 +1,997 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-8-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-8-2__0001__h1__L7">
+        <source>LESSON 8.2: Anxiety and Anxiety Disorders</source>
+        <target>LECCIÓN 8.2: Ansiedad y trastornos de ansiedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0004__list-item__L15">
+        <source>anxiety</source>
+        <target>ansiedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0005__list-item__L16">
+        <source>anxiety disorders</source>
+        <target>trastornos de ansiedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0006__list-item__L17">
+        <source>gratitude</source>
+        <target>gratitud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0007__list-item__L18">
+        <source>phobia</source>
+        <target>fobia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0008__h3__L20">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0009__paragraph__L22">
+        <source>Anxiety is a common emotion that all people feel from time to time. When anxiety becomes severe and begins to interfere with a person&apos;s ability to carry out daily tasks, it might be a sign that the person has an anxiety disorder. Recognizing the symptoms of anxiety and understanding the different ways anxiety can appear are essential to managing and treating anxiety disorders.</source>
+        <target>La ansiedad es una emoción común que todas las personas sienten de vez en cuando. Cuando la ansiedad se vuelve grave y comienza a interferir con la capacidad de una persona de llevar a cabo las tareas diarias, podría ser una señal de que la persona tiene un trastorno de ansiedad. Reconocer los síntomas de la ansiedad y comprender las diferentes formas en que la ansiedad puede aparecer son esenciales para manejar y tratar los trastornos de ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0010__h3__L24">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0011__list-item__L26">
+        <source>Compare and contrast anxiety and anxiety disorders.</source>
+        <target>Comparar y diferenciar la ansiedad y los trastornos de ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0012__list-item__L27">
+        <source>Identify five symptoms of anxiety disorder.</source>
+        <target>Identificar cinco síntomas del trastorno de ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0013__list-item__L28">
+        <source>Explain three common influences on teen anxiety.</source>
+        <target>Explicar tres influencias comunes de la ansiedad en los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0014__list-item__L29">
+        <source>Describe the value of gratitude and explain two ways to practice it.</source>
+        <target>Describir el valor de la gratitud y explicar dos formas de practicarla.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0015__h3__L31">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0016__paragraph__L33">
+        <source>I&apos;m Feeling Anxious, Now What? (Self-Awareness)</source>
+        <target>Me siento ansioso, ¿y ahora qué hago? (conciencia de sí mismo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0017__h3__L35">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0018__paragraph__L37">
+        <source>What does it feel like to be anxious? Identify a time when you were feeling anxiety and try to describe what it felt like and what you noticed about how you felt.</source>
+        <target>¿Qué sentimos cuando estamos ansiosos? Identifica un momento en el que sentiste ansiedad y trata de describir cómo se sintió y qué notaste acerca de cómo te sentiste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0019__h3__L39">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0020__paragraph__L41">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0021__h2__L45">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0022__paragraph__L49">
+        <source>**Leah** is a good student and has a few close friends. Most people don&apos;t know that she has anxiety and sometimes has panic attacks that make her feel like she is going to die. Leah is in therapy and takes medication to help her manage her condition. When she does feel a panic attack coming, she knows to find a quiet, private space where she can do deep breathing and refocus. She&apos;s had a few attacks at school, but usually they happen during lunch or passing periods, and she is able to duck away without being noticed. Her panic attacks can be scary because her heart beats hard and fast and she feels like she can&apos;t breathe. Leah worries a lot about her grades — most of her panic attacks relate to her fear of failing in school. Do you relate to any of Leah&apos;s story? Are there things that cause you to feel anxious?</source>
+        <target>Leah es una buena alumna y tiene algunos amigos cercanos. La mayoría de las personas no saben que tiene ansiedad y a veces tiene ataques de pánico que la hacen sentir que se va a morir. Leah hace terapia y toma medicación para ayudarla a manejar su afección. Cuando siente que va a tener un ataque de pánico, sabe que debe encontrar un espacio tranquilo y privado donde pueda respirar profundamente y volver a concentrarse. Tuvo algunos ataques en la escuela, pero por lo general suceden durante el almuerzo o entre una clase y la otra, y puede irse sin que se den cuenta. Sus ataques de pánico pueden darle mucho miedo porque su corazón late fuerte y rápido y siente que no puede respirar. Leah se preocupa mucho por sus calificaciones: la mayoría de sus ataques de pánico están relacionados con su temor a fracasar en la escuela. ¿Te identificas con algo de la historia de Leah? ¿Hay cosas que te hacen sentir ansioso?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0023__h2__L53">
+        <source>What Is Anxiety?</source>
+        <target>¿Qué es la ansiedad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0024__paragraph__L55">
+        <source>Anxiety disorders are some of the most common mental disorders among children and teens. It is important to understand that there is a difference between feeling anxious and having an anxiety disorder. **Anxiety** is an emotion that includes tension, worried thoughts, and physical changes like increased blood pressure. It is normal to feel anxiety sometimes. Just as with stress, anxiety can help motivate and engage us if we don&apos;t have too much of it. Stress and anxiety are similar. Stress occurs as a response to our environment. When stress is long-term, it can have a negative impact on our health. Anxiety is a feeling of fear and almost always includes a sense that something really bad is going to happen. A person can experience anxiety simply by thinking about something that they fear or worry about. The source of the anxiety is not always known or recognized, which can make things worse. When anxiety gets out of control, anxiety disorders can occur.</source>
+        <target>Los trastornos de ansiedad son algunos de los trastornos mentales más comunes entre los niños y los adolescentes. Es importante entender que hay una diferencia entre sentirse ansioso y tener un trastorno de ansiedad. La **ansiedad** es una emoción que incluye tensión, ideas angustiantes y cambios físicos, como el aumento de la presión arterial. Es normal sentir ansiedad a veces. Al igual que con el estrés, la ansiedad a un nivel razonable puede ayudar a motivarnos y comprometernos. El estrés y la ansiedad son similares. El estrés se genera como una respuesta a nuestro entorno. Cuando el estrés es prolongado, puede tener un impacto negativo en nuestra salud. La ansiedad es un sentimiento de miedo y casi siempre incluye la sensación de que algo realmente malo va a suceder. Una persona puede sentir ansiedad simplemente al pensar en algo a lo que le tiene miedo o que le preocupa. No siempre se conoce o reconoce el origen de la ansiedad, lo que puede empeorar las cosas. Cuando la ansiedad se descontrola, pueden producirse trastornos de ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0025__h3__L59">
+        <source>I&apos;m Feeling Anxious, Now What?</source>
+        <target>Me siento ansioso, ¿y ahora qué hago?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0026__paragraph__L61">
+        <source>Managing normal feelings of anxiety can be challenging. Coping skills are used to help manage anxiety. Some of the same techniques used to manage stress also work with anxiety.</source>
+        <target>Manejar los sentimientos normales de ansiedad puede ser difícil. Las habilidades de afrontamiento se utilizan para ayudar a manejar la ansiedad. Algunas de las mismas técnicas que se utilizan para manejar el estrés también funcionan con la ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0027__paragraph__L65">
+        <source>When choosing a coping skill, start by asking yourself, &quot;What do I need right now?&quot; The following are some common answers to that question.</source>
+        <target>Al elegir una habilidad de afrontamiento, comienza por preguntarte: &quot;¿Qué necesito en este momento?&quot; Las siguientes son algunas respuestas comunes a esa pregunta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0028__list-item__L67">
+        <source>*I need to release emotions.* When you feel the need to release emotions, your response can be either physical or non-physical. For a physical release, try exercising or punching a pillow (on a soft surface). For a non-physical release, consider talking to a friend, journaling, or creating music or poetry.</source>
+        <target>*Necesito liberar emociones.* Cuando sientes la necesidad de liberar emociones, tu respuesta puede ser física o no física. Para una liberación física, intenta hacer ejercicio o dar puñetazos a una almohada (sobre una superficie blanda). Para una liberación no física, considera hablar con un amigo, escribir un diario íntimo o crear música o poesía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0029__list-item__L68">
+        <source>*I need to make my emotions concrete and visible.* Writing, painting, and drawing are great outlets to make something seem more concrete and real. It doesn&apos;t matter if what you create is good — it only matters that it reflects what you feel.</source>
+        <target>*Necesito hacer mis emociones concretas y visibles.* Escribir, pintar y dibujar son excelentes formas de hacer que algo parezca más concreto y real. No importa si lo que creas es bueno, solo importa que refleje lo que sientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0030__list-item__L69">
+        <source>*I need to stop feeling for a while.* Soothing and relaxing activities can be good for drowning out emotions that feel overwhelming. Try deep breathing; taking a short nap; or using a distraction like a movie, game, book, or music.</source>
+        <target>*Necesito dejar de sentir por un tiempo.* Las actividades calmantes y relajantes pueden ser buenas para ahogar las emociones que se sienten abrumadoras. Intenta respirar profundo; toma una siesta corta; o usa una distracción como una película, un juego, un libro o música.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0031__list-item__L70">
+        <source>*I need to feel something for a while.* Oftentimes we cope by shutting down and going numb. When this happens, we sometimes have a need to feel something. Choose an action that focuses on sensation like holding an ice cube in your hands, splashing cold water on your face, tensing and then relaxing your muscles, or watching or reading something that will make you laugh.</source>
+        <target>*Necesito sentir algo por un tiempo.* A menudo afrontamos desconectándonos y adormeciéndonos. Cuando esto sucede, a veces tenemos la necesidad de sentir algo. Elige una acción que se centre en la sensación, como sostener un cubito de hielo en las manos, mojarte la cara con agua fría, tensar y luego relajar los músculos, o mirar o leer algo que te haga reír.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0032__list-item__L71">
+        <source>*I need to get a sense of control.* When things feel out of control, try doing things that focus on organization. Make lists of what you want or need to do or clean and organize your closet or room.</source>
+        <target>*Necesito tener una sensación de control.* Cuando sientas que las cosas están fuera de control, intenta hacer cosas que se centren en la organización. Haz listas de lo que quieres o necesitas hacer o limpia y organizar tu armario o habitación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0033__paragraph__L75">
+        <source>Coping skills don&apos;t usually work immediately, and it will take time to learn what works best for you. Be patient and give each skill you try a fair chance. Use the following guidelines to help you cope successfully.</source>
+        <target>Las habilidades de afrontamiento no suelen funcionar de inmediato, y llevará tiempo saber qué es mejor para ti. Sé paciente y dale una oportunidad a cada habilidad que pruebes. Utiliza las siguientes pautas para ayudarte a afrontar con éxito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0034__list-item__L77">
+        <source>Try each a few times. Sometimes a skill has to grow on you for it to start to work.</source>
+        <target>Prueba cada una algunas veces. A veces tienes que internalizar una habilidad para que empiece a funcionar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0035__list-item__L78">
+        <source>It is okay to jump from one skill to another if something doesn&apos;t work after you&apos;ve given it a fair chance.</source>
+        <target>Está bien pasar de una habilidad a otra si algo no funciona después de haberle dado una oportunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0036__list-item__L79">
+        <source>Recognize that nothing will work 100 percent of the time. Even if you find a skill or two that usually work, don&apos;t be hard on yourself if things don&apos;t go the way you want. If you get down on yourself, it might make things worse, not better.</source>
+        <target>Admite que nada funcionará el 100 por ciento de las veces. Aunque encuentres una habilidad o dos que normalmente funcionan, no seas duro contigo mismo si las cosas no salen como quieres. Si te desanimas, podría hacer que empeoren las cosas, en lugar de mejorar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0037__list-item__L80">
+        <source>Don&apos;t give up and focus on being resilient.</source>
+        <target>No te des por vencido y concéntrate en ser resiliente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0038__h2__L84">
+        <source>What Are Anxiety Disorders?</source>
+        <target>¿Qué son los trastornos de ansiedad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0039__paragraph__L86">
+        <source>We all experience anxiety; it is a normal part of life. However, people with **anxiety disorders** frequently have intense, excessive, and persistent worry and fear about everyday situations. A **phobia**, or a persistent, excessive, or unrealistic fear of an object, person, animal, activity, or situation, is an example of an anxiety disorder. See table 8.1 for more examples of common anxiety disorders. These feelings of anxiety and panic interfere with daily activities like going to school or hanging out with friends. The feelings are difficult to control, are out of proportion to the actual danger, and can last a long time. Symptoms may start during childhood or the teen years and continue into adulthood (see figure 8.3).</source>
+        <target>Todos sentimos ansiedad; es una parte normal de la vida. Sin embargo, las personas con **trastornos de ansiedad** a menudo tienen preocupación y miedo intensos, excesivos y persistentes ante situaciones cotidianas. Una **fobia**, o un temor persistente, excesivo o poco realista a un objeto, persona, animal, actividad o situación, es un ejemplo de un trastorno de ansiedad. Consulta la tabla 8.1 para ver más ejemplos de trastornos de ansiedad comunes. Estos sentimientos de ansiedad y de pánico interfieren con las actividades cotidianas como ir a la escuela o estar con amigos. Estos sentimientos son difíciles de controlar, desproporcionados en relación al peligro real, y pueden durar mucho tiempo. Los síntomas pueden empezar durante la niñez o la adolescencia y continuar durante la adultez (ver la figura 8.3).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0040__figure-caption__L88">
+        <source>Table 8.1 Common Anxiety Disorders</source>
+        <target>Tabla 8.1 Trastornos de ansiedad comunes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0041__table-cell__L90">
+        <source>Disorder</source>
+        <target>Trastorno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0042__table-cell__L90">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0043__table-cell__L92">
+        <source>**General anxiety disorder**</source>
+        <target>**Trastorno de ansiedad generalizada**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0044__table-cell__L92">
+        <source>People with this disorder experience ongoing and excessive anxiety and worry about activities or events, even ordinary routines. The worry is disproportionate to the actual circumstance, is difficult to control, and affects how you feel physically. It often occurs along with other anxiety disorders or depression.</source>
+        <target>Las personas con este trastorno experimentan ansiedad y preocupación excesiva y continua por actividades o acontecimientos, incluso por rutinas comunes. La preocupación es desproporcionada con relación a la circunstancia real, es difícil de controlar y afecta el modo en el que te sientes físicamente. Con frecuencia se produce junto a otros trastornos de ansiedad o junto a la depresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0045__table-cell__L93">
+        <source>**Panic attacks (i.e., panic disorder)**</source>
+        <target>**Ataques de pánico (es decir, trastorno de pánico)**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0046__table-cell__L93">
+        <source>Panic attacks involve repeated episodes of sudden feelings of intense anxiety and fear or terror that reach a peak within minutes. You may have feelings of impending doom, shortness of breath, chest pain, or heart palpitations (rapid, fluttering, or pounding heart). Having panic attacks may lead to worrying about them happening again or avoiding situations in which they&apos;ve occurred.</source>
+        <target>Los ataques de pánico implican episodios repetidos de sentimientos repentinos de intensa ansiedad y miedo o terror que alcanzan un pico en cuestión de minutos. Puedes tener sensación de muerte inminente, dificultad para respirar, dolor en el pecho o palpitaciones (el corazón acelerado, agitado o palpitante). Tener ataques de pánico puede hacer que te preocupes por que vuelvan a ocurrir o que evites las situaciones en las que ocurrieron.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0047__table-cell__L94">
+        <source>**Social anxiety disorder**</source>
+        <target>**Trastorno de ansiedad social**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0048__table-cell__L94">
+        <source>Fear and avoidance of social situations stem from feelings of embarrassment, self-consciousness, and concern about being judged or viewed negatively by others. Social anxiety disorder leads to high levels of anxiety in most social environments.</source>
+        <target>Miedo y evasión de situaciones sociales que derivan de sentimientos de vergüenza, timidez y preocupación por ser juzgado o visto por los demás de manera negativa. El trastorno de ansiedad social genera altos niveles de ansiedad en la mayoría de los entornos sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0049__table-cell__L95">
+        <source>**Simple phobia**</source>
+        <target>**Fobia simple**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0050__table-cell__L95">
+        <source>A simple phobia is when you&apos;re exposed to a specific object or situation and have a desire to avoid it. Phobias cause panic attacks in some people. Common simple phobias include fears of flying, public speaking, spiders, and heights.</source>
+        <target>Una fobia simple es cuando estás expuesto a un objeto o situación específica y quieres evitarlo. En algunas personas las fobias generan ataques de pánico. Las fobias simples más comunes son el miedo a volar, a hablar en público, a las arañas y a las alturas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0051__table-cell__L96">
+        <source>**Separation anxiety**</source>
+        <target>**Ansiedad por separación**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0052__table-cell__L96">
+        <source>Separation anxiety is a childhood disorder where the anxiety a child feels when being separated from parents is excessive for the child&apos;s developmental level.</source>
+        <target>La ansiedad por separación es un trastorno infantil en el que la ansiedad que siente el niño al separarse de sus padres es excesiva para su nivel de desarrollo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0053__table-cell__L97">
+        <source>**Selective mutism**</source>
+        <target>**Mutismo selectivo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0054__table-cell__L97">
+        <source>This is a childhood disorder where a child consistently fails to speak in certain situations, such as in school, even when they can speak in other situations, such as at home with close family members. This can interfere with school, work, and social functioning.</source>
+        <target>Este es un trastorno infantil en el que el niño nunca habla en ciertas situaciones, como en la escuela, aun cuando puede hablar en otras situaciones, como en su casa con miembros cercanos de la familia. Esto puede interferir en el funcionamiento escolar, laboral y social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0055__image-alt__L102">
+        <source>Illustrated diagram of a person sitting on a couch with labeled callouts pointing to different parts of the body and mind showing common symptoms of anxiety disorders. Having a sense of impending danger, panic, or doom. Having the urge to avoid things that cause the anxiety. Trouble concentrating or thinking about anything other than the present worry. Increased heart rate. Breathing rapidly (hyperventilation). Stomach or intestinal problems. Having trouble sleeping. Trembling. Sweating. Feeling weak or tired.</source>
+        <target>Diagrama ilustrado de una persona sentada en un sofá con llamadas etiquetadas que señalan diferentes partes del cuerpo y la mente, mostrando síntomas comunes de los trastornos de ansiedad. Tener una sensación de peligro inminente, pánico o fatalidad. Tener el deseo de evitar cosas que causan la ansiedad. Dificultad para concentrarse o pensar en otra cosa que no sea la preocupación del momento. Aumento del ritmo cardíaco. Respiración rápida (hiperventilación). Problemas estomacales o intestinales. Tener dificultades para dormir. Temblar. Transpirar. Sentirse débil o cansado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0056__figure-caption__L104">
+        <source>Figure 8.3 Common symptoms of anxiety disorders.</source>
+        <target>Figura 8.3 Síntomas comunes de los trastornos de ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0057__h2__L108">
+        <source>Influences on Anxiety Disorders in Teens</source>
+        <target>Influencias en los trastornos de ansiedad en los adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0058__paragraph__L110">
+        <source>According to the National Institutes of Health, almost one-third of all U.S. adolescents between ages 13 to 18 will experience an anxiety disorder. The number of teens with anxiety disorders has been steadily rising since 2007. Anxiety during the COVID-19 pandemic has also increased, especially in relation to social anxiety. There are several social influences that have contributed to the rise in anxiety-related disorders among teens.</source>
+        <target>Según los Institutos Nacionales de Salud, casi un tercio de todos los adolescentes estadounidenses de entre 13 y 18 años experimentarán un trastorno de ansiedad. El número de adolescentes con trastornos de ansiedad fue aumentando constantemente desde 2007. La ansiedad durante la pandemia de COVID-19 también aumentó, especialmente con relación a la ansiedad social. Hay varias influencias sociales que contribuyeron al aumento de los trastornos relacionados con la ansiedad en los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0059__h3__L112">
+        <source>High Expectations and Pressure to Succeed</source>
+        <target>Expectativas altas y presión para tener éxito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0060__paragraph__L114">
+        <source>The pressure to perform well academically and the desire to get into top-ranked colleges have contributed to the increase in teen anxiety. Research on incoming first-year, U.S. college students shows that the number of students feeling overwhelmed has increased from 18 percent in 1985 to 80 percent in 2021.</source>
+        <target>La presión por tener un buen desempeño académico y el deseo de ingresar a las mejores universidades contribuyeron al aumento de la ansiedad en los adolescentes. La investigación sobre los estudiantes universitarios estadounidenses de primer año muestra que la cantidad de estudiantes que se sienten agobiados aumentó del 18 por ciento en 1985 al 80 por ciento en 2021.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0061__h3__L116">
+        <source>Social Threats and Violence</source>
+        <target>Amenazas sociales y violencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0062__paragraph__L118">
+        <source>An increase in school shootings, mass shootings, and other violent attacks in the United States has contributed to anxiety levels. Anxiety can be triggered from watching or reading news reports that detail these situations.</source>
+        <target>Un aumento en los tiroteos en escuelas, tiroteos masivos y otros ataques violentos en los Estados Unidos ha contribuido a los niveles de ansiedad. La ansiedad puede desencadenarse al ver o leer noticias que detallan estas situaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0063__h3__L120">
+        <source>Social Media</source>
+        <target>Redes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0064__paragraph__L122">
+        <source>Teens today are bombarded with social media and are almost constantly connected to a source of potential judgment and criticism. Teens often compare themselves and their lives to others, and they do so unfavorably. This can affect self-esteem and contribute to feelings of anxiety.</source>
+        <target>Los adolescentes de hoy están bombardeados por las redes sociales y están conectados casi en forma constante a una fuente potencial de juicio y crítica. Los adolescentes a menudo comparan su aspecto y sus vidas con las de los demás, y siempre salen desfavorecidos. Esto puede afectar la autoestima y contribuir a los sentimientos de ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0065__h3__L126">
+        <source>Diversity Matters: Asher&apos;s Challenge</source>
+        <target>La diversidad importa: El desafío de Asher</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0066__paragraph__L128">
+        <source>My name is Asher. I have a lot of anxiety when I am around other people or in public. I prefer to keep to myself, and I don&apos;t really like talking to others. I am afraid of what others will think of me, and I am always worried that I will say the wrong thing. Some people think that I am stupid just because I don&apos;t talk much, but I&apos;m not. I just can&apos;t seem to feel safe when others are around, and I can&apos;t shake the feeling that everyone is thinking negatively about me. I get sick to my stomach, and sometimes I shake a little, and I struggle to make eye contact. I have been diagnosed with general anxiety disorder, and I am working to manage my condition, but it is hard. When things are bad, my heart races, and I can even feel dizzy or faint or like I can&apos;t breathe. It&apos;s really hard to make friends, and it can be really lonely too.</source>
+        <target>Mi nombre es Asher. Tengo mucha ansiedad cuando estoy con otras personas o en público. Prefiero estar solo, y realmente no me gusta hablar con los demás. Tengo miedo de lo que otros pensarán de mí, y siempre me preocupa decir algo incorrecto. Algunas personas piensan que soy estúpido solo porque no hablo mucho, pero no lo soy. No me siento seguro cuando otras personas están cerca mío, y sigo teniendo la sensación de que todos piensan de manera negativa sobre mí. Me siento mal del estómago y a veces tiemblo un poco y me esfuerzo por hacer contacto visual. Me diagnosticaron trastorno de ansiedad generalizada y estoy trabajando para manejar mi afección, pero es difícil. Cuando las cosas van mal, mi corazón se acelera e incluso puedo sentirme mareado o débil o como si no pudiera respirar. Es realmente difícil hacer amigos, y eso me hace sentirme muy solo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0067__paragraph__L130">
+        <source>Question: Can you relate to how Asher feels? Explain your answer. What are some ways you can show respect and compassion for someone with an anxiety-related disorder?</source>
+        <target>Pregunta: ¿Te identificas con lo que siente Asher? Explica tu respuesta. ¿Cuáles son algunas maneras de mostrar respeto y compasión por alguien con un trastorno relacionado con la ansiedad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0068__h2__L134">
+        <source>Getting Help for Anxiety Disorders</source>
+        <target>Obtener ayuda para los trastornos de ansiedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0069__paragraph__L136">
+        <source>Anxiety disorders can be difficult to manage. You can apply the same techniques for managing stress levels and controlling emotions to the management of your anxiety. The severity of anxiety disorders and their interference with ordinary life often lead people to seek professional help to manage their condition. Without treatment, anxiety disorders can lead to self-medicating behaviors like alcohol and substance abuse.</source>
+        <target>Los trastornos de ansiedad pueden ser difíciles de manejar. Para el manejo de tu ansiedad, puedes aplicar las mismas técnicas que para manejar los niveles de estrés y controlar las emociones. La gravedad de los trastornos de ansiedad y su interferencia con la vida cotidiana a menudo llevan a las personas a buscar ayuda profesional para manejar su afección. Sin tratamiento, los trastornos de ansiedad pueden llevar a conductas de automedicación como el abuso de alcohol y sustancias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0070__paragraph__L138">
+        <source>Common techniques for managing anxiety-related disorders include therapy, medication, support groups, and self-care.</source>
+        <target>Las técnicas más comunes para manejar trastornos vinculados con la ansiedad incluyen la terapia, los medicamentos, los grupos de apoyo y el autocuidado:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0071__list-item__L140">
+        <source>*Therapy* can help people deal with anxiety by providing them with an understanding of how to behave, think, and react to stressful situations and objects.</source>
+        <target>*Terapia*: puede ayudar a las personas a lidiar con la ansiedad, ayudándolas a entender cómo comportarse, pensar y reaccionar ante situaciones y objetos estresantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0072__list-item__L141">
+        <source>*Medication* does not cure an anxiety disorder, but it can help manage the symptoms.</source>
+        <target>*Medicación*: no cura un trastorno de ansiedad, pero puede ayudar a manejar los síntomas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0073__list-item__L142">
+        <source>*Support groups* provide a therapeutic setting for people with similar issues to meet each other and share their experiences together. Always take precautions when joining an online support group because these environments encourage sharing of personal information and may encourage predators. If you are seeking a support group, consult a therapist first for suggestions.</source>
+        <target>*Grupos de apoyo*: brindan un entorno terapéutico para que las personas con problemas similares se conozcan y compartan sus experiencias. Siempre toma precauciones al unirte a un grupo de apoyo en Internet porque estos entornos fomentan el intercambio de información personal y pueden alentar a los depredadores. Si buscas un grupo de apoyo, primero consulta a un terapeuta para que te dé sugerencias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0074__list-item__L143">
+        <source>*Self-care.* Getting plenty of exercise changes important hormone levels that can help with anxiety. Good quality sleep and a healthy diet are also important parts of self-care for anxiety.</source>
+        <target>*Autocuidado.* Hacer mucho ejercicio cambia los niveles de hormonas importantes que pueden ayudar con la ansiedad. Una buena calidad de sueño y una dieta saludable también son partes importantes del autocuidado en cuanto a la ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0075__h3__L147">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0076__paragraph__L149">
+        <source>Next time you find yourself feeling anxious, do a cardiorespiratory exercise that will make you breathe deeper and harder for a few minutes. Jumping jacks, running in place, ski jumps, and similar exercises can help distract you and use some of the excess energy you are feeling.</source>
+        <target>La próxima vez que te sientas ansioso, haz un ejercicio cardiorrespiratorio que te haga respirar más profundo y más fuerte durante unos minutos. Los saltos de tijera, correr en el lugar, los saltos del esquiador y ejercicios similares pueden ayudarte a distraerte y usar parte del exceso de energía que estás sintiendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0077__h2__L153">
+        <source>Practicing Gratitude</source>
+        <target>Practicar la gratitud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0078__paragraph__L155">
+        <source>**Gratitude** refers to being appreciative for the large and small things you have and experience in life. Gratitude is both an attitude and an action that can become a habit. When we express our gratitude, it tends to overshadow other feelings we might have and can help us refocus in a positive and calming way. Some strategies for practicing gratitude include the following:</source>
+        <target>**Gratitud** se refiere a apreciar las cosas grandes y pequeñas que tienes y experimentas en la vida. La gratitud es tanto una actitud como una acción que puede convertirse en un hábito. Cuando expresamos nuestra gratitud, tiende a eclipsar otros sentimientos que podamos tener y puede ayudarnos a volver a concentrarnos de una manera positiva y tranquilizadora. Las siguientes son algunas estrategias para practicar la gratitud:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0079__list-item__L157">
+        <source>*Daily three.* Identify three things each day that you are grateful for and say them out loud.</source>
+        <target>*Tres por día.* Identifica diariamente tres cosas por las que estés agradecido y dilas en voz alta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0080__list-item__L158">
+        <source>*Counting your blessings.* On the first day of each month, brainstorm what makes you grateful. Start out with small blessings, working your way up to the larger ones and then write them down.</source>
+        <target>*Cuenta tus bendiciones.* El primer día de cada mes, piensa en qué cosas te hacen sentir agradecido. Comienza desde las pequeñas bendiciones, continúa hasta llegar a las más grandes y luego escríbelas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0081__list-item__L159">
+        <source>*Gratitude alphabet.* Name what you are grateful for each corresponding letter of the alphabet. For example, A: Aunt Kathy, B: batting practice, and so on.</source>
+        <target>*Alfabeto de gratitud.* Nombra una cosa por la que estás agradecido con cada letra del alfabeto. Por ejemplo, A: amigos, B: batear, y así con cada una de las letras del alfabeto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0082__list-item__L160">
+        <source>*Journal.* Write about what you were most grateful for each day in a journal before you go to bed. Occasionally read through your entries to be reminded of all the positive things you have to hold on to.</source>
+        <target>*Registro diario.* Escribe sobre aquello por lo que te sentiste más agradecido cada día en un diario antes de irte a la cama. De vez en cuando, lee tus registros para recordar todas las cosas positivas a las que debes aferrarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0083__image-alt__L163">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0084__h3__L168">
+        <source>Skill-Building Challenge: Demonstrating Practices and Behaviors</source>
+        <target>Estímulo para el desarrollo de la habilidad: Demostrar prácticas y conductas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0085__paragraph__L170">
+        <source>Having gratitude doesn&apos;t necessarily just happen. We have to practice it and make it a choice if we want to experience it. Many people find that being increasingly grateful provides them with optimism as well as eases the burden of managing their own anxieties. Review the strategies in the Practicing Gratitude section and also think about other ways that you might practice having gratitude. Identify two options that might work for you. Try out each strategy for at least one week and then reflect on the following questions.</source>
+        <target>Tener gratitud no necesariamente es algo que solo sucede. Tenemos que practicarla y convertirla en una elección si queremos experimentarla. Muchas personas descubren que ser cada vez más agradecidas les brinda optimismo así como también les alivia la carga de manejar sus propias ansiedades. Revisa las estrategias en la sección Practicar la gratitud y también piensa en otras maneras en las que podrías practicar la gratitud. Identifica dos opciones que te podrían funcionar. Prueba cada estrategia durante al menos una semana y luego reflexiona sobre las siguientes preguntas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0086__list-item__L172">
+        <source>Which strategies did you choose and why? Would you make a different choice now? Explain your response.</source>
+        <target>¿Qué estrategias elegiste y por qué? ¿Harías una elección diferente ahora? Explica tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0087__list-item__L173">
+        <source>What were the short-term benefits of doing the behaviors you chose? How did being grateful make you feel, and did it change the way others respond to you?</source>
+        <target>¿Cuáles fueron los beneficios a corto plazo de llevar a cabo las conductas que elegiste? ¿Cómo te hizo sentir el ser agradecido? ¿Cambió la forma en que los demás te respondieron?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0088__list-item__L174">
+        <source>What are some potential long-term benefits of gratitude? Identify as many as you can.</source>
+        <target>¿Cuáles son algunos beneficios potenciales a largo plazo de la gratitud? Identifica todos los que puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0089__h3__L180">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0090__paragraph__L182">
+        <source>This lesson focused on demonstrating practices and behaviors. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la demostración de prácticas y conductas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0091__paragraph__L186">
+        <source>This lesson identified some common reasons why anxiety levels are rising in teens. What are some influences that affect your level of anxiety? Include social, personal, environmental, and lifestyle factors in your list and be sure to identify each influence as positive, negative, or both.</source>
+        <target>Esta lección identificó algunas razones comunes por las que los niveles de ansiedad están aumentando en los adolescentes. ¿Cuáles son algunas influencias que afectan tu nivel de ansiedad? Incluye factores sociales, personales, ambientales y del estilo de vida en tu lista y asegúrate de identificar cada influencia como positiva, negativa o ambas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0092__paragraph__L190">
+        <source>What should you do if you think you might be developing an anxiety disorder? When should you reach out to others? Use the Decision Making Skill Cue to outline the steps you would take in deciding when, how, and from whom to ask for help.</source>
+        <target>¿Qué debes hacer si crees que podrías estar desarrollando un trastorno de ansiedad? ¿Cuándo debes pedir ayuda a otras personas? Utiliza los Pasos para la habilidad de tomar decisiones para detallar los pasos que tomarías para decidir cuándo, cómo y a quién pedir ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0093__h2__L196">
+        <source>Lesson Review: Anxiety and Anxiety Disorders</source>
+        <target>Revisión de la lección: Ansiedad y trastornos de ansiedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0094__h3__L198">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0095__list-item__L200">
+        <source>Anxiety is an emotion that includes tension, worried thoughts, and physical changes like increased blood pressure. It is normal to feel anxiety sometimes.</source>
+        <target>La ansiedad es una emoción que incluye tensión, ideas angustiantes y cambios físicos, como el aumento de la presión arterial. Es normal sentir ansiedad a veces.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0096__list-item__L201">
+        <source>It is important to identify what you need if you feel anxious and to use the most appropriate coping strategy you can.</source>
+        <target>Es importante identificar lo que necesitas si te sientes ansioso y utilizar la estrategia de afrontamiento más adecuada que puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0097__list-item__L202">
+        <source>Anxiety disorders exist when there is intense, excessive, and persistent worry and fear about everyday situations. These feelings of anxiety and panic interfere with daily activities like going to school or hanging out with friends.</source>
+        <target>Los trastornos de ansiedad existen cuando hay una preocupación y un miedo intensos, excesivos y persistentes ante situaciones cotidianas. Estos sentimientos de ansiedad y de pánico interfieren con las actividades cotidianas como ir a la escuela o estar con amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0098__list-item__L203">
+        <source>Anxiety disorders can cause increased heart rate and breathing, trembling muscles, difficulty with concentration and sleeping, and a desire to avoid situations (or people) that increase your symptoms.</source>
+        <target>Los trastornos de ansiedad pueden provocar un aumento de la frecuencia cardíaca y de la respiración, temblores musculares, dificultad para concentrarse y para dormir, y el deseo de evitar situaciones (o personas) que aumentan los síntomas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0099__list-item__L204">
+        <source>Common anxiety disorders include panic disorder, general anxiety disorder, social anxiety disorder, and phobias.</source>
+        <target>Los trastornos de ansiedad comunes son el trastorno de pánico, el trastorno de ansiedad generalizada, el trastorno de ansiedad social y las fobias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0100__h3__L206">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0101__list-item__L208">
+        <source>If you have intense feelings of worry and panic that interfere with your daily life, you may have a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ disorder.</source>
+        <target>Si tienes sentimientos intensos de preocupación y pánico que interfieren con tu vida diaria, es posible que tengas un trastorno de \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0102__list-item__L209">
+        <source>Exercise is a coping strategy that might be used to help you \_\_\_\_\_\_\_\_\_\_\_\_\_\_ your emotions.</source>
+        <target>El ejercicio es una estrategia de afrontamiento que podría utilizarse para ayudarte a \_\_\_\_\_\_\_\_\_\_\_\_\__ tus emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0103__list-item__L210">
+        <source>Treatments for anxiety disorders include therapy, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, support groups, and self-care.</source>
+        <target>Los tratamientos para los trastornos de ansiedad incluyen terapia, \_\_\_\_\_\_\_\_, grupos de apoyo y autocuidado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0104__list-item__L211">
+        <source>Major anxiety that happens when someone is exposed to a specific object or situation is called a simple \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una gran ansiedad que ocurre cuando alguien está expuesto a un objeto o situación específica se denomina \_\_\_\_\_\_\__ simple.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0105__list-item__L212">
+        <source>Common anxiety disorders include panic, general, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and phobia.</source>
+        <target>Los trastornos de ansiedad comunes son pánico, generalizada, \_\_\_\_\_\_\_\_\_\_\_\_\__ y fobia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0106__list-item__L213">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ refers to being appreciative for the large and small things you have and experience in life.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ se refiere a apreciar las cosas grandes y pequeñas que tienes y experimentas en la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0107__h3__L215">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0108__paragraph__L217">
+        <source>Research a common anxiety disorder that interests you. Use the information you find to create a social media thread about the disorder from the point of view of the person with the disorder. Try to convey what it would be like to have that disorder.</source>
+        <target>Investiga un trastorno de ansiedad común que te interese. Utiliza la información que encontraste para escribir un hilo en redes sociales sobre el trastorno desde el punto de vista de la persona que lo padece. Trata de transmitir cómo sería padecer ese trastorno.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0109__h3__L219">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-2__0110__paragraph__L221">
+        <source>Write down comparisons and contrasts of anxiety and anxiety disorders. Include common ways each is managed or treated and provide at least one resource for each (e.g., an app that provides coping skills instruction, the name of a nearby mental health professional or office, etc.). Share your work with a parent or guardian and ask them if they have ever thought about what makes everyday anxiety different from an anxiety disorder.</source>
+        <target>Escribe comparaciones y diferencias de ansiedad y trastornos de ansiedad. Incluye formas comunes de manejar o tratar cada uno de ellos y brinda al menos un recurso para cada uno (p. ej., una aplicación que brinde instrucciones sobre habilidades de afrontamiento, el nombre de un profesional o centro de salud mental cercano, etc.). Comparte tu trabajo con uno de tus padres o tu tutor y pregúntales si alguna vez pensaron en qué hace que la ansiedad cotidiana sea diferente de un trastorno de ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-2.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

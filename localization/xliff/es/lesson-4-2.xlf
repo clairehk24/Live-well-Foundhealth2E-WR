@@ -1,0 +1,1348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-4-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-4-2__0001__h1__L7">
+        <source>LESSON 4.2: Energy Balance, Hunger, and Appetite</source>
+        <target>LECCIÓN 4.2: Equilibrio energético, hambre y apetito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0004__list-item__L15">
+        <source>appetite</source>
+        <target>apetito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0005__list-item__L16">
+        <source>daily energy need</source>
+        <target>necesidad energética diaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0006__list-item__L17">
+        <source>deficiency</source>
+        <target>deficiencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0007__list-item__L18">
+        <source>energy balance</source>
+        <target>equilibrio energético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0008__list-item__L19">
+        <source>hunger</source>
+        <target>hambre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0009__list-item__L20">
+        <source>metabolic rate</source>
+        <target>índice metabólico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0010__list-item__L21">
+        <source>negative energy balance</source>
+        <target>equilibrio energético negativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0011__list-item__L22">
+        <source>positive energy balance</source>
+        <target>equilibrio energético positivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0012__list-item__L23">
+        <source>satiated</source>
+        <target>saciado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0013__h3__L25">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0014__paragraph__L27">
+        <source>Your body works to keep the calories you eat in balance with the calories you use each day. When you are out of balance, it can harm your health. Understanding how much energy your body needs to function helps you know how much to eat. You also need to consider both what makes you want to eat (even if you are not hungry) and what affects your food choices. Once you grasp these issues, you can move down the path to making healthier food decisions.</source>
+        <target>Tu cuerpo trabaja para mantener las calorías que consumes en equilibrio con las calorías que utilizas cada día. Cuando te encuentras fuera de equilibrio, puedes dañar tu salud. Comprender cuánta energía necesita tu cuerpo para funcionar te ayuda a saber cuánto comer. También debes tener en cuenta qué es lo que te hace querer comer (incluso si no tienes hambre) y qué afecta tus elecciones de comida. Una vez que comprendas estos problemas, podrás avanzar hacia la toma de decisiones alimentarias más saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0015__h3__L29">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0016__list-item__L31">
+        <source>Explain the concept of energy balance.</source>
+        <target>Explicar el concepto de equilibrio energético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0017__list-item__L32">
+        <source>Explain how energy balance relates to health.</source>
+        <target>Explicar cómo se relaciona el equilibrio energético con la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0018__list-item__L33">
+        <source>Identify how many calories are recommended each day for boys and girls aged 14 to 18.</source>
+        <target>Identificar cuántas calorías se recomiendan cada día para varones y mujeres de 14 a 18 años.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0019__list-item__L34">
+        <source>Compare hunger and appetite and explain what makes them different.</source>
+        <target>Comparar el hambre y el apetito y explicar qué los hace diferentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0020__list-item__L35">
+        <source>Identify and explain the major influences on appetite.</source>
+        <target>Identificar y explicar las principales influencias sobre el apetito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0021__h3__L37">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0022__paragraph__L39">
+        <source>Diversity Matters: Religion and Food (Social Awareness)</source>
+        <target>La diversidad importa: Religión y alimentación (conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0023__h3__L41">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0024__paragraph__L43">
+        <source>What does it feel like to be hungry? Have you ever eaten something even though you weren&apos;t hungry? What influenced you to eat when you weren&apos;t hungry?</source>
+        <target>¿Qué sentimos cuando tenemos hambre? ¿Alguna vez has comido algo a pesar de que no tenías hambre? ¿Qué fue lo que te influyó para comer cuando no tenías hambre?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0025__h3__L45">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0026__paragraph__L47">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0027__h2__L51">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0028__paragraph__L55">
+        <source>**Raina** loves to eat, especially at family gatherings and holiday events. Sometimes she finds herself eating because it is what other people are doing; other times, it is simply because everything smells so good and it is hard to resist. Her friend Siri never seems tempted by the sight or smell of food or by what other people around her are doing. Siri just says, &quot;I&apos;m not hungry,&quot; and that seems to be it. When they were both at a swim party last week, Siri didn&apos;t eat anything because she had just had lunch not that long before. Raina, on the other hand, ate a hotdog and some ice cream even though she didn&apos;t feel hungry at all. Why are Raina and Siri so different when it comes to their eating behaviors? What might be influencing each of them?</source>
+        <target>Raina adora comer, especialmente en reuniones familiares y eventos festivos. A veces se encuentra comiendo porque es lo que hacen los demás; otras veces es solo porque todo huele tan bien que es difícil resistirse. Su amiga Siri nunca parece tentada por la vista o el olor de la comida o por lo que hacen otras personas a su alrededor. Siri simplemente dice &quot;No tengo hambre&quot;, y eso parece ser todo. Cuando ambas estaban en una fiesta de natación la semana pasada, Siri no comió nada porque acababa de almorzar no mucho antes. Raina, por otro lado, comió un perrito caliente y un poco de helado a pesar de que no tenía nada de hambre. ¿Por qué Raina y Siri son tan diferentes cuando se trata de sus conductas alimentarias? ¿Qué podría estar influyendo en cada una de ellas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0029__h2__L59">
+        <source>Energy Balance</source>
+        <target>Equilibrio energético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0030__paragraph__L61">
+        <source>From the time you were born, your body has known when it was hungry and when it was full. As a baby, you would cry to signal that you were hungry. When being fed, you would simply stop eating or spit out food when you were satisfied. The human body wants to control its own energy balance. Unfortunately, several factors influence our eating habits as we grow and age. Some of these influences are powerful enough to make us eat when we are full or stop eating when we are still hungry.</source>
+        <target>Desde que naciste, tu cuerpo ha sabido cuándo tenía hambre y cuándo estaba lleno. Cuando eras bebé, llorabas para indicar que tenías hambre. Cuando te alimentaban, simplemente dejabas de comer o escupías la comida cuando estabas satisfecho. El cuerpo humano quiere controlar su propio equilibrio energético. Lamentablemente hay muchos factores que influyen en nuestros hábitos alimentarios a medida que crecemos y envejecemos. Algunas de estas influencias son lo suficientemente poderosas como para hacernos comer cuando estamos llenos o dejar de comer cuando todavía tenemos hambre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0031__paragraph__L63">
+        <source>**Energy balance** is the relationship between the calories (energy) you eat and the calories (energy) you burn off (see figure 4.9). The human body functions best when the amount we eat is similar to the amount we use. If you eat more than you use, you have too many calories in your body. This is called **positive energy balance**, and weight gain can occur when you eat more food than you use. When you burn off more than you eat, your body does not have enough energy, resulting in **negative energy balance**. People may experience weight loss when this occurs.</source>
+        <target>**Equilibrio energético** es la relación entre las calorías (energía) que consumes y las calorías (energía) que quemas (figura 4.9). El cuerpo humano funciona mejor cuando la cantidad que comemos es similar a la cantidad que usamos. Si comes más de lo que usas, entonces tienes demasiadas calorías en tu cuerpo. Esto se llama **equilibrio energético positivo**, y puede producirse un aumento de peso cuando comes más comida de la que usas. Cuando quemas más de lo que comes, tu cuerpo no tiene suficiente energía, lo que resulta en un **equilibrio energético negativo**. Cuando esto ocurre, las personas pueden sufrir pérdida de peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0032__image-alt__L67">
+        <source>Illustrated balance scale showing &quot;Energy in&quot; on the left pan with food items and &quot;Energy out&quot; on the right pan with a figure exercising, representing the concept of energy balance.</source>
+        <target>Balanza ilustrada que muestra la &quot;Energía ingerida&quot; en el plato izquierdo con alimentos y la &quot;Energía gasatada&quot; en el plato derecho con una figura haciendo ejercicio, representando el concepto de balance energético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0033__figure-caption__L69">
+        <source>Figure 4.9 Energy balance.</source>
+        <target>Figura 4.9 Equilibrio energético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0034__h3__L73">
+        <source>How You Burn Calories</source>
+        <target>Cómo quemas calorías</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0035__paragraph__L75">
+        <source>You burn energy in three main ways (see figure 4.10). First, you need to keep your body alive by having your brain, heart, blood, and lungs working properly. You burn a lot of calories each day just surviving. Your **metabolic rate** is the number of calories you burn to keep your basic body functions working. Genetics, body size, muscle mass, and sex are some of the factors that influence metabolic rate (see figure 4.11).</source>
+        <target>La energía se quema de tres formas principales (figura 4.10). Primero, necesitas mantener vivo tu cuerpo haciendo que tu cerebro, tu corazón, tu sangre y tus pulmones funcionen correctamente. Quemas muchas calorías cada día por el simple hecho de estar vivo. Tu **índice metabólico** es la cantidad de calorías que quemas para mantener en marcha las funciones básicas de tu cuerpo. La genética, el tamaño del cuerpo, la masa muscular y el sexo son algunos de los factores que influyen en el índice metabólico (figura 4.11).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0036__paragraph__L77">
+        <source>You also use calories when you ingest and digest food. A small amount of the energy you eat every day is used for this purpose. In other words, your body has to use some of the calories you eat each day helping you get those nutrients to the rest of your body.</source>
+        <target>También utilizas calorías cuando ingieres y digieres comida. Una pequeña cantidad de la energía que consumes todos los días se utiliza para este propósito. En otras palabras, tu cuerpo tiene que utilizar algunas de las calorías que consumes cada día para ayudarte a llevar esos nutrientes al resto de tu cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0037__paragraph__L79">
+        <source>The third main way you use calories every day is in physical activity and movement. Whenever you use a muscle to move, you are burning calories. In fact, movement is the way you can most influence your metabolic rate. You will burn more calories when you engage in regular physical activity and exercise. You will also develop stronger muscles and a stronger heart.</source>
+        <target>La tercera forma principal en que haces uso de las calorías todos los días es mediante la actividad física y el movimiento. Cada vez que utilizas un músculo para moverte, estás quemando calorías. De hecho, el movimiento es la forma en que más puedes influir en tu índice metabólico. Quemarás más calorías cuando realices actividad física y ejercicio de forma regular. También desarrollarás músculos más fuertes y un corazón más fuerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0038__image-alt__L83">
+        <source>Pie chart showing three contributors to daily energy expenditure: Resting metabolic rate at 60–70% (largest segment), Physical activity and exercise at 20–30% (medium segment), and Ingestion and digestion at 10% (smallest segment).</source>
+        <target>Gráfico circular que muestra tres factores que contribuyen al gasto energético diario: Índice metabólico en reposo 60-70 % (segmento más grande), actividad física y ejercicio 20-30 % (segmento medio) e ingestión y digestión 10 % (segmento más pequeño).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0039__figure-caption__L85">
+        <source>Figure 4.10 Contributors to daily energy expenditure.</source>
+        <target>Figura 4.10 Contribuyentes al gasto energético diario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0040__image-alt__L91">
+        <source>Two-column list graphic showing factors that influence metabolic rate. Factors that increase metabolic rate: lean body mass, physical activity and exercise, growth and development, being male, height (overall size), stress, digestion. Factors that decrease metabolic rate: aging, fat mass, starvation and dieting, sedentary living, being female, sleep.</source>
+        <target>Gráfico de lista de dos columnas que muestra los factores que influyen en el índice metabólico. Factores que aumentan el índice metabólico: masa corporal magra, actividad física y ejercicio, crecimiento y desarrollo, ser varón, altura (tamaño total), estrés, digestión. Factores que reducen el índice metabólico: envejecimiento, masa grasa, hambre y dietas, vida sedentaria, ser mujer, sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0041__figure-caption__L93">
+        <source>Figure 4.11 Factors that influence metabolic rate.</source>
+        <target>Figura 4.11 Factores que influyen en el índice metabólico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0042__h3__L97">
+        <source>Daily Energy Need</source>
+        <target>Necesidad energética diaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0043__paragraph__L99">
+        <source>You need a set number of calories each day to stay healthy. Your **daily energy need** is the number of calories you need each day (see table 4.3). Remember that calories are a form of energy; without them, you don&apos;t have the fuel you need to move, think, and function. Not everyone needs the same number of calories each day. Some people need more because they are taller or bigger or have more muscle. Others need more because they are active. We also need more calories when we are growing.</source>
+        <target>Necesitas una cantidad determinada de calorías cada día para mantenerte saludable. Tu **necesidad energética diaria** es la cantidad de calorías que necesitas cada día (tabla 4.3). Recuerda que las calorías son una forma de energía; sin ellas, no tienes el combustible que necesitas para moverte, pensar y funcionar. No todos necesitan la misma cantidad de calorías todos los días. Algunas personas necesitan más porque son más altas o más grandes o tienen más músculo. Otros necesitan más porque están activos. También necesitamos más calorías cuando estamos creciendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0044__paragraph__L101">
+        <source>Guidelines can help you know how many calories you need to eat. Eating more calories than you need each day can lead to weight gain over time. If the extra calories include unhealthy fats, salt, and sugar, you will also be more likely to get a disease like type 2 diabetes. If you don&apos;t eat enough calories each day, you may either lose weight or not grow and gain weight the way you should. A **deficiency**, also known as malnutrition, occurs when you don&apos;t get enough food. This means you also no longer get enough essential nutrients like vitamins and minerals. Deficiencies can lead to brittle hair and nails, weakened bones, and poor night vision.</source>
+        <target>Las guías pueden ayudarte a saber cuántas calorías necesitas comer. Comer más calorías de las que necesitas cada día puede provocar un aumento de peso con el tiempo. Si las calorías adicionales incluyen grasas no saludables, sal y azúcar, también será más probable que contraigas una enfermedad como la diabetes tipo 2. Si no consumes suficientes calorías todos los días, puedes perder peso o bien puedes no crecer ni aumentar de peso como deberías. Una **deficiencia**, también conocida como desnutrición, se produce cuando no te alimentas lo suficiente. Esto también significa que ya no obtienes suficientes nutrientes esenciales, como vitaminas y minerales. Las deficiencias pueden ocasionar uñas y cabello quebradizos, huesos débiles y mala visión nocturna.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0045__h2__L103">
+        <source>Determining Your Caloric Need</source>
+        <target>Determinar tu necesidad calórica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0046__paragraph__L105">
+        <source>It is important to eat enough calories without overeating. You may need to set a goal to eat more calories if you are active in sports, or you may need to work on eating fewer calories if you spend your time playing video games or doing other sedentary activities. Table 4.3 will help you determine a starting place for how many calories you need each day. Determine how active you are and adjust the calories up or down slightly if needed. The number of calories you eat each day should be about the same as the amount you use.</source>
+        <target>Es importante ingerir suficientes calorías sin comer en exceso. Es posible que debas establecer una meta de ingerir más calorías si haces deporte o es posible que debas esforzarte por comer menos calorías si pasas tu tiempo jugando a los videojuegos o realizando otras actividades sedentarias. La tabla 4.3 te ayudará a determinar un punto de partida para la cantidad de calorías que necesitas cada día. Determina qué tan activo eres y ajusta las calorías hacia arriba o hacia abajo ligeramente si es necesario. La cantidad de calorías que consumes cada día debe ser aproximadamente la misma que la cantidad que usas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0047__paragraph__L107">
+        <source>Follow these steps to help you set a goal for your daily caloric needs.</source>
+        <target>Sigue estos pasos que te ayudarán a establecer una meta para tus necesidades calóricas diarias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0048__list-item__L109">
+        <source>Write down the recommended range of calories you need based on your sex and age using table 4.3.</source>
+        <target>Escribe el rango recomendado de calorías que necesitas según tu sexo y edad utilizando la tabla 4.3.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0049__list-item__L110">
+        <source>If you do not engage in much physical activity each day, choose the bottom number of the range.</source>
+        <target>Si no realizas mucha actividad física todos los días, elige el número inferior del rango.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0050__list-item__L111">
+        <source>For light to moderate activity up to 30 minutes on most days, choose a number in the middle of the range.</source>
+        <target>Si realizas una actividad ligera a moderada hasta 30 minutos la mayoría de los días, elige un número en el medio del rango.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0051__list-item__L112">
+        <source>If you do more than 30 minutes of moderate or vigorous activity most days (like sports practice, dance, or cheer practice), choose the top of the range.</source>
+        <target>Si realizas más de 30 minutos de actividad moderada o vigorosa la mayoría de los días (como práctica deportiva, baile o práctica de porristas), elige el número superior del rango.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0052__paragraph__L114">
+        <source>Remember that because each person is different, these are estimated ranges that may need to be adjusted over time.</source>
+        <target>Recuerda que como cada persona es diferente, estos son rangos estimados que posiblemente deban ajustarse con el tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0053__figure-caption__L116">
+        <source>Table 4.3 Energy Needs Across the Life Span</source>
+        <target>Tabla 4.3 Necesidades energéticas a lo largo de la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0054__table-cell__L118">
+        <source>Age (years)</source>
+        <target>Edad (años)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0055__table-cell__L118">
+        <source>Calories per day (sedentary → active*)</source>
+        <target>Calorías por día (sedentario ➞ activo*)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0056__table-cell__L120">
+        <source>Children 2–3</source>
+        <target>Niños 2–3</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0057__table-cell__L120">
+        <source>1,000 → 1,400</source>
+        <target>1 000 → 1 400</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0058__table-cell__L121">
+        <source>**Females**</source>
+        <target>**Mujeres**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0059__table-cell__L122">
+        <source>4–8</source>
+        <target>4–8</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0060__table-cell__L122">
+        <source>1,200 → 1,800</source>
+        <target>1 200 → 1 800</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0061__table-cell__L123">
+        <source>9–13</source>
+        <target>9–13</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0062__table-cell__L123">
+        <source>1,400 → 2,200</source>
+        <target>1 400 → 2 200</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0063__table-cell__L124">
+        <source>14–18</source>
+        <target>14–18</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0064__table-cell__L124">
+        <source>1,800 → 2,400</source>
+        <target>1 800 → 2 400</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0065__table-cell__L125">
+        <source>19–30</source>
+        <target>19–30</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0066__table-cell__L125">
+        <source>2,000 → 2,400</source>
+        <target>2 000 → 2 400</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0067__table-cell__L126">
+        <source>31–50</source>
+        <target>31–50</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0068__table-cell__L126">
+        <source>1,800 → 2,200</source>
+        <target>1 800 → 2 200</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0069__table-cell__L127">
+        <source>51+</source>
+        <target>51+</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0070__table-cell__L127">
+        <source>1,600 → 2,200</source>
+        <target>1 600 → 2 200</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0071__table-cell__L128">
+        <source>**Males**</source>
+        <target>**Hombres**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0072__table-cell__L129">
+        <source>4–8</source>
+        <target>4–8</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0073__table-cell__L129">
+        <source>1,200 → 2,000</source>
+        <target>1 200 → 2 000</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0074__table-cell__L130">
+        <source>9–13</source>
+        <target>9–13</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0075__table-cell__L130">
+        <source>1,600 → 2,600</source>
+        <target>1 600 → 2 600</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0076__table-cell__L131">
+        <source>14–18</source>
+        <target>14–18</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0077__table-cell__L131">
+        <source>2,000 → 3,200</source>
+        <target>2 000 → 3 200</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0078__table-cell__L132">
+        <source>19–30</source>
+        <target>19–30</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0079__table-cell__L132">
+        <source>2,600 → 3,000</source>
+        <target>2 600 → 3 000</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0080__table-cell__L133">
+        <source>31–50</source>
+        <target>31–50</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0081__table-cell__L133">
+        <source>2,400 → 2,800</source>
+        <target>2 400 → 2 800</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0082__table-cell__L134">
+        <source>51+</source>
+        <target>51+</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0083__table-cell__L134">
+        <source>2,200 → 2,600</source>
+        <target>2 200 → 2 600</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0084__paragraph__L136">
+        <source>*Active* means doing daily activity equivalent to walking three miles at three to five miles per hour (4.8 kilometers at 4.8 to 8 kilometers per hour).</source>
+        <target>*Activo* significa realizar una actividad diaria equivalente a caminar tres millas a una velocidad de tres a cinco millas por hora (4.8 kilómetros a una velocidad de 4.8 a 8 kilómetros por hora).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0085__paragraph__L138">
+        <source>From U.S. Department of Agriculture 2020.</source>
+        <target>Del Departamento de Agricultura de los EE. UU., 2020.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0086__h2__L140">
+        <source>Understanding Your Hunger</source>
+        <target>Entender tu hambre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0087__paragraph__L142">
+        <source>Many factors influence how much you eat and what you eat. Some internal body functions make you want to eat or stop eating. Your blood and brain can keep track of the energy that is in your body. When nutrients in blood are low, the brain signals to the body that it is time to eat. You may feel your stomach growling, or you may feel low on energy. The communication inside your body that tells you when to eat is your **hunger** (see figure 4.12). It is your body&apos;s drive to eat. Your hunger is influenced by your hormones, what and when you eat, your level of physical activity, and even your genetics. After you eat, your body knows that nutrients are available and tells your brain that you are satisfied so that you will stop eating. When you are **satiated**, it means that your body is full and your hunger is satisfied.</source>
+        <target>Muchos factores influyen en cuánto comes y qué comes. Algunas funciones internas del cuerpo hacen que quieras comer o dejar de comer. Tu sangre y tu cerebro pueden realizar un seguimiento de la energía que hay en tu cuerpo. Cuando hay pocos nutrientes en la sangre, el cerebro le avisa al cuerpo que es hora de comer. Es posible que sientas que te hace ruido el estómago o que tienes poca energía. La comunicación dentro de tu cuerpo que te dice cuándo comer es el **hambre** (figura 4.12). Es el impulso de tu cuerpo para comer. Tu hambre está influenciada por tus hormonas, lo que comes y cuándo comes, tu nivel de actividad física e incluso tu genética. Después de comer, tu cuerpo sabe que hay nutrientes disponibles y le dice a tu cerebro que estás satisfecho para que dejes de comer. Cuando estás **saciado** significa que tu cuerpo está lleno y tu hambre está satisfecha.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0088__image-alt__L146">
+        <source>Circular diagram illustrating the hunger and satiety cycle. Moving clockwise from &quot;I need to eat&quot;: an arrow labeled &quot;Hunger tells you to start eating&quot; leads to &quot;Eating,&quot; which flows to &quot;I&apos;m full.&quot; An arrow labeled &quot;Satiation tells you to stop eating&quot; leads to &quot;Between meals.&quot; The label &quot;Satiety is the satisfaction between meals&quot; appears near the bottom. &quot;Growing hunger&quot; appears along the left side as the cycle returns to &quot;I&apos;m getting hungry&quot; and then back to &quot;I need to eat.&quot;</source>
+        <target>Diagrama circular que ilustra el ciclo de hambre y saciedad. En sentido horario, desde &quot;Necesito comer&quot;: una flecha con la etiqueta &quot;El hambre te dice que empieces a comer&quot; lleva a &quot;Comida&quot;, que a su vez lleva a &quot;Estoy lleno&quot;. Una flecha con la etiqueta &quot;La saciedad te indica que debes dejar de comer&quot; lleva a &quot;Entre comidas&quot;. La etiqueta &quot;La saciedad es la satisfacción entre comidas&quot; aparece cerca de la parte inferior. La frase &quot;Hambre creciente&quot; aparece en el lado izquierdo a medida que el ciclo regresa a &quot;Me está dando hambre&quot; y luego a &quot;Necesito comer&quot;.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0089__figure-caption__L148">
+        <source>Figure 4.12 Hunger, satiation, and satiety are cues that tell you when to start and stop eating.</source>
+        <target>Figura 4.12 El hambre y la saciedad son señales que te indican cuándo empezar y cuándo dejar de comer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0090__h2__L152">
+        <source>Understanding Your Appetite</source>
+        <target>Entender tu apetito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0091__paragraph__L154">
+        <source>**Appetite** is the desire to eat. Your desire to eat depends on several factors, including smell and sight of food, a special event like a holiday or birthday, the friends you hang out with, your mood, your family and cultural traditions, and the advertisements you see. Appetite can make you want to eat even if you are not feeling hungry. It can also keep you from wanting to eat despite your body being hungry.</source>
+        <target>El **apetito** es el deseo de comer. Tu deseo de comer depende de varios factores, incluidos el olor y la vista de la comida, un evento especial como una fiesta o un cumpleaños, los amigos con los que pasas el rato, tu estado de ánimo, tu familia y tus tradiciones culturales y los anuncios que ves. El apetito puede hacer que tengas ganas de comer incluso si no tienes hambre. También puede hacer que no quieras comer aunque tu cuerpo tenga hambre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0092__h2__L156">
+        <source>Influences on Your Appetite</source>
+        <target>Influencias en tu apetito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0093__paragraph__L158">
+        <source>Think about what it is like to smell fresh bread baking or garlic cooking. Does it make you want to eat when you pass by? What about if you are feeling lonely or sad? Do you find yourself wanting certain foods? Does your family have traditions that center around a certain meal or type of food? Have you ever gone to a fast food restaurant or ordered something because of a commercial or ad you saw? These are just some of the many different factors that influence appetite (see figure 4.13).</source>
+        <target>Piensa en lo que se siente al oler pan recién horneado o cuando alguien está cocinando con ajo. ¿Te dan ganas de comer cuando pasas cerca? ¿Qué sucede si te sientes solo o triste? ¿Notas que tienes ganas de comer ciertos alimentos? ¿Tu familia tiene tradiciones que se centran en una determinada comida o tipo de alimento? ¿Alguna vez fuiste a un restaurante de comida rápida o pediste algo debido a un comercial o anuncio que viste? Estos son solo algunos de los muchos factores diferentes que influyen en el apetito (figura 4.13).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0094__image-alt__L162">
+        <source>Diagram showing twelve factors that influence appetite arranged as labeled arrows pointing toward a central photograph of a teenager. The factors are: Advertisements, Access to food, Emotions and moods, Transitions, Sight, sound, and smell of food, Education and knowledge, Peers, Financial circumstances, Personal and cultural beliefs, Where you live (urban or rural), Weather, and Family.</source>
+        <target>Diagrama que muestra doce factores que influyen en el apetito, representados mediante flechas que apuntan hacia una fotografía central de un adolescente. Los factores son: anuncios publicitarios, acceso a la comida, emociones y estados de ánimo, transiciones, vista, sonido y olor de la comida, educación y conocimiento, compañeros, circunstancias financieras, creencias personales y culturales, lugar donde vives (urbano o rural), clima y familia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0095__figure-caption__L164">
+        <source>Figure 4.13 Factors that influence appetite.</source>
+        <target>Figura 4.13 Factores que influyen en el apetito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0096__h3__L168">
+        <source>Peers</source>
+        <target>Pares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0097__paragraph__L170">
+        <source>Your peers have a significant influence on your appetite and food choices, especially when you are at school or away from home. For example, you might tend to avoid greasy and fried foods because they upset your stomach. If you have friends who love fried or greasy foods, though, you are more likely to eat those foods even at the risk of developing a stomach ache. The pressure to fit in and belong may alter your choices in food as well as affect your behavior. Finding friends who will eat healthy and support your healthy choices is important to helping you eat a healthy diet.</source>
+        <target>Tus pares tienen una influencia significativa en tu apetito y tus elecciones de alimentos, especialmente cuando estás en la escuela o fuera de casa. Por ejemplo, puedes tender a evitar alimentos grasos y fritos porque te causan malestar de estómago. Sin embargo, si tienes amigos a los que les encantan los alimentos fritos o grasos, es más probable que consumas esos alimentos aun a riesgo de sufrir un dolor de estómago. La presión por integrarte y pertenecer puede alterar tus elecciones alimentarias y también afectar tu conducta. Encontrar amigos que coman de manera saludable y apoyen tus elecciones saludables es importante para ayudarte a llevar una dieta saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0098__h3__L172">
+        <source>Family</source>
+        <target>Familia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0099__paragraph__L174">
+        <source>When you are a teen, your family may influence your food choices more than anything else. Chances are you don&apos;t decide on the family menu or do the grocery shopping or the cooking in your family. You may be limited by what is given to you or what you have access to at home. Studies show that parents&apos; and guardians&apos; eating habits affect their children&apos;s eating habits. If you live in a home that makes healthy food choices, this is good news. If you live in a home that can&apos;t afford enough food or buys and prepares unhealthy foods, this is harder. Talking with your parent or guardian about your desire to eat healthy and encouraging healthier choices at home is important.</source>
+        <target>Cuando eres adolescente, tu familia puede influir en tus elecciones de alimentos más que cualquier otra cosa. Lo más probable es que en tu familia no seas tú quien decide el menú familiar ni quien hace las compras ni quien cocina. Puedes estar limitado por lo que te dan o aquello a lo que tienes acceso en casa. Los estudios demuestran que los hábitos alimentarios de los padres y tutores afectan los hábitos alimentarios de sus hijos. Si vives en un hogar que elige alimentos saludables, es una buena noticia. Si vives en una casa que no puede pagar suficientes alimentos o compra y prepara alimentos poco saludables, será más difícil. Es importante hablar con tus padres o tutores sobre tu deseo de comer sano y fomentar opciones más saludables en casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0100__h3__L176">
+        <source>Personal and Cultural Beliefs</source>
+        <target>Creencias personales y culturales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0101__paragraph__L178">
+        <source>You may have personal convictions about what is or isn&apos;t appropriate to eat. For example, you might choose to be vegetarian for ethical reasons. Your personal beliefs affect your food choices. Cultural beliefs about who is responsible for making food, how many meals (and how much food) should be eaten in a day, and what times are appropriate for eating food also affect our appetites and food choices (see figure 4.14). Insects may be a common source of protein in some cultures, but in the United States, much of the population would find the very idea of eating insects unusual. What cultural foods and traditions have you experienced?</source>
+        <target>Puedes tener convicciones personales sobre lo que es apropiado comer y lo que no lo es. Por ejemplo, puedes optar por ser vegetariano por razones éticas. Tus creencias personales afectan tus elecciones alimentarias. Las creencias culturales sobre quién es responsable de preparar la comida, cuántas comidas (y qué cantidad de comida) se deben hacer al día, y qué horarios son adecuados para comer, también afectan nuestro apetito y elecciones de comida (figura 4.14). Los insectos pueden ser una fuente común de proteínas en algunas culturas, pero en los Estados Unidos, a gran parte de la población le resultaría inusual la idea de comer insectos. ¿Qué comidas y tradiciones culturales has experimentado?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0102__image-alt__L182">
+        <source>World map with photographs of traditional dishes from twelve countries pinned to their locations: Spain, Italy, Ethiopia, Morocco, Philippines, USA, Cuba, China, Ecuador, Argentina, India, and Indonesia.</source>
+        <target>Mapa mundial con fotografías de platos tradicionales de doce países, marcadas en sus respectivas ubicaciones: España, Italia, Etiopía, Marruecos, Filipinas, Estados Unidos, Cuba, China, Ecuador, Argentina, India e Indonesia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0103__figure-caption__L184">
+        <source>Figure 4.14 Different cultures have different food traditions.</source>
+        <target>Figura 4.14 Culturas diferentes tienen tradiciones alimentarias diferentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0104__h3__L190">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0105__paragraph__L192">
+        <source>Help make the grocery list at your home. Include items like fresh fruits and vegetables on the list and then eat those as snacks throughout the day.</source>
+        <target>Ayuda a hacer la lista de compras en tu hogar. Incluye artículos como frutas y verduras frescas en la lista y luego cómelas como bocadillos durante el día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0106__h3__L196">
+        <source>School and Community</source>
+        <target>La escuela y la comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0107__paragraph__L198">
+        <source>You spend a lot of hours at school. Access to food, food options, and pressure to eat a certain way are all part of school influences on what you eat. Schools are required to follow some federal guidelines when it comes to the foods they serve or provide access to. Even with some rules in place, it is still possible to make unhealthy choices at school. For example, if you eat low-fat tortilla chips for lunch every day, you are likely not getting enough fruits or vegetables in your diet and may be getting too much sodium. If the school environment does not offer healthy choices that appeal to you, think about bringing a lunch or snacks from home. Eating in the cafeteria rather than getting fast food and choosing salads, vegetables, and foods that have not been fried are also better choices.</source>
+        <target>Pasas muchas horas en la escuela. El acceso a la comida, las opciones de alimentos y la presión para comer de cierta forma son parte de las influencias escolares en lo que comes. Las escuelas deben seguir algunas pautas federales en lo que respecta a los alimentos que sirven o a los que brindan acceso. Incluso con algunas reglas establecidas, es posible tomar decisiones poco saludables en la escuela. Por ejemplo, si almuerzas chips de tortilla bajos en grasa todos los días, es probable que no consumas suficientes frutas o verduras en tu dieta y que estés recibiendo demasiado sodio. Si el ambiente escolar no ofrece opciones saludables que te atraigan, piensa en traer un almuerzo o bocadillos de casa. Comer en la cafetería en lugar de comer una comida rápida y elegir ensaladas, verduras y alimentos que no hayan sido fritos también es una mejor opción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0108__h3__L202">
+        <source>Diversity Matters: Religion and Food</source>
+        <target>La diversidad importa: Religión y alimentación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0109__paragraph__L204">
+        <source>A person&apos;s religious beliefs affect the values and the traditions they follow. As a result, religion influences diet. People follow the food rules and guidelines of their religious tradition differently. Some are strict followers, and others select some traditions to follow on holidays or special events only. For example, most Hindus are vegetarians all the time. Meat and eggs represent life, and the Hindu faith respects all life (human and animal). In the Muslim faith, followers will fast (not eat at all) from sunrise to sunset every day for a month during Ramadan, and in the Roman Catholic tradition, meat is not eaten on Fridays during Lent.</source>
+        <target>Las creencias religiosas de una persona afectan los valores y las tradiciones que sigue. Como resultado, la religión influye en la dieta. Las personas siguen las reglas y pautas alimentarias de su tradición religiosa de manera diferente. Algunos son seguidores estrictos y otros eligen algunas tradiciones para seguirlas solo en días festivos o eventos especiales. Por ejemplo, la mayoría de los hindúes son vegetarianos todo el tiempo. La carne y los huevos representan la vida, y la fe hindú respeta toda la vida (humana y animal). En la fe musulmana, los seguidores ayunan (no comen nada) desde el amanecer hasta el atardecer todos los días durante un mes durante el Ramadán; en la tradición católica romana, no se come carne los viernes durante la Cuaresma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0110__image-alt__L208">
+        <source>decorative</source>
+        <target>decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0111__h3__L216">
+        <source>Analyzing Influences: Targeting Teens in the Media</source>
+        <target>Analizar influencias: Dirigirse a los adolescentes en los medios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0112__paragraph__L218">
+        <source>Studies have shown that teens who spend more than two hours watching commercial TV are more likely to eat unhealthy foods. Similarly, teens who view Internet ads are more likely to be or become overweight or obese. Companies market toward specific populations, and cookies (targeted ads based on your personal preferences) make it challenging to avoid being exposed to potentially unhealthy options. Social media uses algorithms to control your feed and influence what you see. What do you think about being the target of ads and algorithms that cater directly to you and try to get you to make less healthy eating choices? How do you think your choices are influenced by these advertising tactics?</source>
+        <target>Los estudios han demostrado que los adolescentes que pasan más de dos horas mirando televisión comercial tienen más probabilidades de comer alimentos poco saludables. Del mismo modo, los adolescentes que ven anuncios en Internet tienen más probabilidades de tener sobrepeso o volverse obesos. Las compañías comercializan para poblaciones específicas y las cookies (anuncios dirigidos basados en tus preferencias personales) hacen que sea difícil evitar estar expuesto a opciones potencialmente poco saludables. Las redes sociales usan algoritmos para controlar tu feed e influyen en lo que ves. ¿Qué te parece ser el blanco de anuncios y algoritmos que te apuntan directamente a ti y tratan de hacer que elijas alimentos menos saludables? ¿Cómo crees que tus elecciones se ven influenciadas por estas tácticas publicitarias?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0113__h3__L224">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0114__paragraph__L226">
+        <source>Think about who and what influences your food choices. Identify four different influences on your diet and explain how each might change your food choices. After you are done, examine how these influences interact with one another and what that means for your choices. An example is provided.</source>
+        <target>Piensa en quién y qué influye en tus elecciones de alimentos. Identifica cuatro influencias diferentes en tu dieta y explica cómo cada una podría cambiar tus elecciones de alimentos. Cuando termines, examina cómo estas influencias interactúan entre sí y qué significa eso para tus elecciones. Se incluye un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0115__paragraph__L228">
+        <source>**Influence**: *My mom and grandma*</source>
+        <target>**Influencia**: *Mi mamá y mi abuela*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0116__paragraph__L230">
+        <source>**This influence:**</source>
+        <target>**Esta influencia:**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0117__list-item__L231">
+        <source>[x] *Helps me eat healthier*</source>
+        <target>[x] *Me ayuda a comer más sano*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0118__list-item__L232">
+        <source>[ ] *Does not help me eat healthier*</source>
+        <target>[ ] *No me ayuda a comer más sano*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0119__paragraph__L234">
+        <source>**Explain how this influence affects you.**</source>
+        <target>**Explica cómo te afecta esta influencia.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0120__figure-caption__L236">
+        <source>My mom and grandma are both vegetarians. They fix a lot of meals that have vegetables. I wouldn&apos;t get as many if I made my own food.</source>
+        <target>Mi mamá y mi abuela son vegetarianas. Preparan muchas comidas que tienen verduras. No comería tanta verdura si hiciera mi propia comida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0121__paragraph__L238">
+        <source>Influence: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Influencia: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0122__paragraph__L240">
+        <source>**This influence:**</source>
+        <target>**Esta influencia:**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0123__list-item__L241">
+        <source>[ ] *Helps me eat healthier*</source>
+        <target>[ ] *Me ayuda a comer más sano*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0124__list-item__L242">
+        <source>[ ] *Does not help me eat healthier*</source>
+        <target>[ ] *No me ayuda a comer más sano*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0125__paragraph__L244">
+        <source>Explain how this influence affects you.</source>
+        <target>Explica cómo te afecta esta influencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0126__paragraph__L246">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0127__h3__L252">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0128__paragraph__L254">
+        <source>This lesson focused on analyzing influences. Here is one more way you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en analizar influencias. Aquí hay otra manera en la que puedes desarrollar habilidades para una vida saludable relacionada con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0129__paragraph__L258">
+        <source>Imagine you have a younger sibling whom you love and has very poor eating habits. What interpersonal communication skills might be the most effective in helping you talk to your sibling about their eating? Identify at least two skills and explain how you might use each in this situation.</source>
+        <target>Imagina que tienes un hermano menor a quien adoras y tiene hábitos alimenticios muy malos. ¿Qué habilidades de comunicación interpersonal podrían ser los más efectivos para ayudarte a hablar con tu hermano sobre su alimentación? Identifica al menos dos habilidades y explica cómo podrías usar cada una en esta situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0130__paragraph__L262">
+        <source>Identify one practice or behavior you could change that would benefit your energy balance. You may need to burn more calories or you may need to eat more calories, depending on your personal circumstances. The behavior you choose could be small, like taking the stairs every day instead of the elevator, or it could be larger, like eating dessert only two times a week instead of every day. Practice the behavior you choose for one week and monitor your progress.</source>
+        <target>Identifica una práctica o conducta que podrías cambiar y que beneficiaría tu equilibrio energético. Tal vez necesitas quemar más calorías o puedes necesitar ingerir más calorías, según tus circunstancias personales. La conducta que eliges puede ser pequeña, como subir por las escaleras todos los días en lugar de usar el ascensor, o puede ser más grande, como comer postre solo dos veces por semana en lugar de todos los días. Practica la conducta que eliges durante una semana y monitorea tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0131__h2__L268">
+        <source>Lesson Review: Energy Balance, Hunger, and Appetite</source>
+        <target>Revisión de la lección: Equilibrio energético, hambre y apetito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">268</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0132__h3__L270">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0133__list-item__L272">
+        <source>Energy balance is the relationship between the calories (energy) you eat and the calories (energy) you burn off. It is best to stay in balance.</source>
+        <target>El equilibrio energético es la relación entre las calorías (energía) que consumes y las calorías (energía) que quemas. Lo mejor es mantener el equilibrio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">272</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0134__list-item__L273">
+        <source>When you eat too many calories compared to how many you use, you may gain weight. When you don&apos;t eat enough to fuel your activities, you may lose weight. You can develop health problems from eating too much or too little.</source>
+        <target>Cuando ingieres demasiadas calorías en comparación con la cantidad que usas, puedes aumentar de peso. Cuando no comes lo suficiente para alimentar tus actividades, puedes perder peso. Puedes desarrollar problemas de salud por comer demasiado o demasiado poco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0135__list-item__L274">
+        <source>Girls aged 14 to 18 need between 1,800 and 2,400 calories every day. Boys aged 14 to 18 need between 2,000 and 3,200 calories every day.</source>
+        <target>Las mujeres de 14 a 18 años necesitan entre 1800 y 2400 calorías por día. Los varones de 14 a 18 años necesitan entre 2000 y 3200 calorías por día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0136__list-item__L275">
+        <source>Many factors influence what you choose to eat and how much you choose to eat. Internal signals from your body are your hunger. Your hormones, how often you eat, what you eat, and how much exercise you do influence your hunger.</source>
+        <target>Muchos factores influyen en lo que eliges comer y en la cantidad que eliges comer. Las señales internas de tu cuerpo son tu hambre. Tus hormonas, la frecuencia con la que comes, lo que comes y la cantidad de ejercicio que haces influyen en tu hambre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0137__list-item__L276">
+        <source>Your desire to eat is your appetite. Family, peers, culture, media, and the environment can all influence your food choices, habits, and preferences. Learning to recognize what influences your food choices can help you make healthier decisions.</source>
+        <target>Tu deseo de comer es tu apetito. La familia, los pares, la cultura, los medios y el medio ambiente pueden influir en tus elecciones, hábitos y preferencias alimentarias. Aprender a reconocer qué influye en tus elecciones de alimentos puede ayudarte a tomar decisiones más saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0138__h3__L278">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">278</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0139__list-item__L280">
+        <source>If you eat more calories than you use, you have a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ energy balance.</source>
+        <target>Si consumes más calorías de las que gastas, tienes un equilibrio energético \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0140__list-item__L281">
+        <source>If you burn off more calories than you eat, you have a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ energy balance.</source>
+        <target>Si quemas más calorías de las que comes, tienes un equilibrio energético \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">281</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0141__list-item__L282">
+        <source>The number of calories you burn to keep your basic body functions working is called your \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La cantidad de calorías que quemas para mantener en funcionamiento las funciones básicas de tu cuerpo se denomina tu \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0142__list-item__L283">
+        <source>When you don&apos;t get enough of a needed nutrient, we call it a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando no obtienes lo suficiente de un nutriente necesario, lo llamamos \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0143__list-item__L284">
+        <source>The communication inside your body that tells you when to eat and when to stop is your \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La comunicación dentro de tu cuerpo que te dice cuándo comer y cuándo parar es tu \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">284</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0144__list-item__L285">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the desire to eat.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es el deseo de comer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0145__list-item__L286">
+        <source>The number of calories you need each day is called your \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La cantidad de calorías que necesitas cada día se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0146__h3__L288">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">288</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0147__paragraph__L290">
+        <source>Malik goes to baseball games with his family almost every weekend, and you&apos;ve noticed that he always gets a chili dog with fries no matter what time the game is or whether he has recently eaten. Other families in the stands also bring popcorn, chips, and other snacks. Malik never wants to be rude, so he always takes the snacks when offered. Why do you think Malik is in this habit? What advice could you give him to help him think about his choices? Write your response in one to two paragraphs.</source>
+        <target>Malik va a los partidos de béisbol con su familia casi todos los fines de semana y has notado que siempre le dan un perro caliente con pimiento picante y papas fritas sin importar la hora o si comió hace poco. Otras familias en las tribunas también llevan palomitas de maíz, papas fritas y otros bocadillos. Malik nunca quiere ser grosero, por lo que siempre acepta los bocadillos cuando se los ofrecen. ¿Por qué crees que Malik tiene este hábito? ¿Qué consejo le podrías dar para ayudarlo a pensar en sus elecciones? Escribe tu respuesta en uno a dos párrafos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">290</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0148__h3__L292">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-2__0149__paragraph__L294">
+        <source>Draw a picture or create a simple infographic (a collection of images with minimal text that gives an easy-to-understand overview of a topic) that shows how your family influences your appetite and the choices you make when you eat. Think about ethnic, cultural, and religious traditions as well as where you live and what access you have to foods. Use labels and headers to help explain your work. Be sure to consider whether the influence is positive, negative, or neutral. Discuss your infographic with your family to see whether they have anything to add or offer.</source>
+        <target>Haz un dibujo o crea una infografía simple (una colección de imágenes con un mínimo de texto que brinde una descripción general fácil de entender sobre un tema) que muestre cómo tu familia influye en tu apetito y en las decisiones que tomas cuando comes. Piensa en las tradiciones étnicas, culturales y religiosas, así como en el lugar donde vives y el acceso que tienes a los alimentos. Utiliza etiquetas y encabezados para ayudar a explicar tu trabajo. Asegúrate de considerar si la influencia es positiva, negativa o neutral. Conversa sobre tu infografía con tu familia para ver si tienen algo que agregar u ofrecer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-2.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

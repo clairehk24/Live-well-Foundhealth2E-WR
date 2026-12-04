@@ -1,0 +1,59 @@
+{
+  "lesson": "5.3",
+  "title": "Mantener un peso saludable",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "índice de masa corporal"
+      ],
+      "accepts": [
+        "indice de masa corporal"
+      ]
+    },
+    {
+      "answers": [
+        "saludable"
+      ]
+    },
+    {
+      "answers": [
+        "composición"
+      ],
+      "accepts": [
+        "composicion"
+      ]
+    },
+    {
+      "answers": [
+        "parte superior del cuerpo"
+      ],
+      "accepts": [
+        "cintura"
+      ]
+    },
+    {
+      "answers": [
+        "Esteroides anabólicos"
+      ],
+      "accepts": [
+        "Esteroides anabolicos"
+      ]
+    },
+    {
+      "answers": [
+        "1 a 2"
+      ],
+      "accepts": [
+        "uno a dos"
+      ]
+    },
+    {
+      "answers": [
+        "ciclo de peso"
+      ],
+      "accepts": [
+        "efecto yo-yo"
+      ]
+    }
+  ]
+}

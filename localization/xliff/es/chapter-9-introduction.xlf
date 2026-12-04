@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-9-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-9-introduction__0001__h1__L8">
+        <source>Chapter 9: Relationships and Social Health</source>
+        <target>Capítulo 9: Relaciones y salud social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0002__paragraph__L10">
+        <source>**LESSON 9.1** Relationships and Communication Skills</source>
+        <target>**LECCIÓN 9.1** Relaciones y habilidades de comunicación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0003__paragraph__L11">
+        <source>**LESSON 9.2** Family Relationships</source>
+        <target>**LECCIÓN 9.2** Relaciones familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0004__paragraph__L12">
+        <source>**LESSON 9.3** Friendships</source>
+        <target>**LECCIÓN 9.3** Amistades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0005__paragraph__L13">
+        <source>**LESSON 9.4** Dating Relationships</source>
+        <target>**LECCIÓN 9.4** Relaciones de pareja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0006__image-alt__L18">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0007__h2__L22">
+        <source>Understanding My Health: Is My Relationship Healthy or Unhealthy?</source>
+        <target>Entender mi salud: ¿Es mi relación saludable o tóxica?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0008__paragraph__L24">
+        <source>Think about a family member, a friend, or a dating partner. Answer *yes* or *no* to each of the following statements. If you have more *yes* answers than *no*, you seem to have a healthy relationship with that person—keep it up!</source>
+        <target>Piensa en un miembro de la familia, un amigo o tu pareja. Responde *sí* o *no* a cada una de las siguientes afirmaciones. Si tienes más respuestas afirmativas que negativas, parece que tienes una relación saludable con esa persona. ¡Sigue así!</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0009__paragraph__L26">
+        <source>If you have more *no* answers than *yes* or you have an even number of *no* and *yes* answers, you may have an unhealthy relationship with the person you chose. Keep this self-assessment in mind as you read the chapter and think about some changes you may need to make.</source>
+        <target>Si tienes más respuestas negativas que afirmativas o tienes un número parejo de respuestas negativas y afirmativas, es posible que tengas una relación tóxica con la persona que elegiste. Ten en cuenta esta autoevaluación a medida que lees el capítulo y piensa en los cambios que puedes necesitar hacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0010__table-cell__L30">
+        <source>Yes</source>
+        <target>Sí</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0011__table-cell__L30">
+        <source>No</source>
+        <target>No</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0012__table-cell__L32">
+        <source>I can be honest with this person.</source>
+        <target>Puedo ser sincero con esta persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0013__table-cell__L33">
+        <source>I can easily talk to this person about things I need to.</source>
+        <target>Puedo hablar fácilmente con esta persona acerca de cosas que necesito hablar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0014__table-cell__L34">
+        <source>I like the fact that decisions in our relationship are made by both of us.</source>
+        <target>Me gusta que las decisiones en nuestra relación las tomamos los dos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0015__table-cell__L35">
+        <source>I rarely (less than half of the time we are together) fight or argue with this person.</source>
+        <target>Rara vez (menos de la mitad del tiempo que estamos juntos) peleo o discuto con esta persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0016__table-cell__L36">
+        <source>I respect their personal boundaries, and they respect mine.</source>
+        <target>Respeto sus límites personales y él/ella respeta los míos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0017__table-cell__L37">
+        <source>I rarely (less than half of the time we are together) feel pressured to do things I don&apos;t want to do.</source>
+        <target>Rara vez (menos de la mitad del tiempo que estamos juntos) siento presión para hacer cosas que no quiero hacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0018__table-cell__L38">
+        <source>I think it is important to hang out with friends without this person sometimes.</source>
+        <target>Creo que a veces es importante salir con amigos sin esta persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0019__table-cell__L39">
+        <source>I like to do many of the same things they like to do.</source>
+        <target>Me gusta hacer muchas de las mismas cosas que a él/ella.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0020__table-cell__L40">
+        <source>I have not changed who I am, what my goals are, or what I believe in for this person.</source>
+        <target>No he cambiado quién soy, ni mis objetivos, ni en lo que creo por esta persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0021__table-cell__L41">
+        <source>Most (over half) of my close friends like this person.</source>
+        <target>A la mayoría (más de la mitad) de mis amigos cercanos les gusta esta persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0022__paragraph__L43">
+        <source>My score for Is My Relationship Healthy or Unhealthy? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of *yes* answers)</source>
+        <target>Mi puntaje para ¿Es mi relación saludable o tóxica? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (total de respuestas afirmativas).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0023__h2__L47">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0024__image-alt__L51">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-9-introduction__0025__paragraph__L55">
+        <source>Healthy relationships are positive connections you have with people every day. You have different kinds of relationships with the different people in your life, and each of those relationships is different in what you talk about and do together. The key to all your relationships is communication. For your communication to be effective, you must be able to both talk and listen well. In this chapter, you will learn more about family, friendship, and romantic relationships, including how texting and social media may be a part of your relationships and how they can have both a positive and a negative impact.</source>
+        <target>Las relaciones saludables son conexiones positivas que tienes con las personas todos los días. Tienes distintos tipos de relaciones con las diferentes personas de tu vida y cada una de esas relaciones es distinta en cuanto a lo que hablan y hacen juntos. La clave de todas tus relaciones es la comunicación. Para que tu comunicación sea efectiva, ambas partes deben poder hablar y escuchar. En este capítulo aprenderás más acerca de las relaciones familiares, de amistad y de pareja, incluyendo cómo los mensajes de texto y las redes sociales pueden formar parte de tus relaciones y cómo pueden tener tanto un impacto positivo como negativo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-9-introduction.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

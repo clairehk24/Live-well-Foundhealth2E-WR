@@ -1,0 +1,979 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-7-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-7-4__0001__h1__L7">
+        <source>LESSON 7.4: Recognizing and Managing Stress</source>
+        <target>LECCIÓN 7.4: Reconocer y manejar el estrés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0004__list-item__L15">
+        <source>distress</source>
+        <target>angustia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0005__list-item__L16">
+        <source>fight-or-flight response</source>
+        <target>reacción de lucha o huida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0006__list-item__L17">
+        <source>optimal stress</source>
+        <target>estrés óptimo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0007__list-item__L18">
+        <source>relaxation technique</source>
+        <target>técnica de relajación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0008__list-item__L19">
+        <source>stress</source>
+        <target>estrés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0009__list-item__L20">
+        <source>stress management technique</source>
+        <target>técnica de manejo del estrés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0010__list-item__L21">
+        <source>stressor</source>
+        <target>factor estresante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0011__h3__L23">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0012__paragraph__L25">
+        <source>Stress is a part of life. It can be positive if you can manage it and use it as a motivation to do your best. However, negative stress can lead to poor health. Learning how to use stress management techniques and relaxation techniques can help reduce the unfavorable effects of stress.</source>
+        <target>El estrés es parte de la vida. Puede ser positivo si logras manejarlo y usarlo como motivación para dar lo mejor de ti. Sin embargo, el estrés negativo puede ser causante de una mala salud. Aprender a utilizar técnicas de manejo del estrés y técnicas de relajación puede ayudar a reducir los efectos desfavorables del estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0013__h3__L27">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0014__list-item__L29">
+        <source>Explain what stress is.</source>
+        <target>Explicar qué es el estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0015__list-item__L30">
+        <source>Identify four examples of common stressors.</source>
+        <target>Identificar cuatro ejemplos de factores estresantes comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0016__list-item__L31">
+        <source>Describe how negative stress can affect you.</source>
+        <target>Describir cómo el estrés negativo puede afectarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0017__list-item__L32">
+        <source>Identify three ways to manage stress.</source>
+        <target>Identificar tres formas de manejar el estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0018__h3__L34">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0019__paragraph__L36">
+        <source>Managing Stress (Self-Management)</source>
+        <target>Manejar el estrés (automanejo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0020__h3__L38">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0021__paragraph__L40">
+        <source>When was the last time you felt stressed? What caused you to feel that way? How did you handle the situation?</source>
+        <target>¿Cuándo fue la última vez que te sentiste estresado? ¿Qué te hizo sentir de esa manera? ¿Cómo manejaste la situación?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0022__h3__L42">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0023__paragraph__L44">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0024__h2__L48">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0025__paragraph__L52">
+        <source>**Luna** is feeling stressed. She has a paper to finish, which is due tomorrow, but she has to work after school until 9:00 p.m. Even when things are slow, her boss won&apos;t allow her to do school work during her shift. Luna loves her job, but she knows that it is having an effect on her school work. She&apos;s been under a lot of pressure to do well on her other papers and projects so that she can keep her grade-point average high. Whenever she gets anything lower than an A, she feels disappointed in herself. She constantly worries that without a 4.0 GPA, she won&apos;t have the opportunity to attend college on a badly needed scholarship. Of all nights, her shift at work tonight was unexpectedly busy, adding to Luna&apos;s anxiousness and irritability. By the time she got home, she was exhausted and didn&apos;t want to work on the paper. Even if she tried, she knew she didn&apos;t have the mental capacity to do well on it. What signs of stress is Luna having?</source>
+        <target>Luna se siente estresada. Tiene que finalizar un proyecto que debe presentar mañana, pero tiene que trabajar después de clase hasta las 9:00 p. m. Incluso cuando haya poco trabajo, su jefe no le permite hacer tareas escolares durante su turno. A Luna le encanta su trabajo, pero sabe que está afectando su desempeño escolar. Ha estado bajo mucha presión para que le vaya bien en sus otros proyectos y así poder mantener alto su promedio de calificaciones. Cada vez que obtiene algo menos que una A, se siente decepcionada de sí misma. Le preocupa constantemente que sin un promedio general de 4.0 no tendrá la oportunidad de asistir a la universidad con una beca que tanto necesita. De todas las noches, su turno de esta noche en el trabajo fue inesperadamente ajetreado, lo que contribuyó a la ansiedad e irritabilidad de Luna. Para cuando llegó a casa, estaba agotada y no quería ponerse a trabajar en su proyecto. Aunque lo intentara, sabía que no tenía la capacidad mental para hacerlo bien. ¿Qué señales de estrés presenta Luna?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0026__h2__L56">
+        <source>What Is Stress?</source>
+        <target>¿Qué es el estrés?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0027__paragraph__L58">
+        <source>**Stress** is the body&apos;s reaction to demanding or difficult situations. When a situation demands more from you than you are able to handle, you experience stress. Sometimes the stress we feel is positive because it motivates us to work harder or be at our best, like when we are competing in a sport or music competition. We all feel stress, but the things that cause us to feel stress differ from person to person. A **stressor** is what triggers you to feel stressed; it can be anything from someone jumping out in front of you in a dark alley to meeting your teacher for the first time.</source>
+        <target>El **estrés** es la reacción del cuerpo ante situaciones difíciles o exigentes. Cuando una situación te exige más de lo que puedes manejar, sientes estrés. A veces el estrés que sentimos es positivo porque nos motiva a esforzarnos más o a dar lo mejor, como cuando participamos en una competencia deportiva o musical. Todos sentimos estrés, pero las cosas que nos estresan difieren de una persona a otra. Un **factor estresante** es lo que hace que te sientas estresado; puede ser cualquier cosa, desde alguien que aparece de repente en una calle oscura o ver a tu profesor por primera vez.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0028__paragraph__L60">
+        <source>The famous researcher Hans Selye helped us understand how the body responds to stress. In his work, he identified three stages that we go through when we become stressed (see figure 7.12). First, we react to the stressor. This is called the alarm stage, or the **fight-or-flight response** (see figure 7.13). Our muscles tense up, our pupils dilate, and our hearts seem to skip a beat. When you are in the fight-or-flight response, your body and mind are on high alert, and you are physically prepared either to fight or to flee for your life. As the stressful situation continues, your body works to return all of its systems to normal. This is called the resistance stage. If we cannot successfully manage it, our bodies eventually give in to the stress. This is called exhaustion; it&apos;s what happens when we become ill or diseased because of chronic exposure to stress.</source>
+        <target>El reconocido investigador Hans Selye nos ayudó a entender cómo responde el cuerpo al estrés. En su obra identificó tres fases que atravesamos cuando nos estresamos (figura 7.12). Primero, reaccionamos ante el factor estresante. Esto se denomina fase de alarma, o **reacción de lucha o huida** (figura 7.13). Los músculos se tensan, las pupilas se dilatan y parece que se nos parara el corazón. Cuando estás en la reacción de lucha o huida, tu cuerpo y tu mente están en alerta máxima y estás físicamente preparado para luchar o correr por tu vida. A medida que la situación estresante continúa, tu cuerpo trabaja para que todos sus sistemas vuelvan a la normalidad. Esto se denomina fase de resistencia. Si no logramos manejarla con éxito, nuestro cuerpo finalmente se rinde ante el estrés. Esto se denomina agotamiento; es lo que ocurre cuando nos enfermamos o nos sentimos mal debido a la exposición crónica al estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0029__image-alt__L64">
+        <source>Three-panel illustrated diagram showing the stages of stress response. Stage 1 — The alarm reaction: A figure confronts a monster; labeled &quot;The body reacts to the stressor.&quot; Stage 2 — Resistance: The figure runs from the monster; labeled &quot;The body resists the stressor.&quot; Stage 3 — Exhaustion: The figure collapses while the monster looms; labeled &quot;The body succumbs to the stressor.&quot; An exclamation point icon marks Stage 1 and a question mark icon marks Stage 3.</source>
+        <target>Diagrama ilustrado de tres paneles que muestra las etapas de la respuesta al estrés. Etapa 1: La reacción de alarma: Una figura se enfrenta a un monstruo; con la etiqueta &quot;El organismo reacciona al factor estresante&quot;. Etapa 2: Resistencia: La figura huye del monstruo; con la etiqueta &quot;El organismo resiste el factor estresante&quot;. Etapa 3: Agotamiento: La figura se derrumba mientras el monstruo se cierne; con la etiqueta &quot;El organismo sucumbe ante el factor estresante&quot;. Un ícono de signo de exclamación marca la Etapa 1 y un ícono de signo de interrogación marca la Etapa 3.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0030__figure-caption__L66">
+        <source>Figure 7.12 The three stages we go through when we become stressed.</source>
+        <target>Figura 7.12 Las tres fases que atravesamos cuando nos estresamos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0031__image-alt__L72">
+        <source>Illustrated diagram of a human body silhouette showing the physiological changes of the fight-or-flight response, with labeled callouts pointing to each body part. Eyes — Pupils dilate allowing more light in to enhance vision. Ears — Hearing becomes more acute and able to detect a greater range of sounds. Mouth — Saliva and mucus decreases because digestion has halted. Heart — Heart rate increases and the strength of the contraction gets stronger to deliver more blood per beat and per minute; coronary arteries dilate to increase blood supply to the heart muscle. Lungs — Bronchi within the lungs dilate to allow more air flow into and out of the lungs. Stomach — In a major emergency, digestion is nearly completely halted. Adrenal glands — Release epinephrine and cortisol which further stimulate heart rate and contraction strength and increase energy release into the blood stream (glucose and fatty acids). Liver — Glucose is released to be delivered to the muscles. Pancreas — Decreases insulin secretion which reduces energy storage. Intestines — Contractions in the intestines are reduced greatly because digestion has been reduced. Kidneys and bladder — Kidneys reduce output (urine production slows down); bladder relaxes and the urge to urinate often occurs (emptying bladder decreases body weight making it easier to move). Buttock or abdomen — Fat, triglycerides are broke down and released from storage into the blood stream to supply energy. Muscles — Vessels dilate in the working muscle groups to deliver more blood and oxygen. Blood vessels — Blood redistribution occurs so more blood is directed to the working muscles and less to the gut and skin; blood pressure increases. Armpit and feet — Perspiration increases especially in the armpits, groin, hands, and feet before sweating for thermoregulation purposes begins.</source>
+        <target>Diagrama ilustrado de la silueta de un cuerpo humano que muestra los cambios fisiológicos de la respuesta de lucha o huida, con llamadas etiquetadas que apuntan a cada parte del cuerpo. Ojos: Las pupilas se dilatan y permiten que ingrese más luz para mejorar la visión. Oídos: La audición se vuelve más aguda y puede detectar un mayor rango de sonidos. Boca: La saliva y la mucosidad disminuyen porque se ha detenido la digestión Corazón: Aumenta la frecuencia cardíaca y la fuerza de la contracción se intensifica para suministrar más sangre por latido y por minuto; las arterias coronarias se dilatan para aumentar la irrigación sanguínea al músculo cardíaco. Pulmones: Los bronquios dentro de los pulmones se dilatan para permitir más flujo de aire desde y hacia los pulmones. Estómago: En una emergencia importante, la digestión se detiene casi por completo. Glándulas suprarrenales: Liberan epinefrina y cortisol, que estimulan la frecuencia cardíaca y la fuerza de las contracciones y aumentan la liberación de energía al torrente sanguíneo (glucosa y ácidos grasos). Hígado: Se libera glucosa para que llegue a los músculos. Páncreas: Disminuye la secreción de insulina, lo que reduce el almacenamiento de energía. Intestinos: Las contracciones del intestino se reducen mucho porque la digestión se ha reducido. Riñones y vejiga: Los riñones reducen la producción (la producción de orina disminuye); la vejiga se relaja y produce urgencia de orinar (vaciar la vejiga reduce el peso corporal y resulta más fácil moverse). Glúteos o abdomen: La grasa y los triglicéridos se descomponen y se liberan de su almacenamiento al torrente sanguíneo para suministrar energía Músculos: Los vasos se dilatan en los grupos musculares que trabajan para entregar más sangre y oxígeno. Vasos sanguíneos: La redistribución de la sangre ocurre para dirigir más sangre a los músculos que trabajan y menos a los intestinos y la piel; aumenta la presión arterial. Axilas y pies: Aumenta la transpiración, especialmente en las axilas, ingle, manos y pies antes de que comience la sudoración con fines de termorregulación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0032__figure-caption__L74">
+        <source>Figure 7.13 The fight-or-flight response.</source>
+        <target>Figura 7.13 La reacción de lucha o huida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0033__h2__L78">
+        <source>Types of Stressors</source>
+        <target>Tipos de factores estresantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0034__paragraph__L80">
+        <source>Lots of different things can cause you to experience stress. Your ability to cope with the stress and manage it effectively may depend on what type of stressor you experience.</source>
+        <target>Muchas cosas diferentes pueden hacer que sientas estrés. Tu capacidad para afrontar el estrés y manejarlo de manera efectiva puede depender de qué tipo de factor estresante se trate.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0035__list-item__L82">
+        <source>*Acute, or short-term, stressors* last from minutes to a couple of hours. Examples include taking a test, giving a presentation in class, and trying out for a sport team.</source>
+        <target>Los *factores estresantes agudos, o de corto plazo*, duran desde minutos hasta un par de horas. Los ejemplos incluyen rendir un examen, dar una presentación en clase y probarse para un equipo deportivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0036__list-item__L83">
+        <source>*Chronic, or long-term, stressors* keep recurring or happen over a period of days to months or longer. Examples include feeling nervous and scared in a new school and worrying about a relative who is sick.</source>
+        <target>Los *factores estresantes crónicos, o de largo plazo*, son recurrentes o suceden durante un período de días a meses o más. Los ejemplos incluyen sentirse nervioso y asustado en una escuela nueva y preocuparse por un familiar que está enfermo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0037__list-item__L84">
+        <source>*Routine stressors* are the small things you experience every day that you find annoying, scary, or frustrating. Examples include dealing with a demanding boss, getting homework done, and deciding what to wear each day.</source>
+        <target>Los *factores estresantes rutinarios* son las pequeñas cosas que atraviesas todos los días y te resultan molestas, temibles o frustrantes. Los ejemplos incluyen tratar con un jefe exigente, realizar la tarea para el hogar y decidir qué ropa ponerse cada día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0038__list-item__L85">
+        <source>*Major life events* can trigger stress. Examples include having to move to another neighborhood or state, losing a loved one, and dealing with the divorce of parents. Some major life stressors are positive experiences that still cause large amounts of stress because they often come with a lot of unknowns. Getting married, graduating from high school, and getting your first job are examples of these types of stressors.</source>
+        <target>Los *acontecimientos importantes de la vida* pueden desencadenar estrés. Los ejemplos incluyen tener que mudarse a otro vecindario o a otro estado, la pérdida de un ser querido y lidiar con el divorcio de los padres. Algunos de los principales factores estresantes de la vida son experiencias positivas que igualmente causan gran cantidad de estrés porque con frecuencia vienen acompañados de mucha incertidumbre. Casarse, graduarse de la escuela preparatoria y conseguir tu primer trabajo son ejemplos de este tipo de factores estresantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0039__list-item__L86">
+        <source>*Trauma* causes enormous stress. Terrorist attacks, major accidents, and assault are examples of traumas that can result in high levels of stress.</source>
+        <target>Los *traumas* provocan un enorme estrés. Los ataques terroristas, los accidentes graves y una agresión son ejemplos de experiencias traumáticas que pueden derivar en altos niveles de estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0040__h3__L90">
+        <source>Common Stressors Teens Experience</source>
+        <target>Factores estresantes comunes entre los adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0041__list-item__L92">
+        <source>Taking tests and doing homework</source>
+        <target>Rendir exámenes y hacer las tareas para el hogar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0042__list-item__L93">
+        <source>Interacting with friends</source>
+        <target>Interactuar con los amigos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0043__list-item__L94">
+        <source>Maintaining positive relationships with siblings</source>
+        <target>Mantener relaciones positivas con los hermanos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0044__list-item__L95">
+        <source>Having a significant other</source>
+        <target>Tener una pareja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0045__list-item__L96">
+        <source>Moving to a new home and school</source>
+        <target>Mudarse y cambiar de escuela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0046__list-item__L97">
+        <source>Starting college</source>
+        <target>Empezar la universidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0047__list-item__L98">
+        <source>Dating</source>
+        <target>Salir con alguien</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0048__list-item__L99">
+        <source>Having expectations that are too high</source>
+        <target>Tener expectativas demasiado elevadas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0049__list-item__L100">
+        <source>Engaging in sports and other extracurricular activities</source>
+        <target>Participar en deportes y otras actividades extracurriculares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0050__list-item__L101">
+        <source>Getting or losing a job</source>
+        <target>Conseguir o perder un trabajo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0051__list-item__L102">
+        <source>Feeling socially excluded</source>
+        <target>Sentirse socialmente excluido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0052__list-item__L103">
+        <source>Having too much to do</source>
+        <target>Tener demasiadas cosas para hacer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0053__list-item__L104">
+        <source>Developing (physically) either too quickly or too slowly</source>
+        <target>Desarrollarse (físicamente) ya sea demasiado rápido o demasiado despacio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0054__list-item__L105">
+        <source>Having family crises including alcohol and substance abuse</source>
+        <target>Tener crisis familiares relacionadas con el abuso de alcohol y sustancias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0055__list-item__L106">
+        <source>Failing to achieve something that you really wanted</source>
+        <target>No lograr algo que realmente deseabas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0056__list-item__L107">
+        <source>Being concerned about finances</source>
+        <target>Tener preocupaciones financieras</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0057__list-item__L108">
+        <source>Experiencing or witnessing violence at school or in the neighborhood.</source>
+        <target>Experimentar o ser testigo de violencia en la escuela o en el vecindario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0058__image-alt__L111">
+        <source>Decorative.</source>
+        <target>Decorativo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0059__h2__L116">
+        <source>Stress and the Body</source>
+        <target>El estrés y el cuerpo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0060__paragraph__L118">
+        <source>The human body is built to deal with physical stressors like a bear on your path or someone chasing you. Our bodies respond in a way that prepares us to react physically by running or fighting. In modern society, most of the stressors we encounter are psychological or emotional stressors and not direct physical threats.</source>
+        <target>El cuerpo humano está construido para lidiar con factores estresantes físicos como un oso en tu camino o alguien persiguiéndote. Nuestro cuerpo responde de modo tal que nos prepara para reaccionar físicamente ya sea corriendo o luchando. En la sociedad moderna la mayoría de los factores estresantes que encontramos son factores estresantes psicológicos o emocionales, no amenazas físicas directas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0061__paragraph__L120">
+        <source>Imagine sitting at a desk working on your computer. You suddenly realize that you have a big project due the next day that you haven&apos;t started. This will probably cause you stress. Your body will go into the fight-or-flight response even though your computer is not actually attacking you. You don&apos;t need to physically fight with your computer, and it won&apos;t do you much good to get up and sprint away. This mismatch between the type of stressors we tend to experience and how our body responds is why stress can be so dangerous to health. If you did run away from your computer, your body would use the physiological changes it is going through to help you. But when you have to sit there and solve the problem by working harder, all of the physiological changes you are experiencing have nowhere to go and nothing productive to do. We call this negative form of stress **distress**. Figure 7.14 shows some of the common signs of distress.</source>
+        <target>Imagina que estás sentado ante un escritorio trabajando en tu computadora. De repente te das cuenta de que al día siguiente tienes que entregar un proyecto grande que no has empezado. Esto probablemente te genere estrés. Tu cuerpo entrará en la reacción de lucha o huida aun cuando tu computadora no te está atacando realmente. No necesitas luchar contra tu computadora físicamente, y tampoco te ayudará mucho levantarte y salir corriendo. Este desfase entre el tipo de factores estresantes que solemos enfrentar y cómo responde nuestro cuerpo es la razón por la cual el estrés puede ser tan peligroso para la salud. Si huyeras de tu computadora, tu cuerpo usaría los cambios fisiológicos que atraviesa para ayudarte. Pero cuando tienes que quedarte sentado y resolver el problema trabajando más, todos los cambios fisiológicos que estás atravesando no tienen a dónde ir ni nada productivo que hacer. A esta forma negativa de estrés la llamamos **angustia**. La figura 7.14 muestra algunas señales comunes de angustia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0062__image-alt__L124">
+        <source>Three-panel illustrated graphic showing common signs of distress organized under three headings. Body — Headache, Muscle pain, Chest pain, Fatigue, Stomach upset, Sleep problems. Mood — Anxiety, Restlessness, Lack of motivation or focus, Feeling overwhelmed, Irritability or anger, Sadness or depression. Behavior — Over- or undereating, Social withdrawal, Less exercise or activity, Angry outbursts, Drug or alcohol misuse, Grinding your teeth. Each panel shows an illustrated figure displaying the corresponding symptoms.</source>
+        <target>Gráfico ilustrado de tres paneles que muestra signos comunes de angustia organizados bajo tres encabezados. Cuerpo: dolor de cabeza, dolor muscular y torácico, fatiga, malestar estomacal, problemas para dormir. Estado de ánimo: ansiedad, inquietud, falta de motivación o concentración, sentirse abrumado, irritabilidad o enojo, tristeza o depresión. Conducta: comer demasiado o demasiado poco, retraimiento social, inactividad, arrebatos de ira, uso indebido de drogas o alcohol, rechinar los dientes. Cada panel muestra una figura ilustrada que exhibe los síntomas correspondientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0063__figure-caption__L126">
+        <source>Figure 7.14 Common signs of distress.</source>
+        <target>Figura 7.14 Señales comunes de angustia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0064__h3__L132">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0065__paragraph__L134">
+        <source>If you are experiencing stress or know that a situation you are facing will cause stress, avoid drinking caffeine for several hours. Energy drinks, sodas, and coffee drinks can make your stress response worse.</source>
+        <target>Si estás sintiendo estrés o sabes que una situación que estás enfrentando te causará estrés, evita tomar cafeína durante varias horas. Las bebidas energizantes, los refrescos y las bebidas de café pueden empeorar tu respuesta ante el estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0066__h3__L138">
+        <source>Stress and Performance</source>
+        <target>El estrés y el rendimiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0067__paragraph__L140">
+        <source>The good news is, because your body is physiologically alert during stress, the right amount of stress can help you perform at your best. When your stress levels are neither too high nor too low, your performance in athletics, acting, school, and music will benefit. This happens because you hit an ideal level of alertness, and your senses, like hearing and vision, are at their best. Feeling a few butterflies before practice or a performance is a good thing as long as the butterflies don&apos;t turn into dragons. This level of stress is called **optimal stress** (see figure 7.15). Having optimal levels of stress means you are invested in what you are doing. If you are invested in something, it means that you care and are devoted to doing well.</source>
+        <target>La buena noticia es que como el cuerpo está fisiológicamente alerta durante el estrés, la cantidad adecuada de estrés puede ayudarte a rendir al máximo. Cuando tus niveles de estrés no son ni muy elevados ni muy bajos, tu rendimiento ya sea en el deporte, la actuación, la escuela y la música se verá beneficiado. Esto ocurre porque alcanzas un nivel de alerta ideal y tus sentidos, como el oído y la vista, están al máximo. Sentir algunas mariposas en el estómago antes de entrenar o de actuar es algo bueno, siempre y cuando las mariposas no se conviertan en dragones. Este nivel de estrés se denomina **estrés óptimo** (figura 7.15). Tener niveles óptimos de estrés significa que estás comprometido con lo que estás haciendo. Si estás comprometido con algo significa que te importa y estás dedicado a hacerlo bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0068__image-alt__L144">
+        <source>Line graph showing the relationship between pressure (x-axis, low to high) and performance (y-axis, low to high). The curve rises from low performance at low pressure (labeled Boredom) to a peak in the middle labeled Optimal stress and Area of best performance, then falls back down to low performance at high pressure (labeled High stress, Anxiety, Unhappiness).</source>
+        <target>Gráfico lineal que muestra la relación entre la presión (eje x, de baja a alta) y el rendimiento (eje y, de bajo a alto). La curva asciende desde un rendimiento bajo con presión baja (etiquetado como aburrimiento) hasta un pico en el centro etiquetado como estrés óptimo y área de mejor rendimiento, luego desciende nuevamente a un rendimiento bajo con presión alta (etiquetado como estrés alto, ansiedad, infelicidad).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0069__figure-caption__L146">
+        <source>Figure 7.15 Optimal stress is stress that allows you to perform your best.</source>
+        <target>Figura 7.15 El estrés óptimo es el estrés que te permite rendir al máximo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0070__h3__L150">
+        <source>Stress and Health</source>
+        <target>El estrés y la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0071__paragraph__L152">
+        <source>Chronic stress can also contribute to a wide range of health problems, including type 2 diabetes, high blood pressure, heart disease, obesity, ulcers, irritable bowel syndrome, insomnia, skin conditions, and infections.</source>
+        <target>El estrés crónico también puede contribuir a una amplia gama de problemas de salud, como: diabetes tipo 2, presión arterial alta, enfermedades cardíacas, obesidad, úlceras, síndrome de colon irritable, insomnio, afecciones de la piel e infecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0072__h2__L154">
+        <source>Managing Stress</source>
+        <target>Manejo del estrés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0073__paragraph__L156">
+        <source>Managing your stress is similar to managing your emotions. People who are good at managing their stress are able to cope with stressful situations quickly and return to normal functioning without too much disruption to their daily lives. People who can&apos;t manage stress well are often emotional, volatile, and aggressive because they are overwhelmed.</source>
+        <target>Manejar el estrés es parecido a manejar tus emociones. Las personas que saben manejar el estrés son capaces de afrontar situaciones estresantes con rapidez y volver a su funcionamiento normal sin alterar demasiado su vida cotidiana. Las personas que no pueden manejar bien el estrés con frecuencia son emocionales, volátiles y agresivas porque están sobrepasadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0074__paragraph__L158">
+        <source>**Stress management technique** refers to the use of any strategy to control how much stress affects you (see figure 7.16). Stress management can include things like time management and positive self-talk. Stress management can also include **relaxation techniques**, or specific stress management strategies that reduce the intensity of the fight-or-flight response. People who are good at relaxation techniques are generally more able to keep themselves from overreacting to stressors. Many relaxation techniques are focused on reducing muscle tension in the body. It is important to remember that approaches to stress management and relaxation work differently for different people, and many take time to master.</source>
+        <target>Las **técnicas de manejo del estrés** se refieren al uso de cualquier estrategia para controlar cuánto te afecta el estrés (figura 7.16). El manejo del estrés puede incluir cosas como el manejo del tiempo y el diálogo interno positivo. El manejo del estrés también puede incluir **técnicas de relajación**, o estrategias específicas de manejo del estrés que reducen la intensidad de la reacción de lucha o huida. Las personas que dominan las técnicas de relajación en general son más capaces de evitar una reacción exagerada ante los factores estresantes. Muchas técnicas de relajación se focalizan en reducir la tensión muscular del cuerpo. Es importante recordar que los abordajes para el manejo del estrés y la relajación funcionan distinto para diferentes personas y en muchos casos lleva tiempo dominarlos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0075__image-alt__L162">
+        <source>Illustrated circular diagram showing six approaches to stress management, each with a small icon and description. Breathe deeply — Take slow, deep breaths. Deep breathing signals your brain to relax. Reframe the situation — Look for a positive reason that a stressful event is happening. Focus on a positive outcome. Remove yourself — If you can, leave the stressful situation. Use positive self-talk — Try not to criticize yourself. Say: I CAN, I WILL, I AM. Be mindful — Don&apos;t worry about what has already happened in the past. Tend to yourself — Get plenty of sleep and eat well. You will be able to manage stress better if your body is healthy.</source>
+        <target>Diagrama circular ilustrado que muestra seis enfoques para el manejo del estrés, cada uno con un pequeño ícono y una descripción. Respirar profundo: respira despacio y profundo. La respiración profunda envía señales al cerebro para que se relaje. Replantea la situación: busca un motivo positivo por el cual ocurre un evento estresante. Concéntrate en un resultado positivo. Apártate: si puedes, abandona la situación estresante. Mantén un diálogo interno positivo: intenta no criticarte. Di: YO PUEDO, YO LO HARÉ, YO SOY. Ser consciente del presente: no te preocupes por lo que ya ha sucedido en el pasado. Ocúpate de ti: duerme mucho y aliméntate bien. Podrás manejar mejor el estrés si tu cuerpo está sano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0076__figure-caption__L164">
+        <source>Figure 7.16 Approaches to stress management.</source>
+        <target>Figura 7.16 Abordajes para el manejo del estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0077__h3__L170">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0078__paragraph__L172">
+        <source>Keep a notebook in your room and write down all the sources of your stress each day when you come home from school. Then use drawings, poems, song lyrics, or any other form of expression that helps you recognize and release your stress. Reflect on which practice helped you release the most stress.</source>
+        <target>Guarda un anotador en tu habitación y escribe todas las fuentes de tu estrés cada día cuando llegas de la escuela. Luego usa dibujos, poemas, letras de canciones o cualquier otra forma de expresión que te ayude a reconocer y liberar tu estrés. Reflexiona sobre qué práctica te ayudó a liberar más estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0079__h3__L178">
+        <source>Skill-Building Challenge: Goal Setting</source>
+        <target>Estímulo para el desarrollo de la habilidad: Establecer metas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0080__paragraph__L180">
+        <source>You can&apos;t learn to manage your stress if you are always waiting for stress to happen. To effectively manage stress, you need to learn and practice stress management techniques before you need them. Use your Goal Setting Skill Cue and your SMART goal skill steps to help you write one short-term and one long-term goal and set action steps that will help you manage your stress. Consider the techniques provided in this lesson as well as other strategies you may know.</source>
+        <target>No puedes aprender a manejar tu estrés si siempre estás esperando que ocurra. Para poder manejar el estrés de manera efectiva, necesitas aprender y practicar las técnicas de manejo del estrés antes de que las necesites. Utiliza tus Pasos para la habilidad de establecer metas y los pasos de tus metas SMART para ayudarte a escribir una meta a corto plazo y una a largo plazo y a definir pasos que te ayuden a manejar tu estrés. Considera las técnicas proporcionadas en esta lección y también otras estrategias que puedas conocer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0081__paragraph__L182">
+        <source>My short-term SMART goal for stress management is:</source>
+        <target>Mi meta SMART a corto plazo para el manejo del estrés es:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0082__paragraph__L184">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0083__paragraph__L186">
+        <source>My long-term SMART goal for stress management is:</source>
+        <target>Mi meta SMART a largo plazo para el manejo del estrés es:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0084__paragraph__L188">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0085__paragraph__L190">
+        <source>List three to five action steps you can take to help you reach your goals:</source>
+        <target>Enumera de tres a cinco pasos que puedes dar para ayudarte a alcanzar tus metas:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0086__paragraph__L192">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0087__h3__L198">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0088__paragraph__L200">
+        <source>This lesson focused on goal setting. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la fijación de metas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0089__paragraph__L204">
+        <source>How much do social issues influence your stress levels? Do you spend a lot of time or energy worrying about what is happening in society? Make a list of the ways social issues influence you and put a plus sign (+) next to the positive influences and a minus sign (−) next to the negative influences.</source>
+        <target>¿En qué medida influyen los temas sociales en tus niveles de estrés? ¿Dedicas mucho tiempo o energía a preocuparte por lo que está ocurriendo en la sociedad? Haz una lista con las formas en las que te influyen los temas sociales y coloca un signo más (+) junto a las influencias positivas y un signo menos (−) junto a las influencias negativas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0090__paragraph__L208">
+        <source>Conduct online research on diseases related to stress that might affect a person&apos;s long-term health. Collect your information from at least three websites and remember to focus on finding valid and reliable information. Consider the information you found and use it to develop a Health Risks of Stress flyer.</source>
+        <target>Realiza una investigación en Internet sobre enfermedades relacionadas con el estrés que podrían afectar la salud de una persona a largo plazo. Recoge tu información de al menos tres sitios web y recuerda concentrarte en encontrar información válida y confiable. Considera la información que has encontrado y utilízala para desarrollar un folleto sobre los riesgos del estrés para la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0091__h2__L214">
+        <source>Lesson Review: Recognizing and Managing Stress</source>
+        <target>Revisión de la lección: Reconocer y manejar el estrés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0092__h3__L216">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0093__list-item__L218">
+        <source>Stress is the body&apos;s reaction to a demanding or difficult situation.</source>
+        <target>El estrés es la reacción del cuerpo ante una situación difícil o exigente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0094__list-item__L219">
+        <source>Common stressors among teens include taking tests and doing homework, dating, moving to a new school or home, and having expectations that are too high for yourself.</source>
+        <target>Los factores estresantes más frecuentes entre los adolescentes incluyen rendir exámenes y hacer las tareas para el hogar, tener una cita, cambiarse de escuela o mudarse y tener expectativas demasiado altas para sí mismos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0095__list-item__L220">
+        <source>Negative stress is called distress. It can affect your body, mood, behavior, and long-term health.</source>
+        <target>El estrés negativo se denomina angustia. Puede afectar el cuerpo, el estado de ánimo, la conducta y la salud a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0096__list-item__L221">
+        <source>Using techniques such as deep breathing, time management, and positive self-talk are ways to manage stress.</source>
+        <target>Usar técnicas como la respiración profunda, el manejo del tiempo y el diálogo interno positivo son maneras de manejar el estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0097__h3__L223">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0098__list-item__L225">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the body&apos;s reaction to a demanding or difficult situation.</source>
+        <target>\_\_\_\_\_\_\__ es la reacción del cuerpo ante una situación difícil o exigente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0099__list-item__L226">
+        <source>Something that causes you to feel stress is called a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Algo que te causa estrés se denomina \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0100__list-item__L227">
+        <source>When you experience stress, your heart and breathing rates increase as part of the \_\_\_\_\_\_\_\_\_\_\_\_\_\_ response.</source>
+        <target>Cuando sientes estrés, tu ritmo cardíaco y tu respiración aumentan como parte de la reacción \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0101__list-item__L228">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is negative stress that can cause health problems.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es estrés negativo que puede provocar problemas de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0102__list-item__L229">
+        <source>Athletes and other performers can benefit from a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ level of stress because it helps them be alert and in tune with their surroundings.</source>
+        <target>Los atletas y los artistas pueden beneficiarse de un \_\_\_\_\_\_\_\_\_\_\_\_\_\__ nivel de estrés porque los ayuda a estar alertas y en sintonía con su entorno.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0103__list-item__L230">
+        <source>Time management and exercise are examples of stress \_\_\_\_\_\_\_\_\_\_\_\_\_\_ techniques.</source>
+        <target>El manejo del tiempo y el ejercicio son ejemplos de técnicas de \_\_\_\_\_\_\__ del estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0104__list-item__L231">
+        <source>Meditation and yoga are examples of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ techniques.</source>
+        <target>La meditación y el yoga son ejemplos de técnicas de \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0105__h3__L233">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0106__paragraph__L235">
+        <source>Research how technology might be linked to higher rates of stress in people. Use your findings to write a short public service announcement that helps warn people of the dangers of technology when it comes to their stress and health.</source>
+        <target>Investiga cómo la tecnología puede estar vinculada con mayores índices de estrés en las personas. Utiliza tus hallazgos para escribir un breve anuncio de interés público que ayude a advertir a la gente sobre los peligros de la tecnología en cuanto al estrés y la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0107__h3__L237">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-4__0108__paragraph__L239">
+        <source>Search for free apps that claim to help reduce stress or provide stress management. Make a list of five different apps, describe what each app does, and then try at least one out. Show the list to other members of your family and also have them try one. Identify the strengths and weaknesses of each app and then share your recommendations with others.</source>
+        <target>Busca tres aplicaciones que afirmen ayudar a reducir el estrés o que ofrezcan manejo del estrés. Haz una lista de cinco aplicaciones diferentes, describe lo que hace cada una y luego prueba al menos una. Muéstrales la lista a otros miembros de tu familia y también haz que prueben una. Identifica las fortalezas y debilidades de cada aplicación y comparte tus recomendaciones con los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-4.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

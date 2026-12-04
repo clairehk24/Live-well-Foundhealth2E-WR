@@ -1,0 +1,1105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-11-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-11-3__0001__h1__L7">
+        <source>LESSON 11.3: Treating Alcohol Use Disorders</source>
+        <target>LECCIÓN 11.3: Tratar los trastornos por consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0004__list-item__L15">
+        <source>alcohol treatment program</source>
+        <target>programa de tratamiento del alcoholismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0005__list-item__L16">
+        <source>alcohol use disorder (AUD)</source>
+        <target>trastorno por consumo de alcohol (en inglés AUD)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0006__list-item__L17">
+        <source>mental health therapist</source>
+        <target>terapeuta de salud mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0007__list-item__L18">
+        <source>outpatient treatment</source>
+        <target>tratamiento ambulatorio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0008__list-item__L19">
+        <source>residential treatment center</source>
+        <target>centro residencial de tratamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0009__list-item__L20">
+        <source>student assistance program</source>
+        <target>programa de asistencia estudiantil</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0010__list-item__L21">
+        <source>substance abuse counselor</source>
+        <target>consultor de abuso de sustancias tóxicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0011__h3__L23">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0012__paragraph__L25">
+        <source>Understanding whether a person has an alcohol use disorder is important in determining if the person needs professional help. Asking for help for a drinking problem is an important first step in recognizing there is a problem they can&apos;t fix by themselves.</source>
+        <target>Entender si una persona tiene un trastorno por consumo de alcohol es importante para determinar si necesita ayuda profesional. Pedir ayuda por un problema con el alcohol es un primer paso importante para reconocer que hay un problema que no pueden resolver solos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0013__h3__L27">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0014__list-item__L29">
+        <source>Define what an alcohol use disorder is and how it is diagnosed.</source>
+        <target>Definir qué es un trastorno por consumo de alcohol y cómo se diagnostica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0015__list-item__L30">
+        <source>Describe three of the most common reasons for teen alcohol use disorders.</source>
+        <target>Describir tres de las razones más comunes de los trastornos por consumo de alcohol entre adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0016__list-item__L31">
+        <source>Explain what outpatient treatment is.</source>
+        <target>Explicar qué es un tratamiento ambulatorio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0017__list-item__L32">
+        <source>Summarize what a residential treatment center is.</source>
+        <target>Resumir qué es un centro residencial de tratamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0018__list-item__L33">
+        <source>Identify what a student assistance program does.</source>
+        <target>Identificar qué hace un programa de asistencia estudiantil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0019__list-item__L34">
+        <source>Discuss how family members can be involved in a teen&apos;s treatment program.</source>
+        <target>Discutir cómo los miembros de la familia pueden participar en el programa de tratamiento de un adolescente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0020__h3__L36">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0021__paragraph__L38">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources (Self-Management)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables (automanejo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0022__h3__L40">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0023__paragraph__L42">
+        <source>List everything you know about treatment for an alcohol use disorder. Then write questions related to treatment that you would like to have answered.</source>
+        <target>Enumera todo lo que sabes sobre el tratamiento para un trastorno por consumo de alcohol. Luego escribe preguntas relacionadas con el tratamiento que te gustaría que te respondieran.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0024__h3__L44">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0025__paragraph__L46">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0026__h2__L50">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0027__paragraph__L54">
+        <source>**Cruz** started drinking when his grandpa died a year ago. They were very close, and Cruz has never really gotten over him being gone. Cruz used to drink after school and on the weekends when his family members were at work. Lately, though, he&apos;s been drinking more often during the day, including a few mornings before going to school.</source>
+        <target>Cruz comenzó a beber hace un año cuando murió su abuelo. Eran muy unidos, y Cruz nunca pudo superar su muerte. Cruz solía beber alcohol después de la escuela y los fines de semana, cuando su familia estaba trabajando. Sin embargo, últimamente ha estado bebiendo con más frecuencia durante el día, incluso algunas mañanas antes de ir a la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0028__paragraph__L56">
+        <source>Cruz used to hang out with a couple of friends, but after showing up intoxicated at school, they stopped wanting to be around him. He has started skipping school so he can drink. On a day when Cruz happened to make it to school, his academic counselor Mr. Taylor asked Cruz to come into his office. Mr. Taylor is concerned about how Cruz&apos;s grades have plummeted from As and Bs last quarter to mostly Cs and a couple of Ds. He also has noticed Cruz spends most of his time by himself at school, and that he has been absent a lot. Mr. Taylor wants to talk to him about his concerns and to see if he can help him in any way. What do you think Mr. Taylor is most concerned about with Cruz? What kind of help do you think Cruz needs?</source>
+        <target>Cruz solía salir con un par de amigos, pero después de aparecer ebrio en la escuela, dejaron de querer estar cerca de él. Comenzó a faltar a la escuela para poder beber. Un día en que Cruz finalmente fue a la escuela, el Sr. Taylor, su consejero escolar, le pidió que fuera a su oficina. Al Sr. Taylor le preocupa cómo las calificaciones de Cruz cayeron de golpe de A y B en el último trimestre a muchas C y un par de D. También ha notado que Cruz pasa la mayor parte de su tiempo solo en la escuela y que ha faltado mucho. Quiere hablar con él sobre sus preocupaciones para ver si lo puede ayudar de alguna manera. ¿Qué crees que es lo que más le preocupa al Sr. Taylor con respecto a Cruz? ¿Qué tipo de ayuda crees que necesita Cruz?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0029__image-alt__L59">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0030__h2__L64">
+        <source>Alcohol Use Disorder</source>
+        <target>Trastorno por consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0031__paragraph__L66">
+        <source>**Alcohol use disorder (AUD)** is a medical condition that occurs when a person&apos;s drinking causes distress or harm. The condition has three categories—mild, moderate, and severe. A person responds to 11 questions about their drinking experience in the past year. The diagnosis and severity of AUD are based on how many &quot;yes&quot; responses a person gives to the following questions:</source>
+        <target>El **trastorno por consumo de alcohol (en inglés AUD)** es una enfermedad que se produce cuando el consumo de alcohol de una persona provoca angustia o daño. La afección tiene tres categorías: leve, moderada y severa. Una persona responde 11 preguntas sobre su experiencia con la bebida en el último año. El diagnóstico y la gravedad del trastorno por consumo de alcohol se basan en la cantidad de respuestas afirmativas de una persona a las siguientes preguntas:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0032__list-item__L68">
+        <source>Have there been times when you ended up drinking more or longer than you thought you would?</source>
+        <target>¿Ha habido ocasiones en las que terminaste bebiendo más o durante más tiempo del que pensabas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0033__list-item__L69">
+        <source>Have you wanted to try to stop drinking but couldn&apos;t?</source>
+        <target>¿Has intentado dejar de beber pero no pudiste hacerlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0034__list-item__L70">
+        <source>Have you spent a lot of time drinking or being sick from drinking?</source>
+        <target>¿Has pasado mucho tiempo bebiendo o sintiéndote mal a causa de la bebida?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0035__list-item__L71">
+        <source>Have you experienced alcohol cravings where you had a strong need to have a drink?</source>
+        <target>¿Has tenido impulsos irresistibles por tomar alcohol en los que sentiste una fuerte necesidad de tomar un trago?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0036__list-item__L72">
+        <source>Have you found that drinking or being sick from drinking interfered with your daily routine?</source>
+        <target>¿Te ha pasado que el consumo de alcohol o sentirte mal por haber bebido interfirieran con tu rutina diaria?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0037__list-item__L73">
+        <source>Have you continued to drink even though it was causing trouble with your friends or family?</source>
+        <target>¿Has seguido bebiendo aunque te causara problemas con tus amigos o tu familia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0038__list-item__L74">
+        <source>Have you cut back on or stopped doing activities that were important to you in order to drink?</source>
+        <target>¿Has reducido o dejado de hacer actividades que eran importantes para ti para consumir alcohol?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0039__list-item__L75">
+        <source>Have you more than once gotten into a situation while or after drinking that increased your chances of getting hurt (e.g., getting into a fight or having unsafe sex)?</source>
+        <target>¿Te has visto más de una vez en una situación, mientras bebías o después de beber, que aumentara las posibilidades de salir herido (ej. involucrarte en una pelea o tener relaciones sexuales sin protección)?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0040__list-item__L76">
+        <source>Have you continued to drink even though it was making you feel depressed or anxious, or after having had a memory blackout?</source>
+        <target>¿Has seguido bebiendo aunque te hiciera sentir deprimido o ansioso, o después de haber tenido un episodio de pérdida de memoria?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0041__list-item__L77">
+        <source>Have you had to drink much more than you once did to get the effect you want?</source>
+        <target>¿Has tenido que consumir mucho más alcohol del que consumías antes para alcanzar el efecto deseado?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0042__list-item__L78">
+        <source>Have you found that when the effects of alcohol were wearing off, you had withdrawal symptoms?</source>
+        <target>¿Notaste que cuando los efectos del alcohol desaparecían, tenías síntomas de abstinencia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0043__paragraph__L80">
+        <source>A &quot;yes&quot; response to any of the 11 questions is cause for concern. The severity of the AUD is defined as</source>
+        <target>Una respuesta afirmativa a cualquiera de estas 11 preguntas es motivo de preocupación. La severidad del trastorno por consumo de alcohol se define como</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0044__list-item__L82">
+        <source>mild if a person answers yes to two or three questions,</source>
+        <target>leve si la persona responde que sí a dos o tres preguntas,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0045__list-item__L83">
+        <source>moderate if a person answers yes to four or five questions, and</source>
+        <target>moderada si la persona responde que sí a cuatro o cinco preguntas, y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0046__list-item__L84">
+        <source>severe if a person answers yes to six or more questions.</source>
+        <target>severa si la persona responde que sí a seis preguntas o más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0047__paragraph__L86">
+        <source>Figure 11.10 highlights indications that a person may need help.</source>
+        <target>La Figura 11.10 resalta los indicios de que una persona puede necesitar ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0048__image-alt__L90">
+        <source>Illustrated diagram showing six circular scenes with labels indicating signs that help may be needed for an AUD. You have health problems that are caused by drinking. Withdrawal symptoms happen when you try to stop drinking. You have lied about your drinking. You have drunk at school. You have harmed yourself or others when under the influence of alcohol. You want to stop drinking but you don&apos;t know how.</source>
+        <target>Diagrama ilustrado que muestra seis escenas circulares con etiquetas que indican señales de que se puede necesitar ayuda por un trastorno por consumo de alcohol (AUD, por sus siglas en inglés). Tienes problemas de salud causados por la bebida. Los síntomas de abstinencia se producen cuando intentas dejar de beber. Has mentido acerca de tu afición a la bebida. Has bebido en la escuela. Te has lastimado o has lastimado a otros bajo los efectos del alcohol. Quieres dejar de beber pero no sabes cómo hacerlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0049__figure-caption__L92">
+        <source>Figure 11.10 Indications that help may be needed for an AUD.</source>
+        <target>Figura 11.10 Indicios de que se puede necesitar ayuda por un trastorno por consumo de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0050__h2__L96">
+        <source>Possible Causes of Alcohol Use Disorder in Teens</source>
+        <target>Posibles causas del trastorno por consumo de alcohol en adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0051__paragraph__L98">
+        <source>There is no one specific reason anyone can point to for a possible cause of AUD. Yet it is known that genetics and psychological and social factors play a role in AUD in teens. Research shows that genetics plays a significant role when a teen has a close relative who has an alcohol problem. The teen may be predisposed to alcohol being pleasurable regardless of the side effects the person may experience. Psychological factors may include people with mental health disorders such as anxiety and depression as well as people who are impulsive and take risks. Social factors also play a role in AUDs; for example, having friends who drink regularly; media portrayals of alcohol being used to have fun; and the influence of peers, family members, and other role models all are potential causes of AUD in teens.</source>
+        <target>No hay una razón específica que alguien pueda señalar como una posible causa de trastorno por consumo de alcohol. Sin embargo, se sabe que la genética y los factores psicológicos y sociales tienen un papel en el trastorno por consumo de alcohol en los adolescentes. La investigación muestra que la genética juega un papel importante cuando un adolescente tiene un pariente cercano que tiene un problema con el alcohol. El adolescente puede estar predispuesto a que el alcohol le resulte placentero independientemente de los efectos secundarios que la persona pueda experimentar. Los factores psicológicos pueden incluir personas con trastornos de salud mental como ansiedad y depresión así como también personas impulsivas y arriesgadas. Los factores sociales también tienen un papel en los trastornos por consumo de alcohol; por ejemplo, tener amigos que beban regularmente; representaciones en los medios del uso del alcohol para divertirse; y la influencia de los pares, miembros de la familia y otros modelos a seguir son todas causas potenciales de trastornos por consumo de alcohol en adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0052__h2__L100">
+        <source>Getting Help for an Alcohol Use Disorder</source>
+        <target>Pedir ayuda para un trastorno por consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0053__paragraph__L102">
+        <source>You should get help for an alcohol use disorder when you begin to realize you lack energy and no longer want to do things you once liked to do. At this same time, you may also begin breaking promises you have made about when you will use alcohol. For example, you may promise to drink only on the weekends and then you find yourself drinking during the week as well. Other indications that you should seek help include having problems in school, at home, with other people, and with law enforcement.</source>
+        <target>Debes pedir ayuda para un trastorno por consumo de alcohol cuando comiences a darte cuenta de que te falta energía y ya no quieres hacer las cosas que antes te gustaban. Al mismo tiempo, también puedes comenzar a romper las promesas que hayas hecho acerca de cuándo consumirás alcohol. Por ejemplo, puedes prometer beber solo los fines de semana y luego te encuentras bebiendo también durante la semana. Otros indicios de que debes pedir ayuda incluyen tener problemas en la escuela, en tu casa, con otras personas y con la policía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0054__list-item__L106">
+        <source>*School.* You may be having problems in school such as not turning in assignments, doing poorly on tests, skipping classes or school, and not being involved in activities you used to enjoy doing.</source>
+        <target>*Escuela.* Es posible que tengas problemas en la escuela, como no entregar las tareas, obtener malas calificaciones en los exámenes, faltar a clases y no participar en actividades que solías disfrutar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0055__list-item__L107">
+        <source>*Home.* You may be fighting more with guardians and siblings at home than normal. You may also be distancing yourself from family members by staying in your room more often.</source>
+        <target>*Casa.* Es posible que estés peleando más de lo normal con tus tutores y tus hermanos en casa. Es posible que también te estés distanciando de los miembros de tu familia quedándote en tu habitación con más frecuencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0056__list-item__L108">
+        <source>*Other people.* You may be having more disagreements with friends, or you no longer want to hang out with your friends.</source>
+        <target>*Otras personas.* Es posible que tengas más desacuerdos con tus amigos o que ya no quieras salir con tus amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0057__list-item__L109">
+        <source>*Law enforcement.* New or ongoing problems with law enforcement may be a sign of an AUD, but it&apos;s also a sign of a personal crisis.</source>
+        <target>*Policía.* Los problemas nuevos o constantes con la policía pueden ser una señal de trastornos por consumo de alcohol, pero también es una señal de una crisis personal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0058__image-alt__L112">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0059__paragraph__L117">
+        <source>If you are having any of these problems or are seeing them in a friend, it is important you talk with a guardian or trusted adult and get help as soon as possible.</source>
+        <target>Si tienes alguno de estos problemas o ves que un amigo los tiene, es importante que hables con un tutor o adulto de confianza y pidas ayuda lo antes posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0060__h2__L119">
+        <source>Helping Friends and Family Who Have an Alcohol Use Disorder</source>
+        <target>Ayudar a amigos y familiares que tienen un trastorno por consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0061__paragraph__L121">
+        <source>If a friend or family member suffers from an alcohol use disorder, they need help. It is important you talk with someone concerning your friend or family member. Talking to someone isn&apos;t being disloyal to them—it&apos;s seeking out information so you know how to talk with and help them. If you decide to talk with your friend or family member, here are some guidelines to help you.</source>
+        <target>Si un amigo o familiar sufre de un trastorno por consumo de alcohol, necesita ayuda. Es importante que hables con alguien sobre tu amigo o miembro de la familia. Hablar con alguien no es ser desleal con tu amigo o familiar, es buscar información para saber cómo hablar con ellos y ayudarlos. Si decides hablar con tu amigo o miembro de tu familia, aquí tienes algunas pautas que te pueden ayudar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0062__list-item__L123">
+        <source>Talk with them when they are sober and use *I* messages.</source>
+        <target>Habla con ellos cuando estén sobrios y usa mensajes* *en primera persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0063__list-item__L124">
+        <source>Express your concern about them and how much you care for them rather than accuse them of drinking too much or too often.</source>
+        <target>Expresa tu preocupación por ellos y cuánto te importan en lugar de acusarlos de beber demasiado o con demasiada frecuencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0064__list-item__L125">
+        <source>Talk about your feelings by telling them you&apos;re worried and how you feel about their drinking.</source>
+        <target>Habla de tus sentimientos diciéndoles que estás preocupado y diles cómo te sientes sobre el hecho de que beban alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0065__list-item__L126">
+        <source>Tell them how you have felt when you have been around them when they were drinking. Tell them things they have said or done to you when they have been drinking.</source>
+        <target>Cuéntales cómo te sentiste cuando estuviste cerca de ellos cuando estaban bebiendo. Cuéntales cosas que te dijeron o te hicieron cuando estaban bebiendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0066__list-item__L127">
+        <source>Offer to go with them to get help for their alcohol use disorder.</source>
+        <target>Ofréceles acompañarlos a pedir ayuda para su trastorno por consumo de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0067__list-item__L128">
+        <source>Be prepared for them to deny they have a problem or to be angry with you for talking to them.</source>
+        <target>Prepárate para que nieguen tener un problema o para que se enojen contigo por hablar con ellos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0068__h2__L130">
+        <source>Alcohol Treatment Programs</source>
+        <target>Programas de tratamiento del alcoholismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0069__paragraph__L132">
+        <source>An **alcohol treatment program** is where people go to get professional help for an alcohol use disorder. Based on the severity of the alcohol use disorder and individual needs, there are multiple programs to help people stop drinking. It is just a matter of finding the treatment program that works best for them.</source>
+        <target>Un **programa de tratamiento del alcoholismo** es donde acuden las personas para recibir asistencia profesional para un trastorno por consumo de alcohol. En base a la severidad del trastorno por consumo de alcohol y las necesidades individuales, existen varios programas para ayudar a las personas a dejar de beber. Solo es cuestión de encontrar el programa de tratamiento que funcione mejor para cada persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0070__h3__L134">
+        <source>Outpatient Treatment</source>
+        <target>Tratamiento ambulatorio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0071__paragraph__L136">
+        <source>**Outpatient treatment** centers allow students to go to school and live at home, but they have to attend counseling on a predetermined basis. A substance abuse counselor or mental health therapist determines the specific type of outpatient treatment and how many times a week a person has to attend sessions. A **substance abuse counselor** works with people who are dealing with an alcohol use disorder and other substance abuse disorders. A **mental health therapist** is a medical professional who helps people achieve emotional wellness.</source>
+        <target>Los centros de **tratamiento ambulatorio** permiten que los estudiantes vayan a la escuela y vivan en su casa, pero tienen que asistir al acompañamiento terapéutico preestablecido. Un consultor de abuso de sustancias tóxicas o terapeuta de salud mental determina el tipo específico de tratamiento ambulatorio y cuántas veces por semana tiene que ir la persona a las sesiones. Un **consultor de abuso de sustancias tóxicas** trabaja con personas que están lidiando con un trastorno por consumo de alcohol y otros trastornos por abuso de sustancias. Un **terapeuta de salud mental** es un profesional médico que ayuda a las personas a alcanzar el bienestar emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0072__list-item__L138">
+        <source>*Individual counseling.* One type of outpatient treatment is individual counseling with a substance abuse counselor or a mental health therapist. This type of treatment might focus on changing individual behaviors that make people want to drink. It teaches people how to manage their stress and other factors that may cause them to drink, and helps people build a strong support system.</source>
+        <target>*Terapia individual.* Un tipo de tratamiento ambulatorio es la terapia individual con un consultor de abuso de sustancias tóxicas o un terapeuta de salud mental. Este tipo de tratamiento puede centrarse en cambiar conductas individuales que hacen que las personas quieran beber. Les enseña a manejar el estrés y otros factores que pueden hacer que beban, y las ayuda a construir un sistema de apoyo sólido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0073__list-item__L139">
+        <source>*Group therapy.* In the group therapy setting, a person has the support of other members in the group who also have an alcohol use disorder and are experiencing similar problems.</source>
+        <target>*Terapia de grupo.* En el marco de la terapia de grupo, una persona cuenta con el apoyo de otros miembros del grupo que también tienen un trastorno por consumo de alcohol y atraviesan problemas similares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0074__list-item__L140">
+        <source>*Mutual support groups.* People who have the same problems or concerns comprise these groups. The best-known alcohol mutual support group is Alcoholics Anonymous (AA). The experience is very similar to group therapy; however, the main difference is support groups help members cope while group therapy helps members change. The people in the mutual support group can offer understanding and advice and help keep people on track to recovery.</source>
+        <target>*Grupos de apoyo mutuo.* Las personas que tienen los mismos problemas o preocupaciones forman parte de estos grupos. El grupo de apoyo mutuo más conocido es Alcohólicos Anónimos (AA). La experiencia es muy similar a la terapia de grupo; sin embargo, la diferencia principal es que los grupos de apoyo ayudan a los miembros a *afrontar* mientras que la terapia de grupo ayuda a los miembros a *cambiar*. Las personas en el grupo de apoyo mutuo pueden ofrecer comprensión y consejos y ayudar a las personas a mantenerse en el camino de la recuperación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0075__list-item__L141">
+        <source>*Student assistance programs.* Many schools have some type of **student assistance program**, in which substance abuse counselors are brought into the school and meet with students individually or as a group on a weekly basis. A student assistance program is designed to help students, families, and schools build a safe school environment for everyone to be successful in. These programs provide the following services:</source>
+        <target>*Programas de asistencia estudiantil.* Muchas escuelas tienen algún tipo de **programa de asistencia estudiantil**, en el que los consultores de abuso de sustancias tóxicas van a la escuela y se reúnen con los estudiantes individualmente o en grupo con una frecuencia semanal. Un programa de asistencia estudiantil está diseñado para ayudar a los estudiantes, las familias y las escuelas a construir un entorno escolar seguro en el que todos tengan éxito. Estos programas brindan los siguientes servicios:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0076__list-item__L142">
+        <source>Early alcohol, tobacco, and drug prevention and intervention services to students and families</source>
+        <target>Servicios de prevención e intervención tempranas contra el alcohol, el tabaco y las drogas para los estudiantes y las familias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0077__list-item__L143">
+        <source>Referrals to community services, including treatment providers</source>
+        <target>Derivaciones a servicios comunitarios, incluidos los proveedores de tratamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0078__list-item__L144">
+        <source>Assistance in getting students back into school if they have had problems with alcohol, tobacco, or other drugs</source>
+        <target>Asistencia para que los estudiantes vuelvan a la escuela si han tenido problemas con el alcohol, el tabaco u otras drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0079__list-item__L145">
+        <source>Informational workshops for guardians, school staff, and community members about how to assist students in need</source>
+        <target>Talleres informativos para tutores, personal escolar y miembros de la comunidad sobre cómo ayudar a los estudiantes que lo necesitan</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0080__h3__L149">
+        <source>Career Connection: Substance Abuse Counselor</source>
+        <target>Orientación vocacional: consultor de abuso de sustancias tóxicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0081__paragraph__L151">
+        <source>A substance abuse counselor works with several kinds of clients ranging from teens to older adults and military to corporate office professionals. On a daily basis, these professionals listen to clients explain their problems and what causes them to drink. Substance abuse counselors help clients learn how to modify their behavior, teach coping mechanisms, create treatment plans, lead individual and group therapy sessions, set up aftercare plans, and meet with family members to provide guidance and support. In order to become a substance abuse counselor, most agencies require a master&apos;s degree in counseling or social work and appropriate certification.</source>
+        <target>Un consultor de abuso de sustancias tóxicas trabaja con varios tipos de pacientes, desde adolescentes a adultos mayores y desde militares a profesionales de empresas. A diario estos profesionales escuchan a los pacientes explicar sus problemas y las causas que los llevan a beber. Los consultores de abuso de sustancias tóxicas ayudan a los pacientes a aprender a modificar su comportamiento, les enseñan mecanismos de afrontamiento, crean planes de tratamiento, dirigen sesiones de terapia grupales o individuales, establecen planes para después del tratamiento, y se reúnen con miembros de la familia para guiarlos y apoyarlos. Para ser consultor de abuso de sustancias tóxicas, la mayoría de las agencias requieren de una maestría en acompañamiento terapéutico o trabajo social y la certificación correspondiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0082__image-alt__L154">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0083__h3__L159">
+        <source>Medications</source>
+        <target>Medicamentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0084__paragraph__L161">
+        <source>Sometimes medications are prescribed to help stop or reduce drinking or to prevent a relapse. A relapse occurs when a person begins drinking again after they have attempted to stop. The following are the two most commonly used medications to make drinking less enjoyable:</source>
+        <target>A veces se prescriben medicamentos para ayudar a dejar o reducir el consumo de alcohol o para prevenir una recaída. Una recaída ocurre cuando una persona vuelve a beber después de haber intentado dejar. Estos son los dos medicamentos más utilizados para hacer que el consumo de alcohol sea menos agradable:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0085__list-item__L163">
+        <source>*Disulfiram (Antabuse).* This makes the person feel sick or causes them to throw up when they drink. Knowing the drug will produce these side effects may help the person avoid drinking.</source>
+        <target>*Disulfiram (Antabuse).* Este medicamento hace que la persona se sienta mal o que vomite cuando bebe. Saber que el medicamento producirá estos efectos secundarios puede ayudar a la persona a evitar consumir alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0086__list-item__L164">
+        <source>*Naltrexone (ReVia).* This reduces a person&apos;s urge to drink.</source>
+        <target>*Naltrexona (ReVia).* Este medicamento reduce la necesidad de beber de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0087__h3__L166">
+        <source>Residential Treatment Centers</source>
+        <target>Centros residenciales de tratamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0088__paragraph__L168">
+        <source>A **residential treatment center** requires the person to live in the facility full time for the length of their treatment. The length of treatment depends on the person&apos;s progress in the program, with the average treatment time being one to three months. People at residential treatment centers participate in individual and group counseling sessions as well as other therapeutic and educational activities. Residential treatment centers have very structured programs that focus on each person&apos;s individual recovery.</source>
+        <target>Un **centro residencial de tratamiento** requiere que la persona viva todo el tiempo en las instalaciones mientras dure el tratamiento. La duración del tratamiento depende del progreso de la persona en el programa, siendo la duración promedio del tratamiento de uno a tres meses. Las personas en los centros residenciales de tratamiento participan en sesiones de terapia individual y de grupo, como también en otras actividades terapéuticas y educativas. Los centros residenciales de tratamiento tienen programas muy estructurados que se centran en la recuperación de cada persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0089__paragraph__L170">
+        <source>Residential treatment centers also want the family involved in the alcohol user&apos;s treatment. The programs teach family members about the alcohol use disorder and examine how family dynamics may help or hurt the alcohol user once they return home. Many teens who have an alcohol use disorder come from families where alcohol is a problem. Getting the family involved in the treatment program can be helpful for everyone. It is also important for family members to be able to talk with other people who have faced similar situations. There are two main support groups for families.</source>
+        <target>Los centros residenciales de tratamiento también quieren que la familia se involucre en el tratamiento de la persona que consume alcohol. Los programas enseñan a los miembros de la familia sobre el trastorno por consumo de alcohol y examinan cómo la dinámica familiar puede ayudar o perjudicar al bebedor una vez que vuelve a casa. Muchos adolescentes que tienen un trastorno por consumo de alcohol vienen de familias en las que el alcohol es un problema. Hacer que las familias se involucren en el programa de tratamiento puede ser útil para todos. También es importante que los miembros de la familia puedan hablar con otras personas que han atravesado situaciones similares. Hay dos grupos de apoyo principales para las familias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0090__list-item__L172">
+        <source>Al-Anon helps family members and friends learn how to help themselves as well as the person with the AUD.</source>
+        <target>Al-Anon ayuda a los miembros de la familia y amigos a aprender cómo ayudarse a sí mismos así como también a la persona con trastorno por consumo de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0091__list-item__L173">
+        <source>Alateen is specifically for teens who have a family member or friend who has an AUD.</source>
+        <target>Alateen es específicamente para adolescentes que tienen un familiar o un amigo con trastorno por consumo de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0092__h3__L177">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0093__paragraph__L179">
+        <source>Find out whether your school has a student assistance program. If it does, learn how to get involved. If your school doesn&apos;t have a program, talk to a school counselor about how a program could be started in your school to help students with alcohol, tobacco, or drug problems.</source>
+        <target>Averigua si tu escuela tiene un programa de asistencia estudiantil. Si lo tiene, averigua cómo participar. Si tu escuela no tiene un programa, habla con un consejero escolar sobre cómo podría iniciarse un programa en tu escuela para ayudar a los estudiantes con problemas de alcohol, tabaco o drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0094__h3__L185">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0095__paragraph__L187">
+        <source>Search online for the location of at least one alcohol treatment program for each of the following categories in your community:</source>
+        <target>Busca en Internet la ubicación de al menos un programa de tratamiento del alcoholismo para cada una de las siguientes categorías en tu comunidad:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0096__list-item__L189">
+        <source>Individual counseling for teens with a substance abuse counselor</source>
+        <target>Terapia individual para adolescentes con un consultor de abuso de sustancias tóxicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0097__list-item__L190">
+        <source>Group therapy for teens who use alcohol</source>
+        <target>Terapia de grupo para adolescentes que consumen alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0098__list-item__L191">
+        <source>Support group for teens who use alcohol</source>
+        <target>Grupos de apoyo para adolescentes que consumen alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0099__list-item__L192">
+        <source>Inpatient treatment center for teens who use alcohol</source>
+        <target>Centros de tratamiento residencial para adolescentes que consumen alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0100__paragraph__L194">
+        <source>Provide the agency name, address, telephone number, and approximate distance from your school. If there isn&apos;t a treatment program available in your community, expand your search to a neighboring community or state. Focus on finding the treatment program closest to where you live.</source>
+        <target>Brinda el nombre de la agencia, la dirección, el número de teléfono y la distancia aproximada de tu escuela. Si no hay un programa de tratamiento disponible en tu comunidad, amplía tu búsqueda a una comunidad o estado vecinos. Enfócate en encontrar el programa de tratamiento que esté mas cerca de donde vives.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0101__paragraph__L196">
+        <source>Do the agencies you found appear to be valid and reliable (.gov, .org, or .edu)? Use the Accessing Valid and Reliable Resources Skill Cue to explain your answer.</source>
+        <target>¿Las organizaciones que encontraste parecen ser válidas y confiables (.gov, .org o .edu)? Usa los Pasos para la habilidad de acceder a recursos válidos y confiables para explicar tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0102__h3__L202">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0103__paragraph__L204">
+        <source>This lesson focused on accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en acceder a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0104__paragraph__L208">
+        <source>Think about a sport star, celebrity, or friend who has sought help for their alcohol use disorder by seeing a substance abuse counselor or mental health therapist. Identify how you feel about the sport star, celebrity, or friend seeing a substance abuse counselor or mental health therapist. Are you more likely to seek help for an alcohol use disorder or other mental health problem because the sport star, celebrity, or friend did? Why are you more (or less) likely to seek help based on the decision of the sport star, celebrity, or friend?</source>
+        <target>Piensa en una estrella del deporte, una celebridad o un amigo que haya buscado ayuda para su trastorno por consumo de alcohol consultando a un consultor de abuso de sustancias tóxicas o a un terapeuta de salud mental. Identifica cómo te sientes acerca de que la estrella del deporte, la celebridad o un amigo vean a un consultor de abuso de sustancias tóxicas o a un terapeuta de salud mental. ¿Es más probable que pidas ayuda para un trastorno por consumo de alcohol u otro problema de salud mental porque la estrella del deporte, la celebridad o un amigo lo hicieron? ¿Por qué es más (o menos) probable que pidas ayuda en base a la decisión de la estrella del deporte, la celebridad o un amigo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0105__paragraph__L212">
+        <source>Using *I* messages, write a script you could use to talk with a friend whom you&apos;re concerned may have an alcohol use disorder. Use the guidelines in this lesson to help you determine what you would want to say to your friend. Once you have your script written, practice reading it to a classmate and get their feedback on what you wrote.</source>
+        <target>Usando mensajes* *en primera persona, escribe un guión que podrías usar para hablar con un amigo que te preocupa que pueda tener un trastorno por consumo de alcohol. Usa las pautas de esta lección para ayudarte a determinar lo que te gustaría decirle a tu amigo. Una vez que hayas escrito el guión, practica leyéndolo a un compañero y pídele sus comentarios sobre lo que escribiste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0106__h2__L218">
+        <source>Lesson Review: Treating Alcohol Use Disorders</source>
+        <target>Revisión de la lección: Tratar los trastornos por consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0107__h3__L220">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0108__list-item__L222">
+        <source>An alcohol use disorder (AUD) is a medical condition in which a person&apos;s drinking causes distress or harm. A person answers 11 questions about their drinking habits over the past year, and the number of &quot;yes&quot; responses determines if their diagnosis is mild, moderate, or severe.</source>
+        <target>Un trastorno por consumo de alcohol es una enfermedad en la que el consumo de alcohol de una persona provoca angustia o daño. Una persona responde 11 preguntas sobre sus hábitos de consumo de alcohol durante el último año y la cantidad de respuestas afirmativas determina si su diagnóstico es leve, moderado o severo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0109__list-item__L223">
+        <source>An alcohol treatment program provides professional help for an alcohol use disorder. There are multiple programs designed to help a person&apos;s individual need to stop drinking.</source>
+        <target>Un programa de tratamiento del alcoholismo brinda asistencia profesional para un trastorno por consumo de alcohol. Existen varios programas diseñados para ayudar a la necesidad individual de una persona de dejar de beber.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0110__list-item__L224">
+        <source>*I* messages are useful for helping a friend who has an alcohol use disorder because you can express your concern and care for them, express your feelings about their drinking, and offer your support by going with them to get help.</source>
+        <target>Los mensajes* *en primera persona son útiles para ayudar a un amigo que tiene un trastorno por consumo de alcohol porque puedes expresar tu preocupación e interés, expresar lo que sientes sobre su consumo de alcohol y ofrecerle tu apoyo acompañándolo a pedir ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0111__list-item__L225">
+        <source>Alcohol, tobacco, and drug prevention and intervention services, referrals to community services, and assistance getting students back in school are just a few ways a student assistance program serves students and their families.</source>
+        <target>Los servicios de intervención y prevención de alcohol, tabaco y drogas, referencias a servicios comunitarios y asistencia para que los estudiantes regresen a la escuela son solo algunas de las formas en que un programa de asistencia estudiantil ayuda a los estudiantes y sus familias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0112__h3__L227">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0113__list-item__L229">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a medical condition that is diagnosed when a person&apos;s drinking causes distress or harm.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es una afección médica diagnosticada cuando el consumo de alcohol de una persona provoca angustia o daño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0114__list-item__L230">
+        <source>In \_\_\_\_\_\_\_\_\_\_\_\_\_\_ treatment, you can still go to school and live at home, but you have to attend counseling.</source>
+        <target>En un tratamiento \_\_\_\_\_\_\_\_\_\_\_\_\__ puedes seguir yendo a la escuela y vivir en casa, pero tienes que ir a terapia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0115__list-item__L231">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ counselor works with people who are dealing with an alcohol use disorder and other substance abuse disorders.</source>
+        <target>Un consejero \_\_\_\_\_\_\_\_\_\_\_\_\__ trabaja con personas que están lidiando con un trastorno por consumo de alcohol y otros trastornos por abuso de sustancias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0116__list-item__L232">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ therapist is a medical professional who helps their patients achieve emotional wellness.</source>
+        <target>Un terapeuta \_\_\_\_\_\_\_\_\_\_\_\_\__ es un profesional médico que ayuda a sus pacientes a alcanzar el bienestar emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0117__list-item__L233">
+        <source>At a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_, you participate in individual and group counseling sessions as well as other therapeutic and educational activities.</source>
+        <target>En un/una \_\_\_\_\_\_\_\_\_\_\_\_\_\_, participas en sesiones de terapia individual y de grupo, como también en otras actividades terapéuticas y educativas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0118__list-item__L234">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ program is designed to help students, families, and schools build a safe school environment where everyone can be successful.</source>
+        <target>Un programa \_\_\_\_\_\_\_\_\_\_\_\_\__ está diseñado para ayudar a los estudiantes, las familias y las escuelas a construir un entorno escolar seguro en el que todos puedan tener éxito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0119__h3__L236">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0120__paragraph__L238">
+        <source>Create a flyer announcing a student assistance program for teens who drink alcohol and for teens who want to support their friends who drink. Include statistics and other facts to signal the dangers of drinking and the benefits of a student assistance program. Include concepts that would make a student assistance program a safe space for students.</source>
+        <target>Elabora un folleto que anuncie un programa de asistencia estudiantil para adolescentes que consumen alcohol y para adolescentes que desean apoyar a sus amigos que beben. Incluye estadísticas y otros datos para señalar los peligros de consumir alcohol y los beneficios de un programa de asistencia estudiantil. Incluye conceptos que harían de un programa de asistencia estudiantil un espacio seguro para los estudiantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0121__h3__L240">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-3__0122__paragraph__L242">
+        <source>If someone in your family has an alcohol use disorder, talk to your family about how everyone can be involved in the person&apos;s treatment program. Create a list of ways each family member can support the person with the alcohol use disorder.</source>
+        <target>Si alguien en tu familia tiene un trastorno por consumo de alcohol, habla con tu familia sobre cómo todos pueden participar en el programa de tratamiento de la persona. Elabora una lista de las formas en que cada miembro de la familia puede ayudar a la persona con el trastorno por consumo de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-3.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

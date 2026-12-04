@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-3-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-3-introduction__0001__h1__L8">
+        <source>Chapter 3: Health Equity and Public Health</source>
+        <target>Capítulo 3: Equidad en salud y salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0002__paragraph__L10">
+        <source>**LESSON 3.1** Understanding Health Equity</source>
+        <target>**LECCIÓN 3.1** Entender la equidad en salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0003__paragraph__L11">
+        <source>**LESSON 3.2** Disability and Inclusion</source>
+        <target>**LECCIÓN 3.2** Discapacidad e inclusión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0004__paragraph__L12">
+        <source>**LESSON 3.3** Public Health</source>
+        <target>**LECCIÓN 3.3** Salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0005__image-alt__L16">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0006__h2__L20">
+        <source>Understanding My Health: How Healthy Is My School?</source>
+        <target>Entender mi salud: ¿Cuán saludable es mi escuela?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0007__paragraph__L22">
+        <source>School health services are an important part of public health. This self-assessment asks questions about your school environment and health services. Respond to each statement in the assessment by selecting the response that is most accurate for you. When you are done, add up your points. The closer your score is to 20 the more likely your school is a positive public health influence for you, other students, and your community.</source>
+        <target>Los servicios de salud escolares son una parte importante de la salud pública. Esta autoevaluación hace preguntas sobre el ambiente de tu escuela y sus servicios de salud. Selecciona la respuesta que te parezca más acertada para responder a cada afirmación de la evaluación. Cuando hayas terminado, suma tus puntos. Cuanto más se acerque tu puntuación a 20, más probable es que tu escuela sea una influencia de salud pública positiva para ti, para otros estudiantes y para tu comunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0008__table-cell__L26">
+        <source>My school . . .</source>
+        <target>Mi escuela . . .</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0009__table-cell__L26">
+        <source>Yes (2 points)</source>
+        <target>Sí (2 puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0010__table-cell__L26">
+        <source>No (0 points)</source>
+        <target>No (0 puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0011__table-cell__L28">
+        <source>Has a no-tolerance policy for harassment or bullying</source>
+        <target>Tiene una política de tolerancia cero para casos de acoso u hostigamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0012__table-cell__L29">
+        <source>Has an emergency plan and conducts emergency drills regularly</source>
+        <target>Tiene un plan de emergencia y realiza simulacros de emergencia regularmente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0013__table-cell__L30">
+        <source>Provides a safe and supervised physical environment</source>
+        <target>Ofrece un ámbito físico seguro y supervisado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0014__table-cell__L31">
+        <source>Has a no-tolerance policy for tobacco, alcohol, and drugs on campus</source>
+        <target>Tiene una política de tolerancia cero para consumo de tabaco, alcohol y drogas en el campus</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0015__table-cell__L32">
+        <source>Has at least one full-time nurse on campus</source>
+        <target>Tiene al menos un enfermero de tiempo completo en el campus</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0016__table-cell__L33">
+        <source>Is accessible to those who use wheelchairs or walkers</source>
+        <target>Es accesible para los que usan sillas de ruedas o andadores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0017__table-cell__L34">
+        <source>Provides counseling and mental health services</source>
+        <target>Ofrece orientación y servicios de salud mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0018__table-cell__L35">
+        <source>Provides physical education and after-school sports and physical activities</source>
+        <target>Ofrece educación física y deportes y actividades físicas después de clase</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0019__table-cell__L36">
+        <source>Provides healthy food options that are affordable and accessible</source>
+        <target>Ofrece opciones de comidas saludables que son asequibles y accesibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0020__table-cell__L37">
+        <source>Supports and enforces anti-racist and inclusive policies</source>
+        <target>Apoya y aplica políticas antirracistas e inclusivas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0021__paragraph__L39">
+        <source>My score for How Healthy Is My School? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para ¿Cuán saludable es mi escuela? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0022__h2__L43">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0023__image-alt__L47">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-3-introduction__0024__paragraph__L51">
+        <source>This chapter addresses the ways in which differing social and economic factors influence our access to health-related services and how those differences ultimately affect the health of communities and individuals. It includes information on the laws and services that protect and provide for people with disabilities, and it introduces community and public health services that seek to create more equitable health and wellness opportunities.</source>
+        <target>Este capítulo trata las formas en que diferentes factores sociales y económicos influyen sobre nuestro acceso a servicios relacionados con la salud y la manera en que esas diferencias afectan en última instancia la salud de comunidades e individuos. Incluye información sobre las leyes y los servicios que protegen y atienden a las personas con discapacidad, y presenta los servicios comunitarios y de salud pública que buscan crear oportunidades de salud y bienestar más equitativas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-3-introduction.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

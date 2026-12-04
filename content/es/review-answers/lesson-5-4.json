@@ -1,0 +1,37 @@
+{
+  "lesson": "5.4",
+  "title": "Tu imagen corporal",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "sentimientos"
+      ]
+    },
+    {
+      "answers": [
+        "positiva"
+      ]
+    },
+    {
+      "answers": [
+        "Humillación corporal"
+      ],
+      "accepts": [
+        "Humillacion corporal"
+      ]
+    },
+    {
+      "answers": [
+        "social"
+      ]
+    },
+    {
+      "answers": [
+        "alimentación desordenada"
+      ],
+      "accepts": [
+        "alimentacion desordenada"
+      ]
+    }
+  ]
+}

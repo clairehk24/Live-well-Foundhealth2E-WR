@@ -1,0 +1,787 @@
+{
+  "schemaVersion": 1,
+  "units": [
+    {
+      "id": "unit-1",
+      "number": 1,
+      "roman": "I",
+      "title": "Las bases del vivir bien",
+      "chapters": [
+        {
+          "id": "chapter-1",
+          "number": 1,
+          "title": "Entender mi salud",
+          "intro": {
+            "id": "chapter-1-introduction",
+            "source": "content/es/lessons/chapter-1-introduction.md",
+            "type": "chapter-intro",
+            "title": "Entender mi salud",
+            "sourcePdf": "Chapter-1-Introduction.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-1-1",
+              "source": "content/es/lessons/lesson-1-1.md",
+              "number": "1.1",
+              "title": "Explorar la salud y el bienestar",
+              "sourcePdf": "Lesson-1-1.pdf"
+            },
+            {
+              "id": "lesson-1-2",
+              "source": "content/es/lessons/lesson-1-2.md",
+              "number": "1.2",
+              "title": "Desarrollar habilidades para una vida saludable",
+              "sourcePdf": "Lesson-1-2.pdf"
+            },
+            {
+              "id": "lesson-1-3",
+              "source": "content/es/lessons/lesson-1-3.md",
+              "number": "1.3",
+              "title": "Mi sistema inmunológico",
+              "sourcePdf": "Lesson-1-3.pdf"
+            },
+            {
+              "id": "lesson-1-4",
+              "source": "content/es/lessons/lesson-1-4.md",
+              "number": "1.4",
+              "title": "Enfermedades transmisibles",
+              "sourcePdf": "Lesson-1-4.pdf"
+            },
+            {
+              "id": "lesson-1-5",
+              "source": "content/es/lessons/lesson-1-5.md",
+              "number": "1.5",
+              "title": "Enfermedades no contagiosas",
+              "sourcePdf": "Lesson-1-5.pdf"
+            }
+          ],
+          "review": {
+            "id": "chapter-1-review",
+            "source": "content/es/lessons/chapter-1-review.md",
+            "type": "chapter-review",
+            "title": "Entender mi salud — Revisión del capítulo",
+            "sourcePdf": "Chapter-1-Review.pdf"
+          }
+        },
+        {
+          "id": "chapter-2",
+          "number": 2,
+          "title": "Salud personal y del consumidor",
+          "intro": {
+            "id": "chapter-2-introduction",
+            "source": "content/es/lessons/chapter-2-introduction.md",
+            "type": "chapter-intro",
+            "title": "Salud personal y del consumidor",
+            "sourcePdf": "Chapter-2-Introduction.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-2-1",
+              "source": "content/es/lessons/lesson-2-1.md",
+              "number": "2.1",
+              "title": "Hábitos de salud personal",
+              "sourcePdf": "Lesson-2-1.pdf"
+            },
+            {
+              "id": "lesson-2-2",
+              "source": "content/es/lessons/lesson-2-2.md",
+              "number": "2.2",
+              "title": "Vista y oído saludables",
+              "sourcePdf": "Lesson-2-2.pdf"
+            },
+            {
+              "id": "lesson-2-3",
+              "source": "content/es/lessons/lesson-2-3.md",
+              "number": "2.3",
+              "title": "Sueño y descanso saludables",
+              "sourcePdf": "Lesson-2-3.pdf"
+            },
+            {
+              "id": "lesson-2-4",
+              "source": "content/es/lessons/lesson-2-4.md",
+              "number": "2.4",
+              "title": "Ser un consumidor saludable",
+              "sourcePdf": "Lesson-2-4.pdf"
+            }
+          ],
+          "review": {
+            "id": "chapter-2-review",
+            "source": "content/es/lessons/chapter-2-review.md",
+            "type": "chapter-review",
+            "title": "Salud personal y del consumidor — Revisión del capítulo",
+            "sourcePdf": "Chapter-2-Review.pdf"
+          }
+        },
+        {
+          "id": "chapter-3",
+          "number": 3,
+          "title": "Equidad en salud y salud pública",
+          "intro": {
+            "id": "chapter-3-introduction",
+            "source": "content/es/lessons/chapter-3-introduction.md",
+            "type": "chapter-intro",
+            "title": "Equidad en salud y salud pública",
+            "sourcePdf": "Chapter-3-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-3-review",
+            "source": "content/es/lessons/chapter-3-review.md",
+            "type": "chapter-review",
+            "title": "Equidad en salud y salud pública — Revisión del capítulo",
+            "sourcePdf": "Chapter-3-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-3-1",
+              "source": "content/es/lessons/lesson-3-1.md",
+              "title": "Entender la equidad en salud",
+              "number": "3.1",
+              "sourcePdf": "Lesson-3-1.pdf"
+            },
+            {
+              "id": "lesson-3-2",
+              "source": "content/es/lessons/lesson-3-2.md",
+              "title": "Discapacidad e inclusión",
+              "number": "3.2",
+              "sourcePdf": "Lesson-3-2.pdf"
+            },
+            {
+              "id": "lesson-3-3",
+              "source": "content/es/lessons/lesson-3-3.md",
+              "title": "Salud pública",
+              "number": "3.3",
+              "sourcePdf": "Lesson-3-3.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-2",
+      "number": 2,
+      "roman": "II",
+      "title": "Comer bien y mantenerse físicamente activo",
+      "chapters": [
+        {
+          "id": "chapter-4",
+          "number": 4,
+          "title": "La alimentación y tu salud",
+          "intro": {
+            "id": "chapter-4-introduction",
+            "source": "content/es/lessons/chapter-4-introduction.md",
+            "type": "chapter-intro",
+            "title": "La alimentación y tu salud",
+            "sourcePdf": "Chapter-4-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-4-review",
+            "source": "content/es/lessons/chapter-4-review.md",
+            "type": "chapter-review",
+            "title": "La alimentación y tu salud — Revisión del capítulo",
+            "sourcePdf": "Chapter-4-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-4-1",
+              "source": "content/es/lessons/lesson-4-1.md",
+              "title": "Entender los alimentos y los nutrientes",
+              "number": "4.1",
+              "sourcePdf": "Lesson-4-1.pdf"
+            },
+            {
+              "id": "lesson-4-2",
+              "source": "content/es/lessons/lesson-4-2.md",
+              "title": "Equilibrio energético, hambre y apetito",
+              "number": "4.2",
+              "sourcePdf": "Lesson-4-2.pdf"
+            },
+            {
+              "id": "lesson-4-3",
+              "source": "content/es/lessons/lesson-4-3.md",
+              "title": "Consejos y herramientas para comer bien",
+              "number": "4.3",
+              "sourcePdf": "Lesson-4-3.pdf"
+            },
+            {
+              "id": "lesson-4-4",
+              "source": "content/es/lessons/lesson-4-4.md",
+              "title": "Los sistemas digestivo y urinario",
+              "number": "4.4",
+              "sourcePdf": "Lesson-4-4.pdf"
+            },
+            {
+              "id": "lesson-4-5",
+              "source": "content/es/lessons/lesson-4-5.md",
+              "title": "Tomar decisiones nutricionales saludables",
+              "number": "4.5",
+              "sourcePdf": "Lesson-4-5.pdf"
+            }
+          ]
+        },
+        {
+          "id": "chapter-5",
+          "number": 5,
+          "title": "Manejo de una buena nutrición",
+          "intro": {
+            "id": "chapter-5-introduction",
+            "source": "content/es/lessons/chapter-5-introduction.md",
+            "type": "chapter-intro",
+            "title": "Manejo de una buena nutrición",
+            "sourcePdf": "Chapter-5-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-5-review",
+            "source": "content/es/lessons/chapter-5-review.md",
+            "type": "chapter-review",
+            "title": "Manejo de una buena nutrición — Revisión del capítulo",
+            "sourcePdf": "Chapter-5-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-5-1",
+              "source": "content/es/lessons/lesson-5-1.md",
+              "title": "Comer bien durante toda la vida",
+              "number": "5.1",
+              "sourcePdf": "Lesson-5-1.pdf"
+            },
+            {
+              "id": "lesson-5-2",
+              "source": "content/es/lessons/lesson-5-2.md",
+              "title": "Acceso e inocuidad de los alimentos",
+              "number": "5.2",
+              "sourcePdf": "Lesson-5-2.pdf"
+            },
+            {
+              "id": "lesson-5-3",
+              "source": "content/es/lessons/lesson-5-3.md",
+              "title": "Mantener un peso saludable",
+              "number": "5.3",
+              "sourcePdf": "Lesson-5-3.pdf"
+            },
+            {
+              "id": "lesson-5-4",
+              "source": "content/es/lessons/lesson-5-4.md",
+              "title": "Tu imagen corporal",
+              "number": "5.4",
+              "sourcePdf": "Lesson-5-4.pdf"
+            },
+            {
+              "id": "lesson-5-5",
+              "source": "content/es/lessons/lesson-5-5.md",
+              "title": "Tu plan de nutrición",
+              "number": "5.5",
+              "sourcePdf": "Lesson-5-5.pdf"
+            }
+          ]
+        },
+        {
+          "id": "chapter-6",
+          "number": 6,
+          "title": "Mantenerse activo y saludable",
+          "intro": {
+            "id": "chapter-6-introduction",
+            "source": "content/es/lessons/chapter-6-introduction.md",
+            "type": "chapter-intro",
+            "title": "Mantenerse activo y saludable",
+            "sourcePdf": "Chapter-6-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-6-review",
+            "source": "content/es/lessons/chapter-6-review.md",
+            "type": "chapter-review",
+            "title": "Mantenerse activo y saludable — Revisión del capítulo",
+            "sourcePdf": "Chapter-6-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-6-1",
+              "source": "content/es/lessons/lesson-6-1.md",
+              "title": "Estar físicamente activo y físicamente apto",
+              "number": "6.1",
+              "sourcePdf": "Lesson-6-1.pdf"
+            },
+            {
+              "id": "lesson-6-2",
+              "source": "content/es/lessons/lesson-6-2.md",
+              "title": "Componentes de la aptitud física relacionada con la salud y con la habilidad",
+              "number": "6.2",
+              "sourcePdf": "Lesson-6-2.pdf"
+            },
+            {
+              "id": "lesson-6-3",
+              "source": "content/es/lessons/lesson-6-3.md",
+              "title": "Prepararse para la actividad física",
+              "number": "6.3",
+              "sourcePdf": "Lesson-6-3.pdf"
+            },
+            {
+              "id": "lesson-6-4",
+              "source": "content/es/lessons/lesson-6-4.md",
+              "title": "Plan de aptitud física",
+              "number": "6.4",
+              "sourcePdf": "Lesson-6-4.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-3",
+      "number": 3,
+      "roman": "III",
+      "title": "Tu bienestar emocional, mental y social",
+      "chapters": [
+        {
+          "id": "chapter-7",
+          "number": 7,
+          "title": "Bienestar emocional",
+          "intro": {
+            "id": "chapter-7-introduction",
+            "source": "content/es/lessons/chapter-7-introduction.md",
+            "type": "chapter-intro",
+            "title": "Bienestar emocional",
+            "sourcePdf": "Chapter-7-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-7-review",
+            "source": "content/es/lessons/chapter-7-review.md",
+            "type": "chapter-review",
+            "title": "Bienestar emocional — Revisión del capítulo",
+            "sourcePdf": "Chapter-7-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-7-1",
+              "source": "content/es/lessons/lesson-7-1.md",
+              "title": "Tu salud emocional",
+              "number": "7.1",
+              "sourcePdf": "Lesson-7-1.pdf"
+            },
+            {
+              "id": "lesson-7-2",
+              "source": "content/es/lessons/lesson-7-2.md",
+              "title": "Desarrollar conciencia de sí mismo",
+              "number": "7.2",
+              "sourcePdf": "Lesson-7-2.pdf"
+            },
+            {
+              "id": "lesson-7-3",
+              "source": "content/es/lessons/lesson-7-3.md",
+              "title": "Desarrollar salud emocional y fortaleza mental",
+              "number": "7.3",
+              "sourcePdf": "Lesson-7-3.pdf"
+            },
+            {
+              "id": "lesson-7-4",
+              "source": "content/es/lessons/lesson-7-4.md",
+              "title": "Reconocer y manejar el estrés",
+              "number": "7.4",
+              "sourcePdf": "Lesson-7-4.pdf"
+            },
+            {
+              "id": "lesson-7-5",
+              "source": "content/es/lessons/lesson-7-5.md",
+              "title": "Entender el duelo y la pérdida",
+              "number": "7.5",
+              "sourcePdf": "Lesson-7-5.pdf"
+            }
+          ]
+        },
+        {
+          "id": "chapter-8",
+          "number": 8,
+          "title": "Salud mental",
+          "intro": {
+            "id": "chapter-8-introduction",
+            "source": "content/es/lessons/chapter-8-introduction.md",
+            "type": "chapter-intro",
+            "title": "Salud mental",
+            "sourcePdf": "Chapter-8-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-8-review",
+            "source": "content/es/lessons/chapter-8-review.md",
+            "type": "chapter-review",
+            "title": "Salud mental — Revisión del capítulo",
+            "sourcePdf": "Chapter-8-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-8-1",
+              "source": "content/es/lessons/lesson-8-1.md",
+              "title": "Entender la enfermedad mental",
+              "number": "8.1",
+              "sourcePdf": "Lesson-8-1.pdf"
+            },
+            {
+              "id": "lesson-8-2",
+              "source": "content/es/lessons/lesson-8-2.md",
+              "title": "Ansiedad y trastornos de ansiedad",
+              "number": "8.2",
+              "sourcePdf": "Lesson-8-2.pdf"
+            },
+            {
+              "id": "lesson-8-3",
+              "source": "content/es/lessons/lesson-8-3.md",
+              "title": "Depresión y trastornos del estado de ánimo",
+              "number": "8.3",
+              "sourcePdf": "Lesson-8-3.pdf"
+            },
+            {
+              "id": "lesson-8-4",
+              "source": "content/es/lessons/lesson-8-4.md",
+              "title": "Autolesión y suicidio",
+              "number": "8.4",
+              "sourcePdf": "Lesson-8-4.pdf"
+            }
+          ]
+        },
+        {
+          "id": "chapter-9",
+          "number": 9,
+          "title": "Relaciones y salud social",
+          "intro": {
+            "id": "chapter-9-introduction",
+            "source": "content/es/lessons/chapter-9-introduction.md",
+            "type": "chapter-intro",
+            "title": "Relaciones y salud social",
+            "sourcePdf": "Chapter-9-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-9-review",
+            "source": "content/es/lessons/chapter-9-review.md",
+            "type": "chapter-review",
+            "title": "Relaciones y salud social — Revisión del capítulo",
+            "sourcePdf": "Chapter-9-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-9-1",
+              "source": "content/es/lessons/lesson-9-1.md",
+              "title": "Relaciones y habilidades de comunicación",
+              "number": "9.1",
+              "sourcePdf": "Lesson-9-1.pdf"
+            },
+            {
+              "id": "lesson-9-2",
+              "source": "content/es/lessons/lesson-9-2.md",
+              "title": "Relaciones familiares",
+              "number": "9.2",
+              "sourcePdf": "Lesson-9-2.pdf"
+            },
+            {
+              "id": "lesson-9-3",
+              "source": "content/es/lessons/lesson-9-3.md",
+              "title": "Amistades",
+              "number": "9.3",
+              "sourcePdf": "Lesson-9-3.pdf"
+            },
+            {
+              "id": "lesson-9-4",
+              "source": "content/es/lessons/lesson-9-4.md",
+              "title": "Relaciones de pareja",
+              "number": "9.4",
+              "sourcePdf": "Lesson-9-4.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-4",
+      "number": 4,
+      "roman": "IV",
+      "title": "Conductas dañinas y destructivas",
+      "chapters": [
+        {
+          "id": "chapter-10",
+          "number": 10,
+          "title": "Violencia y conflicto",
+          "intro": {
+            "id": "chapter-10-introduction",
+            "source": "content/es/lessons/chapter-10-introduction.md",
+            "type": "chapter-intro",
+            "title": "Violencia y conflicto",
+            "sourcePdf": "Chapter-10-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-10-review",
+            "source": "content/es/lessons/chapter-10-review.md",
+            "type": "chapter-review",
+            "title": "Violencia y conflicto — Revisión del capítulo",
+            "sourcePdf": "Chapter-10-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-10-1",
+              "source": "content/es/lessons/lesson-10-1.md",
+              "title": "Entender la conducta violenta",
+              "number": "10.1",
+              "sourcePdf": "Lesson-10-1.pdf"
+            },
+            {
+              "id": "lesson-10-2",
+              "source": "content/es/lessons/lesson-10-2.md",
+              "title": "Enojo, agresión y conflicto",
+              "number": "10.2",
+              "sourcePdf": "Lesson-10-2.pdf"
+            },
+            {
+              "id": "lesson-10-3",
+              "source": "content/es/lessons/lesson-10-3.md",
+              "title": "Hostigamiento y novatadas",
+              "number": "10.3",
+              "sourcePdf": "Lesson-10-3.pdf"
+            },
+            {
+              "id": "lesson-10-4",
+              "source": "content/es/lessons/lesson-10-4.md",
+              "title": "Violencia, armas y pandillas",
+              "number": "10.4",
+              "sourcePdf": "Lesson-10-4.pdf"
+            },
+            {
+              "id": "lesson-10-5",
+              "source": "content/es/lessons/lesson-10-5.md",
+              "title": "Relaciones y violencia",
+              "number": "10.5",
+              "sourcePdf": "Lesson-10-5.pdf"
+            }
+          ]
+        },
+        {
+          "id": "chapter-11",
+          "number": 11,
+          "title": "Alcohol",
+          "intro": {
+            "id": "chapter-11-introduction",
+            "source": "content/es/lessons/chapter-11-introduction.md",
+            "type": "chapter-intro",
+            "title": "Alcohol",
+            "sourcePdf": "Chapter-11-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-11-review",
+            "source": "content/es/lessons/chapter-11-review.md",
+            "type": "chapter-review",
+            "title": "Alcohol — Revisión del capítulo",
+            "sourcePdf": "Chapter-11-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-11-1",
+              "source": "content/es/lessons/lesson-11-1.md",
+              "title": "Efectos y consecuencias del consumo de alcohol",
+              "number": "11.1",
+              "sourcePdf": "Lesson-11-1.pdf"
+            },
+            {
+              "id": "lesson-11-2",
+              "source": "content/es/lessons/lesson-11-2.md",
+              "title": "Influencias y alcohol",
+              "number": "11.2",
+              "sourcePdf": "Lesson-11-2.pdf"
+            },
+            {
+              "id": "lesson-11-3",
+              "source": "content/es/lessons/lesson-11-3.md",
+              "title": "Tratar los trastornos por consumo de alcohol",
+              "number": "11.3",
+              "sourcePdf": "Lesson-11-3.pdf"
+            }
+          ]
+        },
+        {
+          "id": "chapter-12",
+          "number": 12,
+          "title": "Tabaco y cigarrillos electrónicos",
+          "intro": {
+            "id": "chapter-12-introduction",
+            "source": "content/es/lessons/chapter-12-introduction.md",
+            "type": "chapter-intro",
+            "title": "Tabaco y cigarrillos electrónicos",
+            "sourcePdf": "Chapter-12-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-12-review",
+            "source": "content/es/lessons/chapter-12-review.md",
+            "type": "chapter-review",
+            "title": "Tabaco y cigarrillos electrónicos — Revisión del capítulo",
+            "sourcePdf": "Chapter-12-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-12-1",
+              "source": "content/es/lessons/lesson-12-1.md",
+              "title": "Productos de tabaco y vapeo",
+              "number": "12.1",
+              "sourcePdf": "Lesson-12-1.pdf"
+            },
+            {
+              "id": "lesson-12-2",
+              "source": "content/es/lessons/lesson-12-2.md",
+              "title": "Regulaciones e influencias en el consumo de productos de tabaco",
+              "number": "12.2",
+              "sourcePdf": "Lesson-12-2.pdf"
+            },
+            {
+              "id": "lesson-12-3",
+              "source": "content/es/lessons/lesson-12-3.md",
+              "title": "Evitar y dejar de consumir productos de tabaco",
+              "number": "12.3",
+              "sourcePdf": "Lesson-12-3.pdf"
+            }
+          ]
+        },
+        {
+          "id": "chapter-13",
+          "number": 13,
+          "title": "Drogas legales e ilegales",
+          "intro": {
+            "id": "chapter-13-introduction",
+            "source": "content/es/lessons/chapter-13-introduction.md",
+            "type": "chapter-intro",
+            "title": "Drogas legales e ilegales",
+            "sourcePdf": "Chapter-13-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-13-review",
+            "source": "content/es/lessons/chapter-13-review.md",
+            "type": "chapter-review",
+            "title": "Drogas legales e ilegales — Revisión del capítulo",
+            "sourcePdf": "Chapter-13-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-13-1",
+              "source": "content/es/lessons/lesson-13-1.md",
+              "title": "Medicamentos recetados y de venta libre",
+              "number": "13.1",
+              "sourcePdf": "Lesson-13-1.pdf"
+            },
+            {
+              "id": "lesson-13-2",
+              "source": "content/es/lessons/lesson-13-2.md",
+              "title": "Drogas ilegales",
+              "number": "13.2",
+              "sourcePdf": "Lesson-13-2.pdf"
+            },
+            {
+              "id": "lesson-13-3",
+              "source": "content/es/lessons/lesson-13-3.md",
+              "title": "Influencias en el consumo de drogas",
+              "number": "13.3",
+              "sourcePdf": "Lesson-13-3.pdf"
+            },
+            {
+              "id": "lesson-13-4",
+              "source": "content/es/lessons/lesson-13-4.md",
+              "title": "Prevención, tratamiento y una vida sin drogas",
+              "number": "13.4",
+              "sourcePdf": "Lesson-13-4.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unit-5",
+      "number": 5,
+      "roman": "V",
+      "title": "Protegerte a ti mismo y al ambiente",
+      "chapters": [
+        {
+          "id": "chapter-14",
+          "number": 14,
+          "title": "Prevención de lesiones, seguridad y primeros auxilios",
+          "intro": {
+            "id": "chapter-14-introduction",
+            "source": "content/es/lessons/chapter-14-introduction.md",
+            "type": "chapter-intro",
+            "title": "Prevención de lesiones, seguridad y primeros auxilios",
+            "sourcePdf": "Chapter-14-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-14-review",
+            "source": "content/es/lessons/chapter-14-review.md",
+            "type": "chapter-review",
+            "title": "Prevención de lesiones, seguridad y primeros auxilios — Revisión del capítulo",
+            "sourcePdf": "Chapter-14-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-14-1",
+              "source": "content/es/lessons/lesson-14-1.md",
+              "title": "Prevención de lesiones y seguridad en el hogar",
+              "number": "14.1",
+              "sourcePdf": "Lesson-14-1.pdf"
+            },
+            {
+              "id": "lesson-14-2",
+              "source": "content/es/lessons/lesson-14-2.md",
+              "title": "Seguridad en la comunidad",
+              "number": "14.2",
+              "sourcePdf": "Lesson-14-2.pdf"
+            },
+            {
+              "id": "lesson-14-3",
+              "source": "content/es/lessons/lesson-14-3.md",
+              "title": "Seguridad en Internet",
+              "number": "14.3",
+              "sourcePdf": "Lesson-14-3.pdf"
+            },
+            {
+              "id": "lesson-14-4",
+              "source": "content/es/lessons/lesson-14-4.md",
+              "title": "Primeros auxilios y procedimientos de emergencia",
+              "number": "14.4",
+              "sourcePdf": "Lesson-14-4.pdf"
+            }
+          ]
+        },
+        {
+          "id": "chapter-15",
+          "number": 15,
+          "title": "Salud ambiental",
+          "intro": {
+            "id": "chapter-15-introduction",
+            "source": "content/es/lessons/chapter-15-introduction.md",
+            "type": "chapter-intro",
+            "title": "Salud ambiental",
+            "sourcePdf": "Chapter-15-Introduction.pdf"
+          },
+          "review": {
+            "id": "chapter-15-review",
+            "source": "content/es/lessons/chapter-15-review.md",
+            "type": "chapter-review",
+            "title": "Salud ambiental — Revisión del capítulo",
+            "sourcePdf": "Chapter-15-Review.pdf"
+          },
+          "lessons": [
+            {
+              "id": "lesson-15-1",
+              "source": "content/es/lessons/lesson-15-1.md",
+              "title": "Contaminación del aire y el agua y contaminación sonora",
+              "number": "15.1",
+              "sourcePdf": "Lesson-15-1.pdf"
+            },
+            {
+              "id": "lesson-15-2",
+              "source": "content/es/lessons/lesson-15-2.md",
+              "title": "Sustancias químicas, el ambiente y tu salud",
+              "number": "15.2",
+              "sourcePdf": "Lesson-15-2.pdf"
+            },
+            {
+              "id": "lesson-15-3",
+              "source": "content/es/lessons/lesson-15-3.md",
+              "title": "Conservación y vida verde",
+              "number": "15.3",
+              "sourcePdf": "Lesson-15-3.pdf"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

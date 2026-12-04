@@ -1,0 +1,1690 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-4-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-4-1__0001__h1__L7">
+        <source>LESSON 4.1: Understanding Foods and Nutrients</source>
+        <target>LECCIÓN 4.1: Entender los alimentos y los nutrientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0004__list-item__L15">
+        <source>caffeine</source>
+        <target>cafeína</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0005__list-item__L16">
+        <source>calories</source>
+        <target>calorías</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0006__list-item__L17">
+        <source>carbohydrates</source>
+        <target>carbohidratos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0007__list-item__L18">
+        <source>complete proteins</source>
+        <target>proteínas completas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0008__list-item__L19">
+        <source>empty-calorie food</source>
+        <target>alimento de calorías vacías</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0009__list-item__L20">
+        <source>fats</source>
+        <target>grasas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0010__list-item__L21">
+        <source>fiber</source>
+        <target>fibra</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0011__list-item__L22">
+        <source>incomplete proteins</source>
+        <target>proteínas incompletas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0012__list-item__L23">
+        <source>minerals</source>
+        <target>minerales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0013__list-item__L24">
+        <source>multigrain</source>
+        <target>multicereal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0014__list-item__L25">
+        <source>nonnutritious drinks</source>
+        <target>bebidas no nutritivas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0015__list-item__L26">
+        <source>nutrients</source>
+        <target>nutrientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0016__list-item__L27">
+        <source>nutritious drinks</source>
+        <target>bebidas nutritivas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0017__list-item__L28">
+        <source>protein</source>
+        <target>proteína</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0018__list-item__L29">
+        <source>vitamins</source>
+        <target>vitaminas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0019__list-item__L30">
+        <source>water</source>
+        <target>agua</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0020__list-item__L31">
+        <source>whole foods</source>
+        <target>alimentos integrales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0021__list-item__L32">
+        <source>whole grain</source>
+        <target>cereal integral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0022__h3__L34">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0023__paragraph__L36">
+        <source>The foods you eat give you important nutrients. These nutrients will affect your health and well-being. Understanding the nutrients that make up the food you eat allows you to make healthy changes to your diet and can help you achieve a lifetime of healthy eating.</source>
+        <target>Los alimentos que ingieres te aportan nutrientes importantes. Estos nutrientes beneficiarán tu salud y bienestar. Comprender los nutrientes que componen los alimentos que consumes te permite realizar cambios saludables en tu dieta y puede ayudarte a lograr una alimentación saludable durante toda tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0024__h3__L38">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0025__list-item__L40">
+        <source>Explain how nutrients affect your overall health.</source>
+        <target>Explicar cómo los nutrientes afectan tu salud en general.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0026__list-item__L41">
+        <source>Describe the importance of each nutrient category and provide examples of foods for each.</source>
+        <target>Describir la importancia de cada categoría de nutrientes y dar ejemplos de alimentos de cada una.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0027__list-item__L42">
+        <source>Identify and defend the benefits of drinking enough water each day.</source>
+        <target>Identificar y explicar los beneficios de beber suficiente agua todos los días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0028__list-item__L43">
+        <source>Explain how sugary drinks and energy drinks might influence your health.</source>
+        <target>Explicar cómo las bebidas azucaradas y energizantes pueden influir en tu salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0029__list-item__L44">
+        <source>Use communication skills to increase water consumption and improve the health of others.</source>
+        <target>Usar habilidades de comunicación para aumentar el consumo de agua y mejorar la salud de los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0030__h3__L46">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0031__paragraph__L48">
+        <source>Case Study: Dante&apos;s Energy Drink Dilemma (Responsible Decision Making)</source>
+        <target>Estudio de caso: El dilema de la bebida energizante de Dante (Toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0032__h3__L50">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0033__paragraph__L52">
+        <source>What do you drink when you are thirsty, and how do you decide what to drink? Explain your answer using three different circumstances and situations.</source>
+        <target>¿Qué bebes cuando tienes sed y cómo decides qué beber? Explica tu respuesta utilizando tres circunstancias y situaciones diferentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0034__h3__L54">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0035__paragraph__L56">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0036__h2__L60">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0037__paragraph__L64">
+        <source>**Jemma** is a typical kid who likes to eat candy, chips, and soda. She doesn&apos;t think too much about her food choices and usually just picks whatever is quickest and most convenient. Her mom, grandma, and older sister all struggle with their weight. Jemma&apos;s sister has type 2 diabetes, and her grandma is recovering from a recent stroke. Jemma doesn&apos;t really see the connection between her diet, how her family eats, and the diseases her sister and grandma have. Her mom just calls it &quot;bad luck&quot; and regularly says, &quot;We all just die someday anyway.&quot; How do you think Jemma&apos;s health will be influenced by her family? Do you think she is likely to become overweight and to have health complications later in life?</source>
+        <target>Jemma es un niña típica a la que le gusta comer dulces, papas fritas y refrescos. No piensa demasiado en sus elecciones de alimentos y por lo general solo elige lo que sea más rápido y práctico. Su madre, su abuela y su hermana mayor tienen problemas con su peso. La hermana de Jemma tiene diabetes tipo 2 y su abuela se está recuperando de un derrame cerebral reciente. Jemma realmente no ve la conexión entre su dieta, cómo come su familia y las enfermedades que tienen su hermana y su abuela. Su madre simplemente lo considera “mala suerte” y constantemente dice, “De todos modos todos vamos a morir algún día”. ¿Cómo crees que su familia influirá en la salud de Jemma? ¿Crees que es probable que tenga sobrepeso y complicaciones de salud en el futuro?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0038__h2__L68">
+        <source>Nutrients and Your Health</source>
+        <target>Los nutrientes y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0039__paragraph__L70">
+        <source>Food gives your body energy and nutrients. **Nutrients** are the substances found in food that your body needs to survive. You can think of nutrients like parts of a computer. Each part does a different job, and together they make the computer work. The nutrients you consume each day keep you healthy, help you perform your best, and give you the energy you need to move. The nutrients you need to be healthy are grouped into six categories (see figure 4.1).</source>
+        <target>El alimento le brinda energía y nutrientes a tu cuerpo. Los **nutrientes** son las sustancias que se encuentran en los alimentos que tu cuerpo necesita para sobrevivir. Puedes pensar en los nutrientes como partes de una computadora. Cada parte hace un trabajo diferente y juntas hacen que la computadora funcione. Los nutrientes que consumes cada día te mantienen saludable, te ayudan a desempeñarte mejor y te brindan la energía que necesitas para moverte. Los nutrientes que necesitas para estar sano se agrupan en seis categorías (figura 4.1).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0040__paragraph__L72">
+        <source>How you eat not only affects how you feel today but also can contribute to the start of diseases that might harm you later in life. Heart disease and type 2 diabetes are two diseases that are commonly linked to eating habits. No single choice causes these diseases to happen. The habits you create over time will either help protect you or make you more likely to get the disease. No one eats a &quot;perfect&quot; diet. The key is to make the best choices you can every day, day after day.</source>
+        <target>La forma en que comes no solo afecta cómo te sientes hoy, sino que también puede contribuir a que se desarrollen enfermedades que podrían perjudicarte más adelante en la vida. La enfermedad cardíaca y la diabetes tipo 2 son dos enfermedades que suelen estar relacionadas con los hábitos alimentarios. Estas enfermedades no se producen por una única elección. Los hábitos que creas con el tiempo te ayudarán a protegerte o te harán más propenso a contraer la enfermedad. Nadie come una dieta &quot;perfecta&quot;. La clave es tomar las mejores decisiones que puedas todos los días, un día tras otro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0041__image-alt__L76">
+        <source>Circular diagram showing the six categories of nutrients arranged around a central plate with fork and knife. The six labeled categories are: Protein, Vitamins, Fat, Carbohydrates, Water, and Minerals.</source>
+        <target>Diagrama circular que muestra las seis categorías de nutrientes dispuestas alrededor de un plato central con un tenedor y un cuchillo. Las seis categorías etiquetadas son: Proteínas, vitaminas, grasas, carbohidratos, agua y minerales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0042__figure-caption__L78">
+        <source>Figure 4.1 The six categories of nutrients you need to be healthy.</source>
+        <target>Figura 4.1 Las seis categorías de nutrientes que necesitas para estar sano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0043__h2__L82">
+        <source>Energy Nutrients and Foods</source>
+        <target>Alimentos y nutrientes energéticos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0044__paragraph__L84">
+        <source>**Calories** are the form of energy found in food. All foods contain energy in the form of calories. It is important to eat enough calories and to eat the right types of the nutrients to stay healthy. The nutrients that give us calories are carbohydrates, fats, and proteins. It is important to get the right balance of these nutrients every day (see figure 4.2).</source>
+        <target>Las **calorías** son la forma de energía que se encuentra en los alimentos. Todos los alimentos contienen energía en forma de calorías. Es importante ingerir suficientes calorías y los tipos correctos de nutrientes para mantenerse saludable. Los nutrientes que nos aportan calorías son los carbohidratos, las grasas y las proteínas. Es importante alcanzar el equilibrio adecuado de estos nutrientes todos los días (figura 4.2).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0045__image-alt__L88">
+        <source>Pie chart showing the recommended daily balance of energy nutrients: 45–65% carbohydrate, 20–35% fat, and 10–35% protein.</source>
+        <target>Gráfico circular que muestra el equilibrio diario recomendado de nutrientes energéticos: 45-65 % de carbohidratos, 20-35 % de grasas y 10-35 % de proteínas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0046__figure-caption__L90">
+        <source>Figure 4.2 Strive to eat a well-balanced diet of carbohydrates, fats, and proteins.</source>
+        <target>Figura 4.2 Procura comer una dieta bien balanceada de carbohidratos, grasas y proteínas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0047__h3__L94">
+        <source>Carbohydrates</source>
+        <target>Carbohidratos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0048__paragraph__L96">
+        <source>**Carbohydrates** are the main source of energy for your body. Simple carbohydrates, also called simple sugars, are found in foods like fruits and milk. Other foods, like bread, pasta, potatoes, and rice, contain complex carbohydrates, called starches. All carbohydrates have the same number of calories by weight (4 calories per gram). Carbohydrates often have a bad reputation. The fact is that there are many healthy carbohydrates that are essential for life. All fruits and vegetables are considered carbohydrates, as are healthy grains like wheat, bulgur, amaranth, and quinoa.</source>
+        <target>Los **carbohidratos** son la principal fuente de energía de tu cuerpo. Los carbohidratos simples, también llamados azúcares simples, se encuentran en alimentos como las frutas y la leche. Otros alimentos, como el pan, la pasta, las papas y el arroz, contienen carbohidratos complejos, llamados almidones. Todos los carbohidratos tienen la misma cantidad de calorías por peso (4 calorías por gramo). Los carbohidratos suelen tener mala reputación. La realidad es que hay muchos carbohidratos saludables que son esenciales para la vida. Todas las frutas y verduras se consideran carbohidratos, al igual que los granos saludables como trigo, bulgur, amaranto y quinoa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0049__paragraph__L98">
+        <source>Healthy carbohydrates contain fiber. **Fiber** is found in plant foods like fruits and vegetables. Fiber is hard for your body to digest. When fiber travels through your digestive system, it helps to clear out things like cholesterol that may be bad for your health. Proper amounts of fiber in the diet are linked to lower rates of diseases like heart disease and some forms of cancer. In general, you will get more fiber from foods that are whole, like an apple, and less fiber from foods that are processed or changed, like applesauce (see figure 4.3). Foods that have not been changed are called **whole foods**. Grains that have not had fiber removed from them are called **whole grain**. **Multigrain** foods are those made from two or more grains. Grains typically used for whole and multigrain foods include barley, flax, millet, oat, and wheat (see figure 4.4).</source>
+        <target>Los carbohidratos saludables contienen fibra. La **fibra** se encuentra en alimentos vegetales como frutas y verduras. La fibra es difícil de digerir para tu cuerpo. Cuando la fibra viaja a través de tu sistema digestivo, ayuda a eliminar cosas como el colesterol que pueden ser perjudiciales para tu salud. Las cantidades adecuadas de fibra en la dieta están relacionadas con tasas más bajas de enfermedades como enfermedades cardíacas y algunas formas de cáncer. En general, obtendrás más fibra de los alimentos que se consumen enteros, como una manzana, y menos fibra de los alimentos procesados o modificados, como el puré de manzana (figura 4.3). Los alimentos que no se han modificado se denominan **alimentos integrales**. Los cereales a los que no se les ha eliminado la fibra se denominan **cereales integrales**. Los alimentos **multicereales** son los elaborados a partir de dos o más cereales. Los granos que se usan típicamente para alimentos integrales y multicereales incluyen cebada, lino, mijo, avena y trigo (figura 4.4).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0050__image-alt__L102">
+        <source>Two-panel comparison diagram. Left panel shows two red apples with the label &quot;High fiber&quot; and text: Apples have lots of fiber in their skins. Right panel shows a bowl of applesauce with the label &quot;Low fiber&quot; and text: Applesauce is made by taking the skin off and removing much of the fiber.</source>
+        <target>Diagrama comparativo de dos paneles. El panel izquierdo muestra dos manzanas rojas con la etiqueta &quot;Alto en fibra&quot; y el texto: Las manzanas tienen mucha fibra en la cáscara. El panel derecho muestra un tazón de puré de manzana con la etiqueta &quot;Bajo en fibra&quot; y el texto: El puré de manzana se hace quitando la cáscara y eliminando gran parte de la fibra.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0051__figure-caption__L104">
+        <source>Figure 4.3 Processing foods reduces their fiber content.</source>
+        <target>Figura 4.3 El procesamiento de los alimentos reduce su contenido de fibra.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0052__image-alt__L110">
+        <source>Photograph of a variety of whole grain foods including a multigrain loaf of bread, two bowls containing grain salads, and a pile of granola with seeds and nuts.</source>
+        <target>Fotografía de una variedad de alimentos integrales, incluida una hogaza de pan multigrano, dos tazones con ensaladas de granos y un montón de granola con semillas y frutos secos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0053__figure-caption__L112">
+        <source>Figure 4.4 A wide variety of whole grains are part of a healthy diet.</source>
+        <target>Figura 4.4 Una amplia variedad de cereales integrales forman parte de una dieta saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0054__h3__L118">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0055__paragraph__L120">
+        <source>When you eat a sandwich, select whole grain and multigrain bread instead of white bread. If you are looking for a healthy snack, try it toasted, with all natural (no sugar added) peanut butter or avocado on top.</source>
+        <target>Cuando comas un sándwich, selecciona pan integral y multicereal en lugar de pan blanco. Si buscas un bocadillo saludable, pruébalo tostado y untado con mantequilla de maní natural (sin azúcar agregado) o aguacate.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0056__h3__L124">
+        <source>Fats</source>
+        <target>Grasas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0057__paragraph__L126">
+        <source>**Fats** are the greasy part of foods and are another source of energy in food. Some fats are better for you than others. In general, a fat from a plant is healthier than a fat from an animal, so eating avocados or using olive oil is healthier than eating bacon. Getting the right amount of healthy fats is important to your health (see figure 4.5). Fats are used to make hormones and serve as carriers for other substances in the blood. Fat that is stored as body fat also helps to protect your organs and provides you with insulation to keep your body warm.</source>
+        <target>Las **grasas** son la parte grasosa de los alimentos y son otra fuente de energía. Algunas grasas son mejores para ti que otras. En general, la grasa vegetal es más saludable que la grasa animal, de modo que comer aguacates o usar aceite de oliva es más saludable que comer tocino. Obtener la cantidad adecuada de grasas saludables es importante para tu salud (figura 4.5). Las grasas se utilizan para producir hormonas y sirven como portadores de otras sustancias en la sangre. La grasa que se almacena como grasa corporal también ayuda a proteger tus órganos y te proporciona un aislamiento para mantener tu cuerpo caliente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0058__image-alt__L130">
+        <source>Circular diagram labeled &quot;Foods with healthy fats&quot; showing four items arranged around the center: Nuts and seeds (upper left), Olive oil (upper right), Avocados (lower left), and Fish (lower right), each illustrated with a photograph.</source>
+        <target>Diagrama circular etiquetado como &quot;Alimentos con grasas saludables&quot; que muestra cuatro elementos dispuestos alrededor del centro: Frutos secos y semillas (arriba a la izquierda), aceite de oliva (arriba a la derecha), aguacates (abajo a la izquierda) y pescado (abajo a la derecha), cada uno ilustrado con una fotografía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0059__figure-caption__L132">
+        <source>Figure 4.5 Healthy fats can be found in a variety of foods.</source>
+        <target>Figura 4.5 Las grasas saludables se encuentran en una variedad de alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0060__h3__L136">
+        <source>Proteins</source>
+        <target>Proteínas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0061__paragraph__L138">
+        <source>Another source of calories in your diet is **protein**, the substance found in food that provides calories and helps build and repair tissues. Like carbohydrates, proteins have four calories per gram. The proteins you eat contain amino acids, which are like building blocks. Some foods have all the amino acids you need in sufficient quantities. These foods are called **complete proteins**. Animal products like eggs, meat, and cheese are examples of complete proteins, as is soy, which can be in the form of soy milk, tofu, tempeh, or edamame. Other foods, like grains, fruits, and vegetables, have lower levels of amino acids and when eaten individually do not provide all of the amino acids you need in the right balance. These foods are called **incomplete proteins** (see figure 4.6). You can eat plant foods in combinations, like rice and beans or peanut butter on whole grain bread, to get a full balanced set of protein building blocks in a single meal.</source>
+        <target>Otra fuente de calorías en tu dieta es la **proteína**, la sustancia que se encuentra en los alimentos que provee calorías y ayuda a desarrollar y reparar tejidos. Como los carbohidratos, las proteínas tienen cuatro calorías por gramo. Las proteínas que ingieres contienen aminoácidos, que son como bloques de construcción. Algunos alimentos tienen todos los aminoácidos que necesitas en cantidades suficientes. Estos alimentos se denominan **proteínas completas**. Los productos de origen animal como los huevos, la carne y el queso son ejemplos de proteínas completas, al igual que la soja, que puede consumirse en forma de leche de soja, tofu, tempeh o edamame. Otros alimentos, como los cereales, las frutas y las verduras, tienen niveles más bajos de aminoácidos y cuando se comen individualmente no proporcionan todos los aminoácidos que necesitas en el equilibrio correcto. Estos alimentos se llaman **proteínas incompletas** (figura 4.6). Puedes comer alimentos de origen vegetal combinados, como arroz y frijoles o mantequilla de maní en pan integral, para obtener un conjunto equilibrado de bloques de proteína en una sola comida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0062__image-alt__L142">
+        <source>Circular diagram labeled &quot;Plant foods high in protein&quot; showing four items arranged around the center: Seeds (left), Grains (upper right), Beans (lower right), and Nuts (bottom), each illustrated with a photograph.</source>
+        <target>Diagrama circular titulado &quot;Alimentos vegetales ricos en proteínas&quot; que muestra cuatro elementos dispuestos alrededor del centro: Semillas (izquierda), cereales (arriba a la derecha), frijoles (abajo a la derecha) y frutos secos (abajo), cada uno ilustrado con una fotografía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0063__figure-caption__L144">
+        <source>Figure 4.6 You can find proteins in plant foods.</source>
+        <target>Figura 4.6 Puedes encontrar proteínas en alimentos vegetales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0064__h2__L148">
+        <source>Vitamins and Minerals</source>
+        <target>Vitaminas y minerales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0065__paragraph__L150">
+        <source>**Vitamins** and **minerals** are small substances found in foods that are essential for life. Each vitamin and mineral has a unique role in maintaining overall health (see tables 4.1 and 4.2). Vitamins and minerals have no calories, so they don&apos;t give you any food energy. Instead, these nutrients work more like helpers so your body can create the chemical reactions needed to get the energy out of the carbohydrates, fats, and proteins that you eat. The Recommended Daily Allowance, or RDA, is how much of a specific vitamin or mineral your body needs each day.</source>
+        <target>Las **vitaminas** y los **minerales** son pequeñas sustancias que se encuentran en los alimentos y son esenciales para la vida. Cada vitamina y mineral tiene una función única en el mantenimiento de la salud general (tablas 4.1 y 4.2). Las vitaminas y los minerales no tienen calorías, por lo que no te aportan energía alimentaria. En cambio, estos nutrientes funcionan más como ayudantes para que tu cuerpo pueda crear las reacciones químicas necesarias para obtener la energía de los carbohidratos, grasas y proteínas que consumes. La Ingesta Diaria Recomendada, o IDR, es cuánto de una vitamina o mineral específico necesita tu cuerpo cada día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0066__paragraph__L152">
+        <source>When you don&apos;t get enough of a needed vitamin or mineral, you may experience a deficiency. For example, a lack of iron in the diet can cause anemia; a lack of calcium and vitamin D can contribute to bone loss or osteoporosis. Vitamins and minerals can also be dangerous in higher amounts or can interfere with medications or medical treatments. For example, some vitamins will dissolve in water and can be easily removed from the body through urine. Others require fat in order to be dissolved and stored. These fat soluble vitamins (A, D, E, and K) can become dangerous in large quantities. Because of the dangers that some vitamins and minerals may cause, it is important to talk to a medical professional about taking any vitamin or mineral supplement that exceeds the established RDAs.</source>
+        <target>Cuando no obtienes la cantidad suficiente de una vitamina o mineral necesarios, puedes experimentar una deficiencia. Por ejemplo, una falta de hierro en la dieta puede provocar anemia; una falta de calcio y vitamina D puede contribuir a la pérdida de masa ósea u osteoporosis. Las vitaminas y minerales también pueden ser peligrosos en cantidades superiores o pueden interferir con los medicamentos o los tratamientos médicos. Por ejemplo, algunas vitaminas se disuelven en agua y pueden ser eliminadas fácilmente del cuerpo a través de la orina. Otras requieren grasas para ser disueltas y almacenadas. Estas vitaminas solubles en grasas (A, D, E y K) pueden ser peligrosas en grandes cantidades. Debido a los peligros que pueden causar algunas vitaminas y minerales, es importante hablar con un profesional médico sobre tomar cualquier suplemento vitamínico o mineral que supere las IDR establecidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0067__figure-caption__L154">
+        <source>Table 4.1 Vitamin Functions and Food Sources</source>
+        <target>Tabla 4.1 Funciones de las vitaminas y fuentes alimentarias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0068__table-cell__L156">
+        <source>Vitamin</source>
+        <target>Vitamina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0069__table-cell__L156">
+        <source>Function</source>
+        <target>Función</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0070__table-cell__L156">
+        <source>Food sources</source>
+        <target>Fuentes alimentarias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0071__table-cell__L158">
+        <source>B1 (thiamine)</source>
+        <target>B1 (tiamina)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0072__table-cell__L158">
+        <source>Helps release energy from carbohydrate</source>
+        <target>Ayuda a liberar energía de los carbohidratos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0073__table-cell__L158">
+        <source>Pork, organ meat, legumes, greens</source>
+        <target>Cerdo, vísceras, legumbres, verduras</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0074__table-cell__L159">
+        <source>B2 (riboflavin)</source>
+        <target>B2 (riboflavina)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0075__table-cell__L159">
+        <source>Helps break down carbohydrate and protein</source>
+        <target>Ayuda a descomponer los carbohidratos y proteínas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0076__table-cell__L159">
+        <source>Meat, milk products, eggs, green and yellow vegetables</source>
+        <target>Carne, productos lácteos, huevos, verduras verdes y amarillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0077__table-cell__L160">
+        <source>B6 (pyridoxine)</source>
+        <target>B6 (piridoxina)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0078__table-cell__L160">
+        <source>Helps break down protein and glucose</source>
+        <target>Ayuda a descomponer las proteínas y la glucosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0079__table-cell__L160">
+        <source>Yeast, nuts, beans, liver, fish, rice</source>
+        <target>Levadura, frutos secos, frijoles, hígado, pescado, arroz</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0080__table-cell__L161">
+        <source>B12 (cobalamin)</source>
+        <target>B12 (cobalamina)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0081__table-cell__L161">
+        <source>Aids formation of nucleic and amino acids</source>
+        <target>Ayuda a la formación de ácidos nucleicos y aminoácidos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0082__table-cell__L161">
+        <source>Meat, milk products, eggs, fish</source>
+        <target>Carne, productos lácteos, huevos, pescado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0083__table-cell__L162">
+        <source>Biotin</source>
+        <target>Biotina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0084__table-cell__L162">
+        <source>Aids formation of amino, nucleic, and fatty acids and glycogen</source>
+        <target>Ayuda a la formación de aminoácidos, ácidos nucleicos y grasos y glucógeno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0085__table-cell__L162">
+        <source>Eggs, liver, yeast</source>
+        <target>Huevos, hígado, levadura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0086__table-cell__L163">
+        <source>Folacin (folic acid)</source>
+        <target>Folacina (ácido fólico)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0087__table-cell__L163">
+        <source>Helps build DNA and protein</source>
+        <target>Ayuda a desarrollar ADN y proteínas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0088__table-cell__L163">
+        <source>Yeast, wheat germ, liver, greens</source>
+        <target>Levadura, germen de trigo, hígado, verduras</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0089__table-cell__L164">
+        <source>Pantothenic acid</source>
+        <target>Ácido pantoténico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0090__table-cell__L164">
+        <source>Involved in reactions with carbohydrate and protein</source>
+        <target>Interviene en reacciones con carbohidratos y proteínas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0091__table-cell__L164">
+        <source>Most unprocessed foods</source>
+        <target>La mayoría de los alimentos no procesados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0092__table-cell__L165">
+        <source>Niacin</source>
+        <target>Niacina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0093__table-cell__L165">
+        <source>Helps release energy from carbohydrate and protein</source>
+        <target>Ayuda a liberar energía de los carbohidratos y proteínas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0094__table-cell__L165">
+        <source>Milk, meat, whole grain or enriched cereals, legumes</source>
+        <target>Leche, trigo, grano integral o cereales enriquecidos, legumbres</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0095__table-cell__L166">
+        <source>C (ascorbic acid)</source>
+        <target>C (ácido ascórbico)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0096__table-cell__L166">
+        <source>Aids formation of hormones, bone tissue, and collagen</source>
+        <target>Ayuda a la formación de hormonas, tejido óseo y colágeno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0097__table-cell__L166">
+        <source>Fruits, tomatoes, potatoes, green leafy vegetables</source>
+        <target>Frutas, tomates, papas, verduras de hoja verde</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0098__table-cell__L167">
+        <source>A (retinol)</source>
+        <target>A (retinol)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0099__table-cell__L167">
+        <source>Helps produce normal mucus and is part of a chemical necessary for vision</source>
+        <target>Ayuda a producir mucosidad normal y es parte de una sustancia química necesaria para la visión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0100__table-cell__L167">
+        <source>Butter, margarine, liver, eggs, green or yellow vegetables</source>
+        <target>Mantequilla, margarina, hígado, huevos, verduras verdes o amarillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0101__table-cell__L168">
+        <source>D</source>
+        <target>D</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0102__table-cell__L168">
+        <source>Aids absorption of calcium and phosphorus</source>
+        <target>Ayuda a absorber calcio y fósforo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0103__table-cell__L168">
+        <source>Liver, fortified milk, fatty fish</source>
+        <target>Hígado, leche fortificada, pescados grasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0104__table-cell__L169">
+        <source>E (tocopherol)</source>
+        <target>E (tocoferol)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0105__table-cell__L169">
+        <source>Prevents damage to cell membranes and vitamin A</source>
+        <target>Previene el daño de las membranas celulares y la vitamina A</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0106__table-cell__L169">
+        <source>Vegetable oils</source>
+        <target>Aceites vegetales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0107__table-cell__L170">
+        <source>K</source>
+        <target>K</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0108__table-cell__L170">
+        <source>Aids blood clotting</source>
+        <target>Ayuda a la coagulación de la sangre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0109__table-cell__L170">
+        <source>Leafy vegetables</source>
+        <target>Verduras de hoja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0110__figure-caption__L172">
+        <source>Table 4.2 Mineral Functions and Food Sources</source>
+        <target>Tabla 4.2 Funciones de los minerales y fuentes alimentarias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0111__table-cell__L174">
+        <source>Mineral</source>
+        <target>Mineral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0112__table-cell__L174">
+        <source>Function</source>
+        <target>Función</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0113__table-cell__L174">
+        <source>Food sources</source>
+        <target>Fuentes alimentarias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0114__table-cell__L176">
+        <source>Calcium</source>
+        <target>Calcio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0115__table-cell__L176">
+        <source>Builds and maintains teeth and bones; helps blood clot; helps nerves and muscles function</source>
+        <target>Desarrolla y mantiene dientes y huesos; ayuda a la coagulación de la sangre; ayuda al funcionamiento de los nervios y los músculos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0116__table-cell__L176">
+        <source>Cheese, milk, dark green vegetables, sardines, legumes</source>
+        <target>Queso, leche, verduras de color verde oscuro, sardinas, legumbres</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0117__table-cell__L177">
+        <source>Iron</source>
+        <target>Hierro</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0118__table-cell__L177">
+        <source>Helps transfer oxygen in red blood cells and other cells</source>
+        <target>Ayuda a transferir el oxígeno de los glóbulos rojos y otras células</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0119__table-cell__L177">
+        <source>Liver, red meat, dark green vegetables, shellfish, whole grain cereals</source>
+        <target>Hígado, carnes rojas, verduras de color verde oscuro, mariscos, cereales integrales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0120__table-cell__L178">
+        <source>Magnesium</source>
+        <target>Magnesio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0121__table-cell__L178">
+        <source>Aids breakdown of glucose and protein; regulates body fluids</source>
+        <target>Ayuda a descomponer la glucosa y las proteínas; regula los fluidos corporales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0122__table-cell__L178">
+        <source>Green vegetables, grains, nuts, beans, yeast</source>
+        <target>Verduras verdes, cereales, frutos secos, frijoles, levadura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0123__table-cell__L179">
+        <source>Phosphorus</source>
+        <target>Fósforo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0124__table-cell__L179">
+        <source>Builds and maintains teeth and bones; helps release energy from nutrients</source>
+        <target>Desarrolla y mantiene dientes y huesos; ayuda a liberar la energía de los nutrientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0125__table-cell__L179">
+        <source>Meat, poultry, fish, eggs, legumes, milk products</source>
+        <target>Carne, aves, pescado, huevos, legumbres, productos lácteos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0126__table-cell__L180">
+        <source>Potassium</source>
+        <target>Potasio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0127__table-cell__L180">
+        <source>Regulates fluid balance in cells; helps nerves function</source>
+        <target>Regula el equilibrio de fluidos en las células; ayuda al funcionamiento de los nervios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0128__table-cell__L180">
+        <source>Oranges, bananas, meat, bran, potatoes, dried beans</source>
+        <target>Naranjas, bananas, carne, salvado, papas y frijoles secos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0129__table-cell__L181">
+        <source>Sodium</source>
+        <target>Sodio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0130__table-cell__L181">
+        <source>Regulates internal water balance; helps nerves function</source>
+        <target>Regula el equilibrio hídrico interno; ayuda al funcionamiento de los nervios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0131__table-cell__L181">
+        <source>Most foods, table salt</source>
+        <target>La mayoría de los alimentos, sal de mesa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0132__table-cell__L182">
+        <source>Zinc</source>
+        <target>Zinc</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0133__table-cell__L182">
+        <source>Helps transport carbon dioxide; helps wounds heal</source>
+        <target>Ayuda a transportar dióxido de carbono; ayuda a curar heridas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0134__table-cell__L182">
+        <source>Meat, shellfish, whole grains, milk, legumes</source>
+        <target>Carne, mariscos, cereales integrales, leche, legumbres</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0135__h2__L184">
+        <source>Water and Other Beverages</source>
+        <target>Agua y otras bebidas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0136__paragraph__L186">
+        <source>The last type of nutrient is water. **Water** is a tasteless liquid essential for life. Without water, you could not carry any of the other nutrients around in your body. In fact, your body is made up mostly of water. People need 9 to 14 cups of fluids each day. Some of these fluids can come from eating fruits and vegetables, but it is recommended that you drink at least six to eight cups of water every day to meet your body&apos;s needs. Water should be the main fluid in your diet. Coffee, sport drinks, and energy drinks can have unnecessary or even dangerous levels of sugar and caffeine. Water also helps keep your body at a constant temperature. If you are playing or exercising outside during hot weather, you may need as many as four more cups of water that day. See figure 4.7 for the benefits of drinking water.</source>
+        <target>El último tipo de nutriente es el agua. El **agua** es un líquido insípido esencial para la vida. Sin agua, no podrías transportar ninguno de los otros nutrientes por tu cuerpo. De hecho, tu cuerpo está compuesto principalmente de agua. Las personas necesitan de 9 a 14 vasos de líquido al día. Algunos de estos líquidos pueden provenir de comer frutas y verduras, pero se recomienda que bebas al menos seis a ocho vasos de agua todos los días para satisfacer las necesidades de tu cuerpo. El agua debe ser el principal líquido de tu dieta. El café, las bebidas deportivas y las bebidas energizantes pueden tener niveles innecesarios o incluso peligrosos de azúcar y cafeína. El agua también ayuda a mantener tu cuerpo a una temperatura constante. Si estás haciendo ejercicio o algún deporte al aire libre y hace mucho calor, es posible que ese día necesites hasta cuatro vasos más de agua. Consulta la figura 4.7 para conocer los beneficios de beber agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0137__image-alt__L190">
+        <source>Illustrated diagram of a teenager drinking from a water bottle outdoors, with callout labels showing the benefits of drinking 64 ounces (8 cups) of water each day: Keeps your eyes, brain, blood, kidneys, and lungs healthy; Keeps your skin looking healthy and reduces your chance of getting pimples; Helps your muscles function for sports and activities; Helps with maintaining a healthy body weight; Carries important nutrients through your body.</source>
+        <target>Diagrama ilustrado de un adolescente bebiendo de una botella de agua al aire libre, con etiquetas que muestran los beneficios de beber 64 onzas (8 tazas) de agua por día: Mantiene saludables los ojos, el cerebro, la sangre, los riñones y los pulmones; mantiene la piel con un aspecto saludable y reduce la probabilidad de que aparezcan granos; ayuda a que los músculos funcionen correctamente para practicar deportes y realizar actividades; ayuda a mantener un peso corporal saludable; aporta nutrientes importantes a todo el organismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0138__figure-caption__L192">
+        <source>Figure 4.7 There are many benefits to drinking water.</source>
+        <target>Figura 4.7 Beber agua tiene muchos beneficios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0139__h3__L196">
+        <source>Drinks High in Sugar</source>
+        <target>Bebidas con alto contenido de azúcar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0140__paragraph__L198">
+        <source>It may be tempting to drink liquids other than water. The problem with many of these other drinks is that they are high in sugar. If you drink soda, that is probably the biggest source of added sugar in your diet. Drinks high in sugar, sodium (salt), or caffeine are not healthy choices for getting the water you need.</source>
+        <target>Puede resultar tentador beber otros líquidos además de agua. El problema con muchas de estas otras bebidas es que tienen un alto contenido de azúcar. Si bebes refrescos o gaseosas, esa es probablemente la mayor fuente de azúcar agregada en tu dieta. Las bebidas con alto contenido de azúcar, sodio (sal) o cafeína no son opciones saludables para obtener el agua que necesitas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0141__paragraph__L200">
+        <source>Sugar can cause cavities in your teeth, add to health problems like type 2 diabetes, and cause you to gain weight. Sugar has calories but lacks vitamins and minerals. When a food has no real nutrition value but still gives you calories, we call it an **empty-calorie food**. Empty-calorie drinks are called **nonnutritious drinks**. They not only give you calories with no vitamins or minerals but also sometimes prevent you from eating other, healthier foods like fruits and vegetables. Sodas and alcoholic beverages like beer, wine, and mixed drinks add a large number of calories to a person&apos;s diet. Consuming nonnutritious drinks is a major contributor to becoming overweight for many people.</source>
+        <target>El azúcar puede causar caries en los dientes, agravar problemas de salud como la diabetes tipo 2 y hacer que aumentes de peso. El azúcar tiene calorías pero carece de vitaminas y minerales. Cuando un alimento no tiene un valor nutricional real pero aún te proporciona calorías, lo llamamos un **alimento de calorías vacías**. Las bebidas que tienen calorías vacías se denominan **bebidas no nutritivas**. No solo te brindan calorías sin vitaminas ni minerales, sino que a veces te impiden comer otros alimentos más saludables como frutas y verduras. Las gaseosas y las bebidas alcohólicas, como la cerveza, el vino y las combinadas, agregan una gran cantidad de calorías a la dieta de una persona. Consumir bebidas no nutritivas contribuye en gran medida al sobrepeso de muchas personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0142__h3__L202">
+        <source>Analyzing Energy Drinks</source>
+        <target>Análisis de las bebidas energizantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0143__paragraph__L204">
+        <source>Many drinks are high in caffeine and other things that make you feel like you have energy. **Caffeine** is a stimulant that affects your nervous system. If you are a typical teenager, the chances are high that you have tried energy drinks (see figure 4.8). Feeling your heart beat fast or seeing your hands shake when you try to write are signs that your body is not handling the caffeine well. Energy drinks can also give you anxiety or cause you to sleep poorly. These drinks can be dangerous. Young people who drink a lot of energy drinks or who drink them during athletic practices or workouts put themselves at risk for serious medical problems.</source>
+        <target>Muchas bebidas tienen un alto contenido de cafeína y otras cosas que te hacen sentir que tienes energía. La **cafeína** es un estimulante que afecta tu sistema nervioso. Si eres un típico adolescente, es muy probable que hayas probado bebidas energizantes (figura 4.8). Si sientes que tu corazón late rápido o ves que tus manos tiemblan cuando intentas escribir, esas son señales de que tu cuerpo no está manejando bien la cafeína. Las bebidas energizantes también pueden provocarte ansiedad o hacer que duermas mal. Estas bebidas pueden ser peligrosas. Los jóvenes que beben muchas bebidas energizantes o que las beben durante las prácticas deportivas o entrenamientos se exponen a sufrir problemas de salud graves.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0144__paragraph__L206">
+        <source>If you want something to drink other than water, look for **nutritious drinks**, which give you essential nutrients like vitamins, minerals, and carbohydrates. These drinks help meet your nutrient needs without added sugars and caffeine, and they provide the body with a more natural energy source. Low-fat milk and 100 percent fruit juices are healthier options than sodas and energy drinks.</source>
+        <target>Si quieres beber algo que no sea agua, busca **bebidas nutritivas**, que te aportan nutrientes esenciales como vitaminas, minerales y carbohidratos. Estas bebidas te ayudan a cubrir tus necesidades nutricionales sin azúcares agregados ni cafeína, y le aportan al cuerpo una fuente de energía más natural. La leche baja en grasa y los jugos 100 por ciento de frutas son opciones más saludables que los refrescos y las bebidas energizantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0145__image-alt__L210">
+        <source>Comparison graphic showing caffeine content in three drinks. Energy Drink: 160mg caffeine (illustrated with a can). Iced Coffee: 120mg caffeine (illustrated with an iced coffee cup). Soda: 34mg caffeine (illustrated with a soda can).</source>
+        <target>Gráfico comparativo que muestra el contenido de cafeína en tres bebidas. Bebida energizante: 160 mg de cafeína (ilustrado con una lata). Café helado: 120 mg de cafeína (ilustrado con una taza de café helado). Gaseosa: 34 mg de cafeína (ilustrado con una lata de refresco).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0146__figure-caption__L212">
+        <source>Figure 4.8 Most energy drinks have more caffeine than coffee, tea, or soda.</source>
+        <target>Figura 4.8 La mayoría de las bebidas energizantes contienen más cafeína que el café, el té o los refrescos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0147__h3__L218">
+        <source>Dante&apos;s Energy Drink Dilemma</source>
+        <target>El dilema de la bebida energizante de Dante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0148__paragraph__L220">
+        <source>Dante feels like he is always struggling to have energy at school. He can&apos;t seem to focus or to pay attention to his teachers during instruction. In math class, his head is almost always on the desk, and he knows he is not doing very well. In Spanish class, Dante sits in the back of the class and hopes his teacher won&apos;t notice that he is having a hard time concentrating.</source>
+        <target>Dante siente que siempre está luchando por tener energía en la escuela. Parece no poder concentrarse ni prestar atención a sus profesores durante la clase. En la clase de matemáticas, casi siempre tiene la cabeza sobre el escritorio y sabe que no le está yendo muy bien. En la clase de español, Dante se sienta en la última fila y espera que su profesor no se dé cuenta de que le cuesta concentrarse.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0149__paragraph__L222">
+        <source>Most mornings, Dante is running late for school and doesn&apos;t eat breakfast. He hates school lunch because his friends don&apos;t think it&apos;s cool to eat in the cafeteria. Most days he doesn&apos;t have much money, so he just grabs what he can from home or at the convenience store he passes on his way to school. Usually all he can afford is a candy bar or some packaged pastries. Every once in a while, he can splurge on a corn dog or some chicken strips.</source>
+        <target>La mayoría de las mañanas, Dante sale tarde para la escuela y no desayuna. Odia el almuerzo escolar porque a sus amigos no les parece divertido comer en la cafetería. La mayoría de los días no tiene mucho dinero, por lo que simplemente toma lo que puede de su casa o en alguna tienda de camino a la escuela. Por lo general, todo lo que puede permitirse es una barra dulce o algunas masitas envasadas. De vez en cuando puede darse el gusto de una salchicha rebozada o unas tiras de pollo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0150__paragraph__L224">
+        <source>One of Dante&apos;s friends gave him an energy drink to help boost his energy at school. After drinking it, Dante noticed that his heart started beating really fast and he was sweating in class. For a while, he thought he was having a heart attack or some sort of anxiety attack. Even with the energy drink and feeling more alert, he had a hard time concentrating in his math class. Once his body calmed down, he felt pretty good for a while, but then he crashed even harder than before. He didn&apos;t feel well at all later that day. Dante decided he might try a different energy drink next time.</source>
+        <target>Uno de los amigos de Dante le dio una bebida energizante para ayudarlo a aumentar su energía en la escuela. Después de beberla, Dante notó que su corazón comenzaba a latir muy rápido y estaba sudando en clase. Por un rato pensó que estaba teniendo un ataque cardíaco o algún tipo de ataque de ansiedad. Incluso con la bebida energizante y sintiéndose más despierto, le costaba concentrarse en su clase de matemáticas. Una vez que su cuerpo se calmó, se sintió bastante bien por un tiempo, pero luego tuvo un episodio aún más fuerte que el anterior. No se sintió nada bien más tarde ese día. Dante decidió que la próxima vez podría probar una bebida energizante diferente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0151__list-item__L228">
+        <source>Do you think it was a good idea for Dante to use an energy drink to boost his energy in school? Why or why not?</source>
+        <target>¿Crees que fue una buena idea que Dante usara una bebida energizante para aumentar su energía en la escuela? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0152__list-item__L229">
+        <source>How could Dante use his diet choices to improve his energy throughout the day?</source>
+        <target>¿Cómo podría Dante elegir su dieta para mejorar su energía a lo largo del día?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0153__list-item__L230">
+        <source>What could you say to try to convince Dante to make a healthier choice for lunch? What could his friends do to help support him?</source>
+        <target>¿Qué podrías decir para intentar convencer a Dante de que tome una decisión más saludable para el almuerzo? ¿Qué podrían hacer sus amigos para ayudarlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0154__image-alt__L234">
+        <source>decorative</source>
+        <target>decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0155__h3__L242">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0156__paragraph__L244">
+        <source>Public service announcements (PSAs) are a form of advocacy where a persuasive message is given in a short amount of time (usually 20 to 30 seconds) in an attempt to change knowledge or behavior around a particular issue. The following steps can help when creating a PSA:</source>
+        <target>Los anuncios de servicio público son una forma de apoyo y promoción en la que se transmite un mensaje persuasivo en un tiempo reducido (normalmente 20 a 30 segundos) en un intento de cambiar el conocimiento o la conducta alrededor de un tema particular. Los siguientes pasos pueden ser de utilidad cuando se crea un anuncio de servicio público:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0157__list-item__L246">
+        <source>*Identify and understand the issue*. Ask yourself: What do I want to convince others to believe and why? What facts, statistics, or truths can I use to get the person to believe my message?</source>
+        <target>*Identificar y comprender el problema.* Pregúntate: ¿Qué quiero convencer a los demás que crean y por qué? ¿Qué datos, estadísticas o verdades puedo usar para lograr que la persona crea mi mensaje?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0158__list-item__L247">
+        <source>*Hook your audience*. Ask yourself: Who am I speaking to, and what can I say that will grab their attention and get them to listen?</source>
+        <target>*Enganchar a tu audiencia.* Pregúntate: ¿Con quién estoy hablando, y qué puedo decir para llamar su atención y hacer que escuchen?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0159__list-item__L248">
+        <source>*Be straightforward*. Ask yourself: What is the most direct way I can deliver my message?</source>
+        <target>*Ser directo.* Pregúntate: ¿Cuál es la forma más directa de transmitir mi mensaje?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0160__paragraph__L250">
+        <source>Create a 20- to 30-second PSA that addresses the importance of making healthy beverage choices and avoiding unhealthy ones. Use the steps to help you create your message and include at least four benefits of choosing healthy beverages in your PSA. Write down your PSA and underline the four benefits you included.</source>
+        <target>Crea un anuncio de servicio público de 20 a 30 segundos que aborde la importancia de elegir bebidas saludables y evitar las no saludables. Usa los pasos para ayudarte a crear tu mensaje e incluye al menos cuatro beneficios de elegir bebidas saludables en tu anuncio. Escribe tu anuncio y subraya los cuatro beneficios que incluiste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0161__list-item__L252">
+        <source>My issue is: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Mi problema es: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0162__list-item__L253">
+        <source>Facts that support my point of view are: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Los datos que apoyan mi punto de vista son: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0163__list-item__L254">
+        <source>My hook is: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Mi gancho es: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0164__list-item__L255">
+        <source>The most direct way I can deliver my message is: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>La forma más directa en que puedo transmitir mi mensaje es: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0165__h3__L261">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0166__paragraph__L263">
+        <source>This lesson focused on advocacy. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el apoyo y la promoción. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0167__paragraph__L267">
+        <source>Conduct online research about the risks of taking too many vitamins and minerals. Identify which vitamins and minerals are dangerous in higher amounts and what might happen if someone gets too many of these nutrients. Find at least three different sources and evaluate the validity and reliability of the information you find.</source>
+        <target>Lleva a cabo investigaciones en línea sobre los riesgos de tomar demasiadas vitaminas y minerales. Identifica qué vitaminas y minerales son peligrosas en cantidades elevadas y qué podría suceder si alguien consume demasiado de esos nutrientes. Encuentra al menos tres fuentes diferentes y evalúa la validez y confiabilidad de la información que encuentras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0168__paragraph__L271">
+        <source>Investigate all the food options available to you at school, including vending machines, snack bars, and the cafeteria. Identify healthy food choices that are nutrient dense (high in vitamins, minerals, and fiber) and that limit salt, sugar, and unhealthy fat. Write down the healthier choices that are available to you. Consider selecting them whenever you are getting food at school and reflect on why you did or didn&apos;t make a healthier choice if it was available to you.</source>
+        <target>Investiga todas las opciones de alimentos disponibles en tu escuela, incluidas las máquinas expendedoras, el bar y la cafetería. Identifica alimentos saludables que sean densos en nutrientes (ricos en vitaminas, minerales y fibra) y que limiten la sal, el azúcar y las grasas no saludables. Escribe las opciones más saludables que tienes a tu disposición. Considera seleccionarlas cada vez que comas en la escuela y reflexiona sobre por qué elegiste o no una opción más saludable si estaba disponible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0169__h2__L277">
+        <source>Lesson Review: Understanding Foods and Nutrients</source>
+        <target>Revisión de la lección: Entender los alimentos y los nutrientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0170__h3__L279">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0171__list-item__L281">
+        <source>The nutrients you eat affect how well your body functions each day. Eating healthy carbohydrates, fats, and proteins and drinking plenty of water helps you to stay healthy and avoid many chronic diseases such as type 2 diabetes and heart disease.</source>
+        <target>Los nutrientes que consumes afectan el funcionamiento de tu cuerpo todos los días. Comer carbohidratos, grasas y proteínas saludables y beber mucha agua te ayuda a mantenerte saludable y evitar muchas enfermedades crónicas como la diabetes tipo 2 y las enfermedades cardíacas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">281</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0172__list-item__L282">
+        <source>The six classifications of nutrients include carbohydrates (fruits, vegetables, and grains), fats (oils, butter, and cream), proteins (meats, dairy, nuts, and vegetables), vitamins and minerals (which are found in all whole foods), and water.</source>
+        <target>Las seis clasificaciones de nutrientes incluyen carbohidratos (frutas, verduras y cereales), grasas (aceites, mantequilla y crema), proteínas (carnes, lácteos, frutos secos y verduras), vitaminas y minerales (que se encuentran en todos los alimentos integrales) y agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0173__list-item__L283">
+        <source>You should drink 9 to 14 cups of fluids each day, which should include six to eight cups of water.</source>
+        <target>Debes beber de 9 a 14 vasos de líquidos por día, que deben incluir de seis a ocho vasos de agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0174__list-item__L284">
+        <source>Choosing drinks with added sugar can be very dangerous to your health. Sugar can cause cavities in your teeth, add to health problems like type 2 diabetes, and cause you to gain weight.</source>
+        <target>Elegir bebidas con azúcar agregada puede ser muy peligroso para tu salud. El azúcar puede causar caries en los dientes, agravar problemas de salud como la diabetes tipo 2 y hacer que aumentes de peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">284</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0175__list-item__L285">
+        <source>Energy drinks are also a dangerous choice because they contain high levels of caffeine and other stimulants. Energy drinks can also give you anxiety or cause you to sleep poorly.</source>
+        <target>Las bebidas energizantes también son una opción peligrosa porque contienen altos niveles de cafeína y otros estimulantes. Las bebidas energizantes también pueden provocarte ansiedad o hacer que duermas mal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0176__h3__L287">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">287</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0177__list-item__L289">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are the form of energy found in food.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ son la forma de energía que se encuentra en los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0178__list-item__L290">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are the substances found in food that your body needs to survive.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ son las sustancias que se encuentran en los alimentos que tu cuerpo necesita para sobrevivir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">290</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0179__list-item__L291">
+        <source>Healthy carbohydrates contain \_\_\_\_\_\_\_\_\_\_\_\_\_\_, which is found in plant foods like fruits and vegetables.</source>
+        <target>Los carbohidratos saludables contienen \_\_\_\_\_\_\_\_\_\_\_\_\_\_, que se encuentra en alimentos vegetales como frutas y verduras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0180__list-item__L292">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are substances found in food that provide calories and help build and repair tissue.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ son sustancias que se encuentran en los alimentos que proporcionan calorías y ayudan a formar y reparar los tejidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0181__list-item__L293">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a tasteless liquid that is essential for life.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es un líquido insípido esencial para la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0182__list-item__L294">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ and \_\_\_\_\_\_\_\_\_\_\_\_\_\_ are small substances found in foods that are essential for life.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ y \_\_\_\_\_\_\_\_\_\_\_\_\__ son pequeñas sustancias que se encuentran en los alimentos y son esenciales para la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0183__list-item__L295">
+        <source>A drink that has no real nutrition value but still gives you calories is a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una bebida que no tiene un valor nutricional real pero aun te aporta calorías es un/una \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0184__h3__L297">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">297</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0185__paragraph__L299">
+        <source>Your friend doesn&apos;t like to eat any kind of vegetable except processed potatoes in chips and French fries, which they eat at least once a day. What could you tell your friend about the benefits of eating vegetables? What could you tell them about their habit of eating chips and fries? Identify three ways they might get more fresh vegetables into their diet. Write a two-paragraph persuasive response.</source>
+        <target>A tu amigo no le gusta comer ningún tipo de verdura excepto papas procesadas envasadas y papas fritas, y las come al menos una vez al día. ¿Qué le podrías decir a tu amigo sobre los beneficios de comer verduras? ¿Qué podrías decirle sobre su hábito de comer papas envasadas y papas fritas? Identifica tres formas en las que podría incluir más verduras frescas en su dieta. Escribe una respuesta persuasiva de dos párrafos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0186__h3__L301">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-4-1__0187__paragraph__L303">
+        <source>Write down six benefits of drinking water. Tell the people you live with that you are trying to promote drinking water instead of sugary drinks, and why. Write a benefit on at least six cards or sticky notes that you place in key locations in your home where they will serve as good reminders for your family. After three days, ask your family members whether the notes helped them to drink more water.</source>
+        <target>Escribe seis beneficios de beber agua. Diles a las personas con las que vives que estás intentando promover el consumo de agua en lugar de bebidas azucaradas y explica tus razones. Escribe un beneficio en al menos seis tarjetas o notas adhesivas y colócalas en lugares clave de tu casa donde sirvan como buenos recordatorios para tu familia. Después de tres días, pregunta a tus familiares si las notas los ayudaron a beber más agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-4-1.md</context>
+          <context context-type="linenumber">303</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

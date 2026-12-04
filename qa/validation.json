@@ -1,0 +1,37 @@
+{
+  "chapters": 15,
+  "lessons": 61,
+  "videos": 15,
+  "vocabularyCards": 454,
+  "audioFiles": 900,
+  "lessonQuestions": 398,
+  "chapterQuestions": 150,
+  "localReferences": 1225,
+  "pages": 16,
+  "missingAudio": [
+    {
+      "lesson": "lesson-9-4",
+      "term": "refusal skills",
+      "language": "es",
+      "path": "assets/audio/refusal_skills_es.mp3"
+    },
+    {
+      "lesson": "lesson-9-4",
+      "term": "refusal skills",
+      "language": "en",
+      "path": "assets/audio/refusal_skills_en.mp3"
+    }
+  ],
+  "checks": [
+    "Spanish TOC order/titles and all Foundations associations",
+    "Foundations Spanish JSON video selections with no English fallback",
+    "All lesson blank counts, primary answers and approved variants",
+    "All chapter choice keys and answer associations",
+    "Vocabulary resolution counts, both definitions, both audio languages and copied bytes",
+    "All Spanish pages, relative local links/fragments, CSS fonts, unique IDs and ARIA label targets",
+    "Canonical snapshot SHA-256 verification"
+  ],
+  "browser": "See browser QA report; this validator performs structural checks only.",
+  "visual": "Desktop/mobile visual comparison not run.",
+  "playback": "Audible audio and hosted video playback not run."
+}

@@ -1,0 +1,1717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-11-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-11-1__0001__h1__L7">
+        <source>LESSON 11.1: Alcohol Use, Effects, and Consequences</source>
+        <target>LECCIÓN 11.1: Efectos y consecuencias del consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0004__list-item__L15">
+        <source>alcohol overdose</source>
+        <target>sobredosis de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0005__list-item__L16">
+        <source>binge drinking</source>
+        <target>consumo excesivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0006__list-item__L17">
+        <source>blood alcohol content (BAC)</source>
+        <target>contenido de alcohol en sangre (BAC)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0007__list-item__L18">
+        <source>cirrhosis of the liver</source>
+        <target>cirrosis hepática</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0008__list-item__L19">
+        <source>depressant</source>
+        <target>depresor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0009__list-item__L20">
+        <source>designated driver</source>
+        <target>conductor designado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0010__list-item__L21">
+        <source>fetal alcohol spectrum disorder (FASD)</source>
+        <target>trastorno del espectro alcohólico fetal (TEAF)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0011__list-item__L22">
+        <source>fetal alcohol syndrome (FAS)</source>
+        <target>síndrome alcohólico fetal (SAF)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0012__list-item__L23">
+        <source>intoxicated</source>
+        <target>ebrio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0013__list-item__L24">
+        <source>minor in possession (MIP)</source>
+        <target>menor en posesión (MIP)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0014__list-item__L25">
+        <source>moderate drinking</source>
+        <target>consumo moderado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0015__list-item__L26">
+        <source>underage drinking</source>
+        <target>consumo de alcohol en menores de edad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0016__h3__L28">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0017__paragraph__L30">
+        <source>Alcohol is a depressant that slows the functions of the central nervous system, making brain function slower than normal. A number of factors influence a person&apos;s reaction to alcohol: body size, food intake, medications, and the amount of and rate at which alcohol has been consumed. Understanding the health effects of alcohol use as well as the legal implications of underage drinking can help you avoid life-altering consequences.</source>
+        <target>El alcohol es un depresor que ralentiza las funciones del sistema nervioso central, haciendo que el cerebro funcione más lento de lo normal. Varios factores influyen en la reacción de una persona al alcohol: el tamaño corporal, la ingesta de alimentos, los medicamentos y la cantidad y el ritmo al que consume alcohol. Comprender los efectos del consumo de alcohol en la salud, así como las implicancias legales del consumo en menores de edad, puede ayudarte a evitar consecuencias que alteran tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0018__h3__L32">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0019__list-item__L34">
+        <source>Describe standard drink sizes of alcoholic beverages.</source>
+        <target>Describir los tamaños estándar de las bebidas alcohólicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0020__list-item__L35">
+        <source>Analyze specific components of the fetal alcohol spectrum disorders.</source>
+        <target>Analizar los componentes específicos de los trastornos del espectro alcohólico fetal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0021__list-item__L36">
+        <source>Illustrate how teen alcohol use has an impact on risk-taking behaviors.</source>
+        <target>Ilustrar cómo el consumo de alcohol en los adolescentes tiene un impacto en las conductas de riesgo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0022__list-item__L37">
+        <source>Compare how alcohol consumption can affect school and job performance.</source>
+        <target>Comparar cómo el consumo de alcohol puede afectar el rendimiento escolar y laboral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0023__list-item__L38">
+        <source>Examine the potential impacts drinking and driving has on a person&apos;s life.</source>
+        <target>Examinar los impactos potenciales de beber alcohol y conducir en la vida de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0024__h3__L40">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0025__paragraph__L42">
+        <source>Healthy Living Skills: Accessing Valid and Reliable Resources (Social Awareness)</source>
+        <target>Habilidades para una vida saludable: Acceder a recursos válidos y confiables (Conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0026__h3__L44">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0027__paragraph__L46">
+        <source>What do you know about the different types of alcoholic drinks? Do they all contain the same amount of alcohol? Is there a standard drink size?</source>
+        <target>¿Qué es lo que sabes sobre los distintos tipos de bebidas alcohólicas? ¿Todas contienen la misma cantidad de alcohol? ¿Hay un tamaño de bebida estándar?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0028__h3__L48">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0029__paragraph__L50">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0030__h2__L54">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0031__paragraph__L58">
+        <source>**After** the basketball game on Saturday night, Sean went to Eduardo&apos;s house to celebrate the win. Eduardo&apos;s guardians were out of town and had told him it was alright to have a few friends over. Most of the team and some other students from school showed up. Some of the students brought beer, and Sean and some of the other players decided having one or two beers wasn&apos;t a big deal. It wasn&apos;t long before a couple of beers turned into four, then five, then a couple more.</source>
+        <target>Después del partido de baloncesto del sábado a la noche, Sean fue a la casa de Eduardo para celebrar el triunfo. Los tutores de Eduardo estaban fuera de la ciudad y le habían dicho que podía invitar a algunos amigos. Apareció la mayoría del equipo y algunos otros estudiantes de la escuela. Algunos de los estudiantes trajeron cerveza, y Sean y algunos de los otros jugadores decidieron que no sería problema tomar una o dos cervezas. No pasó mucho tiempo antes de que un par de cervezas se convirtieran en cuatro, luego en cinco, y luego en un par más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0032__paragraph__L60">
+        <source>Sean had to be home by 1:00 a.m. Eduardo told him he would drive him home since he hadn&apos;t been drinking, but Sean was adamant he could drive without any problems: It was only eight blocks away, he argued, and not only that, but it was late, and no one would be out. No big deal. Shortly after Sean left, Eduardo heard sirens close by and looked out the door. Sean&apos;s car had smashed into a telephone pole and was badly damaged. How do you think driving under the influence of alcohol contributed to Sean&apos;s accident? What kind of impact do you think this will have on Sean?</source>
+        <target>Sean tenía que estar en su casa antes de la 1:00 a. m. Eduardo le dijo que lo llevaría a casa ya que no había bebido alcohol, pero Sean insistió en que podía conducir sin problemas: Dijo que estaba a solo ocho cuadras, y no solo eso, sino que era tarde y no habría nadie en la calle. No era tanto problema. Poco después de que Sean se fuera, Eduardo escuchó sirenas cerca y abrió la puerta para ver. El auto de Sean había chocado contra un poste telefónico y estaba muy dañado. ¿Cómo crees que conducir bajo la influencia del alcohol contribuyó al accidente de Sean? ¿Qué tipo de impacto crees que esto tendrá en Sean?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0033__h2__L64">
+        <source>What Is Alcohol?</source>
+        <target>¿Qué es el alcohol?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0034__paragraph__L66">
+        <source>Alcohol is the most commonly used substance among teens in the United States despite the legal minimum drinking age of 21. **Underage drinking**—consuming alcohol under the age of 21—has many repercussions. It can lead to lifelong alcohol use, physical and sexual violence, failure in school and work, social problems, changes in brain development, and even death. Alcohol slows down the functions of the central nervous system and is therefore a **depressant**. This means your brain function will be slower than normal, and it will be more difficult to do basic tasks such as walking, talking, and making simple decisions (see figure 11.1).</source>
+        <target>El alcohol es la sustancia más consumida entre los adolescentes en los Estados Unidos a pesar de la edad mínima legal para beber de 21 años. El **consumo de alcohol en menores de edad**, es decir, consumir alcohol antes de los 21 años, tiene muchas consecuencias. Puede llevar al consumo de alcohol de por vida, violencia física y sexual, fracaso escolar y laboral, problemas sociales, cambios en el desarrollo cerebral e incluso la muerte. El alcohol ralentiza las funciones del sistema nervioso central y por lo tanto es un **depresor**. Esto significa que tu función cerebral será más lenta de lo normal, y que será más difícil hacer tareas básicas como caminar, hablar y tomar decisiones simples (figura 11.1).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0035__image-alt__L70">
+        <source>Three-step illustrated diagram of a human brain showing how alcohol affects different parts. Step 1 — First, alcohol affects the forebrain, reducing motor coordination and decision making. Step 2 — Then, alcohol knocks out the midbrain, causing loss of control over emotions and increased chances of a blackout. Step 3 — Finally, alcohol batters the brainstem, affecting heart rate, body temperature, appetite, and consciousness. Each step is labeled with a number corresponding to a region of the illustrated brain.</source>
+        <target>Diagrama ilustrado en tres pasos de un cerebro humano que muestra cómo el alcohol afecta a diferentes partes. Paso 1 — Primero, el alcohol afecta el cerebro anterior y reduce la coordinación motora y la toma de decisiones. Paso 2 — Luego, el alcohol arrasa el cerebro medio y pierdes el control sobre tus emociones y aumentan las probabilidades de un desmayo. Paso 3 — Por último, el alcohol golpea el tronco encefálico y afecta el ritmo cardíaco, la temperatura corporal, el apetito y el conocimiento. Cada paso está etiquetado con un número correspondiente a una región del cerebro ilustrado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0036__figure-caption__L72">
+        <source>Figure 11.1 How alcohol affects the different parts of the brain.</source>
+        <target>Figura 11.1 Cómo el alcohol afecta las distintas partes del cerebro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0037__paragraph__L76">
+        <source>The most common types of alcoholic beverages are beer, wine, and liquor such as vodka, rum, and whiskey. Each type of alcohol has a standard amount of pure alcohol or ethanol in it. The following are the standard drinks for each kind (see figure 11.2):</source>
+        <target>Los tipos de bebidas alcohólicas más comunes son la cerveza, el vino y los licores como el vodka, el ron y el whisky. Cada tipo de alcohol tiene una cantidad estándar de alcohol puro o etanol. Los siguientes son los tragos estándar para cada tipo (figura 11.2):</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0038__list-item__L78">
+        <source>Beer, hard cider, or hard lemonade: 12 ounces</source>
+        <target>Cerveza, sidra con alcohol o limonada con alcohol: 12 onzas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0039__list-item__L79">
+        <source>Wine: five ounces</source>
+        <target>Vino: cinco onzas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0040__list-item__L80">
+        <source>Liquor (e.g., tequila, vodka, whiskey): one and a half ounces</source>
+        <target>Licor (ej. tequila, vodka, whisky): una onza y media</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0041__image-alt__L84">
+        <source>Illustrated comparison of standard alcoholic drink sizes, showing six drink vessels in a row with equal signs between them. 12 fl. oz. regular beer (about 5% alcohol) equals 8–9 fl. oz. malt liquor shown in a 12 oz. glass (about 7% alcohol) equals 5 fl. oz. table wine (about 12% alcohol) equals 1.5 fl. oz. shot of 80-proof distilled spirits such as bourbon, gin, rum, tequila, vodka, or whiskey (40% alcohol) equals less than two-thirds of a 3 fl. oz. margarita (about 30% alcohol) equals 6.3 fl. oz. gin and tonic (about 10% alcohol).</source>
+        <target>Comparación ilustrada de tamaños estándar de bebidas alcohólicas, mostrando seis recipientes en fila equivalencias entre ellos. 12 fl. oz. cerveza regular (aproximadamente 5 % de alcohol) equivale a 8–9 fl. oz. licor de malta presentado en un vaso de 12 oz. (aproximadamente 7 % de alcohol) equivale a 5 fl. oz. vino de mesa (aproximadamente 12 % alcohol) equivale a 1.5 fl. oz. de licor destilado con graduación alcohólica de 80 grados, como bourbon, ginebra, ron, tequila, vodka o whisky (40 % alcohol) equivale a menos de dos tercios de una margarita de 3 fl. oz. (aproximadamente 30 % de alcohol) equivale a 6.3 fl. oz. gin tonic (aproximadamente 10 % alcohol).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0042__figure-caption__L86">
+        <source>Figure 11.2 Standard sizes of alcoholic drinks.</source>
+        <target>Figura 11.2 Tamaños estándar de las bebidas alcohólicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0043__h2__L90">
+        <source>Alcohol Consumption</source>
+        <target>Consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0044__paragraph__L92">
+        <source>In the United States, people who are 21 years of age and older are able to drink alcohol but should do so in moderation. **Moderate drinking** is typically considered as having up to one drink per day for women and up to two drinks per day for men. People who drink moderately usually do not drink every day. This type of drinking is also associated with social drinking, meaning a person drinks only occasionally, such as with friends or for a special occasion.</source>
+        <target>En los Estados Unidos, los mayores de 21 pueden beber alcohol pero deben hacerlo con moderación. **Beber con moderación** por lo general consiste en tomar hasta un trago por día para las mujeres y hasta dos por día para los hombres. Las personas que beben con moderación por lo general no lo hacen todos los días. Este tipo de conducta también se asocia con el consumo social de alcohol, lo que significa que una persona bebe alcohol solo de manera ocasional, como cuando está con amigos o en una ocasión especial.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0045__paragraph__L94">
+        <source>**Binge drinking** is consuming many drinks in a short amount of time, on a regular basis. This typically means five or more drinks for men and four or more drinks for women during a two-hour period. Men are twice as likely as women to engage in this dangerous behavior. One of the largest risks of binge drinking is the possibility of **alcohol overdose**, because it can be fatal.</source>
+        <target>**Consumo excesivo de alcohol** es consumir muchos tragos en poco tiempo de manera regular. Por lo general, para los hombres significa beber cinco tragos o más y para las mujeres cuatro tragos o más durante un período de dos horas. Los hombres tienen el doble de probabilidades que las mujeres de participar en esta conducta peligrosa. Uno de los mayores riesgos del consumo excesivo de alcohol es la posibilidad de una **sobredosis de alcohol**, ya que puede ser mortal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0046__paragraph__L96">
+        <source>Alcohol overdose occurs when the body is unable to process the amount of alcohol consumed in a short amount of time. Signs of alcohol overdose include confusion, seizures, extremely slow breathing, irregular breathing, bluish or pale skin, and unconsciousness. If you ever suspect alcohol overdose, you should immediately call 911. Here are some strategies for avoiding binge drinking:</source>
+        <target>La sobredosis de alcohol sucede cuando el cuerpo no puede procesar la cantidad de alcohol consumida en poco tiempo. Las señales de sobredosis de alcohol incluyen confusión, convulsiones, respiración extremadamente lenta, respiración irregular, piel azulada o pálida e inconsciencia. Si alguna vez sospechas de una sobredosis de alcohol, debes llamar de inmediato al 911. Estas son algunas estrategias para evitar el consumo excesivo de alcohol:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0047__list-item__L98">
+        <source>Change your environment so you are not with people or in places that may lead to binge drinking.</source>
+        <target>Cambia tu ambiente para no estar con personas o en lugares que puedan llevar al consumo excesivo de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0048__list-item__L99">
+        <source>Know your reasons for drinking excessively and ask friends or family members for help.</source>
+        <target>Conoce tus motivos por los que bebes alcohol en exceso y pide ayuda a tus amigos o familiares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0049__list-item__L100">
+        <source>Set a limit to the amount of drinks you will have and stick to it.</source>
+        <target>Establece un límite para la cantidad de tragos que tomarás y respétalo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0050__list-item__L101">
+        <source>Get an accountability buddy who will help to hold you accountable to the changes you want to make.</source>
+        <target>Consigue un compañero responsable que te ayude a hacerte rendir cuentas por los cambios que deseas realizar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0051__paragraph__L103">
+        <source>Heavy drinking is having more than four drinks a day or 15 drinks or more per week for men and more than three drinks a day or eight drinks or more per week for women. The more drinks a person has in a day or a week, the more likely they are to have health and personal problems related to their drinking problem. While drinking is legal for people 21 years of age and older, drinking should only be done occasionally and in moderation or not at all.</source>
+        <target>Consumo elevado de alcohol es beber más de cuatro tragos por día o 15 tragos o más por semana en el caso de los hombres y más de tres tragos por día u ocho tragos o más por semana en las mujeres. Cuantos más tragos tome una persona por día o por semana, será más probable que tenga problemas de salud y personales relacionados con su problema de consumo de alcohol. Si bien el consumo de alcohol es legal para los mayores de 21 años, solo se debe beber ocasionalmente y con moderación o no beber en absoluto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0052__h3__L105">
+        <source>Teen Alcohol Use and Risk-Taking</source>
+        <target>Consumo de alcohol en adolescentes y riesgos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0053__paragraph__L107">
+        <source>There are several downsides to teen alcohol use. When drinking, teens are more likely than those who have not been drinking to take certain risks. This is in part due to their need to explore their own limits, express themselves, and create their own identities. It is also in part due to their pre-frontal cortex, which is the part of the brain that is responsible for decision making and judgment, not being fully developed. The pre-frontal cortex does not completely develop until approximately the age of 25.</source>
+        <target>Hay varias desventajas en el consumo de alcohol por parte de los adolescentes. Cuando consumen alcohol, los adolescentes son más propensos que aquellos que no han consumido a correr ciertos riesgos. Esto se debe en parte a su necesidad de explorar sus propios límites, expresarse y crear sus propias identidades. También se debe en parte a que su corteza prefrontal, que es la parte del cerebro responsable de la toma de decisiones y el juicio, no está completamente desarrollada. La corteza prefrontal no se desarrolla por completo hasta aproximadamente los 25 años.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0054__paragraph__L109">
+        <source>The risks teens take may be unintentional and seem inconsequential at the time, but drinking can cause accidents like falls, drownings, burns, motor vehicle accidents, firearm injuries, and even death. Teens who drink are more likely to become violent either to themselves (cutting, suicide) or to others (getting into physical fights with friends and family members). Drinking often gives teens a false sense of courage, which can lead them to impulsive acts, such as driving at high speeds or deciding to use drugs without thinking about the possible consequences.</source>
+        <target>Los riesgos que corren los adolescentes pueden ser no intencionales y parecer intrascendentes en ese momento, pero consumir alcohol puede provocar accidentes como caídas, ahogamientos, quemaduras, accidentes vehiculares, lesiones por armas de fuego e incluso la muerte. Los adolescentes que consumen alcohol tienen más probabilidades de volverse violentos con ellos mismos (cortarse, suicidarse) o con los demás (pelearse físicamente con amigos y miembros de la familia). A menudo, consumir alcohol les da a los adolescentes una falsa sensación de coraje, que puede llevarlos a tener actos impulsivos, como conducir a alta velocidad o decidir consumir drogas sin pensar en las posibles consecuencias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0055__paragraph__L111">
+        <source>Being under the influence of alcohol obscures, or impairs, your ability to make responsible decisions. You become much less cautious, making yourself vulnerable to being in situations or doing things that the sober version of you would not do. For example, you might try an illicit drug, you might be coerced into having sex, or you might think it&apos;s okay if, just this one time, you have unprotected sex. These are not healthy decisions and can result in illicit drug use, sexually transmitted diseases (STDs), and unwanted pregnancies. The more often teens use alcohol the higher the incidence of risk-taking activities.</source>
+        <target>Estar bajo la influencia de alcohol nubla o altera tu capacidad para tomar decisiones responsables. Te vuelves mucho menos prudente, haciéndote vulnerable a estar en situaciones o hacer cosas que la versión sobria de ti no haría. Por ejemplo, puedes probar una droga ilegal, puedes ser obligado a tener relaciones sexuales o puedes pensar que está bien si, solo por esta vez, tienes relaciones sexuales sin protección. Estas no son decisiones saludables y pueden resultar en consumo de drogas ilegales, infecciones de transmisión sexual (ITS) y embarazos no deseados. Cuanto más a menudo los adolescentes consumen alcohol, mayor es la incidencia de realizar actividades riesgosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0056__h3__L113">
+        <source>Emotional Reasons for Alcohol Use</source>
+        <target>Motivos emocionales para el consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0057__paragraph__L115">
+        <source>People may choose to drink alcohol because it can initially change their mood and how they feel. There are four main reasons people drink: (1) to increase a positive mood, (2) to gain approval of others or membership in a group, (3) to reduce the pain of negative feelings, and (4) to fit in.</source>
+        <target>Las personas pueden elegir beber alcohol porque inicialmente puede cambiar su estado de ánimo y cómo se sienten. Hay cuatro razones principales por las cuales las personas beben alcohol: (1) para aumentar un estado de ánimo positivo, (2) para conseguir la aprobación de los demás o la pertenencia a un grupo, (3) para reducir el dolor de sentimientos negativos y (4) para encajar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0058__list-item__L117">
+        <source>*Increase positive mood.* The effects of alcohol can happen quickly, making people feel happy, relaxed, and excited. We know these feelings don&apos;t last long and can lead to more alcohol consumption, which is just a short-term fix for emotions a person may not want to face.</source>
+        <target>*Aumentar un estado de ánimo positivo.* Los efectos del alcohol pueden ocurrir rápidamente, haciendo que las personas se sientan felices, relajadas y emocionadas. Sabemos que estos sentimientos no duran mucho tiempo y pueden llevar a un mayor consumo de alcohol, que es solo una solución a corto plazo para las emociones que una persona no quiere enfrentar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0059__list-item__L119">
+        <source>*Gain approval.* When people drink alcohol, they may do and say things they wouldn&apos;t normally do. People may be able to open up and show more of their personality, which can lead to gaining approval of those around them and fitting in with a group of people they may want to be friends with. Yet oftentimes a person says or does inappropriate things that hurt others&apos; feelings. Another unfortunate situation is the person may embarrass themselves and actually make them less connected to the group when they are sober again. This isn&apos;t a healthy way to make friends or gain approval from anyone. If friends only approve of a person when they are drinking, they aren&apos;t very good friends.</source>
+        <target>*Conseguir aprobación.* Cuando las personas toman alcohol, es posible que hagan y digan cosas que no harían normalmente. Las personas pueden abrirse y mostrar más de su personalidad, lo que puede llevar a conseguir la aprobación de quienes las rodean y a encajar en un grupo de personas con las que quizás quieran ser amigos. Sin embargo, a menudo las personas dicen o hacen cosas inapropiadas que hieren los sentimientos de los demás. Otra situación desafortunada es que la persona puede avergonzarse y, de hecho, hacer que esté menos conectada con el grupo cuando esté sobria nuevamente. Esta no es una forma saludable de hacer amigos o de ganar la aprobación de nadie. Si los amigos solo aprueban a una persona cuando está bebiendo, no son muy buenos amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0060__list-item__L121">
+        <source>*Reduce painful, negative feelings.* Sometimes people drink alcohol to forget about their problems or negative feelings for a while. When the alcohol wears off, the problems or negative feelings will still be there. Everyone has problems or feelings they may not want to deal with, but drinking won&apos;t make anything better. Talking to someone and working through difficult feelings can help people feel less alone. Knowing that others are feeling the same way can make a positive difference, and it is much better than creating another problem by drinking.</source>
+        <target>*Reducir los sentimientos dolorosos y negativos.* A veces las personas beben alcohol para olvidarse de sus problemas o sentimientos negativos por un rato. Cuando el alcohol desaparece, los problemas o los sentimientos negativos aún están allí. Todos tienen problemas o sentimientos con los que no quieren lidiar, pero beber no va a mejorar nada. Hablar con alguien y trabajar sobre los sentimientos difíciles puede ayudar a que las personas se sientan menos solas. Saber que otros se sienten de la misma manera puede marcar una diferencia positiva, y es mucho mejor que crear otro problema bebiendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0061__list-item__L123">
+        <source>*Fit in.* If a person can only fit in when they have been drinking, they need to think about whether these are really people they want to be friends with. Drinking to fit in also comes with the mentality that if a person says or does anything that&apos;s unintelligent, everyone simply can blame the alcohol. Friendships you do have can be lost and reputations ruined because of what is said and done while drinking.</source>
+        <target>*Encajar.* Si una persona solo puede encajar cuando ha estado bebiendo, debe pensar si realmente son personas de las que quiere ser amigo. Beber para encajar también viene con la mentalidad de que si una persona dice o hace algo que no es inteligente, todos pueden simplemente culpar al alcohol. Puedes perder las amistades que tienes y arruinar tu reputación por lo que dices y haces cuando consumes alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0062__image-alt__L126">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0063__h3__L129">
+        <source>Reducing Teen Alcohol Consumption</source>
+        <target>Reducir el consumo de alcohol en los adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0064__paragraph__L131">
+        <source>Teens are naturally inclined to assert their independence, seek new challenges, and engage in risky behavior. It is easy to view alcohol as a means to eliminate any fears they may have of these perceived challenges. Having easy access to alcohol through family members or finding it in their homes makes teens more likely to experiment with alcohol. According to the Centers for Disease Control and Prevention (CDC), 29 percent of U.S. teens drink alcohol regularly, 14 percent binge drink, more than 5 percent drink and drive, and 17 percent have ridden with a drunk driver.</source>
+        <target>Los adolescentes naturalmente tienden a reivindicar su independencia, buscar nuevos desafíos y participar en conductas riesgosas. Es fácil ver el alcohol como un medio para eliminar cualquier miedo que puedan tener sobre estos desafíos que perciben. Los adolescentes son más propensos a experimentar con el alcohol si tienen fácil acceso por medio de miembros de la familia o si lo encuentran en sus hogares. Según los Centros para el Control y la Prevención de Enfermedades (CDC, por sus siglas en inglés), el 29 por ciento de los adolescentes estadounidenses beben alcohol con regularidad, el 14 por ciento bebe de manera desenfrenada, más del 5 por ciento bebe y conduce y el 17 por ciento ha viajado con un conductor ebrio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0065__paragraph__L133">
+        <source>Due to the multiple factors that influence teen substance use, there are no easy courses of action to prevent teens from using alcohol. Yet there are possible ways to reduce the amount of alcohol teens are consuming if they do choose to drink. If you or your friends are likely to use alcohol, think about alternative ways to either celebrate or work through something that doesn&apos;t involve drinking. Reward yourself by binge-watching a favorite show, going to a movie with a friend, or trying a new video game or coffee shop. Find something you view as meaningful to do instead of drinking, such as volunteering somewhere, being a tutor, or finding a new hobby. If you do choose to drink, do it safely:</source>
+        <target>Debido a los múltiples factores que influyen en el consumo de sustancias por parte de los adolescentes, no existen medidas sencillas para evitar que los adolescentes consuman alcohol. Sin embargo, hay formas posibles de reducir la cantidad de alcohol que consumen los adolescentes si eligen beber. Si es factible que tú o tus amigos consuman alcohol, piensen en otras formas de celebrar o hacer algo que no implique beber. Recompénsate viendo una maratón de tu programa favorito, yendo al cine con un amigo o probando un nuevo videojuego o una cafetería. Encuentra algo que consideres significativo para hacer en lugar de beber, como ser voluntario en algún lugar, ser tutor o encontrar un nuevo pasatiempo. Si eliges beber, hazlo de manera segura:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0066__list-item__L135">
+        <source>Make sure to eat before and while drinking to protect your liver and stomach lining, and to avoid blackouts.</source>
+        <target>Asegúrate de comer antes y mientras bebes para proteger el hígado y el revestimiento del estómago y para evitar desmayos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0067__list-item__L136">
+        <source>Set a limit to the amount you will drink and tell a friend to help keep you accountable.</source>
+        <target>Establece un límite a la cantidad que beberás y dile a un amigo que te ayude a cumplirlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0068__list-item__L137">
+        <source>Never mix medication with alcohol—the result can be fatal.</source>
+        <target>Nunca mezcles medicamentos con alcohol: el resultado puede ser mortal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0069__list-item__L138">
+        <source>Drink slowly and drink a water or soda in between drinks to help pace yourself and help prevent binge drinking.</source>
+        <target>Bebe despacio y bebe agua o un refresco entre los tragos para ayudarte a mantener el ritmo y ayudar a prevenir el consumo excesivo de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0070__list-item__L139">
+        <source>Most importantly, avoid drinking alcohol altogether.</source>
+        <target>Lo más importante es evitar beber alcohol directamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0071__h3__L141">
+        <source>Signs of Alcohol Use</source>
+        <target>Señales del consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0072__paragraph__L143">
+        <source>We know there are many different reasons why teens drink, such as fitting in with their current group of friends and hiding their feelings. Some simply do so out of curiosity—perhaps it seems everyone has tried drinking except for them (which is never the case). If you or someone you know used one of these reasons to drink, it does not necessarily mean there is a drinking problem. It can, however, indicate some other underlying problem. Signs of underage drinking are shown in figure 11.3.</source>
+        <target>Sabemos que hay muchas razones diferentes por las que los adolescentes beben, como encajar con su grupo actual de amigos y ocultar sus sentimientos. Algunos solo lo hacen por curiosidad: quizás parece que todos probaron el alcohol excepto ellos (lo cual nunca es cierto). Si tú o alguien que conoces usó una de estas razones para beber, no necesariamente significa que tenga un problema de consumo de alcohol. Sin embargo, puede indicar algún otro problema subyacente. En la figura 11.3 se muestran las señales del consumo de alcohol en menores de edad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0073__image-alt__L147">
+        <source>Illustrated diagram showing signs of teen drinking arranged along a winding path. Signs include: Your physical appearance has deteriorated; No longer involved in things you used to like to do; School problems like poor attendance or low grades; Changing your group of friends; You have an &quot;I don&apos;t care&quot; attitude about lots of things; You have low energy; You are unusually uncaring about what happens or overly argumentative with people; You have difficulty concentrating.</source>
+        <target>Diagrama ilustrado que muestra señales de consumo de alcohol en adolescentes dispuestos a lo largo de un camino sinuoso. Las señales incluyen: Tu aspecto físico se ha deteriorado; Ya no participas de las cosas que solían gustarte; Problemas escolares, como muchas inasistencias o calificaciones bajas; Cambias tu grupo de amigos; Adoptas una actitud de “no me importa” acerca de muchas cosas; Tienes poca energía; Estás extrañamente indiferente a lo que ocurre o discutes demasiado con las personas; Tienes dificultad para concentrarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0074__figure-caption__L149">
+        <source>Figure 11.3 Signs of teen drinking.</source>
+        <target>Figura 11.3 Señales del consumo de alcohol en adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0075__h3__L155">
+        <source>STEM in Health: The Breathalyzer</source>
+        <target>CTIM en salud: El alcoholímetro</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0076__paragraph__L157">
+        <source>Law enforcement uses a breathalyzer to determine if you have been drinking alcohol. The breathalyzer has two chambers. One chamber contains a liquid that, after you&apos;ve blown into the mouthpiece, changes from reddish-orange to green if you have been drinking. The other chamber contains the same liquid, but it isn&apos;t affected when you blow into the mouthpiece. The photocell sensor compares the color of the two chambers and produces an electrical current that is converted into a blood alcohol content (BAC) number. The degree of the color change is directly related to the level of alcohol in your system.</source>
+        <target>Las fuerzas del orden usan un alcoholímetro para determinar si has estado bebiendo alcohol. El alcoholímetro tiene dos cámaras. Una de las cámaras contiene un líquido que, luego de haber soplado en la boquilla, cambia de color naranja rojizo a verde si has estado bebiendo. La otra cámara contiene el mismo líquido pero no se ve afectada cuando soplas en la boquilla. El sensor de fotocélula compara el color de las dos cámaras y genera una corriente eléctrica que se convierte en un número de contenido de alcohol en sangre (en inglés BAC). El grado del cambio de color está directamente relacionado con el nivel de alcohol en tu organismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0077__image-alt__L160">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0078__h2__L165">
+        <source>Factors That Influence the Effects of Alcohol</source>
+        <target>Factores que influyen en los efectos del alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0079__paragraph__L167">
+        <source>Each person reacts differently to the amount of alcohol they drink. Even a small amount of alcohol can affect a person in a negative way. The following are examples of factors that will influence how alcohol affects a person.</source>
+        <target>Cada persona reacciona de manera distinta a la cantidad de alcohol que beben. Incluso una pequeña cantidad de alcohol puede afectar a una persona de forma negativa. Los siguientes son ejemplos de factores que influyen sobre cómo el alcohol afecta a una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0080__list-item__L169">
+        <source>*Body size.* The larger a person is, the more drinks it will take for them to become intoxicated, when even the simplest of tasks, like walking, can be difficult to do. If two people drink the same amount of alcohol, it will have a faster effect on the smaller person than on the larger person, regardless of their sex assigned at birth.</source>
+        <target>*Tamaño corporal.* Cuanto más grande sea la persona, más tragos necesitará para embriagarse, cuando incluso las tareas más simples, como caminar, le resulten difíciles de hacer. Si dos personas beben la misma cantidad de alcohol, tendrá un efecto más rápido sobre la persona más pequeña que en la más grande, independientemente de su sexo asignado al nacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0081__list-item__L171">
+        <source>*Rate at which alcohol is consumed.* The faster a person drinks alcohol, the faster they will become intoxicated.</source>
+        <target>*Ritmo al que se consume el alcohol.* Cuanto más rápido una persona bebe alcohol, más rápido se embriagará.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0082__list-item__L173">
+        <source>*Food.* Food that has already been eaten and digested helps to slow down how fast alcohol gets into the bloodstream. If people drink on an empty stomach, their alcohol level will be higher at a faster rate than if they ate before they started drinking or are eating while they are drinking.</source>
+        <target>*Alimentos.* El alimento que ya se ha ingerido y digerido ayuda a disminuir la velocidad a la que el alcohol ingresa al torrente sanguíneo. Si las personas beben con el estómago vacío, su nivel de alcohol será más alto a un ritmo más rápido que si comieran antes de empezar a beber o si estuvieran comiendo mientras beben.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0083__list-item__L175">
+        <source>*Medications.* Taking medicine and alcohol at the same time can be dangerous and even deadly. Sometimes alcohol will make medicines work differently in the body than they should. The medicine can also make the effect of alcohol stronger.</source>
+        <target>*Medicamentos.* Tomar medicamentos y alcohol al mismo tiempo puede ser peligroso e incluso mortal. A veces el alcohol puede hacer que los medicamentos funcionen de manera distinta a como deberían hacerlo en el organismo. El medicamento también puede potenciar el efecto del alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0084__list-item__L177">
+        <source>*Amount consumed.* The level of alcohol in a person&apos;s bloodstream rises as they drink more. If it becomes too high, an alcohol overdose will occur. An alcohol overdose can be deadly, so it is important to get medical attention right away. Figure 11.4 shows what to do if you think someone has overdosed on alcohol.</source>
+        <target>*Cantidad consumida.* El nivel de alcohol en el torrente sanguíneo de una persona aumenta a medida que bebe más. Si es demasiado alto, se producirá una sobredosis de alcohol. Una sobredosis de alcohol puede ser mortal, por lo que es importante recibir atención médica de inmediato. La figura 11.4 muestra lo que debes hacer si crees que alguien tiene una sobredosis de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0085__image-alt__L181">
+        <source>Illustrated diagram showing guidelines for responding to a suspected alcohol overdose. A silhouette of a person calling 911 appears on the left. Four callouts describe symptoms and responses: Breathing — slow (less than 8 breaths per minute) or irregular (10 seconds or more between breaths); monitor the person&apos;s breathing; if they stop breathing, perform CPR. Unconsciousness — lay the person on their side with their ear to the floor so if they do vomit, it can come out their mouth and they won&apos;t choke on it. Vomiting — same positioning guidance. Mental confusion — person may not know where they are or what is happening; do not leave them alone. Header text reads: If you think someone has overdosed on alcohol, do not leave them alone. Take the following actions.</source>
+        <target>Diagrama ilustrado que muestra las pautas para responder a una sospecha de sobredosis de alcohol. A la izquierda aparece la silueta de una persona llamando al 911. Cuatro leyendas describen síntomas y respuestas: Respiración — lenta (menos de 8 respiraciones por minuto) o irregular (10 segundos o más entre respiraciones); monitorea la respiración de la persona; si deja de respirar, deberás aplicar la técnica de RCP. Inconsciencia — recuesta a la persona sobre un costado con la oreja contra el piso de modo que, si vomita, el vómito pueda salir de la boca y no se ahogue. Vómitos — misma guía de posicionamiento. Confusión mental — la persona puede no saber dónde está o qué está sucediendo; no la dejes sola. El texto del encabezado dice: Si crees que alguien ha tenido una sobredosis de alcohol, no le dejes solo. Toma las siguientes medidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0086__figure-caption__L183">
+        <source>Figure 11.4 Follow these guidelines if you think someone has overdosed on alcohol.</source>
+        <target>Figura 11.4 Sigue estas pautas si crees que alguien tiene una sobredosis de alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0087__h2__L187">
+        <source>Physical Effects of Alcohol on the Body</source>
+        <target>Efectos físicos del alcohol en el organismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0088__paragraph__L189">
+        <source>When a person drinks alcohol, it is quickly absorbed into their bloodstream. The blood then carries the alcohol throughout the body, affecting multiple organs (see figure 11.5).</source>
+        <target>Cuando una persona bebe alcohol, rápidamente es absorbido en el torrente sanguíneo. Luego la sangre transporta el alcohol por todo el cuerpo, afectando a múltiples órganos (figura 11.5).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0089__image-alt__L193">
+        <source>Illustrated diagram of five silhouetted figures showing the effects of alcohol on different body systems. Neurological — vision is blurred, speech is slurred, sensations and perception are less clear, inhibitions are reduced, coordination is impaired, reflexes become sluggish. Cardiovascular — increased heart rate, increased blood pressure, blood flow to the skin increases causing rapid loss of body heat. Liver — the liver breaks down between 0.5 and 1 ounce of alcohol per hour. Digestive — alcohol is absorbed in the stomach and small intestine; too much alcohol in the stomach causes vomiting. Kidneys — the kidneys produce more urine, drinker loses more water than usual.</source>
+        <target>Diagrama ilustrado de cinco siluetas que muestran los efectos del alcohol en diferentes sistemas corporales. Neurológicos — visión borrosa, se arrastran las palabras, sensaciones y percepciones menos claras, inhibiciones reducidas, coordinación afectada, reflejos aletargados. Cardiovasculares — aumento del ritmo cardíaco, aumento de la presión arterial, aumenta el flujo de sangre a la piel, lo que provoca una pérdida más rápida de calor corporal. Hígado — el hígado descompone entre 0.5 y 1 onza de alcohol por hora. Digestivos — el alcohol se absorbe en el estómago y el intestino delgado, demasiado alcohol en el estómago provoca vómitos. Riñones — los riñones producen más orina, el bebedor pierde más agua que lo habitual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0090__figure-caption__L195">
+        <source>Figure 11.5 Effects of alcohol on the body.</source>
+        <target>Figura 11.5 Efectos del alcohol en el organismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0091__paragraph__L199">
+        <source>The following are some short- and long-term effects of alcohol use on your body.</source>
+        <target>**Estos son algunos de los efectos del consumo de alcohol a corto y a largo plazo en el organismo.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0092__paragraph__L201">
+        <source>**Short-term effects**</source>
+        <target>**Efectos a corto plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0093__list-item__L203">
+        <source>Blurred or double vision occurs.</source>
+        <target>Se produce visión borrosa o doble.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0094__list-item__L204">
+        <source>Sweating increases and skin becomes flushed.</source>
+        <target>Aumenta la sudoración y la piel se enrojece.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0095__list-item__L205">
+        <source>The liver breaks down alcohol at an average rate of one standard drink per hour. The more you drink, the longer it takes for your liver to process the alcohol, so you become drunk faster.</source>
+        <target>El hígado descompone el alcohol a una tasa promedio de una bebida estándar por hora. Cuanto más bebes, más le lleva a tu hígado procesar el alcohol, de modo que te emborrachas más rápido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0096__list-item__L206">
+        <source>Dehydration occurs.</source>
+        <target>Se produce la deshidratación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0097__list-item__L207">
+        <source>Nausea, vomiting, diarrhea, and indigestion may occur.</source>
+        <target>Pueden producirse náuseas, vómitos, diarrea e indigestión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0098__paragraph__L209">
+        <source>**Long-term effects**</source>
+        <target>**Efectos a largo plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0099__list-item__L211">
+        <source>Risks of brain damage, memory loss, and stroke are higher.</source>
+        <target>Los riesgos de daño cerebral, pérdida de memoria y derrame cerebral son mayores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0100__list-item__L212">
+        <source>You may develop cardiovascular disease and high blood pressure.</source>
+        <target>Puedes padecer enfermedad cardiovascular e hipertensión arterial.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0101__list-item__L213">
+        <source>**Cirrhosis of the liver**—an irreversible scarring of the liver—may occur. The scar tissue blocks the blood flow through the liver and eventually keeps the liver from working properly.</source>
+        <target>Puede producirse **cirrosis hepática**, una formación irreversible de cicatrices en el hígado. El tejido cicatricial bloquea el flujo sanguíneo a través del hígado y eventualmente impide que funcione correctamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0102__list-item__L214">
+        <source>The immune system has less ability to fight off infections.</source>
+        <target>El sistema inmunológico tiene menos capacidad para combatir las infecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0103__list-item__L215">
+        <source>The stomach lining may become inflamed and bleed.</source>
+        <target>El revestimiento del estómago puede inflamarse y sangrar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0104__list-item__L216">
+        <source>You have a higher risk of cancer of the esophagus.</source>
+        <target>Tienes un mayor riesgo de padecer cáncer de esófago.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0105__h2__L218">
+        <source>Effects of Alcohol Use During Pregnancy</source>
+        <target>Efectos del consumo de alcohol durante el embarazo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0106__paragraph__L220">
+        <source>There is no safe time or amount of alcohol that a person who is pregnant should be drinking. Drinking during pregnancy causes the fetus to absorb the alcohol. Alcohol in the blood passes to the fetus through the umbilical cord. Drinking alcohol during pregnancy can cause miscarriages, stillbirths, and **fetal alcohol spectrum disorder (FASD)**. FASD refers to a group of conditions that can cause physical, behavior, and learning problems. These include **fetal alcohol syndrome (FAS)**, alcohol-related neurodevelopmental disorder (ARND), alcohol-related birth defects (ARBD), and neurobehavioral disorder associated with prenatal alcohol exposure (ND-PAE). These disorders can be determined based on the child&apos;s symptoms (see figure 11.6).</source>
+        <target>No hay un momento seguro ni una cantidad segura de alcohol que una mujer embarazada deba beber. Beber durante el embarazo hace que el feto absorba el alcohol. El alcohol en la sangre pasa al feto a través del cordón umbilical. El consumo de alcohol durante el embarazo puede provocar abortos espontáneos, nacimientos sin vida y **trastornos del espectro alcohólico fetal (TEAF)**. Los TEAF se refieren a un grupo de afecciones que pueden causar problemas físicos, de conducta y de aprendizaje. Estos incluyen **síndrome alcohólico fetal (SAF)**, trastorno del neurodesarrollo relacionado con el alcohol (ARND, por sus siglas en inglés), defectos congénitos relacionados con el alcohol (ARBD, por sus siglas en inglés) y trastorno neuroconductual asociado a la exposición prenatal al alcohol (ND-PAE, por sus siglas en inglés). Estos trastornos se pueden determinar en función de los síntomas del niño (figura 11.6).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0107__image-alt__L224">
+        <source>Four-panel illustrated diagram showing types of fetal alcohol spectrum disorders, arranged around a silhouette of a pregnant person holding a glass. Fetal Alcohol Syndrome (FAS) — most severe FASD; symptoms include poor coordination, delayed development, heart defects, distinctive facial features, behavior problems, and poor social skills. Alcohol-Related Neurodevelopmental Disorder (ARND) — symptoms include difficulty learning and communicating, behavior problems, lack of impulse control, and problems taking care of themselves. Alcohol-Related Birth Defects (ARBD) — may have problems with how some organs are formed and how they function, including the heart, kidneys, spine, ears, and eyes; may also have one of the other FASDs. Neurobehavioral Disorder Associated With Prenatal Alcohol Exposure (ND-PAE) — symptoms include thinking and memory problems, behavior problems such as tantrums and irritability, difficulty getting along with others, and problems taking care of themselves.</source>
+        <target>Diagrama ilustrado de cuatro paneles que muestra tipos de trastornos del espectro alcohólico fetal, dispuestos alrededor de la silueta de una persona embarazada que sostiene un vaso. Síndrome alcohólico fetal (SAF) — TEAF más severo; síntomas incluyen mala coordinación, retraso en el desarrollo, defectos coronarios, rasgos faciales distintivos, problemas de conducta y habilidades sociales deficientes. Trastorno del neurodesarrollo relacionado con el alcohol (ARND, por sus siglas en inglés) — síntomas incluyen dificultad para aprender y comunicarse, problemas de conducta, falta de control de los impulsos y problemas para cuidarse de sí mismo. Defectos congénitos relacionados con el alcohol (ARBD, por sus siglas en inglés) — puede tener problemas con la forma en que están formados y cómo funcionan algunos de los siguientes órganos incluidos el corazón, los riñones, la columna vertebral, los oídos y los ojos, y también puede tener uno de los otros TEAF. Trastorno neuroconductual asociado a la exposición prenatal al alcohol (ND-PAE, por sus siglas en inglés) — los síntomas incluyen problemas del razonamiento y la memoria, problemas de conducta como berrinches e irritabilidad, dificultad para llevarse bien con los demás y problemas para cuidar de sí mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0108__figure-caption__L226">
+        <source>Figure 11.6 Types of fetal alcohol spectrum disorders.</source>
+        <target>Figura 11.6 Tipos de trastornos del espectro alcohólico fetal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0109__h2__L230">
+        <source>Consequences of Alcohol Use</source>
+        <target>Consecuencias del consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0110__paragraph__L232">
+        <source>There are several reasons why teens may drink. Some teens will drink only when their friends are drinking at parties. Others will use alcohol as a way to cope with circumstances in their life. Yet some teens may never use alcohol. The range of consequences of underage drinking varies from simple things like making someone mad to life-altering changes like killing yourself or someone else as a result of drinking and driving.</source>
+        <target>Hay varias razones por las que los adolescentes pueden beber. Algunos adolescentes beben solo cuando sus amigos beben en fiestas. Otros consumen alcohol como una forma de hacer frente a circunstancias de su vida. Sin embargo, es posible que algunos adolescentes nunca consuman alcohol. El rango de consecuencias del consumo de alcohol en menores de edad varía desde cosas simples como hacer enojar a alguien hasta hechos que alteran la vida, como matarse o matar a alguien más como resultado de conducir después de haber bebido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0111__h3__L234">
+        <source>Mental Consequences of Alcohol Use</source>
+        <target>Consecuencias mentales del consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0112__paragraph__L236">
+        <source>Alcohol affects the brain and a person&apos;s ability to do simple, routine tasks. Even one or two drinks can affect a person&apos;s ability to walk, see, speak, react, and think clearly. Short-term effects of drinking alcohol may last a few hours depending on how much the person drank. People may think alcohol affects them only while they are drinking, yet repeated drinking can cause long-term effects on a teen&apos;s brain as they continue to grow and develop.</source>
+        <target>El alcohol afecta el cerebro y la capacidad de hacer tareas simples y rutinarias. Incluso uno o dos tragos pueden afectar la capacidad de caminar, ver, hablar, reaccionar y pensar con claridad. Los efectos a corto plazo del consumo de alcohol pueden durar unas horas, según la cantidad que la persona haya bebido. Es posible que las personas piensen que el alcohol sólo las afecta mientras beben; sin embargo, el consumo repetido de alcohol puede causar efectos a largo plazo en el cerebro de un adolescente a medida que sigue creciendo y desarrollándose.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0113__paragraph__L238">
+        <source>Alcohol affects a person&apos;s brain, and if they drink regularly, there will be long-term effects that they may never be able to change. Alcohol has a more dramatic effect on a brain of a teen than on an adult because a teen&apos;s brain continues to develop until they are about 25 years of age. Because of how the brain develops, teens who have been drinking tend to be more prone to taking risks than teens who have not been drinking. A developing brain is more easily damaged by alcohol than a fully developed brain. Figure 11.7 shows the differences in brain activity between a 15-year-old non-drinker and a 15-year-old heavy drinker.</source>
+        <target>El alcohol afecta el cerebro de la persona y si bebe de manera regular habrá efectos a largo plazo que quizás nunca pueda cambiar. El alcohol tiene un efecto más drástico en el cerebro de un adolescente que en el de un adulto porque el cerebro del adolescente sigue desarrollándose hasta que tiene alrededor de 25 años. Debido a cómo se desarrolla el cerebro, los adolescentes que han estado bebiendo tienden a ser más propensos a correr riesgos que los adolescentes que no han estado bebiendo. Un cerebro en desarrollo se daña más fácilmente con el alcohol que un cerebro completamente desarrollado. La figura 11.7 muestra las diferencias en la actividad cerebral entre un joven de 15 años que no bebe alcohol y un joven de 15 años que bebe en exceso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0114__image-alt__L242">
+        <source>Side-by-side brain scan images showing brain activity while performing a memory task. The heavy drinker is sober during this test. The left image shows brain activity in a 15-year-old non-drinker, with significant areas of highlighted activity. The right image shows brain activity in a 15-year-old heavy drinker, with noticeably less highlighted activity, indicating reduced brain function.</source>
+        <target>Imágenes de escaneo cerebral lado a lado que muestran actividad cerebral mientras se realiza una tarea de memoria. El bebedor excesivo está sobrio durante esta prueba. La imagen de la izquierda muestra actividad cerebral en un joven de 15 años que no bebe, con áreas significativas de actividad resaltada. La imagen de la derecha muestra la actividad cerebral de un joven de 15 años que bebe mucho, con una actividad notablemente menos resaltada, lo que indica una disminución de la función cerebral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0115__figure-caption__L244">
+        <source>Figure 11.7 Brain activity in a teen who drinks alcohol versus one who doesn&apos;t.</source>
+        <target>Figura 11.7 Actividad cerebral en un adolescente que consume alcohol versus uno que no consume.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0116__h3__L250">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0117__paragraph__L252">
+        <source>There are many reasons for you not to drink, but if nothing else has convinced you, think about the damage you may be doing to your brain by drinking as a teen. There are long-term effects to your developing brain that may be happening to you if you are drinking that you don&apos;t even know about yet. Why take the risk? Don&apos;t drink!</source>
+        <target>Hay muchas razones para no beber, pero si nada te ha convencido aún, piensa en el daño que le puedes estar causando a tu cerebro al beber siendo adolescente. Si bebes, pueden estar produciéndose efectos a largo plazo en tu cerebro en desarrollo que aún ni conoces. ¿Por qué arriesgarse? ¡No bebas!</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0118__h3__L258">
+        <source>Long-term effects of drinking alcohol may last a lifetime</source>
+        <target>Los efectos a largo plazo del consumo de alcohol pueden durar toda la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0119__paragraph__L260">
+        <source>**Short-term consequences may include:**</source>
+        <target>**Las consecuencias a corto plazo pueden incluir:**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0120__list-item__L262">
+        <source>Having difficulty in decision making</source>
+        <target>Tener dificultad en la toma de decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0121__list-item__L263">
+        <source>Engaging in inappropriate or risky behaviors</source>
+        <target>Participar en conductas inapropiadas o de riesgo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0122__list-item__L264">
+        <source>Being less likely to recognize potential dangers</source>
+        <target>Ser menos propenso a reconocer los posibles peligros</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0123__list-item__L265">
+        <source>Displaying aggressive or violent behaviors</source>
+        <target>Mostrar conductas violentas o agresivas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0124__paragraph__L267">
+        <source>**Long-term consequences may include:**</source>
+        <target>**Las consecuencias a largo plazo pueden incluir:**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0125__list-item__L269">
+        <source>Having difficulty understanding information</source>
+        <target>Tener dificultad para comprender información</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0126__list-item__L270">
+        <source>Experiencing difficulty learning new information</source>
+        <target>Tener dificultad para aprender información nueva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0127__list-item__L271">
+        <source>Developing an increased risk of alcohol use disorder later in life</source>
+        <target>Desarrollar un mayor riesgo de tener un trastorno por consumo de alcohol más adelante en la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0128__h3__L275">
+        <source>Social Consequences of Alcohol Use</source>
+        <target>Consecuencias sociales del consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0129__paragraph__L277">
+        <source>Using alcohol will affect the relationships people have. Friends may be lost because they don&apos;t want to be around someone when they are drinking or the person has prioritized drinking rather than their friends. While in the moment, teens may think they will make other friends, but oftentimes, these so-called friendships, especially when based around drinking, are fleeting.</source>
+        <target>El consumo de alcohol afecta las relaciones que tienen las personas. Se pueden perder amigos porque no quieren estar cerca de alguien cuando está bebiendo o porque la persona ha priorizado la bebida en lugar de sus amigos. Mientras están en el momento, los adolescentes pueden pensar que harán otros amigos, pero a menudo, estas supuestas amistades, especialmente cuando se basan en la bebida, son pasajeras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0130__paragraph__L279">
+        <source>Teens may experience feelings of guilt because they engage in behaviors they otherwise would not. For example, they may begin sneaking out of their homes or skipping school to drink. They may steal money from friends and family members to buy alcohol, or they may lie to go to a party instead of being with their friends. As a result, their friends, family members, teachers, coaches, and employers lose trust because of the frequent lying, absences, and lack of accountability.</source>
+        <target>Los adolescentes pueden experimentar sentimientos de culpa porque participan en conductas que de otro modo no tendrían. Por ejemplo, pueden empezar a escaparse de sus casas o faltar a la escuela para beber. Pueden robar dinero de amigos y familiares para comprar alcohol, o pueden mentir para ir a una fiesta en lugar de estar con sus amigos. Como resultado, sus amigos, familiares, profesores, entrenadores y empleadores pierden la confianza debido a las frecuentes mentiras, ausencias y falta de responsabilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0131__paragraph__L283">
+        <source>CDC studies have shown a significant association between alcohol consumption and school grades of U.S. high school students. It is clear that students who binge drink are more likely to miss classes and fall behind in their schoolwork and they spend less time studying overall.</source>
+        <target>Los estudios de los CDC han demostrado una asociación significativa entre el consumo de alcohol y las calificaciones escolares de los estudiantes de preparatoria de los EE. UU. Está claro que los estudiantes que beben de manera desenfrenada tienen más probabilidades de faltar a clases y atrasarse en sus tareas escolares y en general pasan menos tiempo estudiando.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0132__list-item__L285">
+        <source>Of those who drank alcohol for the first time before the age of 13, 34 percent had mostly Ds and Fs.</source>
+        <target>De los que bebieron alcohol por primera vez antes de los 13 años, el 34 por ciento en su mayoría obtuvo calificaciones D y F.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0133__list-item__L286">
+        <source>Of those who drink at least one alcoholic drink in a 30-day period of time, 52 percent had mostly Ds and Fs.</source>
+        <target>De los que beben al menos una bebida alcohólica en un período de 30 días, el 52 por ciento en su mayoría obtuvo calificaciones D y F.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0134__list-item__L287">
+        <source>Of those who drink five or more alcoholic drinks in a row on at least one day in a 30-day period, 34 percent had mostly Ds and Fs.</source>
+        <target>De los que beben cinco o más bebidas alcohólicas seguidas en al menos un día en un período de 30 días, el 34 por ciento en su mayoría obtuvo calificaciones D y F.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">287</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0135__paragraph__L291">
+        <source>Alcohol consumption can cause employees to be late to work or call in sick on a regular basis. Employees may struggle to focus; making poor decisions can cost the employee opportunities or cause on-the-job accidents. Alcohol use may also cause employees to be confrontational with their supervisors, coworkers, and customers.</source>
+        <target>El consumo de alcohol puede hacer que los empleados lleguen tarde al trabajo o se reporten enfermos con regularidad. Los empleados pueden tener dificultad para concentrarse; tomar malas decisiones puede costarle oportunidades al empleado o causar accidentes de trabajo. El consumo de alcohol también puede provocar que los empleados sean conflictivos con sus supervisores, compañeros de trabajo y clientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0136__h3__L293">
+        <source>Legal Consequences of Alcohol Use</source>
+        <target>Consecuencias legales del consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0137__paragraph__L295">
+        <source>A **minor in possession (MIP)** charge occurs when anyone under the age of 21 is apprehended for consuming, being in possession of, or being in the same area as alcohol. Laws vary from state to state. In some states, an MIP also carries a misdemeanor charge, which is a criminal offense that can result in up to a year in jail. Most states require teens to pay a fine, take an alcohol education class, meet with a substance abuse counselor, and do community service. If a teen is charged with an MIP at school or at a school-sponsored event, they may be suspended from school for a specific amount of time. If they are an athlete, they will usually face suspension from their team. While these are just some immediate consequences, there are also potential consequences that could affect their future and career goals, depending on their state laws.</source>
+        <target>Un cargo de **menor en posesión (en inglés MIP)** sucede cuando cualquier persona menor de 21 años es detenida por consumir, poseer o estar en el mismo lugar donde hay alcohol. Las leyes varían entre los estados. En algunos estados, un MIP también conlleva un cargo de delito menor, que es un delito penal que puede resultar en hasta un año de cárcel. La mayoría de los estados requieren que los adolescentes paguen una multa, tomen una clase de educación sobre el alcohol, se reúnan con un consultor de abuso de sustancias tóxicas y hagan servicio comunitario. Si un adolescente es acusado de MIP en la escuela o en un evento patrocinado por la escuela, puede quedar suspendido de la escuela por un periodo de tiempo específico. Si es un deportista, por lo general enfrentará la suspensión de su equipo. Si bien estas son solo algunas consecuencias inmediatas, también hay consecuencias potenciales que podrían afectar sus metas futuras y profesionales, dependiendo de las leyes de su estado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0138__h2__L297">
+        <source>Drinking and Driving</source>
+        <target>Beber y conducir</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">297</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0139__paragraph__L299">
+        <source>The United States has zero tolerance for underage drinking and driving. This policy, otherwise known as the *zero tolerance* law, means it is illegal to have any detectable amount of alcohol in your body while driving if you are under the age of 21. Charges vary state to state and include DWI (driving while intoxicated) or DUI (driving under the influence), which are essentially the same charge with the same consequences. A teenage driver convicted of a DUI or DWI either has their license suspended or permanently revoked; they also are fined and may serve jail time.</source>
+        <target>Los Estados Unidos tienen tolerancia cero para los menores de edad que beben y conducen. Esta política, también conocida como la ley de *tolerancia cero*, significa que es ilegal tener una cantidad detectable de alcohol en el organismo mientras conduces si tienes menos de 21 años. Los cargos varían entre los estados e incluyen DWI (conducir en estado de ebriedad) o DUI (conducir bajo la influencia), que son esencialmente el mismo cargo con las mismas consecuencias. Un conductor adolescente condenado por DUI o DWI tiene su licencia suspendida o revocada permanentemente; también es multado y puede pasar tiempo en la cárcel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0140__paragraph__L301">
+        <source>Drinking and driving increases the risks of vehicle accidents. Alcohol slows reaction time, reduces concentration, impairs judgment, and decreases coordination. Consider the following:</source>
+        <target>Tomar alcohol y conducir aumenta los riesgos de accidentes automovilísticos. El alcohol ralentiza el tiempo de reacción, reduce la concentración, afecta el juicio y disminuye la coordinación. Considera lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0141__list-item__L303">
+        <source>In the United States, two out of three people will be involved in a drunk driving accident within their lifetime.</source>
+        <target>En los Estados Unidos, dos de cada tres personas se verán involucradas en un accidente por conducir bajo los efectos del alcohol a lo largo de su vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">303</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0142__list-item__L304">
+        <source>Car crashes are the leading cause of death for U.S. teens. Nearly one out of four crashes involve an underage person who had been drinking.</source>
+        <target>Los accidentes de tránsito son la principal causa de muerte entre los adolescentes de los Estados Unidos. Casi uno de cada cuatro accidentes involucra a una persona menor de edad que había estado bebiendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0143__paragraph__L306">
+        <source>Choosing to drive while under the influence of alcohol can have long-term consequences for the person driving, passengers in the car, family members, innocent people, and even the community. Aside from damage you incur to your vehicle as well as the other driver&apos;s vehicle, everyone involved can sustain serious injuries, and worse yet, die. People often blame and stigmatize drivers who made the choice to drink and drive, especially when the outcome is permanent injury or death of loved ones. If you choose to drink and drive, remember that you may live the rest of your life with debilitating regret. If you are charged with a DUI or DWI, it can be on your permanent record, and this can prevent you from getting jobs.</source>
+        <target>Elegir conducir bajo la influencia del alcohol puede tener consecuencias a largo plazo para la persona que conduce, los pasajeros del auto, los miembros de la familia, las personas inocentes e incluso la comunidad. Además de los daños que sufre tu vehículo, así como el vehículo del otro conductor, todos los involucrados pueden sufrir lesiones graves y, lo que es peor, morir. Las personas a menudo culpan y estigmatizan a los conductores que eligieron beber y conducir, especialmente cuando el resultado es una lesión permanente o la muerte de seres queridos. Si eliges beber y conducir, recuerda que puedes vivir el resto de tu vida con un remordimiento insoportable. Si te acusan de DUI o DWI, puede estar en tu historial permanente y esto puede impedir que obtengas trabajos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0144__paragraph__L308">
+        <source>If you are in a situation where your friends have been drinking and you have not, volunteer to be the designated driver. As the **designated driver**, you agree not to drink any amount of alcohol so you can safely drive your friends home or pick them up, no questions asked. Ideally underage drinking would never happen, but when it does, being prepared by having a designated driver is critical.</source>
+        <target>Si te encuentras en una situación en la que tus amigos han estado bebiendo y tú no, ofrécete a ser el conductor designado. Como **conductor designado**, aceptas no beber ninguna cantidad de alcohol para poder llevar a tus amigos a casa de manera segura o recogerlos, sin necesidad de explicaciones. Idealmente, el consumo de alcohol en menores de edad nunca debería suceder, pero cuando sucede, es fundamental estar preparado con un conductor designado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">308</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0145__image-alt__L311">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">311</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0146__h2__L314">
+        <source>Blood Alcohol Content</source>
+        <target>Contenido de alcohol en sangre (BAC)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">314</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0147__paragraph__L316">
+        <source>**Blood alcohol content (BAC)** is the amount of alcohol in the bloodstream. When a person drinks an alcoholic beverage, the alcohol moves from the stomach to the small intestine where it is absorbed into the bloodstream and distributed throughout the body. The amount of alcohol in the bloodstream indicates how intoxicated a person is. **Intoxicated** means affected by alcohol to a point that doing simple tasks and controlling emotions become difficult.</source>
+        <target>El **contenido de alcohol en sangre (BAC)** es la cantidad de alcohol en el torrente sanguíneo. Cuando una persona consume una bebida alcohólica, el alcohol va desde el estómago hasta el intestino delgado, donde se absorbe en el torrente sanguíneo y se distribuye por todo el organismo. La cantidad de alcohol en el torrente sanguíneo indica cuán ebria está la persona. **Ebrio** significa estar bajo la influencia del alcohol hasta el punto de que hacer tareas simples y controlar las emociones se vuelve difícil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">316</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0148__paragraph__L318">
+        <source>In the United States, a person is considered legally intoxicated if they have a BAC of 0.08 percent or higher. There is no average amount of drinks a person can have before they reach this BAC simply because so many factors influence BAC: body size, biological sex, food consumption, the rate at which a person drinks, and current medications. Even one drink can cause a person to feel the effects of the alcohol. The effects alcohol has on a person depends on their BAC level (see figure 11.8).</source>
+        <target>En los Estados Unidos, una persona se considera legalmente ebria si tiene un BAC de 0.08 por ciento o más. No hay una cantidad promedio de tragos que una persona pueda tomar antes de alcanzar este BAC, simplemente porque hay muchos factores que influyen en el BAC: el tamaño corporal, el sexo biológico, el consumo de alimentos, el ritmo al que bebe una persona y los medicamentos que toma. Incluso un solo trago puede hacer que una persona sienta los efectos del alcohol. Los efectos que tiene el alcohol en una persona dependen de su nivel de BAC (figura 11.8).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">318</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0149__list-item__L320">
+        <source>BAC levels under 0.05 percent may make a person light-headed and relaxed.</source>
+        <target>Los niveles de BAC por debajo del 0.05 por ciento pueden hacer que una persona se sienta mareada y relajada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">320</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0150__list-item__L321">
+        <source>A 0.08 percent BAC level may have an impact on balance, speech, reaction time, and self-control.</source>
+        <target>Un nivel de BAC del 0.08 por ciento puede tener un impacto en el equilibrio, el habla, el tiempo de reacción y el autocontrol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">321</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0151__list-item__L322">
+        <source>A BAC over 0.20 percent may cause disorientation, blackouts, and severe impairment of mental and physical functions.</source>
+        <target>Un BAC superior al 0.20 por ciento puede causar desorientación, desmayos e impedimento severo de las funciones mentales y físicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">322</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0152__list-item__L323">
+        <source>BAC levels over 0.30 percent may result in alcohol overdose, coma, or death.</source>
+        <target>Los niveles de BAC por encima del 0.30 por ciento pueden provocar una sobredosis de alcohol, coma o la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">323</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0153__image-alt__L327">
+        <source>Gauge-style diagram showing blood alcohol content (BAC) levels and their effects, ranging from 0 to 0.35 on a dial. Labels at increasing BAC levels read: 0 to 0.05 — light-headed, warm, relaxed, &quot;high,&quot; minor impairment of judgment. 0.05 to 0.08 — buzzed, relaxed, euphoric, lowered inhibitions, minor impairment of reasoning and memory, exaggerated emotions. 0.08 to 0.10 — euphoria, fatigue, impairments in balance, speech, reaction time, hearing, judgment, and self-control. 0.10 to 0.15 — drunk: less &quot;high,&quot; more anxious, depressed, or uneasy; motor skills, judgment, and self-control impaired. 0.15 to 0.20 — very depressed, disoriented, dizzy; severely impaired motor skills, vision, and judgment. 0.20 to 0.25 — disoriented as to time and place, nausea and vomiting, needs assistance standing or walking, impervious to pain, blackout likely. 0.25 to 0.30 — all mental, physical, and sensory functions severely impaired, accidents likely, little comprehension, may pass out suddenly. 0.30 to 0.35 — coma or death may occur due to acute alcohol poisoning or respiratory arrest.</source>
+        <target>Diagrama tipo indicador que muestra los niveles de alcohol en sangre (BAC) y sus efectos, que oscilan entre 0 y 0,35 en un dial. Las etiquetas en niveles crecientes de BAC dicen: 0 a 0.05 — mareo, caluroso, relajado, colocado, leve deterioro del juicio. 0.05 a 0.08 — aturdido, relajado, eufórico, desinhibición, leve deterioro del razonamiento y la memoria, emociones exageradas. 0.08 a 0.10 — euforia, fatiga, deterioro del equilibrio, del habla, de la velocidad de reacción, de la audición, del juicio y del autocontrol. 0.10 a 0.15 — ebrio: menos &quot;colocado&quot;, más ansioso, deprimido o inquieto; habilidades motoras, juicio y autocontrol deteriorados. 0.15 a 0.20 — muy deprimido, desorientado, mareado; habilidades motoras, visión y juicio sumamente deteriorados. 0.20 a 0.25 — desorientado en cuanto al tiempo y el espacio, náuseas y vómitos, necesidad de asistencia para pararse o caminar, insensible al dolor, posible desmayo. 0.25 a 0.30 — todas las funciones mentales, físicas y sensoriales gravemente afectadas, probables accidentes, poca comprensión, posible desmayo repentino. 0.30 a 0.35 — puede producirse un estado de coma o la muerte debido a la intoxicación aguda con alcohol o un paro respiratorio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">327</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0154__figure-caption__L329">
+        <source>Figure 11.8 Blood alcohol content and its effects.</source>
+        <target>Figura 11.8 El contenido de alcohol en sangre y sus efectos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">329</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0155__h3__L335">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">335</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0156__paragraph__L337">
+        <source>Advocate for your school to set up their own chapter of Students Against Destructive Decisions (SADD) if you don&apos;t already have one. Conduct online research of the national chapter of SADD organization. From the website&apos;s Resources tab, click on the Initiatives and Programming and choose a topic you are interested in. Once you have decided on a topic, determine how you can get your school involved.</source>
+        <target>Aboga por que tu escuela establezca su propio capítulo de la organización Estudiantes contra las Decisiones Destructivas (SADD) si aún no tiene uno. Realiza una investigación en Internet del capítulo nacional de la organización SADD. En la pestaña Recursos del sitio web, haz clic en Iniciativas y programación y elige un tema que te interese. Una vez que hayas elegido un tema, determina cómo podría participar tu escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">337</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0157__paragraph__L339">
+        <source>Using the information you gained from the SADD website, explain how you would advocate for having a chapter of SADD at your school.</source>
+        <target>Con la información obtenida en el sitio de SADD, explica cómo abogarías por tener un capítulo de SADD en tu escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">339</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0158__h3__L345">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">345</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0159__paragraph__L347">
+        <source>This lesson focused on advocacy. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el apoyo y la promoción. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">347</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0160__paragraph__L351">
+        <source>Search online for information on fetal alcohol spectrum disorders (FASD). The websites should have information from a person or an organization in the medical field or from a nationally recognized agency like the CDC or the World Health Organization (WHO). Choose one of the disorders and answer the following questions.</source>
+        <target>Busca en Internet información sobre trastornos del espectro alcohólico fetal (TEAF). Los sitios web deben tener información de una persona u organización del campo médico o de un organismo reconocido a nivel nacional como los CDC o la Organización Mundial de la Salud (OMS). Elige uno de los trastornos y contesta las siguientes preguntas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">351</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0161__list-item__L353">
+        <source>What are the specific causes of the disorder?</source>
+        <target>¿Cuáles son las causas específicas del trastorno?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">353</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0162__list-item__L354">
+        <source>To get a proper diagnosis of the disorder, what are the specific symptoms that a baby must display at the time of birth?</source>
+        <target>Para obtener un diagnóstico adecuado del trastorno, ¿cuáles son los síntomas específicos que debe mostrar un bebé al nacer?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">354</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0163__list-item__L355">
+        <source>What problems might the baby have as they become toddlers, children, teens, and adults?</source>
+        <target>¿Qué problemas podría tener el bebé cuando se convierta en niño, adolescente y adulto?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">355</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0164__list-item__L356">
+        <source>What are the names of the websites from where you obtained your information?</source>
+        <target>¿Cuáles son los nombres de los sitios web de donde obtuviste la información?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">356</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0165__list-item__L357">
+        <source>How do you know the websites you used are valid resources you can trust?</source>
+        <target>¿Cómo sabes que los sitios web que utilizaste son un recurso válido en el que puedes confiar?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">357</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0166__paragraph__L361">
+        <source>You have read about the different physical, mental, and social effects of drinking alcohol as well as the impact of alcohol use and risk-taking. Using the health skill of decision-making, you will decide whether it is a good decision to drink as well as the potential consequences of risky decision making if you do choose to drink. Remember, the more a person drinks, the more likely they are to make risky, unsafe decisions that can have short- and long-term impacts.</source>
+        <target>Has leído acerca de los diferentes efectos físicos, mentales y sociales del consumo de alcohol así como el impacto del consumo de alcohol y los riesgos. Usando la habilidad de toma de decisiones sobre la salud, decidirás si es una buena decisión beber, así como las posibles consecuencias de tomar una decisión arriesgada si decides beber. Recuerda que cuanto más bebe una persona más probable es que tome decisiones arriesgadas e inseguras que pueden tener impactos a corto y a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">361</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0167__h2__L367">
+        <source>Lesson Review: Alcohol Use, Effects, and Consequences</source>
+        <target>Revisión de la lección: Efectos y consecuencias del consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">367</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0168__h3__L369">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">369</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0169__list-item__L371">
+        <source>Standard drink sizes of alcoholic beverages are: 12 ounces of beer, hard cider, or hard lemonade; 5 ounces of wine; and 1.5 ounces of liquor such as tequila, vodka, or whiskey.</source>
+        <target>Los tamaños estándar de los tragos de bebidas alcohólicas son: 12 onzas de cerveza, sidra con alcohol, o limonada con alcohol; 5 onzas de vino y 1.5 onzas de licor como tequila, vodka o whisky.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">371</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0170__list-item__L372">
+        <source>Fetal alcohol syndrome (FAS), alcohol-related neurodevelopmental disorder (ARND), alcohol-related birth defects (ARBD), and neurobehavioral disorder associated with prenatal alcohol exposure (ND-PAE) comprise the range of fetal alcohol spectrum disorders (FASD).</source>
+        <target>El síndrome alcohólico fetal (SAF), el trastorno del neurodesarrollo relacionado con el alcohol (ARND), los defectos congénitos relacionados con el alcohol (ARBD) y el trastorno neuroconductual asociado a la exposición prenatal al alcohol (ND-PAE) comprenden la gama de trastornos del espectro alcohólico fetal (TEAF).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">372</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0171__list-item__L373">
+        <source>Teens are more likely to take risks when drinking because their pre-frontal cortex, which is responsible for decision making and judgment, is not fully developed. Some reasons teens might have for drinking include fitting in, gaining approval, and reducing the pain of negative thoughts and feelings.</source>
+        <target>Los adolescentes son más propensos a correr riesgos cuando beben porque su corteza prefrontal, que es responsable de la toma de decisiones y el juicio, no está completamente desarrollada. Algunas razones que los adolescentes pueden tener para beber incluyen encajar, obtener aprobación y reducir el dolor de los pensamientos y sentimientos negativos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">373</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0172__list-item__L374">
+        <source>Alcohol consumption can result in absences from school or work, poor grades or work performance, and a tendency to be confrontational with teachers, bosses, friends, and coworkers.</source>
+        <target>El consumo de alcohol puede resultar en ausencias de la escuela o el trabajo, malas calificaciones o desempeño laboral y una tendencia a tener conflictos con profesores, jefes, amigos y compañeros de trabajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">374</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0173__list-item__L375">
+        <source>Potential impacts of drinking and driving are short- and long-term and can lead to a permanent injury or death, a permanent criminal record, and a life-long regret.</source>
+        <target>Los impactos potenciales de beber y conducir son a corto y a largo plazo y pueden provocar lesiones permanentes o la muerte, antecedentes penales permanentes y un remordimiento de por vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">375</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0174__h3__L377">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">377</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0175__list-item__L379">
+        <source>Alcohol is a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ because it slows down the functions of the central nervous system.</source>
+        <target>El alcohol es un \_\_\_\_\_\_\_\_\_\_\_\_\__ porque ralentiza las funciones del sistema nervioso central.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">379</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0176__list-item__L380">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ drinking is described as women having up to one drink a day and men up to two drinks a day.</source>
+        <target>El consumo \_\_\_\_\_\_\_\_\_\_\_\_\__ de alcohol se describe como el consumo de hasta una bebida por día para las mujeres y dos por día para los varones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">380</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0177__list-item__L381">
+        <source>If a person drinks enough alcohol that it impairs their ability to walk, they are \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Si una persona bebe suficiente alcohol que afecta su capacidad para caminar, está \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">381</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0178__list-item__L382">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ drinking is when men consume five or more drinks and women consume four or more drinks in a short period of time.</source>
+        <target>El consumo \_\_\_\_\_\_\_\_\_\_\_\_\__ es cuando los varones consumen cinco tragos o más y las mujeres cuatro tragos o más en un período corto de tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">382</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0179__list-item__L383">
+        <source>The amount of alcohol in the bloodstream is the \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La cantidad de alcohol en el torrente sanguíneo es el/la \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">383</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0180__list-item__L384">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ causes blackouts or even death when the part of the brain that controls basic life-support functions begins shutting down.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ provoca desmayos o incluso la muerte cuando la parte del cerebro que controla las funciones básicas de soporte vital comienza a desconectarse.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">384</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0181__list-item__L385">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ of the liver is irreversible scarring of the liver.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ hepática es la formación irreversible de cicatrices en el hígado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">385</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0182__list-item__L386">
+        <source>Drinking alcohol during pregnancy can cause \_\_\_\_\_\_\_\_\_\_\_\_\_\_ alcohol \_\_\_\_\_\_\_\_\_\_\_\_\_\_ disorders that cause physical, behavioral, and learning problems.</source>
+        <target>Beber alcohol durante el embarazo puede causar trastornos del \_\_\_\_\_\_\_\_\_\_\_\_\__ alcohólico \_\_\_\_\_\_\_\_\_\_\_\_\__ que causan problemas físicos, de conducta y de aprendizaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">386</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0183__list-item__L387">
+        <source>The most severe of the FASDs is \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El más severo de los TEAF es \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">387</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0184__list-item__L388">
+        <source>A \_\_\_\_\_\_\_\_\_\_\_\_\_\_ charge occurs when anyone under the age of 21 is apprehended for consuming, being in possession of, or being in the same area as alcohol.</source>
+        <target>Un cargo de \_\_\_\_\_\_\_\_\_\_\_\_\__ sucede cuando cualquier persona menor de 21 años es detenida por consumir, poseer o estar en el mismo lugar donde hay alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">388</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0185__list-item__L389">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ agrees to pick their friends up who have been drinking, no questions asked.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ acepta recoger a sus amigos que han estado bebiendo, sin necesidad de explicaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">389</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0186__list-item__L390">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ drinking is when someone under the age of 21 consumes alcohol.</source>
+        <target>Consumo \_\_\_\_\_\_\_\_\_\_\_\_\__ es cuando alguien menor de 21 años consume alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">390</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0187__h3__L392">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">392</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0188__paragraph__L394">
+        <source>How are school-related work and employment similarly affected by alcohol consumption?</source>
+        <target>¿De qué manera el consumo de alcohol afecta de manera similar el rendimiento en la escuela y en el empleo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">394</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0189__h3__L396">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">396</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-11-1__0190__paragraph__L398">
+        <source>Imagine you find yourself at a party where there is alcohol. Talk to a trusted adult about how you should get out of the situation without getting in trouble, regardless of your reason for being there. Have a conversation with the trusted adult about giving you a get-out-of-trouble-free card if you make the choice to call them and do the right thing by leaving.</source>
+        <target>Imagina que te encuentras en una fiesta donde hay alcohol. Habla con un adulto de confianza sobre cómo deberías salir de la situación sin meterte en problemas, independientemente de la razón por la que estés allí. Conversa con el adulto de confianza sobre la posibilidad de que no te castigue si tomas la decisión de llamarlo y hacer lo correcto yéndote de la fiesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-11-1.md</context>
+          <context context-type="linenumber">398</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,319 @@
+{
+  "chapters": [
+    {
+      "chapter": "1",
+      "en": {
+        "title": "Understanding My Health",
+        "embedUrl": "https://bcove.video/3QtH4wG",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Entender mi salud",
+        "embedUrl": "https://bcove.video/3RoXF5t",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "2",
+      "en": {
+        "title": "Personal and Consumer Health",
+        "embedUrl": "https://bcove.video/4tM6rso",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Salud personal y del consumidor",
+        "embedUrl": "https://bcove.video/4f1gUd8",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "3",
+      "en": {
+        "title": "Health Equity and Public Health",
+        "embedUrl": "https://bcove.video/4tELHCN",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Equidad en salud y salud pública",
+        "embedUrl": "https://bcove.video/4ybwTOr",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "4",
+      "en": {
+        "title": "Food and Your Health",
+        "embedUrl": "https://bcove.video/48vAVWS",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "La alimentación y tu salud",
+        "embedUrl": "https://bcove.video/4f4D0vg",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "5",
+      "en": {
+        "title": "Managing Good Nutrition",
+        "embedUrl": "https://bcove.video/49agY87",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Manejo de una buena nutrición",
+        "embedUrl": "https://bcove.video/44OaLfB",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "6",
+      "en": {
+        "title": "Staying Active and Healthy",
+        "embedUrl": "https://bcove.video/4eaa722",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Mantenerse activo y saludable",
+        "embedUrl": "https://bcove.video/44Sh81q",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "7",
+      "en": {
+        "title": "Emotional Wellness",
+        "embedUrl": "https://bcove.video/4tJOTNm",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Bienestar emocional",
+        "embedUrl": "https://bcove.video/44h61PC",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "8",
+      "en": {
+        "title": "Mental Health",
+        "embedUrl": "https://bcove.video/4tI2yEK",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Salud mental",
+        "embedUrl": "https://bcove.video/4406Pqk",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "9",
+      "en": {
+        "title": "Relationships and Social Health",
+        "embedUrl": "https://bcove.video/4t6MV8t",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Relaciones y salud social",
+        "embedUrl": "https://bcove.video/4vM1PTS",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "10",
+      "en": {
+        "title": "Violence and Conflict",
+        "embedUrl": "https://bcove.video/4uAZ2Mz",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Violencia y conflicto",
+        "embedUrl": "https://bcove.video/4b9tIwU",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "11",
+      "en": {
+        "title": "Alcohol",
+        "embedUrl": "https://bcove.video/4tL6BAe",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Alcohol",
+        "embedUrl": "https://bcove.video/4aGeEqo",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "12",
+      "en": {
+        "title": "Tobacco and E-Cigarettes",
+        "embedUrl": "https://bcove.video/48vBtvU",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Tabaco y cigarrillos electrónicos",
+        "embedUrl": "https://bcove.video/4foPXkY",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "13",
+      "en": {
+        "title": "Legal and Illicit Drugs",
+        "embedUrl": "https://bcove.video/48OiLzV",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Drogas legales e ilegales",
+        "embedUrl": "https://bcove.video/4y13TsG",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "14",
+      "en": {
+        "title": "Injury Prevention, Safety, and First Aid",
+        "embedUrl": "https://bcove.video/49hW6Mi",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Prevención de lesiones, seguridad y primeros auxilios",
+        "embedUrl": "https://bcove.video/42oD8xp",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    },
+    {
+      "chapter": "15",
+      "en": {
+        "title": "Environmental Health",
+        "embedUrl": "https://bcove.video/4elDSNz",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      },
+      "es": {
+        "title": "Salud ambiental",
+        "embedUrl": "https://bcove.video/4p9OPov",
+        "provider": "brightcove",
+        "transcriptUrl": "",
+        "captionUrl": "",
+        "status": "approved",
+        "notes": ""
+      }
+    }
+  ]
+}

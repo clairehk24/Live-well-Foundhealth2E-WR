@@ -1,0 +1,39 @@
+{
+  "lesson": "11.3",
+  "title": "Tratar los trastornos por consumo de alcohol",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "Trastorno por consumo de alcohol"
+      ]
+    },
+    {
+      "answers": [
+        "ambulatorio"
+      ]
+    },
+    {
+      "answers": [
+        "de abuso de sustancias"
+      ]
+    },
+    {
+      "answers": [
+        "de salud mental"
+      ]
+    },
+    {
+      "answers": [
+        "centro residencial de tratamiento"
+      ],
+      "accepts": [
+        "centro de tratamiento hospitalario"
+      ]
+    },
+    {
+      "answers": [
+        "de asistencia estudiantil"
+      ]
+    }
+  ]
+}

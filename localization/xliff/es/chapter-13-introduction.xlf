@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-13-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-13-introduction__0001__h1__L8">
+        <source>Chapter 13: Legal and Illicit Drugs</source>
+        <target>Capítulo 13: Drogas legales e ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0002__paragraph__L10">
+        <source>**LESSON 13.1** Over-the-Counter and Prescription Drugs</source>
+        <target>**LECCIÓN 13.1** Medicamentos recetados y de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0003__paragraph__L11">
+        <source>**LESSON 13.2** Illicit Drugs</source>
+        <target>**LECCIÓN 13.2** Drogas ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0004__paragraph__L12">
+        <source>**LESSON 13.3** Influences on the Use of Drugs</source>
+        <target>**LECCIÓN 13.3** Influencias en el consumo de drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0005__paragraph__L13">
+        <source>**LESSON 13.4** Prevention, Treatment, and Being Drug-Free</source>
+        <target>**LECCIÓN 13.4** Prevención, tratamiento y una vida sin drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0006__image-alt__L18">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0007__h2__L22">
+        <source>Understanding My Health: What Do I Know About Legal and Illicit Drugs?</source>
+        <target>Entender mi salud: ¿Qué sabes sobre drogas legales e ilegales?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0008__paragraph__L24">
+        <source>Using over-the-counter or prescription drugs can be dangerous if not used as directed. Illicit drugs come with their own set of complications and danger that lead to potentially life-altering problems including legal issues and death. Complete the following self-assessment by marking X for *true* or *false* next to each corresponding question to help you understand your knowledge about legal and illicit drugs. After completing the self-assessment, check your answers with the answer key that is provided directly after the assessment.</source>
+        <target>El uso de medicamentos recetados o de venta libre puede ser peligroso si no se siguen las indicaciones. Las drogas ilegales conllevan su propio conjunto de complicaciones y peligros que conducen a potenciales problemas que pueden alterar la vida, incluidos problemas legales y la muerte. Completa la siguiente autoevaluación colocando una X para indicar *verdadero* o *falso* al lado de cada pregunta correspondiente para ayudarte a comprender tu conocimiento sobre las drogas legales e ilegales. Después de completar la autoevaluación, verifica tus respuestas con la clave de respuestas que se proporciona debajo de la evaluación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0009__table-cell__L28">
+        <source>True</source>
+        <target>Verdadero</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0010__table-cell__L28">
+        <source>False</source>
+        <target>Falso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0011__table-cell__L30">
+        <source>1. Medicines are divided into two categories: over-the-counter (OTC) and prescription.</source>
+        <target>1. Los medicamentos se dividen en dos categorías: venta libre (OTC, por sus siglas en inglés) y recetados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0012__table-cell__L31">
+        <source>2. The general purpose of an OTC label or a prescription label is to tell you what the drug is used for and how to use it safely.</source>
+        <target>2. El propósito general de una etiqueta de un medicamento recetado o de venta libre es que sepas para qué se utiliza el medicamento y cómo utilizarlo de manera segura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0013__table-cell__L32">
+        <source>3. Teens misusing prescription medicines is not a problem in the United States.</source>
+        <target>3. El uso indebido de los medicamentos recetados por parte de los adolescentes no es un problema en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0014__table-cell__L33">
+        <source>4. Drug use increases your ability to complete tasks and retain information.</source>
+        <target>4. El consumo de drogas aumenta tu capacidad para llevar a cabo tareas y retener información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0015__table-cell__L34">
+        <source>5. Hallucinogens alter your awareness of your surroundings as well as your thoughts and feelings.</source>
+        <target>5. Los alucinógenos alteran tu percepción del entorno, así como tus pensamientos y sentimientos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0016__table-cell__L35">
+        <source>6. The main ingredient in methamphetamine is THC.</source>
+        <target>6. El ingrediente principal de la metanfetamina es THC.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0017__table-cell__L36">
+        <source>7. Opioids are used as medicines because they contain chemicals that relax the body and relieve pain.</source>
+        <target>7. Los opioides se utilizan como medicamentos porque contienen sustancias químicas que relajan el cuerpo y alivian el dolor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0018__table-cell__L37">
+        <source>8. Social media does not influence teens and the choices they make.</source>
+        <target>8. Las redes sociales no influyen en los adolescentes ni en las elecciones que toman.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0019__table-cell__L38">
+        <source>9. A substance use disorder will not affect your day-to-day life.</source>
+        <target>9. Un trastorno por consumo de sustancias tóxicas no afectará tu vida cotidiana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0020__table-cell__L39">
+        <source>10. Behavioral therapy and medicines are effective types of treatment for substance use disorders.</source>
+        <target>10. La terapia conductual y los medicamentos son tipos efectivos de tratamientos para los trastornos por consumo de sustancias tóxicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0021__figure-caption__L41">
+        <source>Answers: 1. true, 2. true, 3. false, 4. false, 5. true, 6. false, 7. true, 8. false, 9. false, 10. true</source>
+        <target>Respuestas: 1\. verdadero, 2\. verdadero, 3\. falso, 4\. falso, 5\. verdadero, 6\. falso, 7\. verdadero, 8\. falso, 9\. falso, 10\. verdadero</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0022__paragraph__L43">
+        <source>My score for What Do I Know About Legal and Illicit Drugs? \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of correct answers)</source>
+        <target>Mi puntaje para ¿Qué sabes sobre drogas legales e ilegales? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de respuestas correctas)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0023__h2__L47">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0024__image-alt__L51">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-introduction__0025__paragraph__L55">
+        <source>Over-the-counter and prescription drugs are legal for teens to use, but they often are misused. Some of the drugs discussed in this chapter are considered illicit, meaning illegal, while others can be prescribed and purchased at a pharmacy or drugstore or are obtained at most grocery stores. Analyzing what influences your choice about drug use is an important concept to understand at this age because you may get into situations where you feel pressured to use drugs. The goal is to use them correctly and be free of illicit drugs and of those not prescribed to you.</source>
+        <target>Los medicamentos recetados y de venta libre son legales para los adolescentes, pero muchas veces se los utiliza de manera incorrecta. Algunas de las drogas que se tratan en este capítulo se consideran ilícitas, o ilegales, mientras que otras se pueden recetar y comprar en una farmacia o droguería o se pueden conseguir en la mayoría de las tiendas de comestibles. Analizar qué influye en tu elección sobre el consumo de drogas es un concepto importante que debes comprender a esta edad porque puedes encontrarte en situaciones en las que te sientas presionado a consumir drogas. El objetivo es utilizarlas de manera correcta y no consumir drogas ilegales o las que no están recetadas para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-introduction.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-11-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-11-introduction__0001__h1__L8">
+        <source>Chapter 11: Alcohol</source>
+        <target>Capítulo 11: Alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0002__paragraph__L10">
+        <source>**LESSON 11.1** Alcohol Use, Effects, and Consequences</source>
+        <target>**LECCIÓN 11.1** Efectos y consecuencias del consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0003__paragraph__L11">
+        <source>**LESSON 11.2** Influences and Alcohol</source>
+        <target>**LECCIÓN 11.2** Influencias y alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0004__paragraph__L12">
+        <source>**LESSON 11.3** Treating Alcohol Use Disorders</source>
+        <target>**LECCIÓN 11.3** Tratar los trastornos por consumo de alcohol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0005__image-alt__L17">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0006__h2__L21">
+        <source>Understanding My Health: What Do I Know About Alcohol?</source>
+        <target>Entender mi salud: ¿Qué sé sobre el alcohol?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0007__paragraph__L23">
+        <source>Consuming any amount of alcohol can have long-term consequences on a person&apos;s physical, mental, emotional, and social well-being. Complete the following self-assessment by putting an X in the box below the word *true* or *false* for each question to help you understand your knowledge about alcohol. After completing the self-assessment, check your answers with the answer key at the bottom of the assessment.</source>
+        <target>El consumo de cualquier cantidad de alcohol puede tener consecuencias a largo plazo en el bienestar físico, mental, emocional y social de una persona. Completa la siguiente autoevaluación colocando una X en el casillero debajo de la palabra *verdadero* o *falso* para cada pregunta para ayudarte a comprender tu conocimiento sobre el alcohol. Después de completar la autoevaluación, verifica tus respuestas con la clave de respuestas en la parte inferior de la evaluación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0008__table-cell__L27">
+        <source>True</source>
+        <target>Verdadero</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0009__table-cell__L27">
+        <source>False</source>
+        <target>Falso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0010__table-cell__L29">
+        <source>1. Alcohol is a stimulant.</source>
+        <target>1. El alcohol es un estimulante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0011__table-cell__L30">
+        <source>2. Alcohol is legal for people 20 years of age and older in the United States.</source>
+        <target>2. El alcohol es legal para personas mayores de 20 años en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0012__table-cell__L31">
+        <source>3. A long-term effect of drinking alcohol could be brain damage and cirrhosis of the liver.</source>
+        <target>3. Un efecto a largo plazo del consumo de alcohol podría ser el daño cerebral y la cirrosis hepática.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0013__table-cell__L32">
+        <source>4. Binge drinking is when women drink eight or more drinks in a week and men drink 15 or more drinks in a week.</source>
+        <target>4. El consumo excesivo de alcohol se produce cuando las mujeres toman ocho tragos o más en una semana y los varones 15 tragos o más en una semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0014__table-cell__L33">
+        <source>5. Blood alcohol content is the amount of alcohol found in a person&apos;s bloodstream to determine how intoxicated they are.</source>
+        <target>5. El contenido de alcohol en sangre es la cantidad de alcohol encontrada en el torrente sanguíneo de una persona para determinar su grado de ebriedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0015__table-cell__L34">
+        <source>6. Two main reasons people may drink are to fit in with their friends and to decrease their risky behavior decisions.</source>
+        <target>6. Los dos motivos principales por los que las personas pueden beber son para encajar en su grupo de amigos y para disminuir sus decisiones de conducta de riesgo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0016__table-cell__L35">
+        <source>7. Teens who use social media are three times more likely to drink alcohol.</source>
+        <target>7. Los adolescentes que usan las redes sociales son tres veces más proclives a beber alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0017__table-cell__L36">
+        <source>8. Alcohol is banned from all schools, meaning you cannot have any type of alcohol on school grounds.</source>
+        <target>8. El alcohol está prohibido en todas las escuelas, lo que significa que no se puede tener ningún tipo de alcohol en el ámbito escolar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0018__table-cell__L37">
+        <source>9. A designated driver is the person who agrees to have only one drink at the party, so they can still safely drive home.</source>
+        <target>9. Un conductor designado es la persona que se compromete a beber sólo un trago en la fiesta, para poder conducir con seguridad a casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0019__table-cell__L38">
+        <source>10. Alcohol use disorder means a person depends on alcohol to get through their day.</source>
+        <target>10. Trastorno por consumo de alcohol significa que una persona depende del alcohol para atravesar el día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0020__figure-caption__L40">
+        <source>Answers: 1. false, 2. false, 3. true, 4. false, 5. true, 6. false, 7. true, 8. true, 9. false, 10. true</source>
+        <target>Respuestas: 1\. falso, 2\. falso, 3\. verdadero, 4\. falso, 5\. verdadero, 6\. falso, 7\. verdadero, 8\. verdadero, 9\. falso, 10\. verdadero</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0021__paragraph__L42">
+        <source>My score for What Do I Know About Alcohol? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of correct answers)</source>
+        <target>Mi puntaje para ¿Qué sé sobre el alcohol? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de respuestas correctas)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0022__h2__L46">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0023__image-alt__L50">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-11-introduction__0024__paragraph__L54">
+        <source>Alcohol is a drug that can have short- and long-term consequences for you. On a daily basis, your family and friends, media, and technology have some degree of influence on you. These influences may be positive or negative and may affect the choices you make about whether to drink alcohol. Being alcohol free and avoiding situations that include alcohol are positive choices you can make to be safer and healthier. They will also help keep you out of trouble with your family, your school, and the law. If you do end up in a situation in which you need help avoiding alcohol, there are many prevention and treatment options available.</source>
+        <target>El alcohol es una droga que puede tener consecuencias a corto y a largo plazo para ti. Diariamente, tu familia y amigos, los medios y la tecnología tienen cierto grado de influencia sobre ti. Estas influencias pueden ser positivas o negativas y pueden afectar las decisiones que tomas sobre el consumo de alcohol. No consumir alcohol y evitar situaciones que incluyan alcohol son elecciones positivas que puedes hacer para estar más seguro y saludable. También te ayudará a evitar problemas con tu familia, tu escuela y la ley. Si te encuentras en una situación en la que necesitas ayuda para evitar el alcohol, hay muchas opciones disponibles de prevención y tratamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-11-introduction.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

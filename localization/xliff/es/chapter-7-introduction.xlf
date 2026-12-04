@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-7-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-7-introduction__0001__h1__L8">
+        <source>Chapter 7: Emotional Wellness</source>
+        <target>Capítulo 7: Bienestar emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0002__paragraph__L10">
+        <source>**LESSON 7.1** Your Emotional Health</source>
+        <target>**LECCIÓN 7.1** Tu salud emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0003__paragraph__L11">
+        <source>**LESSON 7.2** Building Self-Awareness</source>
+        <target>**LECCIÓN 7.2** Desarrollar conciencia de sí mismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0004__paragraph__L12">
+        <source>**LESSON 7.3** Developing Emotional Health and Mental Toughness</source>
+        <target>**LECCIÓN 7.3** Desarrollar salud emocional y fortaleza mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0005__paragraph__L13">
+        <source>**LESSON 7.4** Recognizing and Managing Stress</source>
+        <target>**LECCIÓN 7.4** Reconocer y manejar el estrés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0006__paragraph__L14">
+        <source>**LESSON 7.5** Understanding Grief and Loss</source>
+        <target>**LECCIÓN 7.5** Entender el duelo y la pérdida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0007__image-alt__L19">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0008__h2__L23">
+        <source>Understanding My Health: My Emotional Health</source>
+        <target>Entender mi salud: Mi salud emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0009__paragraph__L25">
+        <source>This self-assessment will help you understand your emotional health. The following statements reflect different parts of good emotional health. Select the answer that is most accurate for you. Be honest in your responses so that you can have an accurate understanding of where you are. Add up your points. The closer you are to 30 points, the better your emotional health is.</source>
+        <target>Esta autoevaluación te ayudará a entender tu salud emocional. Las siguientes afirmaciones reflejan diferentes aspectos de una buena salud emocional. Selecciona la respuesta más adecuada para ti. Sé honesto en tus respuestas para que puedas comprender con precisión cómo te encuentras. Suma tus puntos. Cuanto más cerca estés de 30 puntos, mejor será tu salud emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0010__table-cell__L29">
+        <source>Always</source>
+        <target>Siempre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0011__table-cell__L29">
+        <source>Sometimes</source>
+        <target>A veces</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0012__table-cell__L29">
+        <source>Never</source>
+        <target>Nunca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0013__table-cell__L31">
+        <source>I know my own strengths and weaknesses.</source>
+        <target>Conozco mis propias fortalezas y debilidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0014__table-cell__L32">
+        <source>I feel like I am a good person.</source>
+        <target>Siento que soy una buena persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0015__table-cell__L33">
+        <source>I believe that I deserve to be treated with respect.</source>
+        <target>Creo que merezco ser tratado con respeto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0016__table-cell__L34">
+        <source>I like who I am.</source>
+        <target>Me gusta quién soy.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0017__table-cell__L35">
+        <source>When something goes wrong, I am able to bounce back.</source>
+        <target>Cuando algo sale mal, puedo recuperarme.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0018__table-cell__L36">
+        <source>I am able to keep going and reach my goals even when things are hard.</source>
+        <target>Puedo seguir adelante y alcanzar mis metas incluso cuando las cosas se ponen difíciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0019__table-cell__L37">
+        <source>I recognize when others are hurting, and I understand how they feel.</source>
+        <target>Reconozco cuando otros están sufriendo y entiendo cómo se sienten.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0020__table-cell__L38">
+        <source>I can learn from my mistakes, and I always try to improve.</source>
+        <target>Puedo aprender de mis errores y siempre trato de mejorar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0021__table-cell__L39">
+        <source>I feel in control of my emotions.</source>
+        <target>Siento que tengo el control de mis emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0022__table-cell__L40">
+        <source>I am able to empathize with others who are grieving.</source>
+        <target>Puedo empatizar con otros que están de duelo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0023__paragraph__L42">
+        <source>My score for My Emotional Health = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para Mi salud emocional = \_\_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0024__h2__L46">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0025__image-alt__L50">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-7-introduction__0026__paragraph__L54">
+        <source>Your emotional health plays a major part in defining who you are and how you experience life. If you can&apos;t manage your emotions, you are more likely to make dangerous or impulsive decisions. Poor emotional control and lack of empathy make it very difficult to develop and maintain healthy and meaningful relationships with others. It is also important to know how to manage stress and cope with grief and loss in order to maintain long-term emotional well-being.</source>
+        <target>Tu salud emocional juega un papel importante en definir quién eres y cómo experimentas la vida. Si no puedes controlar tus emociones, es más probable que tomes decisiones peligrosas o impulsivas. El control emocional deficiente y la falta de empatía hacen que sea muy difícil desarrollar y mantener relaciones saludables y significativas con los demás. También es importante saber cómo manejar el estrés y superar el dolor y la pérdida para mantener el bienestar emocional a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-7-introduction.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

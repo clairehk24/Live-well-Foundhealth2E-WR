@@ -1,0 +1,1213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-1-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-1-4__0001__h1__L7">
+        <source>LESSON 1.4: Communicable Diseases</source>
+        <target>LECCIÓN 1.4: Enfermedades transmisibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0004__list-item__L15">
+        <source>contagious</source>
+        <target>contagiosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0005__list-item__L16">
+        <source>fungi</source>
+        <target>hongos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0006__list-item__L17">
+        <source>protozoan</source>
+        <target>protozoario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0007__list-item__L18">
+        <source>symptom</source>
+        <target>síntoma</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0008__list-item__L19">
+        <source>toxins</source>
+        <target>toxinas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0009__list-item__L20">
+        <source>universal precautions</source>
+        <target>precauciones universales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0010__h3__L22">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0011__paragraph__L24">
+        <source>Before advances in medical care, the most common causes of death were from contagious diseases like the flu. Even though we can prevent or successfully treat many of these types of diseases today, they are still common and can emerge suddenly like COVID-19 did in 2019. In fact, over 10 million children and 30 million adults get the flu each year. Learning about these diseases and taking action to prevent them will help keep you healthy.</source>
+        <target>Antes de los avances en la atención médica, las causas más comunes de muerte eran las enfermedades contagiosas como la gripe. Si bien hoy en día podemos prevenir o tratar exitosamente muchos de estos tipos de enfermedades, siguen siendo frecuentes y pueden surgir repentinamente, como lo hizo el COVID-19 en 2019. En efecto, más de 10 millones de niños y 30 millones de adultos contraen gripe todos los años. Aprender acerca de estas enfermedades y tomar medidas para prevenirlas te ayudará a mantenerte sano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0012__h3__L26">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0013__list-item__L28">
+        <source>Explain what an infectious disease is.</source>
+        <target>Explicar qué es una enfermedad infecciosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0014__list-item__L29">
+        <source>Compare the different methods of transmitting an infectious disease.</source>
+        <target>Comparar los diferentes métodos de transmisión de una enfermedad infecciosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0015__list-item__L30">
+        <source>Identify actions you can take to keep from getting an infectious disease.</source>
+        <target>Identificar medidas que puedes tomar para evitar contraer una enfermedad infecciosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0016__list-item__L31">
+        <source>Compare and contrast common symptoms of an infectious disease.</source>
+        <target>Comparar y contrastar síntomas comunes de una enfermedad infecciosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0017__list-item__L32">
+        <source>Explain what personal protective equipment is and how it can help reduce disease transmission.</source>
+        <target>Explicar qué es el equipo de protección personal y cómo puede ayudar a reducir la transmisión de enfermedades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0018__list-item__L33">
+        <source>Demonstrate assertive communication to reduce health risk.</source>
+        <target>Demostrar comunicación asertiva para reducir riesgos de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0019__h3__L35">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0020__paragraph__L37">
+        <source>Skill-Building Challenge: Interpersonal Communication (Relationship Skills)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0021__h3__L39">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0022__paragraph__L41">
+        <source>How does regular hand washing protect you and others against the spread of some infectious diseases? How might you be exposed to a disease if someone else doesn&apos;t wash their hands regularly?</source>
+        <target>¿De qué manera el lavado de manos habitual te protege a ti y a los demás de la propagación de algunas enfermedades infecciosas? ¿Cómo podrías verte expuesto a una enfermedad si otra persona no se lava las manos con regularidad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0023__h3__L43">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0024__paragraph__L45">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0025__h2__L49">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0026__paragraph__L53">
+        <source>**Jeremy** just got a body piercing. He knew his parents wouldn&apos;t approve of him getting a piercing before finishing high school, so he didn&apos;t tell them. The problem was Jeremy wasn&apos;t quite 18, the minimum age to get a piercing without parental consent. He and his two friends found a parlor that didn&apos;t require a parent to be present or for Jeremy to show proof of his age. Jeremy lied and told the owner that he was 18 and a student at the local college. As the owner was setting up, Jeremy began to notice that the place wasn&apos;t quite as clean as he would have liked. Still, he wanted to do it. The process was short but painful, but Jeremy didn&apos;t complain. Soon the skin all around the piercing began to get red and bumpy.</source>
+        <target>Jeremy acaba de hacerse un piercing en el cuerpo. Sabía que sus padres no aprobarían que se haga un piercing antes de terminar la escuela preparatoria, de modo que no les dijo. El problema era que Jeremy todavía no tenía 18 años, la edad mínima para hacerse un piercing sin consentimiento de los padres. Él y sus dos amigos encontraron un salón que no requería la presencia de un padre ni que Jeremy mostrara un comprobante de su edad. Jeremy mintió y le dijo al dueño que tenía 18 años y que era estudiante en la universidad local. Mientras el dueño se preparaba, Jeremy comenzó a notar que el lugar no estaba tan limpio como hubiera querido. Aun así, quería hacerlo. El proceso fue corto pero doloroso, pero Jeremy no se quejó. Pronto la piel alrededor del piercing comenzó a ponerse roja y abultada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0027__paragraph__L55">
+        <source>The following day, the area was swollen and oozing. It was painful and didn&apos;t seem normal. Jeremy decided to tell his parents even though he knew he was probably going to be grounded. They took him to the doctor and found out he had an infection. The doctor explained that some piercing facilities don&apos;t clean their piercing guns or hands like they should, and that can introduce bacteria — not the good kind — into the body. Fortunately, the doctor was able to use antibiotics to get Jeremy&apos;s infection under control, which eliminated the potential for disease and scarring of tissue. Did Jeremy make a healthy decision when he got his piercing? How could he have made a healthier decision?</source>
+        <target>Al día siguiente, la zona estaba hinchada y purulenta. Le dolía y no parecía normal. Jeremy decidió contarles a sus padres, si bien sabía que probablemente lo castigarían. Lo llevaron al médico y descubrieron que tenía una infección. El doctor explicó que en algunos locales de piercing no limpian las pistolas ni se higienizan las manos como deberían, y eso puede introducir bacterias, no de las buenas, en el cuerpo. Afortunadamente el médico pudo usar antibióticos para controlar la infección de Jeremy, que eliminaron el potencial de enfermedad y cicatrización del tejido. ¿Jeremy tomó una decisión saludable cuando se hizo el piercing? ¿Cómo podría haber tomado una decisión más saludable?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0028__image-alt__L59">
+        <source>decorative</source>
+        <target>decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0029__h2__L65">
+        <source>Communicable Diseases</source>
+        <target>Enfermedades transmisibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0030__paragraph__L67">
+        <source>When a disease can spread between people it is said to be **contagious**. Contagious diseases are also called *communicable diseases*. Learning about the ways these diseases spread and how your body works to fight them off will provide you helpful knowledge for staying healthier and reducing your risk of getting sick.</source>
+        <target>Cuando una enfermedad se puede propagar entre las personas se dice que es **contagiosa**. Las enfermedades contagiosas también se llaman *enfermedades transmisibles*. Aprender sobre las formas en que se propagan estas enfermedades y cómo trabaja el organismo para combatirlas te dará conocimientos útiles para mantenerte más saludable y reducir tu riesgo de enfermarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0031__h2__L69">
+        <source>Methods of Transmission</source>
+        <target>Métodos de transmisión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0032__paragraph__L71">
+        <source>Pathogens are spread through a variety of ways, including direct and indirect contact, airborne transmission, and by hosts (also called vectors) like mosquitoes, ticks, or fleas (see figure 1.18). Some pathogens use just one method of transmission; HIV, for example, is spread through direct contact only. Animals that carry diseases like rabies can pass the disease by biting a person. Other pathogens can use more than one method of transmission.</source>
+        <target>Los patógenos se propagan de varias maneras, incluido el contacto directo y el contacto indirecto, la transmisión aérea y a través de huéspedes (también llamados vectores) como los mosquitos, pulgas o garrapatas (figura 1.18). Algunos patógenos usan un solo método de transmisión; el VIH, por ejemplo, se propaga únicamente a través de contacto directo. Los animales que portan enfermedades como la rabia pueden transmitir la enfermedad al morder a una persona. Otros patógenos pueden usar más de un método de transmisión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0033__image-alt__L75">
+        <source>Four-panel illustrated diagram showing methods of disease transmission. Direct Contact — shows two people in close contact; direct contact occurs from kissing, sharing straws, exchanging bodily fluids through sexual contact, or even being treated with dental or medical equipment that has not been properly sterilized. Indirect Contact — shows a hand touching a doorknob; indirect contact occurs when you touch an object such as a cell phone, computer keyboard, doorknob, or other surface where a pathogen may be found. Airborne Transmission — shows a person sneezing; airborne transmission occurs when a pathogen is found in small droplets of water in the air, such as when an infected person sneezes, speaks, or breathes heavily. Host Transmission — shows a mosquito; coming in contact with an infected animal, being bitten by an insect carrying a pathogen, or eating infected foods could cause an infectious disease.</source>
+        <target>Diagrama ilustrado de cuatro imágenes en el que se muestran los métodos de transmisión de enfermedades. En Contacto directo se explica que el contacto directo se produce al besarse, compartir pajillas, intercambiar fluidos corporales a través del contacto sexual o incluso al recibir tratamiento dental o médico con equipos que no se han esterilizado adecuadamente. En Contacto indirecto se explica que el contacto indirecto ocurre cuando tocas un objeto como un teléfono celular, un teclado de computadora, un pomo de una puerta u otra superficie donde pueda encontrarse un patógeno. Transmisión aérea: muestra a una persona estornudando; la transmisión aérea ocurre cuando un patógeno se encuentra en gotas de agua suspendidas en el aire, por ejemplo, cuando una persona infectada estornuda, habla o respira profundamente. Transmisión por un huésped: muestra un mosquito; el contacto con un animal infectado, la picadura de un insecto que porta un patógeno o la ingesta de alimentos infectados pueden provocar una enfermedad infecciosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0034__figure-caption__L77">
+        <source>Figure 1.18 Methods of transmission: direct contact, indirect contact, airborne transmission, and host (or vector-borne) transmission.</source>
+        <target>Figura 1.18 Métodos de transmisión: contacto directo, contacto indirecto, transmisión aérea y transmisión por huésped (o vectores).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0035__h2__L81">
+        <source>Preventing Communicable Diseases</source>
+        <target>Prevenir enfermedades transmisibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0036__paragraph__L83">
+        <source>It is very important to protect yourself from contagious diseases. Luckily, there are many simple ways you can take to stay safe, including the following:</source>
+        <target>Es sumamente importante que te protejas de las enfermedades contagiosas. Afortunadamente, existen muchas formas sencillas para mantenerte seguro, incluidas las siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0037__list-item__L85">
+        <source>Wash your hands with soap and water.</source>
+        <target>Lavarte las manos con agua y jabón.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0038__list-item__L86">
+        <source>Cover your nose and mouth with a tissue or your arm when sneezing.</source>
+        <target>Cubrirte la nariz y la boca con un pañuelo de papel o con el brazo al estornudar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0039__list-item__L87">
+        <source>Get vaccinated.</source>
+        <target>Vacunarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0040__list-item__L88">
+        <source>Stay home if you are sick.</source>
+        <target>Quedarte en casa si estás enfermo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0041__list-item__L89">
+        <source>Prepare food safely.</source>
+        <target>Preparar los alimentos de manera segura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0042__list-item__L90">
+        <source>Abstain from sexual activity.</source>
+        <target>Abstenerte de la actividad sexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0043__list-item__L91">
+        <source>Don&apos;t share personal items like spoons or cups.</source>
+        <target>No compartir objetos personales como cucharas o vasos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0044__list-item__L92">
+        <source>Keep your environment clean, especially surfaces in the kitchen and bathroom.</source>
+        <target>Mantener tu ambiente limpio, especialmente las superficies de la cocina y el baño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0045__list-item__L93">
+        <source>Wash clothing, towels, and bedding regularly.</source>
+        <target>Lavar regularmente la ropa, las toallas y la ropa de cama.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0046__list-item__L94">
+        <source>Use bug repellent when spending time outdoors.</source>
+        <target>Usar repelente de insectos cuando pasas tiempo al aire libre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0047__list-item__L95">
+        <source>Wear appropriate protective equipment during outbreaks of airborne pathogens (see figure 1.19).</source>
+        <target>Usar equipo de protección adecuado durante brotes de patógenos de transmisión aérea (figura 1.19).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0048__image-alt__L99">
+        <source>Photograph of a person wearing a face shield, mask, and gloves while working at a counter in a store setting.</source>
+        <target>Fotografía de una persona que lleva una pantalla facial, una mascarilla y guantes mientras trabaja en el mostrador de una tienda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0049__figure-caption__L101">
+        <source>Figure 1.19 Personal protective equipment can help keep you and others safe from contagious diseases and may be essential during epidemics and pandemics.</source>
+        <target>Figura 1.19 El equipo de protección personal puede ayudar a mantenerte a ti y a los demás a salvo de enfermedades contagiosas y puede ser esencial durante epidemias y pandemias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0050__h2__L105">
+        <source>Universal Precautions</source>
+        <target>Precauciones universales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0051__paragraph__L107">
+        <source>To prevent communicable diseases that are found in the blood and other body fluids, health care workers are required to take **universal precautions**. They do this by wearing protective clothing such as gowns, masks, goggles, and gloves whenever there is a possibility of coming into contact with a person&apos;s blood. Whenever handling needles and other sharps, it&apos;s important to wear gloves in order to protect yourself from getting punctured. Sharps, whether at home or in a health care setting, must always be properly disposed of in containers that are approved by your state&apos;s health department. This helps protect local waste workers, housekeepers, janitors, and public workers from potentially getting infections.</source>
+        <target>Para prevenir enfermedades transmisibles que se encuentran en la sangre y otros fluidos corporales, los trabajadores de la salud deben tomar **precauciones universales**. Para ello usan ropa de protección como batas, mascarillas, gafas y guantes, siempre que exista la posibilidad de entrar en contacto con la sangre de una persona. Cuando se manipulan jeringas y otros objetos punzantes, es importante usar guantes para protegerte de los pinchazos. Los objetos punzantes, ya sea en casa o en el ámbito de la atención de la salud, siempre se deben descartar correctamente en contenedores aprobados por el departamento de salud de tu estado. Esto ayuda a proteger a los recolectores de residuos locales, las amas de casa, los conserjes y los trabajadores públicos de la posibilidad de infectarse.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0052__h2__L109">
+        <source>Symptoms of Communicable Diseases</source>
+        <target>Síntomas de enfermedades transmisibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0053__paragraph__L111">
+        <source>If you get a communicable disease, you will usually show symptoms. A **symptom** is a sign that tells you something is not right. Symptoms vary among diseases. Some of the most common symptoms of communicable diseases include runny nose, coughing, sneezing, upset stomach, vomiting, diarrhea, sore throat, headache, and fever.</source>
+        <target>Si contraes una enfermedad transmisible normalmente tendrás síntomas. Un **síntom**a es una señal que te indica que algo no está bien. Los síntomas varían según la enfermedad. Algunos de los síntomas más comunes de las enfermedades contagiosas son el goteo nasal, la tos, los estornudos, el malestar estomacal, los vómitos, la diarrea, el dolor de garganta, el dolor de cabeza y la fiebre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0054__h2__L113">
+        <source>Common Communicable Diseases</source>
+        <target>Enfermedades transmisibles comunes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0055__paragraph__L115">
+        <source>Communicable diseases are caused by bacteria, viruses, fungi, protozoa, or other types of pathogens.</source>
+        <target>Las causas de las enfermedades transmisibles son bacterias, virus, hongos, protozoos u otros tipos de patógenos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0056__h3__L117">
+        <source>Bacterial Infections</source>
+        <target>Infecciones bacterianas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0057__paragraph__L119">
+        <source>It can seem intimidating when you think about how bacteria are everywhere. Fortunately, most bacteria are harmless to your health. Some bacteria are dangerous because they give off **toxins**, which are poisonous substances. To date, we know of about 100 bacteria that are harmful to people.</source>
+        <target>Puede ser intimidante pensar que las bacterias están en todas partes. Afortunadamente, la mayoría de las bacterias son inofensivas para tu salud. Algunas bacterias son peligrosas porque emiten **toxinas**, que son sustancias venenosas. A la fecha, conocemos alrededor de 100 bacterias que son perjudiciales para las personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0058__paragraph__L121">
+        <source>Strep throat is one of the most common bacterial diseases that teenagers get. Strep bacteria invade the nose and throat, and symptoms of the illness include sore throat, swollen lymph nodes on the sides of the neck, headache, and fever (see figure 1.20). Other common bacterial infections include Lyme disease, bacterial meningitis, and tuberculosis. Most bacterial diseases are treated with antibiotics, a prescription drug that kills the bacteria.</source>
+        <target>La amigdalitis estreptocócica es una de las enfermedades bacterianas más comunes que contraen los adolescentes. Las bacterias estreptocócicas invaden la nariz y la garganta, y los síntomas comunes de la enfermedad incluyen dolor de garganta, inflamación de los ganglios linfáticos a ambos lados del cuello, dolor de cabeza y fiebre (figura 1.20). Otras infecciones bacterianas comunes incluyen la enfermedad de Lyme, la meningitis bacteriana y la tuberculosis. La mayoría de las enfermedades bacterianas se tratan con antibióticos, un medicamento recetado que mata las bacterias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0059__image-alt__L125">
+        <source>Medical illustration showing a side profile of a head and neck with callouts comparing a swollen lymph node to a normal lymph node in the neck area.</source>
+        <target>Ilustración médica que muestra un perfil lateral de la cabeza y el cuello, con leyendas en las que se compara un ganglio linfático inflamado con uno normal en la zona del cuello.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0060__figure-caption__L127">
+        <source>Figure 1.20 Swollen lymph nodes are one symptom of strep throat.</source>
+        <target>Figura 1.20 Los ganglios linfáticos inflamados son uno de los síntomas de la amigdalitis estreptocócica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0061__h3__L131">
+        <source>Viral Infections</source>
+        <target>Infecciones virales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0062__paragraph__L133">
+        <source>Viruses are the smallest of all the invaders and can only multiply within a living cell. Once they&apos;ve entered the cell, viruses take over its reproductive cycle and ultimately cause cell damage or death. As a teenager, the most common viral infections you might encounter include flu and cold, mononucleosis, and conjunctivitis. Viruses can be transmitted in a variety of ways and can attack different systems and organs of the body. A few of the most common viruses are described in figure 1.21.</source>
+        <target>Los virus son los más pequeños de todos los invasores y solo pueden multiplicarse dentro de una célula viva. Una vez que ingresan a la célula, los virus se adueñan de su ciclo reproductivo y en última instancia pueden causar daño celular o la muerte. Como adolescente, las infecciones virales más comunes que puedes encontrar incluyen la gripe y el resfriado, la mononucleosis y la conjuntivitis. Los virus se pueden transmitir de una variedad de formas y pueden atacar diferentes sistemas y órganos del cuerpo. En la figura 1.21 se describen algunos de los virus más comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0063__image-alt__L137">
+        <source>Table describing six types of viral infections. Respiratory — viruses that attack the nasal passage, throat, and lungs; common symptoms include runny nose, cough, sneeze, fever, and achiness; examples include the flu, the common cold, and SARS; typically spread by airborne transmission. Neurologic — viruses that attack the nervous system; common symptoms include fever, confusion, seizures, and coordination problems; examples include polio, meningitis, and rabies; spread by host contamination or direct contact. Digestive — viruses that attack the stomach and intestines; common symptoms include diarrhea, vomiting, and nausea; examples include norovirus and rotavirus; typically spread by host contamination (food). Skin — viruses that attack the skin&apos;s outer or deeper layers; common symptoms include a rash or skin sores; examples include measles, rubella, and smallpox as well as warts and herpes; spread through all forms of transmission. Hepatic — viruses that attack the liver; may not have symptoms or may show fatigue, jaundice, and weight loss; examples include all forms of hepatitis; spread through direct contact. Circulatory — viruses that attack the circulatory system; common symptoms include high fever, internal bleeding, and weakness; examples include Ebola and yellow fever; spread by host contamination or direct contact.</source>
+        <target>Tabla en la que se describen seis tipos de infecciones virales. Respiratorios: virus que atacan los conductos nasales, la garganta y los pulmones, los síntomas comunes incluyen secreción nasal, tos, estornudos, fiebre y dolor, los ejemplos incluyen la gripe, el resfriado común y el SARS, normalmente se propagan por transmisión aérea Neurológicos: virus que atacan el sistema nervioso, los síntomas comunes incluyen fiebre, confusión, convulsiones y problemas de coordinación, los ejemplos incluyen polio, meningitis y rabia, se propagan por contaminación de un huésped o por contacto directo. Digestivos: virus que atacan el estómago y los intestinos, los síntomas comunes incluyen diarrea, vómitos y náuseas, los ejemplos incluyen el norovirus y el rotavirus, normalmente se propagan por contaminación de un huésped (alimentos). Piel: virus que atacan las capas exteriores o más profundas de la piel, los síntomas comunes incluyen sarpullido o llagas en la piel, los ejemplos incluyen sarampión, rubeola y viruela, además de verrugas y herpes, se propagan a través de todas las formas de transmisión. Hepáticos: virus que atacan el hígado, pueden no presentar síntomas o pueden presentarse fatiga, ictericia y pérdida de peso, los ejemplos incluyen todas las formas de hepatitis, se propagan a través de contacto directo. Circulatorios: virus que atacan el sistema circulatorio, los síntomas comunes incluyen fiebre alta, hemorragia interna y debilidad, los ejemplos incluyen Ébola y fiebre amarilla, se propagan por contaminación de un huésped o por contacto directo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0064__figure-caption__L139">
+        <source>Figure 1.21 Some common types of viral infections.</source>
+        <target>Figura 1.21 Algunos tipos comunes de infecciones virales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0065__paragraph__L145">
+        <source>The influenza virus, or flu, is a common viral infection that attacks the upper respiratory system. You can catch the flu by breathing in airborne droplets containing the virus or by coming in contact with a contaminated surface. Symptoms of the flu include a high fever, sore throat, headache, and cough. A serious case of the flu can be dangerous, especially for infants and older adults. Flu accounts for as many as 30,000 annual deaths in the United States. In recent years, flu vaccinations have become more common because they may keep you from getting the flu or prevent you from getting a serious case of it.</source>
+        <target>El virus de la influenza, o gripe, es una infección viral común que ataca el sistema respiratorio superior. Puedes contraer gripe si inhalas gotas transmitidas por el aire que contienen el virus, o si entras en contacto con una superficie contaminada. Los síntomas de la gripe incluyen fiebre alta, dolor de garganta, dolor de cabeza y tos. Un caso grave de gripe puede ser peligroso, especialmente en bebés y en adultos mayores. La gripe es responsable de hasta 30 000 muertes anuales en los Estados Unidos. En años recientes, las vacunas antigripales se han vuelto más comunes ya que pueden evitar que contraigas gripe o prevenir que contraigas un caso grave.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0066__paragraph__L147">
+        <source>Many people confuse a cold with the flu. Most colds last only three to seven days, as opposed to a flu, which may last 10 days or more. Despite a high number of over-the-counter remedies available, there is no cure for the common cold. In fact, viral infections of all types have no known cure. The best way to treat a cold or the flu is to rest, eat a well-balanced diet, and drink plenty of fluids. Over-the-counter and prescription medications can help ease the discomfort that symptoms of flu and colds cause.</source>
+        <target>Muchas personas confunden un resfriado con una gripe. La mayoría de los resfriados solo duran entre tres y siete días, a diferencia de la gripe, que puede durar 10 días o más. A pesar de la gran cantidad de medicamentos de venta libre disponibles, no hay cura para el resfriado común. De hecho, las infecciones virales de todo tipo no tienen cura conocida. La mejor manera de tratar un resfriado o la gripe es descansar, alimentarse con una dieta bien equilibrada y beber mucho líquido. Los medicamentos de venta libre y los recetados pueden ayudar a aliviar el malestar que causan los síntomas de la gripe y los resfriados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0067__h3__L151">
+        <source>Global Pandemics</source>
+        <target>Pandemias globales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0068__paragraph__L153">
+        <source>Any disease that exists widely over an entire country or is widespread throughout the world is considered to be a pandemic. In December 2019, a novel (new) form of human coronavirus, later named COVID-19, emerged across the globe. The virus, transmitted via airborne transmission, became a global pandemic in just a matter of months. COVID-19 is considered highly contagious. Symptoms of the virus may include fever, persistent cough, difficulty breathing, chills, muscle pain, sore throat, and loss of senses such as taste and smell. Many people who contract the virus do not show any symptoms and are considered asymptomatic.</source>
+        <target>Cualquier enfermedad que esté difundida ampliamente en todo un país o se extienda por todo el mundo se considera una pandemia. En diciembre de 2019 surgió en todo el mundo una forma nueva de coronavirus humano, luego llamado COVID-19. El virus, de transmisión aérea, se transformó en una pandemia global en cuestión de meses. El COVID-19 se considera altamente contagioso. Los síntomas del virus pueden incluir fiebre, tos persistente, dificultad para respirar, escalofríos, dolor muscular, dolor de garganta y pérdida de sentidos como el gusto y el olfato. Muchas personas que contraen el virus no presentan síntomas y se los considera asintomáticos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0069__paragraph__L155">
+        <source>COVID-19 can cause severe respiratory distress and can be deadly. Populations at greatest risk for developing severe symptoms of or dying from COVID-19 include older people and others who have compromised immune systems or other underlying medical conditions, such as diabetes, asthma, or high blood pressure. Vaccinations have been developed to help prevent the spread and resurgence of COVID-19. Similar to the influenza virus, COVID-19 has also mutated over time, creating the need for developing new and updated vaccinations and continuing certain precautions to help reduce the spread.</source>
+        <target>El COVID-19 puede causar una dificultad respiratoria severa y puede ser mortal. Las poblaciones con mayor riesgo de desarrollar síntomas graves o de morir a causa del COVID-19 incluyen personas mayores y otras que tienen el sistema inmunológico comprometido u otras afecciones médicas subyacentes, como diabetes, asma o presión arterial alta. Se han desarrollado vacunas para ayudar a prevenir la propagación y el resurgimiento del COVID-19. De manera similar al virus de la influenza, el COVID-19 también ha mutado con el tiempo y ha creado la necesidad de desarrollar vacunas nuevas y actualizadas y de seguir manteniendo ciertas precauciones para ayudar a reducir la propagación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0070__paragraph__L161">
+        <source>Mononucleosis, or mono, is another very common virus. It is sometimes referred to as *the kissing disease* because it can spread through saliva. You can also get mono by sharing lip gloss, toothbrushes, and beverages with infected people. Symptoms include sore throat (often on one side of the throat), fever, swollen lymph glands, loss of appetite, and fatigue. It is also possible to have no symptoms when you have mono. If you think you might have mono, see a medical professional.</source>
+        <target>La mononucleosis, o mono, es otro virus muy común. Algunas veces se la conoce como la *enfermedad del beso* porque se puede propagar a través de la saliva. También puedes adquirir mono si compartes brillo labial, cepillos de dientes y bebidas con personas infectadas. Los síntomas incluyen dolor de garganta (frecuentemente en un lado de la garganta), fiebre, inflamación de los ganglios linfáticos, pérdida de apetito y fatiga. También es posible no tener ningún síntoma cuando padeces de mono. Si crees que puedes tener mono, consulta a un profesional médico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0071__paragraph__L165">
+        <source>Conjunctivitis, also called *pink eye*, is a viral or bacterial infection of the eye (see figure 1.22). The eye becomes very itchy and gets a pink or red appearance when tissue covering the eye gets infected and swollen. In most cases, treatment for pink eye involves antibiotic eye drops. Conjunctivitis is a highly transmissible virus, so it&apos;s important not to touch your eye. Otherwise, the virus could be on your hand when you touch other people or surfaces. It could even spread to your other eye!</source>
+        <target>La conjuntivitis, también conocida como *ojo rosado*, es una infección viral o bacteriana del ojo (figura 1.22). Causa picazón en el ojo, que adquiere una apariencia rosada o roja cuando el tejido que cubre el ojo se infecta y se inflama. En la mayoría de los casos, el tratamiento para la conjuntivitis incluye gotas oculares antibióticas. La conjuntivitis es un virus altamente transmisible, así que es importante no tocarte el ojo. De otra manera, el virus puede estar en tu mano cuando tocas a otras personas o superficies. ¡Incluso puede propagarse a tu otro ojo!</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0072__image-alt__L169">
+        <source>Close-up photograph of an eye showing the redness and irritation characteristic of conjunctivitis (pink eye).</source>
+        <target>Fotografía en primer plano de un ojo en la que se aprecia el enrojecimiento y la irritación característicos de la conjuntivitis (ojo rosado).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0073__figure-caption__L171">
+        <source>Figure 1.22 Conjunctivitis, also called pink eye, is a viral or bacterial infection of the eye.</source>
+        <target>Figura 1.22 La conjuntivitis, también conocida como *ojo rosado*, es una infección viral o bacteriana del ojo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0074__h3__L177">
+        <source>Fungal Infections</source>
+        <target>Infecciones micóticas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0075__paragraph__L179">
+        <source>**Fungi** are single- or multicelled, plantlike organisms that thrive in warm, humid environments. Yeasts, molds, and mushrooms are examples of fungi. About half of all known fungi are dangerous to humans. The most typical ways a fungus can cause infection is by landing directly on the skin (surface infection) or by being inhaled into the lungs (internal infection). It also can be ingested if moldy food is eaten. A fungus attacks the body by releasing enzymes that digest or dissolve your cells.</source>
+        <target>Los **hongos** son organismos unicelulares o pluricelulares similares a las plantas que se desarrollan en ambientes cálidos y húmedos. Las levaduras, el moho y las setas son ejemplos de hongos. Casi la mitad de todos los hongos conocidos son peligrosos para el ser humano. Las formas más comunes en las que un hongo puede causar una infección son cuando aterriza directamente en la piel (infección superficial) o se inhala a los pulmones (infección interna). También se puede ingerir si se comen alimentos con moho. Un hongo ataca al organismo al liberar enzimas que digieren o disuelven tus células.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0076__paragraph__L181">
+        <source>Athlete&apos;s foot is an example of a commonly known fungal infection (see figure 1.23). It begins like other fungal infections when a small amount of the fungus lands on the skin and multiplies in the warm, moist environment of the sock and shoe. You are more likely to get athlete&apos;s foot if you wear closed-toed shoes, sweat often, have wet feet for long periods of time, or get a nail or skin infection on the foot. To prevent athlete&apos;s foot, be sure to change shoes and socks often, allow shoes to dry and air out, and wash and dry your feet thoroughly every day. It is also a good idea not to share shoes or socks with others.</source>
+        <target>El pie de atleta es un ejemplo de una infección micótica comúnmente conocida (figura 1.23). Comienza como cualquier otra infección micótica, cuando una pequeña cantidad de hongos se depositan sobre la piel y se multiplican en el ambiente cálido y húmedo de la media y el zapato. Es más probable que contraigas pie de atleta o que contraigas una infección en las uñas o en la piel del pie si usas calzado cerrado, transpiras a menudo y tienes los pies mojados durante mucho tiempo. Para prevenir el pie de atleta, asegúrate de cambiar las medias y el calzado con frecuencia, permite que el calzado se seque y se ventile, y lávate y sécate los pies minuciosamente todos los días. También es aconsejable no compartir medias ni zapatos con otras personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0077__h3__L185">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0078__paragraph__L187">
+        <source>Wash your feet when you are in the shower and bring a clean pair of socks to wear after participating in sports or other physical activities at school.</source>
+        <target>Lávate los pies cuando estés en la ducha y trae un par de medias limpio para usar después de practicar un deporte o de participar en otra actividad física en la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0079__image-alt__L193">
+        <source>Close-up photograph of toes showing the cracked, dry, irritated skin characteristic of athlete&apos;s foot fungal infection.</source>
+        <target>Fotografía en primer plano de los dedos de los pies en la que se aprecia la piel agrietada, seca e irritada, característica de la infección fúngica conocida como pie de atleta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0080__figure-caption__L195">
+        <source>Figure 1.23 Athlete&apos;s foot is an example of a commonly known fungal infection.</source>
+        <target>Figura 1.23 El pie de atleta es un ejemplo de una infección micótica comúnmente conocida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0081__h3__L201">
+        <source>Disease Risks of Getting a Tattoo</source>
+        <target>Los riesgos de enfermedad al hacerse un tatuaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0082__paragraph__L203">
+        <source>Tattoos are popular among teenagers and adults. It is estimated that 38 percent of adults in the United States have one or more tattoos. The process of getting a tattoo involves breaking the skin with a needle and injecting small amounts of ink under the skin. This means that you will bleed and are at risk for getting an infection like hepatitis, or for having a reaction to toxic substances in the ink. If you choose to get a tattoo in the future, keep a few things in mind and see a medical professional if you experience any rash, swelling, or draining of pus.</source>
+        <target>Los tatuajes son populares entre adolescentes y adultos. Se estima que el 38 por ciento de los adultos en los Estados Unidos tiene uno o más tatuajes. El proceso de hacerse un tatuaje implica perforar la piel con una aguja e inyectar pequeñas cantidades de tinta bajo la piel. Esto significa que sangrarás y estarás en riesgo de contraer una infección como la hepatitis, o de tener una reacción a sustancias tóxicas en la tinta. Si decides hacerte un tatuaje en el futuro, debes tener en cuenta ciertas cosas y consultar a un médico si experimentas algún sarpullido, inflamación o drenaje de pus.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0083__list-item__L205">
+        <source>Take a parent or guardian with you if you are under 18.</source>
+        <target>Lleva a uno de tus padres o a tu tutor contigo si eres menor de 18 años.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0084__list-item__L206">
+        <source>Only go to a tattoo business that is approved and registered by your local government and where the tattoo artists are licensed.</source>
+        <target>Solo acude a un negocio de tatuajes aprobado y registrado por tu gobierno local y donde los tatuadores tengan licencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0085__list-item__L207">
+        <source>Inspect the facility for general cleanliness, including signs of blood spatter or sloppy equipment handling.</source>
+        <target>Revisa la limpieza de las instalaciones, incluidas señales de salpicaduras de sangre o manejo descuidado de los equipos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0086__list-item__L208">
+        <source>Ask where the ink is from and ask to see the bottle of ink that will be used. Ink should be specific for tattoo use. Ask if anyone has reported reactions to the ink the artist is using and ask the artist if they have used the ink on themselves.</source>
+        <target>Pregunta de dónde proviene la tinta y pide ver el frasco que se usará. La tinta debe ser específica para uso en tatuajes. Pregunta si alguien ha denunciado alguna reacción a la tinta que usa el profesional y pregúntale al artista si alguna vez ha usado esa tinta para tatuarse él mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0087__list-item__L209">
+        <source>Seek out a tattoo business that uses one-time use kits (single-use needles and supplies). Look for a proper sharps container to see whether needles are being properly disposed of.</source>
+        <target>Busca un negocio de tatuajes que use kits descartables (agujas e insumos de un solo uso). Fíjate si tienen un contenedor adecuado para objetos filosos, para ver si las agujas se descartan adecuadamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0088__list-item__L210">
+        <source>Make sure the tattoo artist uses sterile gloves at all times.</source>
+        <target>Asegúrate de que el tatuador use guantes estériles en todo momento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0089__image-alt__L214">
+        <source>Close-up photograph of gloved hands performing a tattoo procedure.</source>
+        <target>Fotografía en primer plano de unas manos con guantes realizando un tatuaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0090__h3__L222">
+        <source>Caring for Body Piercings</source>
+        <target>Cuidados del piercing corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0091__paragraph__L224">
+        <source>Like tattoos, body piercings are also popular. Ear piercing has a long history of being socially acceptable, and other body piercings, such as tongue, nose, and navel (belly button), are becoming more common. Piercings take time to heal and can produce potentially dangerous complications. For example, a navel piercing can take up to nine months to heal and can result in infection and scar tissue. Some piercings around the eyes and nose can also cause nerve damage, and a tongue piercing that becomes swollen can interfere with breathing. It is important to keep a new body piercing clean by avoiding hot tubs, rivers, lakes, and other bodies of water while the piercing is healing. Always avoid picking at or rubbing a new piercing, and be sure to wash your hands before cleaning the area. The site should be cleaned at least twice a day using saline (salt water).</source>
+        <target>Al igual que los tatuajes, el piercing corporal también es popular. La perforación de las orejas tiene un largo historial de aceptación social, y otras perforaciones corporales, como en la lengua, la nariz y el ombligo se están volviendo cada vez más comunes. Las perforaciones tardan en cicatrizar y pueden producir complicaciones potencialmente peligrosas. Por ejemplo, una perforación del ombligo puede tardar hasta nueve meses en cicatrizar y puede resultar en una infección y cicatriz. Algunas perforaciones en la zona de los ojos y la nariz también pueden causar lesiones nerviosas, y las perforaciones en la lengua que se inflaman pueden interferir con la respiración. Para mantener limpia una perforación corporal nueva mientras se está curando, es importante evitar baños de inmersión en agua caliente, en ríos, lagos y otras masas de agua. Siempre debes evitar friccionar o quitar la piel de perforaciones nuevas, y asegúrate de lavarte las manos antes de limpiar la zona. Debes limpiar la zona al menos dos veces por día con solución salina (agua salada).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0092__h3__L228">
+        <source>Protozoan Infections</source>
+        <target>Infecciones protozoarias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0093__paragraph__L230">
+        <source>A **protozoan** is a large single-celled organism that moves through your body in search of food. It attacks by releasing enzymes or toxins that destroy or damage cells. Malaria is a protozoan that attacks the red blood cells. Malaria is transmitted by mosquitoes and is common in parts of Africa and many tropical locations. In the late 1940s and early 1950s, malaria-carrying mosquitoes were eliminated in the United States. Cases of malaria are rare in the United States today and are typically seen only in people who have traveled to a country with a malaria outbreak.</source>
+        <target>Un **protozoario** es un organismo grande unicelular que recorre tu cuerpo en busca de alimento. Ataca liberando enzimas o toxinas que destruyen o dañan las células. La malaria es un protozoario que ataca los glóbulos rojos. La malaria se transmite a través del mosquito y es frecuente en algunas regiones de África y en muchos lugares tropicales. Hacia fines de la década del 40 y comienzos de la década del 50, los mosquitos portadores de malaria fueron erradicados de los Estados Unidos. Los casos de malaria son infrecuentes hoy en día en los Estados Unidos y generalmente solo aparecen entre personas que han viajado a países donde hay un brote de malaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0094__h3__L232">
+        <source>Other Types of Pathogens</source>
+        <target>Otros tipos de patógenos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0095__paragraph__L234">
+        <source>Infectious diseases can also be caused by lice, mites, and some worms. For example, the trichina worm lives in the muscle tissue of pigs and some other animals. If a person consumes meat from these animals that is not properly cooked, the worm can invade the person&apos;s body. The best prevention against pathogens in food and meat products is to ensure that all food is properly handled (cleaned, separated, and stored safely) and that meat is fully cooked at appropriate temperatures.</source>
+        <target>Las enfermedades infecciosas también pueden ser causadas por piojos, ácaros y algunos gusanos. Por ejemplo, el gusano de la triquina vive en el tejido muscular de los cerdos y otros animales. Si una persona consume carne de estos animales que no está correctamente cocida, el gusano puede invadir su cuerpo. La mejor protección contra patógenos en los alimentos y en los productos cárnicos es asegurarse de que todos los alimentos se manipulen adecuadamente (se deben limpiar, separar y almacenar de manera segura), y que la carne esté bien cocida a temperaturas adecuadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0096__h2__L236">
+        <source>Vector-Borne Illnesses</source>
+        <target>Enfermedades transmitidas por vectores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0097__paragraph__L238">
+        <source>Vector-borne illnesses are caused by hosts like mosquitoes, ticks, and fleas that spread pathogens. Where you live determines which vector-borne disease may be most prevalent in your area. Throughout the United States, the most common mosquito-borne diseases are the West Nile virus and malaria; the most common tickborne diseases are spotted fever rickettsiosis and Lyme disease.</source>
+        <target>Las enfermedades transmitidas por vectores son provocadas por huéspedes como mosquitos, garrapatas y pulgas que propagan agentes patógenos. El lugar donde vives determina qué enfermedad transmitida por vectores es la más prevalente en tu área. En los Estados Unidos, las enfermedades más comunes transmitidas por mosquitos son el virus del Nilo Occidental y la malaria; las enfermedades más comunes transmitidas por garrapatas son la fiebre maculosa de las Montañas Rocosas y la enfermedad de Lyme.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0098__paragraph__L240">
+        <source>Some vector-borne illnesses cause long-term symptoms and can be passed from mother to fetus. To protect yourself, wear long-sleeved shirts and pants, use an EPA-registered insect repellant containing DEET, stay out of tall grasses and bushes, and check your skin and scalp after being outside. Symptoms of vector-borne illnesses vary but may include fever, chills, headache, skin rash, nausea, difficulty breathing, racing heartbeat, vomiting, and swelling of lips, tongue, or face.</source>
+        <target>Algunas enfermedades transmitidas por vectores pueden provocar síntomas de larga duración y pueden transmitirse de la madre al feto. Para protegerte, usa camisas de manga larga y pantalones, un repelente de insectos certificado por la EPA que contenga DEET, mantente alejado de pastos y arbustos altos y revisa tu piel y tu cuero cabelludo después de haber estado al aire libre. Los síntomas de las enfermedades transmitidas por vectores varían, pero pueden incluir fiebre, escalofríos, dolor de cabeza, erupción cutánea, náuseas, dificultad para respirar, taquicardia, vómitos e hinchazón en los labios, la lengua o el rostro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0099__paragraph__L242">
+        <source>Always clean any bite with soap and water and rub the area with alcohol. Carefully remove ticks with tweezers. Always see a physician if you show symptoms like rash, swelling, vomiting, or other signs of communicable disease.</source>
+        <target>Limpia siempre cualquier picadura con agua y jabón y frota la zona con alcohol. Retira cuidadosamente las garrapatas con pinzas. Si tienes síntomas como erupción, hinchazón, vómitos u otros signos de enfermedad transmisible, siempre debes consultar al médico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0100__h3__L248">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0101__paragraph__L250">
+        <source>Sometimes we need to defend what we know is right and what we know will keep those around us healthy. You may not want to miss out on a practice or game or a lunch date with friends if you are sick, but avoiding these activities until you are healthy again is the right choice to make for everyone&apos;s health — including your own. One of the best ways to defend or promote (i.e., advocate for) something is to be assertive.</source>
+        <target>Algunas veces debemos defender lo que sabemos que está bien y lo que sabemos que mantendrá saludables a los que nos rodean. Tal vez no quieras perderte una práctica o un partido o una cita para almorzar con amigos si estás enfermo, pero evitar esas actividades hasta que estés sano nuevamente es la decisión acertada en favor de la salud de todos, incluida la tuya. Una de las mejores maneras de defender o promover (es decir, abogar por) algo es ser asertivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0102__paragraph__L252">
+        <source>Being assertive can boost your self-esteem and earn the respect of others, but it takes practice. To gain others&apos; confidence in your mission relies on your ability to be mindful of other people&apos;s points of view and feelings as well as to respect their opinions, which may differ from yours. When you feel passionate about something, it&apos;s important to avoid becoming aggressive. Aggression communicates to others that you&apos;re being unreasonable and inconsiderate. In other words, whatever you&apos;re advocating for, you will not win over anyone through brute force. Being assertive in a nonhostile way is easier for some than it is for others. Luckily we can all strive to learn or improve our assertiveness skills. You can use the communication skills to help with assertive communication, especially *I* messages and refusal skills.</source>
+        <target>Ser asertivo también puede aumentar tu autoestima y ganarte el respeto de los demás, pero requiere práctica. Ganarte la confianza de los demás en tu misión depende de tu capacidad de tener en cuenta los puntos de vista y sentimientos de los demás y de respetar sus opiniones, que pueden diferir de las tuyas. Cuando te sientes apasionado por algo, es importante evitar ser agresivo. La agresión transmite a los demás que eres poco razonable y desconsiderado. En otras palabras, cualquier cosa que estés promoviendo no logrará adhesiones a través de la fuerza bruta. Ser asertivo de manera no hostil es más fácil para algunas personas que para otras. Afortunadamente todos podemos esforzarnos por aprender o mejorar nuestras habilidades asertivas. Puedes usar las habilidades de comunicación para ayudar con la comunicación asertiva, especialmente los mensajes* *en primera persona y las habilidades de rechazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0103__paragraph__L254">
+        <source>Think of a time when you had to defend your choices about your own health. For example, perhaps you chose to miss out on something you wanted to do, or maybe there was a time when, you now realize, you should have been making better, more careful decisions. Write a short script that demonstrates how to use assertive communication to express yourself in that scenario.</source>
+        <target>Piensa en una oportunidad en que tuviste que defender tus elecciones sobre tu propia salud. Por ejemplo, tal vez decidiste dejar de hacer algo que querías, o tal vez hubo una vez en que, ahora te das cuenta, debiste haber tomado decisiones mejores y más cuidadosas. Escribe un relato breve que demuestre cómo usar la comunicación asertiva para expresarte en esa situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0104__paragraph__L256">
+        <source>**Tips for Communicating Assertively**</source>
+        <target>**Consejos para comunicarte de manera asertiva**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0105__list-item__L258">
+        <source>**Use *I* statements.** *I* statements use the word &quot;I&quot; instead of &quot;you&quot; or &quot;them.&quot; *I* statements speak from your personal point of view. If you refer to yourself, others won&apos;t think you are blaming them for something. For example, instead of saying &quot;You are so impatient; just wait a second,&quot; you could say &quot;I really would like to stop and wash my hands. I&apos;ll only be a minute.&quot;</source>
+        <target>**Exprésate en primera persona.** Las expresiones en primera persona usan la palabra “yo” en lugar de “tu” o “ellos”. Las expresiones en primera persona hablan desde tu punto de vista personal. Si te refieres a ti mismo, los demás no pensarán que los estás culpando de algo. Por ejemplo, en lugar de decir “Eres muy impaciente; espera un segundo”, podrías decir “Realmente quiero parar y lavarme las manos. Demoraré solo un minuto”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0106__list-item__L259">
+        <source>**Practice saying no.** Be direct but also polite. Consider saying something like &quot;No, I can&apos;t do that.&quot;</source>
+        <target>**Practica decir que no.** Sé directo pero amable. Considera decir algo como “No, no puedo hacer eso”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0107__list-item__L260">
+        <source>**Practice what you want to say.** Communicating something difficult or uncomfortable is much easier when you have practiced it first.</source>
+        <target>**Practica lo que quieres decir.** Comunicar algo difícil o incómodo es mucho más fácil cuando lo has practicado primero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0108__list-item__L261">
+        <source>**Engage in active listening and empathy.** Demonstrating interest in and understanding of another person&apos;s point of view can help them to do the same when listening to you.</source>
+        <target>**Utiliza la escucha activa y la empatía.** Demostrar interés y comprender el punto de vista de los demás puede ayudarlos a hacer lo mismo cuando te escuchan a ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0109__list-item__L262">
+        <source>**Watch your body language.** You want to stand upright and appear strong without pointing your finger or leaning into someone. Try to keep yourself from making an angry or frustrated face.</source>
+        <target>**Presta atención a tu lenguaje corporal.** Debes pararte derecho y mostrarte fuerte, sin apuntar con el dedo o inclinarte sobre alguien. Trata de evitar poner cara de enfadado o de frustrado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0110__list-item__L263">
+        <source>**Check your emotions.** Being angry or frustrated can get in the way of being assertive. If a situation makes you feel angry, wait before you discuss it if you can. If you do feel angry when trying to be assertive, take deep breaths and take a short pause before talking. Always remember to think about how the other person might be feeling.</source>
+        <target>**Controla tus emociones.** Estar enfadado o frustrado puede impedirte ser asertivo. Si una situación te hace sentir enfadado, si puedes espera antes de discutirla. Si efectivamente te sientes enfadado cuando intentas ser asertivo, respira profundamente y realiza una breve pausa antes de hablar. Recuerda siempre tener en cuenta lo que puede estar sintiendo la otra persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0111__h3__L269">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0112__paragraph__L271">
+        <source>In this chapter, you focused on interpersonal communication. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>En este capítulo te centraste en la comunicación interpersonal. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0113__paragraph__L275">
+        <source>How do you think you are influenced by technology when it comes to making decisions about your health? If you aren&apos;t feeling well, do you or other people you know ever research symptoms online and use the information to decide what to do? Do you think using technology like this would help you stay healthier or make it harder to be healthy? Identify two to four ways technology influences your health. Explain how those influences could be beneficial or how they may be harmful. Identify ways you could use or change the influences to improve your health.</source>
+        <target>¿Cómo consideras que estás influenciado por la tecnología a la hora de tomar decisiones sobre tu salud? Si no te sientes bien, ¿tú o alguna persona que conoces alguna vez investigan los síntomas en Internet y usan la información para decidir qué hacer? ¿Crees que usar la tecnología de esta manera puede ayudarte a estar más sano o te lo hará más difícil? Identifica dos a cuatro maneras en que la tecnología influye en tu salud. Explica cómo esas influencias podrían ser beneficiosas o cómo pueden ser perjudiciales. Identifica maneras en las que podrías usar o cambiar las influencias para mejorar tu salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0114__paragraph__L279">
+        <source>Liam noticed his sore throat was worsening and his cough becoming more frequent, but he didn&apos;t say anything to anyone. The esports team he belonged to was playing in a big tournament over the weekend, and he didn&apos;t want to miss it. Liam was uncertain about what to do. Using the steps to a healthy decision, help Liam arrive at making a conscientious decision about what he should do. Write out each step in the process and identify the potential outcomes of the decision you make.</source>
+        <target>Liam notó que su dolor de garganta empeoraba y su tos era más frecuente, pero no le dijo nada a nadie. El equipo de deportes electrónicos al que pertenecía iba a participar de un torneo importante durante el fin de semana, y no quería perdérselo. Liam no sabía qué hacer. A través de los pasos para una decisión saludable, ayuda a Liam a tomar una decisión concienzuda sobre lo que debería hacer. Escribe cada paso del proceso e identifica los posibles resultados de la decisión que tomes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0115__paragraph__L283">
+        <source>Set a short-term SMART goal that will help you avoid getting a communicable disease. Write your goal using the SMART format.</source>
+        <target>Establece una meta SMART de corto plazo que te ayude a evitar contraer una enfermedad transmisible. Escribe tu meta con el formato SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0116__paragraph__L287">
+        <source>Conduct research on the vector-borne illnesses in your area. On your phone, download pictures of the mosquitoes and ticks that may bite you. Make a list of resources you can use to protect yourself from being bitten. Create another list of the symptoms you should look for in the event you or someone else is bitten. Be sure to include treatment items in your hiking or camping gear.</source>
+        <target>Investiga acerca de las enfermedades transmitidas por vectores en tu área. Descarga en tu teléfono imágenes de los mosquitos y garrapatas que podrían picarte. Elabora una lista de los recursos que puedes usar para protegerte de picaduras. Elabora otra lista de los síntomas a los que debes prestar atención en caso de que tú o alguna otra persona sufran una picadura. Asegúrate de incluir elementos para tratar picaduras en tu equipo de senderismo o acampada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">287</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0117__h2__L293">
+        <source>Lesson Review: Communicable Diseases</source>
+        <target>Revisión de la lección: Enfermedades transmisibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0118__h3__L295">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0119__list-item__L297">
+        <source>Pathogens such as bacteria, viruses, fungi, and protozoa cause communicable diseases.</source>
+        <target>Los patógenos como bacterias, virus, hongos y protozoos causan enfermedades transmisibles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">297</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0120__list-item__L298">
+        <source>Communicable diseases are transmitted in different ways, including direct and indirect contact, airborne transmission, and contact with a host carrier like a mosquito.</source>
+        <target>Las enfermedades transmisibles se transmiten de diferentes maneras, incluido el contacto directo e indirecto, la transmisión aérea y el contacto con un huésped portador como un mosquito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">298</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0121__list-item__L299">
+        <source>Preventive measures that help reduce transmission of communicable diseases include washing hands with soap and warm water, covering your nose and mouth with a tissue or your arm instead of your hands when sneezing, and getting vaccinated.</source>
+        <target>Las medidas preventivas que ayudan a reducir la transmisión de enfermedades transmisibles incluyen lavarte las manos con jabón y agua tibia, cubrirte la nariz y la boca con un pañuelo de papel o con el brazo en lugar de con las manos al estornudar, y vacunarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0122__list-item__L300">
+        <source>One of the most important things you can do to stay healthy is to wash your hands regularly.</source>
+        <target>Una de las cosas más importantes que puedes hacer para mantenerte sano es lavarte las manos con regularidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">300</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0123__h3__L302">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">302</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0124__list-item__L304">
+        <source>A disease that spreads from one person to another is called a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ disease.</source>
+        <target>Una enfermedad que se propaga de una persona a otra se llama una enfermedad \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0125__list-item__L305">
+        <source>Communicable diseases are spread by \_\_\_\_\_\_\_\_\_\_\_\_\_\_ transmission when someone sneezes or coughs without covering their nose and mouth.</source>
+        <target>Las enfermedades transmisibles se propagan mediante transmisión \_\_\_\_\_\_\_\_\_\_\_\_\__ cuando una persona estornuda o tose sin cubrirse la nariz y la boca.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">305</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0126__list-item__L306">
+        <source>When nurses wear gowns, masks, and gloves, they are using \_\_\_\_\_\_\_\_\_\_\_\_\_\_ to help prevent the direct spread of disease.</source>
+        <target>Cuando los enfermeros usan batas, mascarillas y guantes, están usando \_\_\_\_\_\_\_\_\_\_\_\_\__ para ayudar a impedir la propagación directa de la enfermedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0127__list-item__L307">
+        <source>Some bacteria can give off poisonous substances known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Algunas bacterias pueden emitir sustancias venenosas conocidas como \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">307</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0128__list-item__L308">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ of conjunctivitis includes an itchy, red eye.</source>
+        <target>Los/las \_\_\_\_\_\_\_\_\_\_\_\_\__ de la conjuntivitis incluyen picazón y enrojecimiento del ojo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">308</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0129__list-item__L309">
+        <source>Athlete&apos;s foot is an example of a disease caused by a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El pie de atleta es un ejemplo de una enfermedad causada por un/una \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">309</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0130__list-item__L310">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ illnesses are caused by mosquitoes, ticks, and fleas that spread pathogens.</source>
+        <target>Las enfermedades \_\_\_\_\_\_\_\_\_\_\_\_\__ son provocadas por mosquitos, garrapatas y pulgas que propagan agentes patógenos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">310</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0131__h3__L312">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">312</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0132__paragraph__L314">
+        <source>Have you ever used hand sanitizer? How do hand sanitizers work? Conduct research on the effectiveness of hand sanitizers compared to proper hand washing. Consider your results as well as the convenience and access of both methods. Write a brief set of recommendations for each method that people should follow under different circumstances.</source>
+        <target>¿Alguna vez has usado desinfectante de manos? ¿Cómo funcionan los desinfectantes de manos? Lleva a cabo una investigación sobre la eficacia de los desinfectantes de manos comparados con el correcto lavado de manos. Ten en cuenta tus resultados y también la conveniencia y el acceso de ambos métodos. Escribe un breve conjunto de recomendaciones sobre cada método que las personas deben seguir en diferentes circunstancias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">314</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0133__h3__L316">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">316</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-4__0134__paragraph__L318">
+        <source>Use sticky notes to create reminders about the various ways to prevent infectious disease. Post the sticky notes around your home in areas where infectious diseases are most likely to spread, such as bathrooms, kitchens, and handrails.</source>
+        <target>Usa notas adhesivas para crear recordatorios sobre las diversas maneras de prevenir una enfermedad infecciosa. Pega las notas en tu casa en zonas donde es más probable que se propaguen enfermedades infecciosas, como en los baños, en la cocina y en los pasamanos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-4.md</context>
+          <context context-type="linenumber">318</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,52 @@
+{
+  "lesson": "1.3",
+  "title": "Mi sistema inmunológico",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "patógeno"
+      ],
+      "accepts": [
+        "patogeno"
+      ]
+    },
+    {
+      "answers": [
+        "virus"
+      ]
+    },
+    {
+      "answers": [
+        "bacterias"
+      ]
+    },
+    {
+      "answers": [
+        "bazo"
+      ]
+    },
+    {
+      "answers": [
+        "blancos"
+      ]
+    },
+    {
+      "answers": [
+        "vacuna"
+      ]
+    },
+    {
+      "answers": [
+        "alérgeno"
+      ],
+      "accepts": [
+        "alergeno"
+      ]
+    },
+    {
+      "answers": [
+        "piel"
+      ]
+    }
+  ]
+}

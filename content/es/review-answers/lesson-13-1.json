@@ -1,0 +1,55 @@
+{
+  "lesson": "13.1",
+  "title": "Medicamentos recetados y de venta libre",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "medicina"
+      ]
+    },
+    {
+      "answers": [
+        "de venta libre"
+      ]
+    },
+    {
+      "answers": [
+        "medicamentos recetados"
+      ]
+    },
+    {
+      "answers": [
+        "adicción"
+      ],
+      "accepts": [
+        "adiccion"
+      ]
+    },
+    {
+      "answers": [
+        "FDA"
+      ],
+      "accepts": [
+        "Administración de Alimentos y Medicamentos"
+      ]
+    },
+    {
+      "answers": [
+        "efectos secundarios"
+      ]
+    },
+    {
+      "answers": [
+        "prospecto de medicamento"
+      ],
+      "accepts": [
+        "etiqueta del medicamento"
+      ]
+    },
+    {
+      "answers": [
+        "creatina"
+      ]
+    }
+  ]
+}

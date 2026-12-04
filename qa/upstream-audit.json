@@ -1,0 +1,19 @@
+{
+  "canonicalFilesCompared": 1348,
+  "changedCanonicalFiles": [],
+  "references": [
+    {
+      "project": "live-well-foundshealth-2e",
+      "gitStatusUnchanged": true,
+      "filesCompared": 6537,
+      "changedFiles": []
+    },
+    {
+      "project": "Live-well-comphshealth2E-WR",
+      "gitStatusUnchanged": true,
+      "filesCompared": 193,
+      "changedFiles": []
+    }
+  ],
+  "note": "Compared with pre-build hashes and Git status, including pre-existing changes."
+}

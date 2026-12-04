@@ -1,0 +1,1222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-2-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-2-4__0001__h1__L7">
+        <source>LESSON 2.4: Being a Healthy Consumer</source>
+        <target>LECCIÓN 2.4: Ser un consumidor saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0004__list-item__L15">
+        <source>active ingredient</source>
+        <target>ingrediente activo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0005__list-item__L16">
+        <source>assertive</source>
+        <target>asertivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0006__list-item__L17">
+        <source>consumer</source>
+        <target>consumidor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0007__list-item__L18">
+        <source>health care consumer</source>
+        <target>consumidor de atención médica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0008__list-item__L19">
+        <source>health care system</source>
+        <target>sistema de atención médica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0009__list-item__L20">
+        <source>hospital</source>
+        <target>hospital</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0010__list-item__L21">
+        <source>pharmacy</source>
+        <target>farmacia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0011__list-item__L22">
+        <source>preventive screening</source>
+        <target>análisis preventivos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0012__list-item__L23">
+        <source>self-care</source>
+        <target>autocuidado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0013__h3__L25">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0014__paragraph__L27">
+        <source>You will use health care products and services throughout your life. In order to make choices that are best for you, it is important to understand how to be a healthy consumer.</source>
+        <target>Usarás productos y servicios de atención médica durante toda la vida. Para elegir lo que sea mejor para ti, es importante que entiendas cómo ser un consumidor saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0015__h3__L29">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0016__list-item__L31">
+        <source>Explain how engaging in self-care behaviors can affect long-term health.</source>
+        <target>Explicar cómo implementar conductas de autocuidado puede afectar la salud a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0017__list-item__L32">
+        <source>Identify six things that are part of your medical history.</source>
+        <target>Identificar seis cosas que forman parte de tu historial médico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0018__list-item__L33">
+        <source>Analyze the relationship between having health insurance and access to medical care.</source>
+        <target>Analizar la relación entre tener seguro de salud y el acceso a atención médica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0019__list-item__L34">
+        <source>Demonstrate the use of *I* statements when using assertive communication.</source>
+        <target>Demostrar el uso de expresiones* *en primera persona cuando se usa comunicación asertiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0020__h3__L36">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0021__paragraph__L38">
+        <source>Advocating for Good Medical Care (Self-Awareness)</source>
+        <target>Abogar por una buena atención médica (autoconciencia)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0022__h3__L40">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0023__paragraph__L42">
+        <source>If you experienced a significant injury or were concerned you might have a serious health issue, how confident are you that you know where to go for help? Provide three examples of potential health issues a teenager might face and identify where that person might go for help.</source>
+        <target>Si sufrieras una lesión importante o estuvieras preocupado de tener un problema grave de salud, ¿cuán seguro estás de que sabrías adónde acudir en busca de ayuda? Brinda tres ejemplos de posibles problemas de salud que podría enfrentar un adolescente e identifica adónde podría acudir esa persona en busca de ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0024__h3__L44">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0025__paragraph__L46">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0026__h2__L50">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0027__paragraph__L54">
+        <source>**Mara&apos;s** dad struggled with memory loss and needed her assistance to get seen by the doctor. Mara didn&apos;t know who his doctor was or anything about his insurance. When she asked her dad for this information, he eventually recalled the doctor&apos;s name, but he couldn&apos;t remember anything else about how to reach him. She searched through her dad&apos;s phone and finally found the doctor&apos;s name.</source>
+        <target>El padre de Mara tenía un problema de pérdida de memoria y necesitaba su asistencia para que un médico lo vea. Mara no sabía quién era su médico ni nada sobre su seguro. Cuando le pidió a su padre esta información, él finalmente recordó el nombre del médico, pero no recordaba nada más sobre cómo ponerse en contacto con él. Revisó el teléfono de su padre y finalmente encontró el nombre del médico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0028__paragraph__L56">
+        <source>Upon arriving at the medical facility, the registration associate told Mara&apos;s dad that he needed to present his insurance card in order to be seen. This caused a lot of stress and anxiety for Mara and her dad. Mara had to call her mom and ask if she knew the information or had a copy of the card. Luckily, her mom was able to text a photo of the card which detailed his medical ID number and the type of coverage he had. After providing his proof of insurance, she was handed two long forms and was told to fill out both questionnaires for the doctor to review. Mara didn&apos;t know most of the answers to the questions about her dad&apos;s medical history, so she called both her mom (again) and sister. Between the three of them, they were able to answer most of the questions. Would you know where to find your insurance information in an emergency? Do you know your own medical history and the medical history of your immediate family?</source>
+        <target>Al llegar al centro médico, el empleado de admisiones le dijo al padre de Mara que debía presentar su tarjeta del seguro para que lo atiendan. Esto les provocó mucho estrés y ansiedad a Mara y a su padre. Mara tuvo que llamar a su madre y preguntarle si tenía la información o una copia de la tarjeta. Afortunadamente la madre pudo enviarle una foto de la tarjeta que detallaba su número de identificación médica y el tipo de cobertura. Después de presentar su comprobante del seguro, le dieron dos extensos formularios y le dijeron que completara ambos cuestionarios para que el médico los viera. Mara desconocía la mayoría de las respuestas a las preguntas sobre el historial médico de su padre, así que llamó a su madre, nuevamente, y a su hermana. Entre las tres pudieron responder la mayoría de las preguntas. ¿Sabrías dónde encontrar información de tu seguro en una emergencia? ¿Conoces tu propio historial médico y el historial médico de tu familia cercana?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0029__h2__L60">
+        <source>Managing Your Own Self-Care</source>
+        <target>Manejar tu propio autocuidado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0030__paragraph__L62">
+        <source>Most people don&apos;t run to the hospital or see their doctor every time they sneeze or feel a little sick. A large part of being a good health care consumer is knowing when you need to seek help or when you can engage in **self-care**, which involves all the decisions you make and the actions you take to maintain your health. Self-care includes knowing how to make basic consumer decisions for items like over-the-counter medicines and first aid supplies. It also involves performing regular self-screening for skin, breast, and testicular cancers. Knowing how to access medical care and following medical advice after seeing a health care professional are important parts of your long-term self-care. If you don&apos;t establish good self-care habits, you are likely to become sick more often or to end up with a serious illness.</source>
+        <target>La mayoría de las personas no corre al hospital o ve al médico cada vez que estornuda o se siente un poco enferma. Una gran parte de ser un buen consumidor de atención médica es saber cuándo necesitas buscar ayuda o cuándo puedes practicar el **autocuidado**, que incluye todas las decisiones que tomas y las medidas que adoptas para mantener tu salud. El autocuidado incluye saber cómo tomar decisiones básicas como consumidor sobre artículos como medicamentos de venta libre e insumos de primeros auxilios. También implica realizar autoexámenes periódicos para detectar cánceres de piel, mamas y testículos. Saber cómo acceder a atención médica y seguir los consejos médicos después de ver a un profesional de la salud son partes importantes de tu autocuidado a largo plazo. Si no estableces buenos hábitos de autocuidado, es probable que te enfermes con más frecuencia o que termines contrayendo una enfermedad grave.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0031__h3__L64">
+        <source>Your Medical History</source>
+        <target>Tu historial médico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0032__paragraph__L66">
+        <source>Keeping track of your medical history is crucial for taking care of yourself, being a good health care consumer, and providing the background history necessary for you and your health care team to make informed decisions. In some cases, your medical history can also be the key to solving challenging health problems.</source>
+        <target>Llevar registro de tu historial médico es fundamental para cuidarte, ser un buen consumidor de atención médica y proporcionar los antecedentes necesarios para que tú y tu equipo de atención médica tomen decisiones informadas. En algunos casos, tu historial médico también puede ser la clave para resolver problemas complejos de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0033__paragraph__L68">
+        <source>**Know Your Medical History**</source>
+        <target>**Conoce tu historial médico**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0034__list-item__L70">
+        <source>The name, dose, and reason for taking any medications you have used in the past six months</source>
+        <target>El nombre, dosis y motivo para tomar cualquier medicación que hayas tomado en los últimos seis meses</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0035__list-item__L71">
+        <source>A list of all over-the-counter medicines, vitamins, or supplements you have used in the past six months</source>
+        <target>Un listado de todos los medicamentos de venta libre, vitaminas o suplementos que hayas tomado en los últimos seis meses</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0036__list-item__L72">
+        <source>Any known allergies to medications</source>
+        <target>Cualquier alergia a medicamentos conocida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0037__list-item__L73">
+        <source>All shots (vaccinations) you have had</source>
+        <target>Todas las inyecciones (vacunas) que hayas recibido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0038__list-item__L74">
+        <source>Any past major medical events you have had (such as surgery or hospitalization)</source>
+        <target>Cualquier evento médico importante que hayas tenido (como una cirugía o una internación)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0039__list-item__L75">
+        <source>Your family history of heart disease, cancer, and other diseases (if you know it)</source>
+        <target>Los antecedentes familiares de enfermedad coronaria, cáncer u otras enfermedades (si los conoces)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0040__h3__L77">
+        <source>Routine Medical Screens</source>
+        <target>Exámenes médicos de rutina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0041__paragraph__L79">
+        <source>Getting regular physical exams and medical screenings is one of the most important self-care practices you can have. It is recommended that everyone over two years old see their doctor once a year for a basic exam. In these exams, the doctor will check your vital signs (like heart rate and blood pressure). They will also examine your ears, skin, nails, and eyes. Your height, weight, and reflexes are checked, and laboratory tests of your blood may be ordered. As you get older, additional screenings are necessary to detect diseases such as cancer. **Preventive screening** is a medical test administered to patients to check for early signs of disease. Mammograms and colonoscopy exams are examples of these types of preventive screenings.</source>
+        <target>Hacerte exámenes físicos y revisiones médicas regulares es una de las prácticas más importantes de autocuidado que puedes adoptar. Lo recomendable es que toda persona mayor de dos años vea a su médico una vez por año para realizar exámenes básicos. En estos exámenes el médico controlará tus signos vitales (como el ritmo cardíaco y la presión arterial). También examinará tus oídos, la piel, las uñas y los ojos. Se controla tu peso, altura y reflejos, y podrán pedirte análisis de laboratorio de tu sangre. A medida que creces se requieren exámenes adicionales para detectar enfermedades como el cáncer. Los **análisis preventivos** son pruebas médicas realizadas a pacientes para detectar señales tempranas de enfermedad. Las mamografías y colonoscopías son ejemplos de análisis preventivos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0042__h3__L81">
+        <source>Self-Examinations</source>
+        <target>Autoexámenes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0043__paragraph__L83">
+        <source>Performing regular skin checks (see figure 2.3), such as looking for signs of skin cancer, is an example of a self-examination. Breast self-exams and testicular self-exams are also regular self-examinations you should do. Most self-exams should be done every 30 days. By performing regular self-exams, you can catch changes early, which also leads to early detection of disease. Early detection and treatment of cancers typically result in a better outcome and longer survival.</source>
+        <target>Realizar exámenes periódicos de la piel (figura 2.3), como buscar señales de cáncer de piel, es un ejemplo de autoexamen. Los autoexámenes de mamas y testículos también son controles periódicos que debes realizar. La mayoría de los autoexámenes deben realizarse cada 30 días. Al realizar autoexámenes periódicamente puedes detectar cambios de forma precoz, lo que también conduce a la detección temprana de enfermedades. La detección y tratamiento tempranos del cáncer generalmente resultan en un mejor resultado y una mayor supervivencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0044__h2__L85">
+        <source>Being a Health Care Consumer</source>
+        <target>Ser un consumidor de atención médica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0045__paragraph__L87">
+        <source>A **consumer** is someone who uses a product or service. We are all consumers. When you use medical services, buy a health-related product, select a physician or other medical professional, or go to the dentist, you are being a **health care consumer**. Chances are you haven&apos;t had to make major medical decisions for yourself yet or had to decide who your health care providers will be. Even though you may not engage in very much health care consumerism now, learning basic consumer skills will help you be a healthy consumer later. Understanding health care products and services can also help you collaborate with others to make healthy decisions and can give you confidence to ask for support when needed.</source>
+        <target>Un **consumidor** es alguien que usa un producto o servicio. Todos somos consumidores. Cuando usas servicios médicos, compras un producto relacionado con la salud, eliges un médico u otro profesional de la medicina o vas al dentista, eres un **consumidor de atención médica**. Lo más probable es que todavía no hayas tenido que tomar grandes decisiones médicas por tu cuenta o que no hayas tenido que decidir quiénes serán tus prestadores de atención médica. Si bien tal vez no consumas mucha atención médica en este momento, aprender habilidades básicas de consumo te ayudará a ser un consumidor saludable más adelante. Comprender los productos y servicios de atención médica puede ayudarte también a colaborar con otros para tomar decisiones saludables y puede darte la seguridad para pedir apoyo cuando lo necesites.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0046__h3__L89">
+        <source>Finding Products</source>
+        <target>Encontrar productos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0047__paragraph__L91">
+        <source>Many of the health care products you need can be found in drugstores and in large grocery stores and department stores. Personal care products like shampoo and toothpaste as well as a variety of first aid products are typically available. Many of these stores also have an in-store **pharmacy**, which sells legal prescription and OTC drugs. A pharmacist will answer your questions and help you find the product that is best for your situation.</source>
+        <target>Muchos de los productos para el cuidado de la salud que necesitas los puedes encontrar en droguerías y en grandes tiendas de comestibles y tiendas de departamentos. Normalmente ofrecen productos para el cuidado personal, como champú y pasta dental, además de una variedad de productos de primeros auxilios. Muchas de estas tiendas también tienen una **farmacia** dentro del local, que vende medicamentos legales con receta y de venta libre. Un farmacéutico responderá tus preguntas y te ayudará a encontrar el producto más adecuado para tu situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0048__paragraph__L93">
+        <source>There are also many online retailers and drugstores that can provide the same products. Keep in mind that online sites may use tricks and expensive advertisements to get you to buy their products. Individual testimonials and reviews may be untruthful or inaccurate. Even when shopping online, you should be able to see and use the information from a product label to make a purchasing decision, and you should comparison shop.</source>
+        <target>También existen muchos minoristas y droguerías en línea que pueden ofrecerte los mismos productos. Debes tener presente que los sitios en línea pueden usar trucos y anuncios caros para conseguir que compres sus productos. Los testimonios y reseñas individuales pueden ser falsos o inexactos. Aun cuando compres en línea debes poder ver y usar la información de la etiqueta de un producto para decidir una compra, y debes poder comparar precios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0049__h3__L95">
+        <source>Product Labels</source>
+        <target>Etiquetas de productos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0050__paragraph__L97">
+        <source>Most of us are familiar with the idea of food labels. When you study nutrition, you learn to read food labels and to use them to make good nutrition decisions. Other products such as personal care, sunscreen, insect repellent, and antibiotic creams also have labels that show important information.</source>
+        <target>La mayoría de nosotros estamos familiarizados con la idea de las etiquetas de los alimentos. Cuando estudias nutrición, aprendes a leer etiquetas de alimentos y a usarlas para tomar buenas decisiones nutricionales. Otros productos, como los de cuidado personal, pantallas solares, repelentes de insectos y cremas antibióticas también tienen etiquetas que brindan información importante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0051__paragraph__L99">
+        <source>The label lists the ingredients and how much of each is in the product, the total amount of the product that is in the container, and the recommended dosage or amount to use at one time. With many health-related products, the label also identifies the amount of an active ingredient the product has. The **active ingredient** is the chemical or drug in a product responsible for the desired effect. All of these are important pieces of information. By comparing the amount of active ingredients found in different antibiotic creams, for example, you can figure out which brand has the most active ingredients for the lowest price.</source>
+        <target>La etiqueta detalla los ingredientes y la cantidad de cada uno que contiene el producto, la cantidad total de producto que hay dentro del envase y la dosis o cantidad recomendada para usar cada vez. En muchos productos relacionados con la salud, la etiqueta también identifica la cantidad de ingrediente activo que contiene. El **ingrediente activo** es la sustancia química o fármaco del producto responsable de lograr el efecto deseado. Todos estos datos son importantes. Al comparar la cantidad de ingredientes activos que contienen las diferentes cremas antibióticas, por ejemplo, puedes determinar qué marca contiene más ingredientes activos por menor precio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0052__paragraph__L101">
+        <source>Self-care and health care product labels can also contain a wide variety of other symbols to help you make consumer decisions that line up with your personal values. For example, the leaping bunny logo is an internationally recognized symbol that indicates the product is cruelty-free and does not contain animal by-products.</source>
+        <target>Las etiquetas de productos médicos y de autocuidado también pueden contener una amplia variedad de otros símbolos que ayudan al consumidor a tomar decisiones alineadas con sus valores personales. Por ejemplo, el logo del conejito saltarín es un símbolo reconocido internacionalmente que indica que el producto es de crueldad cero y no contiene subproductos animales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0053__h3__L103">
+        <source>Comparison Shopping</source>
+        <target>Comparar precios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0054__paragraph__L105">
+        <source>Ecommerce, or online shopping, has become significant among consumers, but whether you shop online or in traditional brick-and-mortar stores, you still can learn to comparison shop. For example, if you are looking for sunscreen, spend time comparing your options. Consider the price, total amount of product, and percentage of active ingredients. You want to get more product and more active ingredients for the price you are paying.</source>
+        <target>El comercio electrónico, o compras en línea, se ha convertido en algo importante entre los consumidores, pero tanto si compras en línea como en tiendas tradicionales, puedes aprender a comparar precios. Por ejemplo, si estás buscando protector solar, dedica tiempo a comparar tus opciones. Ten en cuenta el precio, la cantidad total del producto y el porcentaje de ingredientes activos. Lo que buscas es obtener más producto y más ingredientes activos por el precio que pagas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0055__paragraph__L107">
+        <source>There may be other factors to consider based on your situation. You can compare the inactive ingredients for differences in the product, and you can also consider how the product is packaged and used. For example, you might want a spray-on sunscreen or you might want one that is designed to hold up to water or sweat. Perhaps you also are concerned about ethical issues such as whether animals were harmed in developing and testing the product. In the end, consider your options and make an informed decision that lines up with your needs and your priorities.</source>
+        <target>Puede haber otros factores a tener en cuenta, según tu situación. Puedes comparar los ingredientes inactivos para ver las diferencias entre productos y también puedes tomar en consideración el tipo de envase y su forma de uso. Por ejemplo, puedes estar buscando una pantalla solar en aerosol o te puede interesar que sea resistente al agua o la transpiración. Tal vez te interesen las cuestiones éticas, como si hubo crueldad animal al desarrollar y probar el producto. Al final considera tus opciones y toma una decisión informada que se ajuste a tus necesidades y prioridades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0056__h2__L109">
+        <source>U.S. Health Care System</source>
+        <target>Sistema de atención médica de los EE. UU.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0057__paragraph__L111">
+        <source>A **health care system** is the organization of people, institutions, and resources that deliver health care services to meet the health needs of target populations. The type of health insurance a person has can affect the access and care they receive. Understanding the basics about health insurance and the health care system can help you navigate services more effectively.</source>
+        <target>Un **sistema de atención médica** es la organización de personas, instituciones y recursos que prestan servicios de atención médica para atender las necesidades de salud de determinadas poblaciones. El tipo de seguro de salud que tiene una persona puede afectar el acceso y la atención que recibe. Entender los puntos básicos sobre el seguro de salud y el sistema de atención médica puede ayudar a orientarte en los servicios de manera más efectiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0058__h3__L113">
+        <source>Health Insurance</source>
+        <target>Seguro de salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0059__paragraph__L115">
+        <source>Most Americans have some form of health insurance (public, private, or a combination of both) with a majority of people being covered by private insurance plans through their employers. Health insurance provides financial coverage to people for all or some medical related expenses for a monthly fee, or premium. Government-funded programs, such as Medicaid and Medicare, provide health care coverage to some vulnerable population groups. The government also publicly funds coverage through Indian Health Services and the military. See table 2.2 for common types of health insurance.</source>
+        <target>La mayoría de los estadounidenses tiene algún tipo de seguro de salud (público, privado o una combinación de ambos) y la mayoría de las personas están cubiertas por planes de seguro privados a través de sus empleadores. El seguro de salud ofrece a las personas una cobertura financiera de parte o del total de los gastos médicos a cambio de una cuota mensual o prima. Los programas gubernamentales, como Medicaid y Medicare, ofrecen cobertura de atención médica a algunos grupos de población vulnerables. El gobierno también financia públicamente la cobertura a través de los servicios de salud para pueblos indígenas y las fuerzas armadas. Consulta la tabla 2.2 para ver tipos comunes de seguro médico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0060__paragraph__L117">
+        <source>**Table 2.2 — Common Types of Health Insurance Plans**</source>
+        <target>*Tabla 2.2 — Tipos comunes de planes de seguro médico*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0061__table-cell__L119">
+        <source>Plan</source>
+        <target>Plan</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0062__table-cell__L119">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0063__table-cell__L121">
+        <source>Managed care</source>
+        <target>Atención médica administrada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0064__table-cell__L121">
+        <source>These plans provide access to a specific, limited set of medical professionals and services. You are required to pay additional costs if you see an unapproved, or out-of-network, provider.</source>
+        <target>Estos planes ofrecen acceso a un conjunto específico y limitado de profesionales y servicios médicos. Deberás pagar costos adicionales si acudes a un prestador no aprobado o fuera de la red.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0065__table-cell__L122">
+        <source>Fee for service</source>
+        <target>Cargo por servicio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0066__table-cell__L122">
+        <source>Although you have the option to see any medical professional you want, these plans require you to pay on average 20 percent of all medical bills out of pocket (by yourself).</source>
+        <target>Si bien tienes la opción de consultar a cualquier profesional médico que desees, estos planes requieren que pagues de tu bolsillo un promedio de 20 por ciento de todas las facturas médicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0067__table-cell__L123">
+        <source>Health maintenance organization (HMO)</source>
+        <target>Organización de mantenimiento de la salud (HMO)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0068__table-cell__L123">
+        <source>An HMO provides care directly to those they insure. Typically, a primary care physician coordinates all of your care.</source>
+        <target>Una HMO brinda atención directamente a sus asegurados. Habitualmente, un médico de atención primaria coordina toda tu atención.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0069__table-cell__L124">
+        <source>Preferred provider organization (PPO)</source>
+        <target>Organización de prestador preferido (PPO)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0070__table-cell__L124">
+        <source>Similar to a fee for service plan, PPOs use an approved network of providers which have pre-negotiated costs. You can self-refer to specialists without using a primary care physician, but you will pay more money as a result.</source>
+        <target>Al igual que un plan de cargo por servicio, las PPO utilizan una red aprobada de prestadores que tienen costos negociados previamente. Puedes autoderivarte a especialistas sin usar un médico de atención primaria, pero en ese caso pagarás más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0071__table-cell__L125">
+        <source>Point of service</source>
+        <target>Punto de servicio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0072__table-cell__L125">
+        <source>These plans provide a combination of HMO and PPO services that allows you to use a primary care physician, both in or out of network. Costs vary depending on the specifics of the plan.</source>
+        <target>Estos planes ofrecen una combinación de servicios de HMO y PPO que te permite usar un médico de atención primaria, tanto dentro como fuera de la red. Los costos varían según las características específicas del plan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0073__h3__L127">
+        <source>Private Health Insurance</source>
+        <target>Seguro de salud privado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0074__paragraph__L129">
+        <source>Over half of Americans have private health insurance that is often offered through their employer. In most cases, both the employer and the employee pay a monthly fee, or premium, into a private system. In exchange, they receive access to designated health care providers and the approved services they offer. Plans differ with some paying for all costs associated with certain medical services and others paying only a portion of those costs. This means that even the privately insured can experience significant health care costs when serious medical situations arise. Most insurance plans have an annual out-of-pocket limit—a maximum amount a person needs to pay each year in addition to their premium. Knowing your out-of-pocket insurance limit and working to save money to cover the expenses you may incur is an important part of being a smart health care consumer. People without insurance coverage through an employer or spouse have the option to buy into private insurance plans through the Affordable Care Act.</source>
+        <target>Más de la mitad de los estadounidenses tiene un seguro de salud privado generalmente a través de sus empleadores. En la mayoría de los casos, tanto el empleador como el empleado pagan una cuota mensual, o prima, a un sistema privado. A cambio, reciben acceso a prestadores de atención médica designados y a los servicios aprobados que ofrecen. Los planes difieren; algunos cubren todos los costos asociados con determinados servicios médicos y otros cubren solo una porción de esos costos. Esto significa que incluso los que cuentan con un seguro privado pueden afrontar costos de atención médica importantes cuando surgen situaciones médicas graves. La mayoría de los planes de seguro tiene un límite anual de gastos de bolsillo, un importe máximo que debe pagar una persona todos los años además de su prima. Conocer tu límite de gastos de bolsillo y trabajar para ahorrar dinero para cubrir los costos en que puedes incurrir es una parte importante de ser un consumidor de atención médica inteligente. Las personas sin cobertura médica a través de un empleador o cónyuge tienen la opción de contratar planes privados de seguro a través de la Ley de Cuidado de Salud Asequible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0075__h3__L131">
+        <source>Public Health Insurance</source>
+        <target>Seguro de salud público</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0076__paragraph__L133">
+        <source>Public, or government, health insurance works in a similar way to private insurance, the difference being a person pays into a government account and has access to facilities and services that accept payment from these plans. Medicare, Medicaid, the Veterans Health Administration, the Children&apos;s Health Insurance Plan, and the Indian Health Service are examples of public health insurance. Public insurance often provides access to fewer health care services, but those on public health care plans often have fewer to no additional expenses for their care.</source>
+        <target>El seguro de salud público o gubernamental funciona de manera similar al seguro privado; la diferencia es que una persona paga a una cuenta del gobierno y tiene acceso a centros y servicios que aceptan pagos de estos planes. Medicare, Medicaid, la Administración de Salud de los Veteranos, el Programa de Seguro Médico Infantil y el Servicio de Salud para Pueblos Indígenas son ejemplos de seguros de salud públicos. El seguro público a menudo ofrece acceso a menos servicios de atención médica, pero los que están en planes públicos de atención de salud suelen tener menos o ningún gasto adicional por su atención.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0077__h3__L135">
+        <source>Primary Care Physician</source>
+        <target>Médico de atención primaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0078__paragraph__L137">
+        <source>Most people, regardless of their insurance plan, will want a primary care physician. A primary care physician is a medical doctor who is trained to prevent, diagnose, and treat a wide range of illnesses and injuries in the general population. Primary care physicians provide comprehensive care, which means they can address chronic, long-term conditions like diabetes mellitus as well as acute or immediate problems like a cold, flu, allergic reactions, or an injury.</source>
+        <target>La mayoría de las personas, independientemente de su plan de seguro, necesita tener un médico de atención primaria. Un médico de atención primaria es un profesional médico capacitado para prevenir, diagnosticar y tratar una amplia gama de enfermedades y lesiones en la población general. Los médicos de atención primaria ofrecen atención integral, es decir que pueden tratar afecciones crónicas, de largo plazo, como la diabetes mellitus, además de problemas agudos o inmediatos, como un resfriado, una gripe, reacciones alérgicas o una lesión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0079__h3__L139">
+        <source>School Health Clinics</source>
+        <target>Clínicas de salud en la escuela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0080__paragraph__L141">
+        <source>Many schools have a nurse or other health care professional who works onsite in an office at the school. School health clinics or centers can serve as a medical home for school-age children and young adults. School clinics are necessary because they provide vaccinations, routine physicals, and emergency care. It is important to know whether your school has a school health clinic and whether your parents or guardians approve of you using their services.</source>
+        <target>Muchas escuelas tienen un enfermero u otro profesional de la salud que trabaja en un consultorio en la escuela. Las clínicas o centros de salud escolares funcionan como médicos de cabecera para niños y jóvenes en edad escolar. Las clínicas escolares son necesarias porque ofrecen vacunas, exámenes físicos de rutina y atención de emergencias. Es importante saber si tu escuela cuenta con una clínica de salud y si tus padres o tutores aprueban que uses sus servicios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0081__h3__L143">
+        <source>Other Clinics, Centers, and Hospitals</source>
+        <target>Otras clínicas, centros y hospitales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0082__paragraph__L145">
+        <source>The health care system includes a variety of other centers, clinics, and hospitals. Clinics and centers can include a wide range of services, from general medical care to specialized disease care like cancer care, or they may focus on preventive and rehabilitation services like physical therapy, nutrition, and wellness services. An urgent care clinic provides same-day services to people experiencing non-life-threatening emergencies. A **hospital** is an institution that provides advanced medical care and surgical treatments. Most hospitals also have emergency rooms for handling urgent, life-threatening emergencies.</source>
+        <target>El sistema de atención médica incluye una variedad de otros centros, clínicas y hospitales. Las clínicas y centros pueden incluir una amplia gama de servicios, desde atención médica general a atención especializada de enfermedades como el cáncer, o pueden orientarse hacia servicios preventivos y de rehabilitación, como servicios de fisioterapia, nutrición y bienestar. Una clínica de urgencias brinda servicios en el momento a una persona que sufre una emergencia que no implica riesgo de vida. Un **hospital** es una institución que ofrece atención médica avanzada y tratamientos quirúrgicos. La mayoría de los hospitales cuentan con salas de emergencia para tratar emergencias urgentes que ponen en riesgo la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0083__h3__L149">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0084__paragraph__L151">
+        <source>Create an emergency contact card to keep in your backpack or bag. Start by writing down the name and contact information of your parent or guardian, then add the name of your primary doctor and their contact information.</source>
+        <target>Crea una tarjeta de contacto de emergencia y guárdala en tu mochila o bolso. Empieza por anotar el nombre y los datos de contacto de tu padre, madre o tutor y luego agrega el nombre de tu médico de atención primaria y sus datos de contacto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0085__h3__L157">
+        <source>Career Connection: Patient Advocate</source>
+        <target>Orientación vocacional: Defensor del paciente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0086__paragraph__L159">
+        <source>Today&apos;s health care system is complex and often challenging for patients and families to navigate insurance and care options. Patient advocates serve as care coordinators who help patients and their families understand all aspects of care. These roles include responding to complaints about patients&apos; grievances; serving as a liaison between patients, providers, and insurers; moving a family member into a long-term care facility; and identifying resources and services so that patients get the appropriate level of care they need and have access to those services. People who have excellent communication and organizational skills are perfect candidates for being patient advocates. Many patient advocates work in hospitals and care facilities. This career path typically requires a college or university degree in an area related to health care services (or health care administration) and optional board certification.</source>
+        <target>El sistema de atención médica actual es complejo y a menudo difícil para que los pacientes y las familias se orienten en los seguros y las opciones de atención. Los defensores del paciente actúan como coordinadores de atención que ayudan a los pacientes y a sus familias a entender todos los aspectos de la misma. Estos roles incluyen responder a las quejas de los pacientes, servir de enlace entre los pacientes, los prestadores y las aseguradoras, trasladar a un familiar a un centro de cuidados prolongados e identificar los recursos y servicios para que los pacientes obtengan el nivel adecuado de atención que necesitan y tengan acceso a esos servicios. Las personas que tienen excelentes habilidades de comunicación y organización son los candidatos perfectos para ser defensores de pacientes. Muchos defensores de pacientes trabajan en hospitales y centros de atención. Esta trayectoria profesional habitualmente requiere un título universitario en un área relacionada con servicios de atención médica (o administración de atención médica) y una certificación opcional del consejo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0087__h2__L163">
+        <source>Consumer Rights and Responsibilities</source>
+        <target>Derechos y responsabilidades del consumidor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0088__paragraph__L165">
+        <source>As a health care consumer, you have some responsibilities as well as some rights. It is important to keep these in mind when you are unhappy about a health care service or product.</source>
+        <target>Como consumidor de atención médica, tienes algunas responsabilidades y también algunos derechos. Es importante tenerlos presentes cuando no estás conforme con un servicio o producto de atención médica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0089__paragraph__L167">
+        <source>You have a responsibility to</source>
+        <target>Tienes la responsabilidad de</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0090__list-item__L169">
+        <source>be honest and forthcoming with health care providers,</source>
+        <target>ser honesto y comunicativo con los prestadores de atención médica,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0091__list-item__L170">
+        <source>provide an accurate and complete medical history, and</source>
+        <target>presentar un historial médico completo y correcto, y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0092__list-item__L171">
+        <source>ask questions when you are confused or if you have a concern.</source>
+        <target>hacer preguntas cuando estés confundido o si tienes una inquietud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0093__paragraph__L173">
+        <source>You have the right to</source>
+        <target>Tienes derecho a</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0094__list-item__L175">
+        <source>receive accurate and easily understood information,</source>
+        <target>recibir información precisa y de fácil comprensión,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0095__list-item__L176">
+        <source>choose health care providers,</source>
+        <target>elegir prestadores de atención de la salud,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0096__list-item__L177">
+        <source>seek emergency care whenever needed,</source>
+        <target>buscar atención de emergencia cuando sea necesaria,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0097__list-item__L178">
+        <source>participate in your medical decisions,</source>
+        <target>participar de tus decisiones médicas,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0098__list-item__L179">
+        <source>be treated with respect,</source>
+        <target>ser tratado con respeto,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0099__list-item__L180">
+        <source>be provided with nondiscriminatory care,</source>
+        <target>recibir atención no discriminatoria,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0100__list-item__L181">
+        <source>have confidentiality of your medical information and care, and</source>
+        <target>tener confidencialidad sobre tu información y atención médica y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0101__list-item__L182">
+        <source>be given a fair, fast, and objective review of complaints against a provider or facility.</source>
+        <target>recibir una revisión justa, rápida y objetiva de las quejas contra un prestador o un centro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0102__h2__L184">
+        <source>Advocating for Good Medical Care</source>
+        <target>Abogar por una buena atención médica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0103__paragraph__L186">
+        <source>There may be times when you are not satisfied with the medical care you receive. In this situation, it is important that you speak up in a respectful and effective way. Advocating for your rights or needs requires being an effective communicator. To achieve this, you need to express yourself with an **assertive**—confident but not offensive—tone. Assertive communication is not the same as aggressive or passive communication. Aggressive communication shows that you don&apos;t respect the others&apos; perspective. Passive communication, on the other hand, prevents you from expressing your own wants, needs, or expectations effectively. It also allows others to define some or all of these things for you. One of the best ways to learn assertive communication is to practice using *I* statements. When you frame your concerns in this way, others are more likely to respond without becoming defensive or offended. This helps to move the conversation forward.</source>
+        <target>Puede haber ocasiones en que no estás conforme con la atención médica que recibes. En ese caso, es importante que hables de manera respetuosa y efectiva. Hacer valer tus derechos o necesidades requiere ser un comunicador efectivo. Para lograrlo, debes expresarte con un tono **asertivo**, seguro pero no ofensivo. La comunicación asertiva no es lo mismo que la comunicación agresiva o pasiva. La comunicación agresiva demuestra que no respetas el punto de vista de los demás. La comunicación pasiva, por otra parte, te impide expresar de manera efectiva tus deseos, necesidades o expectativas. También permite que otros definan algunas o todas estas cosas por ti. Una de las mejores maneras de aprender comunicación asertiva es practicarla usando expresiones* *en primera persona. Cuando enmarcas tus inquietudes de esta manera, es más probable que los demás respondan sin ponerse a la defensiva ni ofenderse. Esto ayuda a seguir adelante con la conversación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0104__paragraph__L188">
+        <source>To help you learn to be assertive, practice using a basic sentence structure that follows these four steps:</source>
+        <target>Para que aprendas a ser asertivo, practica usar una estructura de oración básica que siga estos cuatro pasos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0105__list-item__L190">
+        <source>Begin by sharing what you feel: *I feel . . .*</source>
+        <target>Empieza por compartir lo que sientes: *Me siento . . .*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0106__list-item__L191">
+        <source>Be specific about what is making you feel that way: *when . . .*</source>
+        <target>Sé específico acerca de qué es lo que te hace sentirte así *cuando . . .*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0107__list-item__L192">
+        <source>Explain why you feel the way you do: *because . . .*</source>
+        <target>Explica por qué te sientes así *porque . . .*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0108__list-item__L193">
+        <source>Be clear about what you need: *I need . . .*</source>
+        <target>Ser claro en cuanto a lo que necesitas: *Necesito . . .*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0109__paragraph__L195">
+        <source>For example, &quot;*I feel* confused *when* you talk *because* I can&apos;t understand the words you use. *I need* you to talk more slowly and use simpler words.&quot;</source>
+        <target>Por ejemplo, “*Yo me siento* confundido *cuando* usted habla *porque* no puedo entender las palabras que usa. *Yo necesito* que usted hable más despacio y use palabras más simples”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0110__h3__L199">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0111__paragraph__L201">
+        <source>Imagine that after using the acne cream you bought at the local drug store, the cream actually worsened your complexion and made your face dry and flaky the next day. You continued using the cream, but after three days, your acne hadn&apos;t improved and your skin still felt dry. The package claimed that it could clear up pimples in 24 hours.</source>
+        <target>Imagina que después de usar una crema para el acné que compraste en la farmacia local, la crema en realidad empeoró tu cutis e hizo que al día siguiente tu cara se viera reseca y escamada. Seguiste usando la crema, pero después de tres días, tu acné no había mejorado y tu piel seguía sintiéndose reseca. El envase afirmaba que podía eliminar los granitos en 24 horas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0112__paragraph__L203">
+        <source>Now think about what you would say if you had the chance to talk to the maker of the acne cream. Begin by explaining what happened to you when you used the product. Then use the assertiveness technique in this chapter to help you express your concerns and advocate for yourself. You may want to write out a script before you practice. Practice making your complaint to a classmate.</source>
+        <target>Ahora piensa en qué dirías si tuvieras la oportunidad de hablar con el fabricante de la crema para el acné. Empieza por explicar lo que te pasó cuando usaste el producto. Luego, usa la técnica de asertividad de este capítulo para expresar tus inquietudes y abogar por ti mismo. Deberías escribir un guión antes de practicar. Practica hacer tu reclamo a un compañero de clase.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0113__h3__L209">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0114__paragraph__L211">
+        <source>This lesson focused on advocacy. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el apoyo y la promoción. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0115__paragraph__L215">
+        <source>Make a list of what affects your access to, and use of, health care services. Pay special attention to community, family, and cultural influences. Identify each influence as having a potentially positive or negative impact on your health and explain your reasoning.</source>
+        <target>Elabora una lista de lo que afecta tu acceso y uso de servicios de atención médica. Presta especial atención a influencias familiares y culturales y de la comunidad. Identifica cada influencia como potencialmente positiva o negativa para tu salud y explica tu razonamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0116__paragraph__L219">
+        <source>Research the health care services that are available in your school and surrounding community. Make a list of the name of the facility and the types of services it provides. Include a phone number or website address for each service on your list. Share your list with a family member or friend.</source>
+        <target>Investiga los servicios de atención médica disponibles en tu escuela y en la comunidad vecina. Elabora una lista con el nombre del centro y los tipos de servicios que ofrece. Para cada servicio de tu lista, incluye un número de teléfono o dirección web. Comparte la lista con un miembro de la familia o un amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0117__paragraph__L223">
+        <source>Go to your local grocery store or drugstore and compare two different brands of toothpaste that claim to whiten your teeth. Decide which toothpaste is a better buy for you and explain the reasons why.</source>
+        <target>Acude a tu tienda de comestibles o farmacia local y compara dos marcas diferentes de pasta dental que afirmen blanquear los dientes. Decide qué pasta dental es mejor para ti y explica las razones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0118__h2__L229">
+        <source>Lesson Review: Being a Healthy Consumer</source>
+        <target>Revisión de la lección: Ser un consumidor saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0119__h3__L231">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0120__list-item__L233">
+        <source>Self-care involves all the decisions you make and the actions you take to maintain your health. If you don&apos;t learn good self-care habits, you are likely to become sicker more often or to end up with a serious illness.</source>
+        <target>El autocuidado incluye todas las decisiones que tomas y las medidas que adoptas para el mantenimiento de tu salud. Si no aprendes buenos hábitos de autocuidado, es probable que te enfermes más seguido o que termines padeciendo una enfermedad grave.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0121__list-item__L234">
+        <source>Your medical history is a record of your medical conditions and treatments. It can include the medications you have used in the last six months; the over-the-counter medicines, vitamins, or supplements you have used in the last six months; your known allergies to medications; your vaccinations record; any major medical events you&apos;ve had (like surgery or hospitalization); and your family history of heart disease, cancer, and other diseases (if you know it).</source>
+        <target>Tu historial médico es un registro de tus afecciones médicas y tus tratamientos. Puede incluir los medicamentos que usaste durante los últimos seis meses; los medicamentos de venta libre, vitaminas o suplementos que usaste en los últimos seis meses; tus alergias conocidas a medicamentos; tu registro de vacunas; cualquier evento médico importante que hayas tenido (como una cirugía o una internación), y tus antecedentes familiares de enfermedad cardíaca, cáncer y otras enfermedades (si los conoces).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0122__list-item__L235">
+        <source>Most people find health care services through their primary care physician. A primary care physician is a medical doctor who is trained to prevent, diagnose, and treat a wide range of illnesses and injuries in the general population. The type of health care you receive and the costs you have as a result will vary depending on if you have health insurance and the type of insurance you have.</source>
+        <target>La mayoría de las personas obtienen servicios de atención médica a través de su médico de atención primaria. Un médico de atención primaria es un profesional médico capacitado para prevenir, diagnosticar y tratar una amplia gama de enfermedades y lesiones en la población general. El tipo de atención médica que recibes y los costos que tienes como resultado variarán según si tienes seguro de salud y el tipo de seguro que tengas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0123__list-item__L236">
+        <source>It is important to communicate your health care needs. Being assertive means communicating your feelings and needs directly without offending others. Assertive communication is good, especially when you need to stand up for yourself, your rights, or your needs.</source>
+        <target>Es importante comunicar tus necesidades de atención médica. Ser asertivo significa comunicar tus impresiones y necesidades directamente sin ofender a los demás. La comunicación asertiva es buena, especialmente cuando necesitas defenderte, defender tus derechos o tus necesidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0124__h3__L238">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0125__list-item__L240">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is someone who uses a product or service.</source>
+        <target>Un/una \_\_\_\_\_\_\__ es alguien que usa un producto o servicio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0126__list-item__L241">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ involves all the decisions you make and the actions you take to maintain your health.</source>
+        <target>El/ la \_\_\_\_\_\_\__ incluye todas las decisiones que tomas y las medidas que adoptas para el mantenimiento de tu salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0127__list-item__L242">
+        <source>If you have questions about prescription or over-the-counter drugs, you should talk to a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Si tienes dudas acerca de un medicamento recetado o de venta libre, debes hablar con un/una \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0128__list-item__L243">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ ingredient is what causes the effect in a product.</source>
+        <target>El ingrediente \_\_\_\_\_\_\_\_\_\_\_\_\__ es lo que causa el efecto de un producto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0129__list-item__L244">
+        <source>Medical tests that are administered to check for early signs of disease are called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Las pruebas médicas realizadas para detectar señales tempranas de una enfermedad se llaman \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0130__list-item__L245">
+        <source>By communicating your feelings and needs directly without offending others you are being \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Si comunicas tus impresiones y necesidades directamente sin ofender a los demás, estás siendo \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0131__list-item__L246">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a medical doctor who is trained to prevent, diagnose, and treat a wide range of illnesses and injuries in the general population.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es un profesional médico capacitado para prevenir, diagnosticar y tratar una amplia gama de enfermedades y lesiones en la población general.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0132__h3__L248">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0133__paragraph__L250">
+        <source>Medical information can be confusing. What would you do if you did not understand something that the doctor was telling you, especially if it involved a treatment they wanted you to get? What responsibility do you have in this situation? How would you communicate your concern with the medical professional?</source>
+        <target>La información médica puede ser confusa. ¿Qué harías si no entendieras algo que el médico te dice, especialmente si estuviera relacionado con un tratamiento que quiere que sigas? ¿Cuál es tu responsabilidad en este caso? ¿Cómo le comunicarías tu inquietud al profesional médico?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0134__h3__L252">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-4__0135__paragraph__L254">
+        <source>Ask your parent or guardian if they can help you make a medical history for yourself. You may need to find old records from past medical visits to help you. Look over the list of items that are part of a medical history and include the ones that apply to you. Make sure to put a current date on your history and leave some empty space to add to it over time.</source>
+        <target>Pídeles a tus padres o tutores que te ayuden a redactar tu historial médico. Probablemente necesites encontrar registros antiguos de consultas médicas pasadas. Revisa la lista de elementos que forman parte de un historial médico e incluye los que se apliquen a tu caso. Asegúrate de poner la fecha actualizada en tu historial y deja espacio para agregar más información con el tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-4.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,43 @@
+{
+  "lesson": "13.4",
+  "title": "Prevención, tratamiento y una vida sin drogas",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "por consumo de sustancias"
+      ],
+      "accepts": [
+        "por consumo de sustancias tóxicas",
+        "por consumo de sustancias toxicas"
+      ]
+    },
+    {
+      "answers": [
+        "potencial adictivo"
+      ]
+    },
+    {
+      "answers": [
+        "Tolerancia"
+      ]
+    },
+    {
+      "answers": [
+        "abstinencia"
+      ]
+    },
+    {
+      "answers": [
+        "terapia conductual"
+      ]
+    },
+    {
+      "answers": [
+        "recaída"
+      ],
+      "accepts": [
+        "recaida"
+      ]
+    }
+  ]
+}

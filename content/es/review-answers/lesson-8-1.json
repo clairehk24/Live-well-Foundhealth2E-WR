@@ -1,0 +1,43 @@
+{
+  "lesson": "8.1",
+  "title": "Entender la enfermedad mental",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "estado de ánimo"
+      ],
+      "accepts": [
+        "estado de animo"
+      ]
+    },
+    {
+      "answers": [
+        "lesiones"
+      ]
+    },
+    {
+      "answers": [
+        "estigma"
+      ]
+    },
+    {
+      "answers": [
+        "Psicoterapia"
+      ]
+    },
+    {
+      "answers": [
+        "medicamento"
+      ],
+      "accepts": [
+        "medicación",
+        "medicacion"
+      ]
+    },
+    {
+      "answers": [
+        "abuso de sustancias"
+      ]
+    }
+  ]
+}

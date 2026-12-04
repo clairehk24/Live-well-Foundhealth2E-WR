@@ -1,0 +1,138 @@
+{
+  "url": "http://127.0.0.1:8017/",
+  "checks": [
+    {
+      "path": "index.html",
+      "httpStatus": 200,
+      "bytes": 11427,
+      "sha256": "596dd10aa1ea41c933243cb93a6fa9d5cdd4339dc369886654c0181127eb3596"
+    },
+    {
+      "path": "resource-hub.css",
+      "httpStatus": 200,
+      "bytes": 21772,
+      "sha256": "7b77daacec8ff8d7a2d1e9b29e1674778410bd845d72ab666dd4095863ec630f"
+    },
+    {
+      "path": "resource-hub.js",
+      "httpStatus": 200,
+      "bytes": 19242,
+      "sha256": "75b2b983eadd9843a7d536b40737c01e8aaabace47d56b03daf0b28944adfc3b"
+    },
+    {
+      "path": "resource-hub-data.json",
+      "httpStatus": 200,
+      "bytes": 1394145,
+      "sha256": "57f409ac5d82e8e8dbc6dcb9cf1e21eb32cd1a06d315a969a0eff0a6ffb681d9"
+    },
+    {
+      "path": "chapter-1.html",
+      "httpStatus": 200,
+      "bytes": 90822,
+      "sha256": "5cc1e87ca9c2c4cea12581a03334e05bb1e1e88902af3b4102698222fd70db56"
+    },
+    {
+      "path": "chapter-2.html",
+      "httpStatus": 200,
+      "bytes": 72418,
+      "sha256": "518175b2d925df9f559f1bdc69864d069a0ce80ce680b6c52c952359462edcc4"
+    },
+    {
+      "path": "chapter-3.html",
+      "httpStatus": 200,
+      "bytes": 51535,
+      "sha256": "cc549b37f44966032b35402a7ef9ade0b7d298218856f0aa104d4d11737f5619"
+    },
+    {
+      "path": "chapter-4.html",
+      "httpStatus": 200,
+      "bytes": 97348,
+      "sha256": "de1e7f4a3d3d492ab6f42982e421a3e86af353983b8d5cec8174207d43a35fc2"
+    },
+    {
+      "path": "chapter-5.html",
+      "httpStatus": 200,
+      "bytes": 74846,
+      "sha256": "0ebaf4a8544c503f7d441d6bd913ffbf0ed0919a7c478d573129ba7b52c3f976"
+    },
+    {
+      "path": "chapter-6.html",
+      "httpStatus": 200,
+      "bytes": 82340,
+      "sha256": "507db4e54d9cde496b044cbf8199c694581299515c979cc6155fbd07d7eb9b10"
+    },
+    {
+      "path": "chapter-7.html",
+      "httpStatus": 200,
+      "bytes": 72367,
+      "sha256": "7e6e26567147f5a5b6aaab9b94f17f5db2ae7e1adf3564760bf32ccc9ec38b5a"
+    },
+    {
+      "path": "chapter-8.html",
+      "httpStatus": 200,
+      "bytes": 56869,
+      "sha256": "91552d9f4428a57bfa61dc19b793d9f7bb41919bd1bff676a578e499b4a86d2f"
+    },
+    {
+      "path": "chapter-9.html",
+      "httpStatus": 200,
+      "bytes": 82211,
+      "sha256": "0d0621c5255bd965266992cf2c0714fe122001672a7adc6cbae6bd288f301271"
+    },
+    {
+      "path": "chapter-10.html",
+      "httpStatus": 200,
+      "bytes": 74673,
+      "sha256": "3e61307dae3df190f6a09db8d87615b5d1557efe36e2f5e1b91ebe09bd17459e"
+    },
+    {
+      "path": "chapter-11.html",
+      "httpStatus": 200,
+      "bytes": 62289,
+      "sha256": "a879c28e66b8b45c5243694da170b223b6b6eb9a47b54eb2c1d54b09a19b80fc"
+    },
+    {
+      "path": "chapter-12.html",
+      "httpStatus": 200,
+      "bytes": 53354,
+      "sha256": "d914a32db84c0c81ddb35136dc8ad68d25221c3f37cefbd0c39925fd49831458"
+    },
+    {
+      "path": "chapter-13.html",
+      "httpStatus": 200,
+      "bytes": 71595,
+      "sha256": "1d8fc64832f523b3896090c1bb852bd8d8ddda358a6648cde9755a30a982d30f"
+    },
+    {
+      "path": "chapter-14.html",
+      "httpStatus": 200,
+      "bytes": 69846,
+      "sha256": "18667e6eaa23c70a20e9dd64f4cfab08f132f6a301a4ee7f32a135c0b84e2029"
+    },
+    {
+      "path": "chapter-15.html",
+      "httpStatus": 200,
+      "bytes": 54231,
+      "sha256": "00a68c8eb2f1c8f9a069135cec2f10e7179053089a15f9592a0fe091f56df397"
+    },
+    {
+      "path": "assets/audio/absorption_en.mp3",
+      "httpStatus": 200,
+      "bytes": 71507,
+      "sha256": "b93f195341a5270d629f9cd3931833a9c822e55cff22e19e987483557ba495d0"
+    },
+    {
+      "path": "assets/audio/absorption_es.mp3",
+      "httpStatus": 200,
+      "bytes": 82643,
+      "sha256": "dfaf9f17cf21e2c80cdf52f54d85f76ab6cbfcb9eb80c90770b0abe4c068dbc1"
+    },
+    {
+      "path": "assets/fonts/DMSans-VariableFont_opsz,wght.ttf",
+      "httpStatus": 200,
+      "bytes": 238984,
+      "sha256": "dd1563c3bb43e0a5163db0d0dfe3ef4b9cd698ed4166d23ba3031e6eff00e9f5"
+    }
+  ],
+  "limit": "HTTP only; no visual, browser, audible-audio or hosted-video playback check"
+}

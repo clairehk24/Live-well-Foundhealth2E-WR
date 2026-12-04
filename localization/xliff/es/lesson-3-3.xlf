@@ -1,0 +1,1330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-3-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-3-3__0001__h1__L7">
+        <source>LESSON 3.3: Public Health</source>
+        <target>LECCIÓN 3.3: Salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0004__list-item__L15">
+        <source>community health</source>
+        <target>salud comunitaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0005__list-item__L16">
+        <source>epidemiologists</source>
+        <target>epidemiólogos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0006__list-item__L17">
+        <source>pandemic</source>
+        <target>pandemia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0007__list-item__L18">
+        <source>primary prevention</source>
+        <target>prevención primaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0008__list-item__L19">
+        <source>public health</source>
+        <target>salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0009__list-item__L20">
+        <source>secondary prevention</source>
+        <target>prevención secundaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0010__list-item__L21">
+        <source>tertiary prevention</source>
+        <target>prevención terciaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0011__h3__L23">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0012__paragraph__L25">
+        <source>Have you ever wondered who inspects your local restaurants for cleanliness? Who tracks outbreaks of illnesses like measles? Who makes decisions about which vaccinations you were required to get to attend school? These are all public and community health issues. Learning what resources are available to you and others in your community is an important step in becoming and staying healthy.</source>
+        <target>¿Alguna vez te preguntaste quién inspecciona la limpieza de los restaurantes locales? ¿Quién hace un seguimiento de los brotes de enfermedades como el sarampión? ¿Quién toma decisiones sobre qué vacunas debías recibir para poder asistir a la escuela? Estas son todas cuestiones de salud pública y comunitaria. Aprender qué recursos están disponibles para ti y para los demás en tu comunidad es un paso importante para volverse y mantenerse saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0013__h3__L27">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0014__list-item__L29">
+        <source>Use examples to explain public and community health services.</source>
+        <target>Usar ejemplos para explicar servicios de salud públicos y comunitarios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0015__list-item__L30">
+        <source>Explain how public health influences you individually.</source>
+        <target>Explicar cómo la salud pública influye en ti individualmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0016__list-item__L31">
+        <source>Describe two careers related to public health.</source>
+        <target>Describir dos carreras relacionadas con la salud pública.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0017__list-item__L32">
+        <source>Compare and contrast the three different levels of prevention.</source>
+        <target>Comparar y contrastar los tres diferentes niveles de prevención.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0018__list-item__L33">
+        <source>Advocate for public health services.</source>
+        <target>Abogar por servicios de salud pública.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0019__h3__L35">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0020__paragraph__L37">
+        <source>Public Health and You (Social Awareness)</source>
+        <target>La salud pública y tú (conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0021__h3__L39">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0022__paragraph__L41">
+        <source>What health services do you think should be available at your school? Identify and explain at least two different ideas.</source>
+        <target>¿Qué servicios de salud consideras que deberían estar disponibles en tu escuela? Identifica y explica al menos dos ideas diferentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0023__h3__L43">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0024__paragraph__L45">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0025__h2__L49">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0026__paragraph__L53">
+        <source>**Luis** grew up in Mexico and then moved to the United States when he was 14 years old. He never had vaccinations because he was homeschooled as a kid. He was told that he would not be admitted to a public high school until he received all of his vaccinations. Worse yet, his parents didn&apos;t have health insurance, and they couldn&apos;t afford for Luis or his brothers to get the shots.</source>
+        <target>Luis se crió en México y luego se mudó a los Estados Unidos cuando tenía 14 años. Nunca recibió vacunas ya que de niño se educaba en casa. Le dijeron que no lo admitirían en ninguna escuela preparatoria pública hasta que recibiera todas las vacunas. Peor aún, sus padres no tenían seguro médico y no podían afrontar el costo de vacunar a Luis o a sus hermanos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0027__paragraph__L55">
+        <source>Fortunately, the school nurse suggested that Luis and his family visit the local public health clinic. The clinic offered free vaccinations to children under 16 and provided other medical services at reduced prices. Luis was grateful for the service and was excited to start at his new school. What types of services do you think Luis experienced when he visited the public health clinic?</source>
+        <target>Afortunadamente la enfermera escolar sugirió que Luis y su familia acudieran a la clínica local de salud pública. La clínica ofrecía vacunas gratuitas a niños menores de 16 años y brindaba otros servicios médicos a precios reducidos. Luis estaba agradecido por el servicio y entusiasmado por comenzar en su nueva escuela. ¿Qué tipos de servicios crees que usó Luis cuando concurrió a la clínica de salud pública?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0028__image-alt__L59">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0029__h2__L65">
+        <source>What Are Public and Community Health?</source>
+        <target>¿Qué son la salud pública y la salud comunitaria?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0030__paragraph__L67">
+        <source>**Public health** is the art and science of protecting and improving the health of individuals and large populations. Public health happens at the national, regional, state, and local levels. **Community health** is a term often used to describe public health efforts that focus on a particular group of people in a specific geographic area like a neighborhood, town, or country. This lesson uses the term *public health* to include both community and public health efforts. Public health involves a wide range of activities including the following:</source>
+        <target>La **salud pública** es el arte y la ciencia de proteger y mejorar la salud de las personas y de grandes poblaciones. La salud pública ocurre a nivel nacional, regional, estatal y local. **Salud comunitaria** es un término usado a menudo para describir esfuerzos de salud pública orientados hacia un grupo particular de personas en una zona geográfica determinada, como un vecindario, ciudad o país. Esta lección usa el término *salud pública* para incluir tanto los esfuerzos de salud comunitaria como pública. La salud pública involucra una amplia gama de actividades, incluidas las siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0031__list-item__L69">
+        <source>*Educating people* through public service announcements, educational websites, community safety, and first aid classes</source>
+        <target>*Educar a las personas* a través de anuncios de servicios públicos, sitios web educativos, seguridad de la comunidad y clases de primeros auxilios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0032__list-item__L70">
+        <source>*Investigating outbreaks* of diseases carried in the food supply, like salmonella, and contagious disease outbreaks, like COVID-19</source>
+        <target>*Investigar brotes* de enfermedades transmitidas por los alimentos, como la salmonela, y brotes de enfermedades contagiosas, como el COVID-19</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0033__list-item__L71">
+        <source>*Monitoring communities* by tracking rates of injury, illness, and disease in a community</source>
+        <target>*Monitorear comunidades* haciendo el seguimiento de índices de lesiones, dolencias y enfermedades en una comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0034__list-item__L72">
+        <source>*Developing policies* such as establishing public no-smoking zones and identifying required vaccinations needed for school attendance</source>
+        <target>*Desarrollar políticas* como establecer zonas públicas donde se prohíbe fumar e identificar las vacunas necesarias para asistir a la escuela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0035__list-item__L73">
+        <source>*Enforcing laws* for things like food handling and serving laws in restaurants or policing convenience stores to make sure they aren&apos;t selling alcohol or tobacco products to minors</source>
+        <target>*Hacer cumplir las leyes* para asuntos como la manipulación y el servicio de alimentos en restaurantes o vigilar las tiendas de conveniencia para asegurarse de que no vendan alcohol o productos de tabaco a menores de edad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0036__list-item__L74">
+        <source>*Conducting research* to establish connections between behaviors and noncommunicable diseases or between pollution and cancer risk</source>
+        <target>*Llevar a cabo investigaciones* para establecer conexiones entre las conductas y las enfermedades no contagiosas o entre la contaminación y el riesgo de cáncer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0037__list-item__L75">
+        <source>*Responding to disasters* by organizing assistance to survivors after a natural disaster, like a hurricane, or a violent event, like a mass shooting or terrorist attack</source>
+        <target>*Responder a catástrofes* organizando la asistencia a sobrevivientes después de un desastre natural, como un huracán, o un episodio violento, como un tiroteo masivo o un ataque terrorista</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0038__list-item__L76">
+        <source>*Providing preventative services* such as free or reduced-cost vaccination clinics or cancer screenings</source>
+        <target>*Ofrecer servicios preventivos* como clínicas de vacunación gratuitas o de costo reducido o exámenes de detección del cáncer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0039__list-item__L77">
+        <source>*Providing accessible services* such as free treatment for drug addiction and mental health counseling or building and operating community-use sport complexes or fitness facilities</source>
+        <target>*Ofrecer servicios accesibles *como tratamientos gratuitos para las adicciones a las drogas y terapias de salud mental o la construcción y manejo de complejos deportivos de uso comunitario o instalaciones de acondicionamiento físico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0040__h3__L79">
+        <source>Public Health Resources</source>
+        <target>Recursos de salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0041__paragraph__L81">
+        <source>Public health resources exist at different levels and provide different services. The major government provider of public health oversight in the United States is the Centers for Disease Control and Prevention, or the CDC. The CDC is part of the Department of Health and Human Services. The CDC website maintains current, factually accurate public health information on a wide range of topics. Other government and nongovernment agencies also provide public health services (see table 3.1). Government agencies include state and local health departments, which are vital to community health. Nongovernment agencies such as the American Red Cross also play a vital role in public health.</source>
+        <target>Los recursos de salud pública existen a diferentes niveles y brindan diferentes servicios. El principal prestador gubernamental de supervisión de la salud pública en los Estados Unidos son los Centros para el Control y la Prevención de Enfermedades o CDC (por sus siglas en inglés). Los CDC forman parte del Departamento de Salud y Servicios Humanos. El sitio web de los CDC contiene información de salud pública actualizada y precisa sobre una amplia variedad de temas. Otras agencias gubernamentales y no gubernamentales también prestan servicios de salud pública (tabla 3.1). Las agencias gubernamentales incluyen departamentos de salud estatales y locales, que son vitales para la salud comunitaria. Las agencias no gubernamentales, como la Cruz Roja Americana, también desempeñan un papel vital en la salud pública.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0042__paragraph__L83">
+        <source>**Table 3.1    Examples of Government and Nongovernment Public Health Organizations**</source>
+        <target>*Tabla 3.1 Ejemplos de organizaciones de salud pública gubernamentales y no gubernamentales*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0043__table-cell__L85">
+        <source>Government agencies</source>
+        <target>Agencias gubernamentales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0044__table-cell__L85">
+        <source>Nongovernment agencies</source>
+        <target>Agencias no gubernamentales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0045__table-cell__L87">
+        <source>Centers for Disease Control and Prevention</source>
+        <target>Centros para el Control y la Prevención de Enfermedades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0046__table-cell__L87">
+        <source>World Health Organization</source>
+        <target>Organización Mundial de la Salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0047__table-cell__L88">
+        <source>Health and Human Services</source>
+        <target>Salud y Servicios Humanos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0048__table-cell__L88">
+        <source>American Public Health Organization</source>
+        <target>Asociación Americana de Salud Pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0049__table-cell__L89">
+        <source>National Institutes of Health</source>
+        <target>Institutos Nacionales de Salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0050__table-cell__L89">
+        <source>Doctors Without Borders</source>
+        <target>Médicos Sin Fronteras</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0051__table-cell__L90">
+        <source>Indian Health Services</source>
+        <target>Servicios de Salud para Pueblos Indígenas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0052__table-cell__L90">
+        <source>World Bank</source>
+        <target>Banco Mundial</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0053__table-cell__L91">
+        <source>Food and Drug Administration</source>
+        <target>Administración de Alimentos y Medicamentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0054__table-cell__L91">
+        <source>The Carter Center</source>
+        <target>El Centro Carter</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0055__table-cell__L92">
+        <source>Division of Adolescent and School Health</source>
+        <target>División de Salud Escolar y del Adolescente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0056__table-cell__L92">
+        <source>Bill and Melinda Gates Foundation</source>
+        <target>Fundación Bill y Melinda Gates</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0057__table-cell__L93">
+        <source>State health departments</source>
+        <target>Departamentos de Salud estatales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0058__table-cell__L93">
+        <source>American Red Cross</source>
+        <target>Cruz Roja Americana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0059__table-cell__L94">
+        <source>Local health departments</source>
+        <target>Departamentos de Salud locales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0060__table-cell__L94">
+        <source>National Kidney Foundation</source>
+        <target>Fundación Nacional del Riñón</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0061__table-cell__L95">
+        <source>City health departments</source>
+        <target>Departamentos de Salud de las ciudades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0062__h3__L97">
+        <source>School Health Services</source>
+        <target>Servicios de salud escolares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0063__paragraph__L99">
+        <source>Public schools are active members of public and community health. Schools provide free and reduced breakfast and lunch programs that are essential to providing adequate nutrition to a large number of underserved children. Schools may also provide nursing services that include free vaccinations as well as mental health counseling services. Curriculum in schools, including both health and physical education, can also play a vital role in the overall health knowledge and health behaviors of students.</source>
+        <target>Las escuelas públicas son miembros activos de la salud pública y comunitaria. Las escuelas ofrecen programas de desayuno y almuerzo gratuito y de costo reducido que son esenciales para brindar nutrición adecuada a una gran cantidad de niños desatendidos. Las escuelas también pueden ofrecer servicios de enfermería que incluyen vacunación gratuita además de servicios de acompañamiento de salud mental. Los programas de estudios de las escuelas, que incluyen educación sanitaria y física, también cumplen una función esencial en el conocimiento general de la salud y las conductas sanitarias de los estudiantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0064__h2__L101">
+        <source>Global Issues and Public Health</source>
+        <target>Cuestiones mundiales y salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0065__paragraph__L103">
+        <source>Global public health examines the issues that cross borders and affect the health of people around the world. It most often focuses on preventing illness and disease, but it can also include traditional areas of medicine and rehabilitation (see figure 3.5). Many global health efforts are concentrated on the poorest and most underserved populations and countries.</source>
+        <target>La salud pública mundial estudia las cuestiones que cruzan las fronteras y afectan la salud de las personas en todo el mundo. Se centraliza con mayor frecuencia en la prevención de dolencias y enfermedades, pero también puede incluir áreas tradicionales de la medicina y la rehabilitación (figura 3.5). Muchos esfuerzos de salud mundial se concentran en las poblaciones y países más pobres y más desatendidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0066__paragraph__L105">
+        <source>Global health is important because societies have become mobile. When people travel to other countries, their vulnerability to the diseases and risks in that country can have major consequences upon their return home. Some diseases and threats they may have encountered can travel back with them, putting local communities at risk. For example, influenza and coronavirus are highly contagious diseases that can easily travel with people across the globe. Just one person who is sick can infect a new region of the world. When this happens, a global **pandemic**, or worldwide spread of a disease, can occur.</source>
+        <target>La salud mundial es importante porque las sociedades se han vuelto móviles. Cuando las personas viajan a otros países, su vulnerabilidad a las enfermedades y riesgos de ese país pueden tener grandes consecuencias al regresar a casa. Algunas enfermedades y amenazas que pueden haber encontrado pueden regresar con ellos y poner a las comunidades locales en riesgo. Por ejemplo, la influenza y el coronavirus son enfermedades altamente contagiosas que pueden viajar fácilmente con las personas por todo el mundo. Una sola persona que esté enferma puede infectar a una nueva región del mundo. Cuando esto sucede puede producirse una **pandemia** global, o propagación mundial de una enfermedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0067__image-alt__L109">
+        <source>Illustrated world map graphic showing seven major global health issues with labels and icons. Global health security — identify new disease threats. Global health protection — help all countries be safe from threats. Traveler&apos;s health — protect people while traveling. Immunization — protect all people from known diseases. HIV and tuberculosis — reduce the number of cases and deaths. Malaria and parasites — keep at-risk communities safe. Food and water — provide access for all and prevent illness.</source>
+        <target>Gráfico ilustrado del mapa mundial que muestra siete grandes problemas de salud global con etiquetas e iconos. Seguridad sanitaria global: identificar amenazas de nuevas enfermedades Protección sanitaria global: ayudar a todos los países a estar seguros contra las amenazas Salud del viajero: proteger a las personas cuando viajan Inmunización: proteger a todas las personas contra las enfermedades conocidas VIH y tuberculosis: reducir la cantidad de casos y muertes Malaria y parásitos: mantener a salvo a las comunidades de riesgo Alimentos y agua: brindar acceso a todos y prevenir enfermedades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0068__figure-caption__L111">
+        <source>Figure 3.5 Major global health issues.</source>
+        <target>Figura 3.5 Principales cuestiones de salud mundial.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0069__h3__L117">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0070__paragraph__L119">
+        <source>Research locations you hope or plan to travel to someday and find out what public health issues might affect your travel. Consider vaccination requirements for entering the country as well as health risks associated with being at the location. Make a list of items to travel with and keep it in a location where you will think to look for it when packing for a trip.</source>
+        <target>Investiga lugares a donde te gustaría o planeas viajar algún día y averigua qué problemas de salud pública podrían afectar tu viaje. Toma en cuenta requisitos de vacunación para ingresar al país, además de riesgos de salud asociados con estar en el lugar. Elabora una lista de artículos para llevar contigo cuando viajas y guárdala en un lugar donde puedas encontrarla cuando estés empacando para un viaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0071__h2__L123">
+        <source>Public Health and You</source>
+        <target>La salud pública y tú</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0072__paragraph__L125">
+        <source>Public health is a big idea that may seem unrelated to your personal health. As the socioecological model shows, your individual health is not only a function of the actions you take. It is also affected by the people around you, the community you live in, the society you live in, and the policy and rules that govern it. For example, your diet is a function of the choices you make, but these choices are affected or directed by the food you have access to, how safely you can store or prepare food, the preferences of others who might be providing your food, the influence that culture and social expectations and rules have on your food options, and even laws that might make buying certain foods easier or more difficult. It is impossible for your health not to be influenced by what is happening around you.</source>
+        <target>La salud pública es una idea muy general que puede parecer que no está relacionada con tu salud personal. Como demuestra el modelo socio-ecológico, tu salud individual no es solo una consecuencia de las medidas que tomas. También está afectada por las personas que te rodean, la comunidad en la que vives, la sociedad en la que vives, y las políticas y normas que la gobiernan. Por ejemplo, tu dieta está en función de las elecciones que haces, pero estas elecciones están afectadas o dirigidas por los alimentos a los que tienes acceso, la seguridad con la que puedes almacenar o preparar los alimentos, las preferencias de otros que pueden proveerte la comida, la influencia que tienen la cultura y las expectativas y normas sociales sobre tus opciones alimentarias e incluso las leyes que pueden hacer que comprar determinados alimentos sea más fácil o más difícil. Es imposible que tu salud no se vea influenciada por lo que sucede a tu alrededor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0073__paragraph__L127">
+        <source>When you are thinking about the health of other individuals, it is important to remember that they are also influenced by these factors. How your family, friends, community, and society affect your health may be very different from how these same factors influence others (see figure 3.6).</source>
+        <target>Cuando piensas en la salud de otras personas es importante recordar que también están influenciados por estos factores. La manera en la que tu familia, tus amigos, la comunidad y la sociedad afectan tu salud puede ser muy diferente de cómo estos mismos factores influyen en los demás (figura 3.6).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0074__image-alt__L131">
+        <source>Illustrated horizontal diagram showing five levels of public health influence surrounding an individual, from smallest to largest: Personal, Group, Community, National, Global. A two-headed arrow runs the full length indicating that influences flow in both directions.</source>
+        <target>Diagrama horizontal ilustrado que muestra cinco niveles de influencia en salud pública que rodean a un individuo, de menor a mayor: Personales, Grupales, Comunitarias, Nacionales, Globales. Una flecha de dos puntas recorre toda la longitud, indicando que las influencias fluyen en ambas direcciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0075__figure-caption__L133">
+        <source>Figure 3.6 As an individual, you are surrounded by public health influences.</source>
+        <target>Figura 3.6 Como individuo estás rodeado de influencias de salud pública.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0076__h2__L137">
+        <source>Health Promotion and Prevention</source>
+        <target>Promoción de la salud y prevención</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0077__paragraph__L139">
+        <source>Another way to view public health efforts is through the lens of health promotion and disease prevention. Public health efforts fall into three categories based on the type of prevention they seek: primary, secondary, and tertiary (see figure 3.7). **Primary prevention** includes actions and services that reduce risk and avoid health problems—for example, efforts to keep underage people from drinking. **Secondary prevention** involves recognizing risks for (or beginnings of) problems and intervening before serious illness or effects arise. One example is an educational program aimed at college students who engage in social drinking; the goal is to help young people understand the risks of drinking and avoid becoming alcoholics.</source>
+        <target>Otra manera de ver los esfuerzos de salud pública es a través de la óptica de la promoción de la salud y la prevención de enfermedades. Los esfuerzos de salud pública se clasifican en tres categorías basadas en el tipo de prevención que buscan: primaria, secundaria y terciaria (figura 3.7). La **prevención primaria** incluye medidas y servicios que reducen el riesgo y evitan problemas de salud, como los esfuerzos por impedir que los menores de edad beban alcohol. La **prevención secundaria** implica reconocer riesgos o principios de problemas e intervenir antes de que surja una enfermedad o efectos graves. Un ejemplo es un programa educativo dirigido a estudiantes universitarios que se involucran en el consumo social de alcohol; la meta es ayudar a los jóvenes a entender los riesgos de la bebida y evitar que se conviertan en alcohólicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0078__paragraph__L141">
+        <source>Finally, **tertiary prevention** is best thought of as the prevention of death. It involves treatment and rehabilitation of a person who is already sick, such as someone who&apos;s being treated for liver damage due to a lifetime of alcohol abuse. As you might expect, public health efforts are most effective at the primary and secondary levels of prevention.</source>
+        <target>Por último, la **prevención terciaria**; la mejor forma de entenderla es como la prevención de la muerte. Implica el tratamiento y la rehabilitación de una persona que ya está enferma, como alguien que recibe tratamiento por daño hepático debido a una vida de abuso de alcohol. Como es de esperar, los esfuerzos de salud pública son más efectivos en los niveles primario y secundario de la prevención.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0079__image-alt__L145">
+        <source>Three-panel illustrated graphic showing the levels of prevention in public health. Primary prevention — Reduce incidence. Secondary prevention — Reduce prevalence or consequences. Tertiary prevention — Reduce disease, disability, or death.</source>
+        <target>Gráfico ilustrado de tres imágenes que muestra los niveles de prevención en salud pública. Prevención primaria — Reducir incidencia. Prevención secundaria — Reducir prevalencia o consecuencias Prevención terciaria — Reducir enfermedad, discapacidad o muerte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0080__figure-caption__L147">
+        <source>Figure 3.7 Levels of prevention in public health.</source>
+        <target>Figura 3.7 Niveles de prevención en salud pública.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0081__paragraph__L151">
+        <source>One major public health goal is to reduce both the incidence and the prevalence of disease and disability. Incidence refers to the number of new cases that occur in a year. Prevalence refers to the number of existing cases. **Epidemiologists** are public health workers who track and study both the incidence and the prevalence of diseases, disabilities, and related health behaviors. Tracking the incidence rate of a communicable disease, for example, can help public health officials determine whether there is an epidemic—a widespread occurrence of an infectious disease in a community at a particular time.</source>
+        <target>Una meta importante de la salud pública es reducir la incidencia y la prevalencia de enfermedades y discapacidades. Incidencia se refiere a la cantidad de casos nuevos que ocurren en un año. Prevalencia se refiere a la cantidad de casos existentes. Los **epidemiólogos** son trabajadores de salud pública que monitorean y estudian tanto la incidencia como la prevalencia de enfermedades, discapacidades y comportamientos de salud relacionados. El seguimiento del índice de incidencia de una enfermedad transmisible, por ejemplo, puede ayudar a los funcionarios de salud pública a determinar si se trata de una epidemia, es decir, una ocurrencia generalizada de una enfermedad infecciosa en una comunidad en un momento determinado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0082__paragraph__L153">
+        <source>Following the prevalence of a disease over time can also help officials determine how effective public health interventions are. For example, studying how positive health behaviors (e.g., healthy eating and regular physical activity) affect disease rates and quality of life can help us better understand and promote the benefits associated with these behaviors.</source>
+        <target>El seguimiento de la prevalencia de una enfermedad a lo largo del tiempo también puede ayudar a los funcionarios a determinar la eficacia de las intervenciones de salud pública. Por ejemplo, estudiar el efecto de las conductas de salud positivas, como la alimentación saludable y la actividad física regular, sobre los índices de enfermedad y la calidad de vida puede ayudar a entender mejor y promover los beneficios asociados con esas conductas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0083__h2__L155">
+        <source>Careers in Public and Community Health</source>
+        <target>Carreras profesionales en salud pública y comunitaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0084__paragraph__L157">
+        <source>Health care is the largest employment category in the United States. Health care includes providers like doctors, dentists, and nurses. Public and community health workers are also part of the health care industry. Jobs in public and community health are wide ranging, and most require at minimum an undergraduate college degree, while others require graduate education (see table 3.2).</source>
+        <target>El cuidado de la salud es la categoría laboral más grande en los Estados Unidos. El cuidado de la salud incluye a prestadores como médicos, dentistas y enfermeros. Los trabajadores de salud pública y comunitaria también forman parte de la industria del cuidado de la salud. Los puestos de trabajo en el campo de la salud pública y comunitaria son muy variados y la mayoría requiere como mínimo un título universitario, mientras que otros exigen una formación de posgrado (tabla 3.2).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0085__paragraph__L159">
+        <source>**Table 3.2    Examples of Careers in Public and Community Health**</source>
+        <target>*Tabla 3.2 Ejemplos de carreras en salud pública y comunitaria*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0086__table-cell__L161">
+        <source>Career</source>
+        <target>Carrera</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0087__table-cell__L161">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0088__table-cell__L161">
+        <source>Requirements</source>
+        <target>Requisitos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0089__table-cell__L163">
+        <source>Epidemiologist</source>
+        <target>Epidemiólogo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0090__table-cell__L163">
+        <source>Researches and investigates patterns of disease</source>
+        <target>Estudia e investiga patrones de enfermedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0091__table-cell__L163">
+        <source>Typically at least a master&apos;s degree in public health or a related field</source>
+        <target>Normalmente al menos un máster en salud pública o campo relacionado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0092__table-cell__L164">
+        <source>Social worker</source>
+        <target>Trabajador social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0093__table-cell__L164">
+        <source>Provides counseling and assistance to people in need (e.g., children, veterans, older adults, people experiencing homelessness)</source>
+        <target>Brinda orientación y asistencia a personas necesitadas (por ejemplo, niños, veteranos, adultos mayores, personas sin hogar)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0094__table-cell__L164">
+        <source>A minimum of a bachelor&apos;s degree from an accredited social work program</source>
+        <target>Un mínimo de licenciatura de un programa de trabajo social acreditado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0095__table-cell__L165">
+        <source>Public health nurse</source>
+        <target>Enfermero de salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0096__table-cell__L165">
+        <source>Focuses on working to improve the health of a specific group or community</source>
+        <target>Se centraliza en trabajar para mejorar la salud de un grupo o comunidad específicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0097__table-cell__L165">
+        <source>A minimum of a bachelor&apos;s degree in nursing</source>
+        <target>Un mínimo de licenciatura en enfermería</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0098__table-cell__L166">
+        <source>Microbiologist</source>
+        <target>Microbiólogo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0099__table-cell__L166">
+        <source>Researches microorganisms with the goal of developing drugs to fight infectious diseases</source>
+        <target>Investiga los microorganismos con el objetivo de desarrollar medicamentos para combatir enfermedades infecciosas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0100__table-cell__L166">
+        <source>A bachelor&apos;s degree in microbiology to enter the field and a PhD to work as a researcher or at a college or university</source>
+        <target>Una licenciatura en microbiología para ingresar al campo y un doctorado para trabajar como investigador o en una universidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0101__table-cell__L167">
+        <source>Public health educator</source>
+        <target>Educador de salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0102__table-cell__L167">
+        <source>Provides education to a community in order to promote health or prevent the spread of disease</source>
+        <target>Brinda educación a una comunidad para promover la salud o prevenir la propagación de enfermedades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0103__table-cell__L167">
+        <source>A minimum of a bachelor&apos;s degree in health education or public health</source>
+        <target>Un mínimo de licenciatura en educación de la salud o salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0104__table-cell__L168">
+        <source>Public health analyst</source>
+        <target>Analista de salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0105__table-cell__L168">
+        <source>Gathers and tracks data about public health activities and programs to determine their effectiveness</source>
+        <target>Recolecta y hace un seguimiento de información sobre las actividades y los programas de salud pública para determinar su efectividad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0106__table-cell__L168">
+        <source>A minimum of a bachelor&apos;s degree in public health, health analytics, or a related field</source>
+        <target>Un mínimo de licenciatura en salud pública, analítica de la salud o campo relacionado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0107__table-cell__L169">
+        <source>Health inspector</source>
+        <target>Inspector de salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0108__table-cell__L169">
+        <source>Ensures that state laws and sanitary codes are followed in a community</source>
+        <target>Garantiza que una comunidad respete las leyes estatales y los códigos sanitarios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0109__table-cell__L169">
+        <source>Varied pathways including on-the-job training (technicians) and a bachelor&apos;s degree in occupational health and safety (specialists)</source>
+        <target>Caminos variados que incluyen la capacitación en el puesto de trabajo (técnicos) y una licenciatura en salud y seguridad ocupacional (especialistas)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0110__h3__L173">
+        <source>Career Connection: Nurse Practitioner</source>
+        <target>Orientación vocacional: Profesional en enfermería</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0111__paragraph__L175">
+        <source>Nurse practitioners (NPs) are licensed medical professionals who manage people&apos;s health conditions and are a vital part of public health services. The majority of NPs work as family nurse practitioners. This means that they provide general care and often give vaccinations and treat infectious diseases. Nurse practitioners can specialize by the type of patient they see. For example, they may work only with children or only with older adults. NPs may also specialize in areas of medicine like dermatology (skin), cardiovascular health, and oncology (cancer treatment). Most NPs have a graduate degree in nursing. The first steps to becoming a NP are to graduate from high school and then attend a four-year college before going to graduate school.</source>
+        <target>El profesional en enfermería (o enfermero profesional) es un profesional de la salud matriculado que maneja las enfermedades de las personas y es una parte vital de los servicios de salud pública. La mayoría de los profesionales en enfermería trabajan como enfermeros de familia. Esto significa que brindan atención general y con frecuencia aplican vacunas y tratan enfermedades infecciosas. Los profesionales en enfermería se pueden especializar según el tipo de paciente que atienden. Por ejemplo, pueden trabajar solo con niños o solo con adultos mayores. Los enfermeros profesionales también pueden tener una especialización en áreas de la medicina como dermatología (piel), salud cardiovascular y oncología (tratamiento del cáncer). La mayoría de los enfermeros profesionales tiene un título de posgrado en enfermería. Los primeros pasos para convertirse en un enfermero profesional es graduarse de la escuela preparatoria y luego asistir a la universidad por cuatro años antes de iniciar el posgrado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0112__image-alt__L179">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0113__h3__L187">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0114__paragraph__L189">
+        <source>Find three to five online resources in your community that relate to community and public health. Write down the name of the resource and describe what services each resource provides. Record a phone number, an email address, or a web address for each resource. A few major categories are provided to help you get ideas of what to look for.</source>
+        <target>Encuentra de tres a cinco recursos en línea en tu comunidad relacionados con salud pública y comunitaria. Escribe el nombre del recurso y describe qué servicios brinda cada uno. Incluye un número de teléfono, una dirección de correo electrónico o una dirección web para cada recurso. Las siguientes son algunas categorías principales para darte ideas sobre qué buscar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0115__list-item__L191">
+        <source>Public health department for the city or county you live in</source>
+        <target>Departamento de salud pública de la ciudad o condado en el que vives</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0116__list-item__L192">
+        <source>Public health department for the state you live in</source>
+        <target>Departamento de salud pública del estado en el que vives</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0117__list-item__L193">
+        <source>Local chapters of the American Red Cross or the American Heart Association</source>
+        <target>Capítulos locales de la Cruz Roja Americana o la Asociación Estadounidense del Corazón (AHA)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0118__list-item__L194">
+        <source>County hospitals</source>
+        <target>Hospitales del condado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0119__list-item__L195">
+        <source>Women&apos;s and children&apos;s health clinics</source>
+        <target>Clínicas de salud para mujeres y niños</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0120__list-item__L196">
+        <source>Health clinic at your school or school district</source>
+        <target>Clínica de salud en tu escuela o distrito escolar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0121__list-item__L197">
+        <source>Social and health services department for the city or county you live in</source>
+        <target>Departamento de servicios sociales y de salud de la ciudad o condado en el que vives</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0122__list-item__L198">
+        <source>Catholic or other church-related health services in your community</source>
+        <target>Servicios de salud católicos o relacionados con otra iglesia en tu comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0123__list-item__L199">
+        <source>Community and senior recreation or wellness centers in your city or town</source>
+        <target>Centros comunitarios y de recreación o bienestar para personas mayores en tu ciudad o pueblo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0124__paragraph__L201">
+        <source>Share your list of resources with your classmates. As a class, create one comprehensive and organized list of resources. Develop a brochure, flyer, or web page that you can provide to your school counselor and nurse as a resource.</source>
+        <target>Comparte tu lista de recursos con tus compañeros de clase. Como clase, crea una lista de recursos completa y organizada. Elabora un folleto, panfleto o página web que puedas darle al consejero y enfermero de tu escuela como recurso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0125__h3__L207">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0126__paragraph__L209">
+        <source>This lesson focused on accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el acceso a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0127__paragraph__L213">
+        <source>Research your school&apos;s rules and policies about health by talking to school administrators and your school nurse to identify which ones exist. Consider things like vaccination requirements, physical and health education requirements, food services, counseling services, tobacco and vaping policies, antibullying rules, and recycling and other environmental health policies. Explain how each rule and policy might influence your personal health and well-being.</source>
+        <target>Investiga las normas y políticas sanitarias de tu escuela hablando con los administradores de la escuela y con tu enfermero escolar para identificar cuáles existen. Ten en cuenta aspectos tales como los requisitos de vacunación, requisitos de educación física y sanitaria, servicios alimentarios, servicios de orientación, políticas sobre tabaco y vapeo, normas contra el hostigamiento, reciclado y otras políticas de salud ambiental. Explica cómo cada norma y política puede influir en tu salud y bienestar personal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0128__paragraph__L217">
+        <source>If you were diagnosed with a serious medical condition and did not have access to the care you needed in your own community, what would you do? What if your job and social support networks were all in your own town as well? Use the Decision Making Skill Cue to outline your options and consider the impacts of each.</source>
+        <target>Si se te diagnosticara una enfermedad grave y no tuvieras acceso a la atención que necesitas en tu propia comunidad, ¿qué harías? ¿Y si tu trabajo y tus redes de apoyo social también estuvieran todas en tu propia ciudad? Usa los Pasos para la habilidad de tomar decisiones para indicar tus opciones y considerar los impactos de cada una.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0129__h2__L223">
+        <source>Lesson Review: Public Health</source>
+        <target>Revisión de la lección: Salud pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0130__h3__L225">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0131__list-item__L227">
+        <source>Public health is the art and science of protecting and improving the health of individuals and large populations. Public health happens at the national, regional, state, and local levels.</source>
+        <target>La salud pública es el arte y la ciencia de proteger y mejorar la salud de las personas y de grandes poblaciones. La salud pública ocurre a nivel nacional, regional, estatal y local.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0132__list-item__L228">
+        <source>Community health is a form of public health that is focused on a particular group of people or geographic area.</source>
+        <target>Salud comunitaria es una forma de salud pública orientada hacia un grupo de personas o hacia una zona geográfica en particular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0133__list-item__L229">
+        <source>Global public health examines the issues that cross borders and affect the health of people worldwide.</source>
+        <target>La salud pública mundial estudia las cuestiones que cruzan las fronteras y afectan la salud de las personas en todo el mundo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0134__list-item__L230">
+        <source>Your individual health is affected by the people around you, the community you live in, the society you live in, and the policy and rules that govern it.</source>
+        <target>Tu salud individual se ve afectada por las personas que te rodean, la comunidad en la que vives, la sociedad en la que vives, y las políticas y normas que la gobiernan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0135__list-item__L231">
+        <source>Public and community health services seek to reduce the incidence (number of new cases) and prevalence (total number of cases) of disease in the population through primary (preventing occurrence), secondary (preventing severity), and tertiary (preventing death) prevention.</source>
+        <target>Los servicios de salud pública y comunitaria buscan reducir la incidencia (cantidad de casos nuevos) y la prevalencia (cantidad total de casos) de enfermedades en la población a través de la prevención primaria (prevenir la ocurrencia), secundaria (prevenir la gravedad) y terciaria (prevenir la muerte).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0136__list-item__L232">
+        <source>Many job opportunities related to public health exist. Social worker, public health educator, and health inspector are a few examples.</source>
+        <target>Existen muchas oportunidades laborales relacionadas con la salud pública. Algunos ejemplos son trabajador social, educador de salud pública e inspector de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0137__h3__L234">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0138__list-item__L236">
+        <source>Public health seeks to protect and improve the health of individuals and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La salud pública busca proteger y mejorar la salud de individuos y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0139__list-item__L237">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ health focuses on a segment of people or specific area.</source>
+        <target>La salud \_\_\_\_\_\_\_\_\_\_\_\_\__ se enfoca en un segmento de personas o en una zona específica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0140__list-item__L238">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ of a disease is the number of new cases of the disease over a specified time period.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ de una enfermedad es la cantidad de casos nuevos de la enfermedad durante un período específico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0141__list-item__L239">
+        <source>Issues that cross international borders and affect the health of people around the world are a part of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ public health.</source>
+        <target>Las cuestiones que cruzan las fronteras internacionales y afectan la salud de las personas en todo el mundo son parte de la salud pública \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0142__list-item__L240">
+        <source>When you do something to prevent a disease from ever starting, you are engaged in \_\_\_\_\_\_\_\_\_\_\_\_\_\_ prevention.</source>
+        <target>Cuando haces algo para prevenir que se origine una enfermedad, estás participando en la prevención \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0143__list-item__L241">
+        <source>The worldwide spread of a disease is called a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La propagación mundial de una enfermedad se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0144__h3__L243">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0145__paragraph__L245">
+        <source>We know that people who have more education generally have better health. Why do you think that is the case? Provide as many reasons as you can think of and use specific examples when you can.</source>
+        <target>Sabemos que las personas que tienen más educación por lo general tienen mejor salud. ¿Por qué crees que es así? Proporciona todos los motivos que se te ocurran y utiliza ejemplos específicos cuando puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0146__h3__L247">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-3__0147__paragraph__L249">
+        <source>Research a global health issue. Start by visiting the website of the World Health Organization to help you identify an issue of particular interest. Gather information and report the types of actions being taken to help reduce or eliminate the disease, threat, or condition.</source>
+        <target>Investiga un tema de salud mundial. Comienza por ingresar al sitio web de la Organización Mundial de la Salud para identificar un tema de interés particular. Reúne información e informa los tipos de medidas que se están tomando para reducir o eliminar la enfermedad, amenaza o afección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-3.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

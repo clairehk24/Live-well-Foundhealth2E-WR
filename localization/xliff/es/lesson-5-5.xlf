@@ -1,0 +1,853 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-5-5.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-5-5__0001__h1__L7">
+        <source>LESSON 5.5: Your Nutrition Plan</source>
+        <target>LECCIÓN 5.5: Tu plan de nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0004__list-item__L15">
+        <source>food log</source>
+        <target>registro de comidas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0005__h3__L17">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0006__paragraph__L19">
+        <source>Thoughtful planning can help you make healthy food choices even when circumstances are challenging. Developing the knowledge and skills you need to take responsibility for your eating behaviors is important.</source>
+        <target>Una planificación cuidadosa puede ayudarte a elegir alimentos saludables incluso cuando las circunstancias sean difíciles. Desarrollar el conocimiento y las habilidades que necesitas para hacerte responsable por tus conductas alimentarias es importante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0007__h3__L21">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0008__list-item__L23">
+        <source>Describe how to keep a food log.</source>
+        <target>Describir cómo llevar un registro de comidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0009__list-item__L24">
+        <source>Describe two ways to analyze your diet.</source>
+        <target>Describir dos formas de analizar tu dieta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0010__list-item__L25">
+        <source>Practice setting SMART nutrition goals.</source>
+        <target>Practicar el establecimiento de metas de nutrición SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0011__list-item__L26">
+        <source>Follow your nutrition plan and reflect on your progress.</source>
+        <target>Seguir tu plan de nutrición y reflexionar sobre tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0012__list-item__L27">
+        <source>Demonstrate how to ask for help with meeting your nutrition goals.</source>
+        <target>Demostrar cómo pedir ayuda para alcanzar tus metas nutricionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0013__h3__L29">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0014__paragraph__L31">
+        <source>Creating a Nutrition Plan (Self-Management)</source>
+        <target>Crear un plan de nutrición (automanejo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0015__h3__L33">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0016__paragraph__L35">
+        <source>Do you ever make a choice about what to eat based on how well or how much you have been eating that day? How do you keep track of your diet and whether or not it is well balanced?</source>
+        <target>¿Alguna vez haces una elección sobre lo que vas a comer basada en lo bien o lo mucho que has comido ese día? ¿Cómo llevas registro de tu dieta y si está bien equilibrada o no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0017__h3__L37">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0018__paragraph__L39">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0019__h2__L43">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0020__paragraph__L47">
+        <source>**In** health class, Delaney learned valuable principles about nutrition. First, a good diet requires getting adequate calories from a balance of healthy carbohydrates, fats, and proteins. Second, a person&apos;s diet should be colorful and full of vegetables and fruits. Last, when it comes to health, what you eat is more important than how you look.</source>
+        <target>En la clase de salud, Delaney aprendió principios valiosos sobre nutrición. Primero, una buena dieta requiere incorporar calorías adecuadas de un equilibrio de carbohidratos, grasas y proteínas saludables. Segundo, la dieta de una persona debe ser colorida y llena de verduras y frutas. Por último, cuando se trata de la salud, lo que comes es más importante que tu apariencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0021__paragraph__L49">
+        <source>Delaney has decided to make some changes to her diet, but she&apos;s not exactly sure what to do or what changes to make first. She knows she shouldn&apos;t eat so many prepackaged and premade foods. How might Delaney go about making healthy changes to her diet? How will she know what changes are the most important for her to make or if she has been successful?</source>
+        <target>Delaney decidió hacer algunos cambios en su dieta, pero no está muy segura de qué hacer o qué cambios hacer primero. Sabe que no debe comer tantos alimentos preenvasados y preelaborados. ¿Cómo podría Delaney hacer cambios saludables en su dieta? ¿Cómo sabrá qué cambios son los más importantes para ella o si ha tenido éxito?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0022__h2__L53">
+        <source>Creating a Nutrition Plan</source>
+        <target>Crear un plan de nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0023__paragraph__L55">
+        <source>It is not realistic to think that you will keep track of what you eat every day for the rest of your life. In fact, it is not healthy to obsess over your food intake every day. When it comes to planning for good nutrition, you should focus on identifying the general weaknesses in your diet and develop goals and strategies to help you improve them. Monitoring your diet periodically over time can help you track how much progress you make on your goals. Over the long term, goals will become habits, and your dietary health will improve. Follow the steps in this lesson to help you set SMART nutrition goals and eat a healthier diet.</source>
+        <target>No es realista pensar que mantendrás un registro de lo que comes todos los días durante el resto de tu vida. De hecho, no es saludable obsesionarse sobre tu ingesta de alimentos todos los días. Cuando se trata de planificar una buena nutrición, debes concentrarte en identificar las debilidades generales de tu dieta y desarrollar metas y estrategias que te ayuden a mejorarlas. Monitorear tu dieta periódicamente a lo largo del tiempo puede ayudarte a controlar cuánto progresas en tus metas. A largo plazo, los objetivos se convertirán en hábitos y tu salud alimentaria mejorará. Sigue los pasos de esta lección para ayudarte a establecer metas de nutrición SMART y llevar una dieta más saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0024__h2__L57">
+        <source>Step 1: Log Your Food Intake and Analyze Your Diet</source>
+        <target>Paso 1: Lleva un registro de tu ingesta de alimentos y analiza tu dieta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0025__paragraph__L59">
+        <source>When you want to make a serious effort to eat healthy, it is important to evaluate your diet first. By writing down what you eat and keeping track of your diet, you can learn about your habits and preferences. Sometimes you don&apos;t realize you aren&apos;t eating enough of a nutrient, or that you are eating too much, until you really pay attention. A **food log** is a list of all the foods you ate and the amount of each food you ate over a set period of time. The most common food logs record three days, but you can log food for one day or for a full week. To monitor your diet over a longer period of time, log three days once a month to check your habit development.</source>
+        <target>Cuando quieras hacer un esfuerzo serio por comer sano, es importante que primero evalúes tu dieta. Al anotar lo que comes y realizar un seguimiento de tu dieta, puedes aprender sobre tus hábitos y preferencias. A veces no te das cuenta de que no estás comiendo lo suficiente de un nutriente, o de que estás comiendo demasiado, hasta que realmente prestas atención. Un **registro de comidas** es una lista de todos los alimentos que comiste y la cantidad de cada alimento que comiste durante un período determinado. Los registros de comidas más comunes registran tres días, pero puedes registrar los alimentos durante un día o una semana completa. Para monitorear tu dieta durante un plazo más largo, registra tres días una vez por mes para comprobar la evolución de tus hábitos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0026__paragraph__L61">
+        <source>To log your food intake, write down or use an app to enter everything you eat and drink for one 24-hour period. You can recall everything you ate and drank in the last 24 hours, or you can keep track of what you eat for the next 24 hours. Be sure to keep track of the amount you eat for each food. There are different ways to record and analyze your food log. Choose a method from table 5.4 that works best for you or that your teacher instructs you to use.</source>
+        <target>Para registrar tu ingesta de alimentos, escribe o usa una aplicación para ingresar todo lo que comes y bebes durante un período de 24 horas. Puedes recordar todo lo que comiste y bebiste en las últimas 24 horas o puedes realizar un seguimiento de lo que comes durante las próximas 24 horas. Asegúrate de llevar un registro de la cantidad que comes de cada alimento. Existen diferentes formas de registrar y analizar tu registro de comidas. Elige un método de la tabla 5.4 que funcione mejor para ti o que tu maestro te haya indicado usar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0027__figure-caption__L63">
+        <source>Table 5.4 Methods for Keeping a Food Log</source>
+        <target>Tabla 5.4 Métodos para llevar un registro de comidas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0028__table-cell__L65">
+        <source>Logging food groups and servings</source>
+        <target>Registrar grupos de alimentos y porciones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0029__table-cell__L65">
+        <source>Recording foods and amounts via app</source>
+        <target>Documentar alimentos y cantidades con una app</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0030__table-cell__L67">
+        <source>Using a blank sheet of paper, list the foods you ate for breakfast, lunch, dinner, and snacks.</source>
+        <target>En una hoja de papel en blanco, haz una lista de los alimentos que comiste en el desayuno, el almuerzo, la cena y los bocadillos que hayas consumido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0031__table-cell__L67">
+        <source>Enter the foods you ate into an app. Consider MyFitnessPal or another app.</source>
+        <target>Ingresa los alimentos que hayas comido en una aplicación. Ten en cuenta MyFitnessPal u otra aplicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0032__table-cell__L68">
+        <source>Write down the food group of each food and the equivalent serving you ate of each food.</source>
+        <target>Anota el grupo de alimentos de cada alimento y la porción equivalente que comiste de cada uno.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0033__table-cell__L68">
+        <source>Be sure to use an app that counts calories and provides basic nutrition information.</source>
+        <target>Asegúrate de utilizar una aplicación que cuente calorías y brinde información nutricional básica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0034__table-cell__L69">
+        <source>Compare how much you ate from each food group to the dietary guidelines, and reflect on how well you did.</source>
+        <target>Compara cuánto comiste de cada grupo de alimentos con las pautas alimentarias, y reflexiona sobre tu desempeño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0035__table-cell__L69">
+        <source>Analyze your diet for total calories, fats, protein, and carbohydrates. If possible, also look at iron, calcium, sodium, and fiber.</source>
+        <target>Analiza tu dieta para determinar el total de calorías, grasas, proteínas y carbohidratos. Si es posible, también observa la cantidad de hierro, calcio, sodio y fibra.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0036__paragraph__L71">
+        <source>No matter how you log your food, remember the following:</source>
+        <target>Independientemente de cómo registres tu comida, recuerda lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0037__list-item__L73">
+        <source>Write down or enter everything you eat, even a handful of chips or a bite-size piece of candy.</source>
+        <target>Anota o ingresa todo lo que comes, incluso un puñado de papas fritas o un bocado de una golosina.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0038__list-item__L74">
+        <source>Include all drinks; many drinks contain calories.</source>
+        <target>Incluye todas las bebidas; muchas bebidas contienen calorías.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0039__list-item__L75">
+        <source>Don&apos;t forget condiments and sauces. The mayonnaise on a sandwich or the ketchup you had with fries count in your daily intake.</source>
+        <target>No olvides los condimentos y las salsas. La mayonesa en un sándwich o el ketchup que le pusiste a las papas fritas cuentan en tu ingesta diaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0040__list-item__L76">
+        <source>Be honest. Your analysis will be accurate only if you keep track of everything you eat.</source>
+        <target>Sé honesto. Tu análisis será preciso solo si realizas un seguimiento de todo lo que comes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0041__list-item__L77">
+        <source>Honor confidentiality; don&apos;t ask others to show you their food log and don&apos;t comment on anyone else&apos;s eating habits.</source>
+        <target>Respeta la confidencialidad; no pidas a otros que te muestren su registro de comidas y no comentes sobre los hábitos alimentarios de nadie más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0042__paragraph__L79">
+        <source>There are different ways to go about analyzing your diet. Consider each option and do what works best for you.</source>
+        <target>Existen diferentes formas de analizar tu dieta. Considera cada opción y haz lo que funcione mejor para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0043__h3__L83">
+        <source>Career Connection: Food Scientist</source>
+        <target>Orientación vocacional: Científico en alimentación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0044__paragraph__L85">
+        <source>Food science is a broad field that includes potential careers involving chemistry, biochemistry, nutrition, microbiology, and engineering. Food scientists use scientific knowledge to solve real-world problems associated with the food system. These include issues related to the processing and transportation, safety, preparation and storage, nutrient content, and nutritional value of food. Food scientists must have at minimum a bachelor&apos;s degree in food science. They typically work in laboratories and large and small food corporations. Salaries vary by position and experience.</source>
+        <target>La ciencia de la alimentación es un campo amplio que incluye carreras potenciales como la química, la bioquímica, la nutrición, la microbiología y la ingeniería. Los científicos en alimentación usan el conocimiento científico para resolver problemas de la vida real asociados con el sistema alimentario. Estos incluyen asuntos relacionados con el procesamiento y el transporte, la inocuidad, la elaboración y el almacenamiento, el contenido nutricional y el valor nutricional de los alimentos. Los científicos en alimentación deben tener al menos una licenciatura en ciencias de la alimentación. Normalmente trabajan en laboratorios y en empresas alimentarias grandes y pequeñas. Los salarios varían en función del cargo y la experiencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0045__image-alt__L89">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0046__h2__L95">
+        <source>Step 2: Identify Your Goals</source>
+        <target>Paso 2: Identifica tus metas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0047__paragraph__L97">
+        <source>Once you have logged your diet and looked at the results, identify short- and long-term SMART goals. It is especially important that your nutrition goals are realistic. Think carefully about what you can and can&apos;t do. Keep in mind that small improvements in your diet will add up over time. Write down your goals so that you don&apos;t forget them.</source>
+        <target>Una vez que hayas registrado tu dieta y hayas mirado los resultados, identifica las metas SMART a corto y largo plazo. Es especialmente importante que tus metas de nutrición sean realistas. Piensa con cuidado sobre lo que puedes y no puedes hacer. Ten presente que las pequeñas mejoras en tu dieta se sumarán con el tiempo. Escribe tus metas para no olvidarlas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0048__paragraph__L99">
+        <source>To help you set your goals, look at your food log and consider these questions:</source>
+        <target>Para ayudarte a establecer tus metas, mira tu registro de comidas y ten en cuenta estas preguntas:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0049__list-item__L101">
+        <source>Am I getting the right amount of food? If not, set a goal to increase or decrease your daily calories by a specific amount. Remember, if you are trying to lose weight, you don&apos;t want to reduce your calories too low. Increasing physical activity is also important.</source>
+        <target>¿Estoy consumiendo la cantidad adecuada de comida? De lo contrario, establece una meta para aumentar o disminuir tus calorías diarias en una cantidad específica. Recuerda, si estás intentando perder peso, no debes reducir demasiado tus calorías. Aumentar la actividad física también es importante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0050__list-item__L102">
+        <source>Am I getting the right amount of each food group? If not, identify specific foods you should eat more or less of.</source>
+        <target>¿Estoy consumiendo la cantidad correcta de cada grupo de alimentos? De lo contrario, identifica los alimentos específicos que deberías comer más o menos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0051__list-item__L103">
+        <source>Do I eat foods high in iron and calcium? If not, identify specific foods you should eat more or less of.</source>
+        <target>¿Consumo alimentos con alto contenido de hierro y calcio? De lo contrario, identifica los alimentos específicos que deberías comer más o menos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0052__list-item__L104">
+        <source>Do I get enough fiber? Do I eat too much sodium? Are there other problems with my diet? If you see a specific problem, identify specific foods you should eat more or less of.</source>
+        <target>¿Consumo suficiente fibra? ¿Consumo demasiado sodio? ¿Hay otros problemas con mi dieta? Si descubres un problema específico, identifica los alimentos específicos que debes comer más o menos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0053__h2__L106">
+        <source>Step 3: Develop Your Plan</source>
+        <target>Paso 3: Desarrolla tu plan</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0054__paragraph__L108">
+        <source>Now that you have analyzed your diet and established SMART goals, identify specific strategies you can use to meet each goal. Remember, you have to take responsibility for reaching your own goals. Use a chart similar to the one in figure 5.12 as a guide for making your plan.</source>
+        <target>Ahora que has analizado tu dieta y establecido metas SMART, identifica estrategias específicas que puedes utilizar para alcanzar cada meta. Recuerda que debes asumir la responsabilidad de alcanzar tus propias metas. Usa un gráfico similar al de la figura 5.12 como guía para elaborar tu plan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0055__image-alt__L112">
+        <source>Two-column chart showing an example nutrition plan. SMART goal column: &quot;I will eat more fiber by eating at least three servings of fruits and vegetables every day.&quot; Strategy column lists three strategies: &quot;I will eat at least one fruit with my breakfast.&quot; &quot;I will take carrots, celery, or radishes in my lunch whenever I can.&quot; &quot;I will always eat vegetables with dinner.&quot;</source>
+        <target>Gráfico de dos columnas que muestra un ejemplo de plan nutricional. Columna de metas SMART: “Comeré al menos tres porciones de frutas y verduras todos los días para incorporar más fibras.” La columna de estrategia enumera tres estrategias: “Comeré al menos una fruta en el desayuno.” “Comeré zanahorias, apio o rábanos en el almuerzo siempre que pueda.” “Siempre comeré verduras en la cena.”</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0056__figure-caption__L114">
+        <source>Figure 5.12 Create your own chart to identify specific strategies to meet each of your goals.</source>
+        <target>Figura 5.12 Crea tu propio cuadro para identificar estrategias específicas para alcanzar cada una de tus metas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0057__h2__L118">
+        <source>Step 4: Log Your Progress</source>
+        <target>Paso 4: Registra tu progreso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0058__paragraph__L120">
+        <source>Now that you&apos;ve developed a plan, create a behavior checklist to track your progress. It should include your goals and the specific strategies you want to use. You can track your progress daily over the short-term or periodically over the long-term (see figure 5.13).</source>
+        <target>Ahora que has desarrollado un plan, crea una lista de verificación de conductas para monitorear tu progreso. Debe incluir tus metas y las estrategias específicas que deseas utilizar. Puedes monitorear tu progreso a diario en el corto plazo o periódicamente en el largo plazo (figura 5.13).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0059__image-alt__L124">
+        <source>Weekly behavior checklist table showing goal tracking. Goal: Consume more fiber by eating at least three servings of fruits and vegetables every day. Three strategies are listed as rows with checkboxes for each day of the week (Mon–Sun). Eat at least one fruit with my breakfast — checked Mon, Tue, Wed, Thu. Take carrots, celery, or radishes in my lunch whenever possible — checked Mon, Tue, Wed, Thu. Always eat vegetables with my dinner — checked every day Mon through Sun.</source>
+        <target>Tabla de la lista de verificación de comportamiento semanal que muestra el seguimiento de los objetivos. Meta: Consumir más fibras comiendo al menos tres porciones de frutas y verduras todos los días. Se describen tres estrategias como filas con casillas de verificación para cada día de la semana (de lunes a domingo). Comer al menos una fruta en el desayuno — comprobado lunes, martes, miércoles y viernes. Comer zanahorias, apio o rábanos en el almuerzo siempre que pueda (verificado martes, miércoles, jueves y viernes). Siempre comer verduras en la cena — comprobado todos los días de lunes a domingo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0060__figure-caption__L126">
+        <source>Figure 5.13 Create a behavior checklist to track your progress.</source>
+        <target>Figura 5.13 Crea una lista de verificación para realizar un seguimiento de tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0061__h2__L130">
+        <source>Step 5: Reflect on Your Progress</source>
+        <target>Paso 5: Reflexiona sobre tu progreso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0062__paragraph__L132">
+        <source>After you have worked on meeting your goals for a couple of weeks, you will want to reflect on how well you are doing. If you aren&apos;t having much success in meeting your short-term goals, or your strategies don&apos;t seem to be working, you may need to adjust one or both. Remember, a SMART goal is a realistic goal. Sometimes we think a change will be easier to make than it actually is. If something isn&apos;t working, adjust your goal or your strategies to be more realistic.</source>
+        <target>Una vez que hayas trabajado para alcanzar tus metas durante un par de semanas, querrás reflexionar sobre lo bien que lo estás haciendo. Si no estás teniendo mucho éxito en el logro de tus metas a corto plazo o tus estrategias no parecen estar funcionando, es posible que debas ajustar alguna de ellas o ambas. Recuerda, una meta SMART es una meta realista. A veces pensamos que un cambio será más fácil de lo que realmente es. Si algo no funciona, ajusta tu meta o tus estrategias para que sean más realistas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0063__h3__L136">
+        <source>Skill-Building Challenge: Goal Setting</source>
+        <target>Estímulo para el desarrollo de la habilidad: Establecer metas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0064__paragraph__L138">
+        <source>If you want to stick with nutrition goals, chances are you will struggle to stick to your plan. Tempting foods are all around us, and it can be easy to make unhealthy food choices. Knowing what support you have is critical to your success. Strong social support will help you stick to your plan. It is important to share your goals with people you trust who are most likely to be around you at mealtimes or in other situations where food is likely to be present.</source>
+        <target>Si deseas cumplir con las metas de nutrición, es probable que tengas dificultades para cumplir con tu plan. Estamos rodeados por alimentos tentadores y puede ser fácil elegir alimentos poco saludables. Saber con qué apoyo cuentas es crítico para tu éxito. El apoyo social fuerte te ayudará a cumplir con tu plan. Es importante compartir tus metas con personas en las que confías y que es más probable que estén cerca de ti a la hora de la comida o en otras situaciones en las que probablemente haya comida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0065__paragraph__L140">
+        <source>When you are asking for support from others it is a good idea to take the following steps:</source>
+        <target>Cuando solicites el apoyo de otras personas, es una buena idea seguir los siguientes pasos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0066__paragraph__L142">
+        <source>**Explain what you are trying to do and why it is important to you.**</source>
+        <target>**Explica lo que estás tratando de hacer y por qué es importante para ti.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0067__figure-caption__L144">
+        <source>I am trying not to drink soda at lunch because the caffeine makes me jittery and I know the sugar is bad for me.</source>
+        <target>Estoy intentando no beber gaseosas durante el almuerzo porque la cafeína me pone nervioso y sé que el azúcar es malo para mí.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0068__paragraph__L146">
+        <source>**Identify the situations when you might need the most support.**</source>
+        <target>**Identifica las situaciones en las que podrías necesitar más apoyo.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0069__figure-caption__L148">
+        <source>It is hard when I am at school because my only choices are water, juice, or soda and I don&apos;t really like water or juice.</source>
+        <target>Es difícil cuando estoy en la escuela porque mis únicas opciones son agua, jugo o gaseosa y el agua y el jugo en realidad no me gustan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0070__paragraph__L150">
+        <source>**Explain the type of support you need.**</source>
+        <target>**Explica el tipo de apoyo que necesitas.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0071__figure-caption__L152">
+        <source>It would help me if my friends encouraged me to drink water and if some of them also did this with me.</source>
+        <target>Me ayudaría si mis amigos me alentaran a beber agua y si alguno de ellos también lo hiciera conmigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0072__paragraph__L154">
+        <source>Write your own script that will help you ask for the support you need in order to stick to your nutrition plan.</source>
+        <target>Escribe tu propio guion que te ayudará a solicitar el apoyo que necesitas para cumplir con tu plan de nutrición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0073__h3__L160">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0074__paragraph__L162">
+        <source>This lesson focused on goal setting. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la fijación de metas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0075__paragraph__L166">
+        <source>Use social media to promote good nutrition habits you already have. For example, if you are consistent with drinking water instead of other beverages, include a bottle of water in as many of your social media posts as you can. Challenge yourself to use images to communicate as many of your healthy nutrition habits as you can.</source>
+        <target>Usa las redes sociales para promover los buenos hábitos de nutrición que ya tienes. Por ejemplo, si eres constante en cuanto a beber agua en lugar de otras bebidas, incluye una botella de agua en tantas publicaciones en redes sociales como puedas. Plantéate usar imágenes para comunicar todos los hábitos de nutrición saludables que puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0076__paragraph__L170">
+        <source>Select a population group that has specific dietary needs like athletes, pregnant women, diabetics, or those with allergies. Gather information about the population you choose from reliable and valid sources (websites, experts, community health organizations). Summarize the unique dietary needs of the population and then create an example of a one-day meal plan for each population you selected. Be sure that your plans provide an adequate number of calories and meet unique dietary needs.</source>
+        <target>Selecciona un grupo de población que tenga necesidades dietarias específicas, como deportistas, mujeres embarazadas, personas diabéticas o que sufren alergias. Recoge información sobre la población que elijas de fuentes válidas y confiables (sitios web, expertos, organizaciones de salud de la comunidad). Resume las necesidades dietarias singulares de la población y luego crea un ejemplo de un plan de comidas de un día para cada población seleccionada. Asegúrate de que tu plan incluya una cantidad adecuada de calorías y cumpla con las necesidades dietarias particulares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0077__h2__L176">
+        <source>Lesson Review: Your Nutrition Plan</source>
+        <target>Revisión de la lección: Tu plan de nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0078__h3__L178">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0079__list-item__L180">
+        <source>To keep a food log, write down everything you eat (including condiments) and drink, and the amounts you eat and drink, for a period of one to three days.</source>
+        <target>Para llevar un registro de comidas, anota todo lo que comes y bebes (incluidos los condimentos) y las cantidades de lo que comes y bebes durante un período de uno a tres días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0080__list-item__L181">
+        <source>To analyze your diet, compare what you eat to what you should eat based on dietary guidelines or enter your food log into a diet analysis app.</source>
+        <target>Para analizar tu dieta, compara lo que comes con lo que debes comer según las pautas alimentarias o ingresa tu registro de comidas en una aplicación de análisis de dietas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0081__list-item__L182">
+        <source>Remember to use realistic SMART goals when it comes to nutrition.</source>
+        <target>Recuerda usar metas SMART realistas cuando se trata de nutrición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0082__list-item__L183">
+        <source>When you&apos;ve set nutrition goals, be sure to identify strategies that will help you reach your goals and use a checklist to monitor your progress.</source>
+        <target>Cuando hayas establecido metas de nutrición, asegúrate de identificar estrategias que te ayudarán a alcanzar tus metas y utiliza una lista de verificación para monitorear tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0083__list-item__L184">
+        <source>Sticking to a nutrition plan can be hard. When asking support of others, explain what your goals are, when you need the most support, and what kind of support you need.</source>
+        <target>Seguir un plan de nutrición puede ser difícil. Cuando pidas apoyo a los demás, explica cuáles son tus metas, cuándo necesitas más apoyo y qué tipo de apoyo necesitas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0084__h3__L186">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0085__list-item__L188">
+        <source>It is most common for food logs to be kept for \_\_\_\_\_\_\_\_\_\_\_\_\_\_ days.</source>
+        <target>Lo más común es llevar registros de comidas durante \_\_\_\_\_\_\_\_\_\_\_\_\__ días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0086__list-item__L189">
+        <source>When logging your food intake, remember to include the serving \_\_\_\_\_\_\_\_\_\_\_\_\_\_ of everything you ate.</source>
+        <target>Cuando registras tu ingesta de alimentos, recuerda incluir el \_\_\_\_\_\_\_\_\_\_\_\_\__ de la porción de todo lo que comiste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0087__list-item__L190">
+        <source>When making a SMART nutrition goal you should also include at least one specific \_\_\_\_\_\_\_\_\_\_\_\_\_\_ you can use to help you reach your goal.</source>
+        <target>Cuando establezcas una meta de nutrición SMART también debes incluir al menos un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ específico/a que puedas usar para ayudarte a alcanzar tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0088__list-item__L191">
+        <source>It is important to ask for \_\_\_\_\_\_\_\_\_\_\_\_\_\_ to help you achieve your nutrition goals and to stick to your plan.</source>
+        <target>Es importante solicitar \_\_\_\_\_\_\_\_\_\_\_\_\__ para ayudarte a lograr tus metas de nutrición y cumplir con tu plan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0089__list-item__L192">
+        <source>Step 5 in creating a nutrition plan is to \_\_\_\_\_\_\_\_\_\_\_\_\_\_ on your progress.</source>
+        <target>El paso 5 en la creación de un plan de nutrición es \_\_\_\_\_\_\_\_\_\_\_\_\__ sobre tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0090__list-item__L193">
+        <source>Chemistry, biochemistry, nutrition, microbiology, and engineering are all part of the study of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La química, la bioquímica, la nutrición, la microbiología y la ingeniería son todas parte del estudio de la/del \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0091__h3__L195">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0092__paragraph__L197">
+        <source>Create a restaurant menu with meals that would align with your nutrition goals. Come up with two lunch items and two dinner items for your menu. Give each item a name and description of the ingredients.</source>
+        <target>Crea un menú de restaurante con comidas que se alineen con tus metas nutricionales. Propone dos platos para el almuerzo y dos platos para la cena en tu menú. Asigna un nombre a cada plato y una descripción de los ingredientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0093__h3__L199">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-5__0094__paragraph__L201">
+        <source>Share your nutrition plan with a member of your family. Share with that person what they can do to help support you in reaching your goals.</source>
+        <target>Comparte tu plan de nutrición con un miembro de tu familia. Comparte con esa persona lo que puede hacer para ayudarte a alcanzar tus metas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-5.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

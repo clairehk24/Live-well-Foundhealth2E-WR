@@ -1,0 +1,1177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-8-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-8-4__0001__h1__L7">
+        <source>LESSON 8.4: Self-Harm and Suicide</source>
+        <target>LECCIÓN 8.4: Autolesión y suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0004__list-item__L15">
+        <source>self-harm</source>
+        <target>autolesión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0005__list-item__L16">
+        <source>suicide</source>
+        <target>suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0006__list-item__L17">
+        <source>suicide attempt</source>
+        <target>intento de suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0007__list-item__L18">
+        <source>suicide cluster</source>
+        <target>foco de suicidios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0008__list-item__L19">
+        <source>suicide contagion</source>
+        <target>contagio del suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0009__list-item__L20">
+        <source>trigger</source>
+        <target>desencadenante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0010__h3__L22">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0011__paragraph__L24">
+        <source>Suicide is the 11th leading cause of death in the United States, resulting in more than 49,000 deaths in 2022, which is about one death every 11 minutes. Suicide affects all ages and is the second leading cause of death for people ages 10 to 34. Understanding the warning signs of suicide and knowing what to do when you encounter them are critical parts of good emotional health.</source>
+        <target>El suicidio se ubica en el puesto 11 entre las principales causas de muerte en los Estados Unidos, que resultó en más de 49 000 muertes en 2022, lo que equivale a una muerte cada 11 minutos. El suicidio afecta a personas de todas las edades y es la segunda causa principal de muerte entre las personas de 10 a 34 años. Comprender las señales de alerta del suicidio y saber qué hacer cuando las encuentras son partes importantes de una buena salud emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0012__h3__L26">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0013__list-item__L28">
+        <source>Describe what is meant by the term *trigger* in the context of mental health.</source>
+        <target>Describir qué significa el término *desencadenante* en el contexto de la salud mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0014__list-item__L29">
+        <source>Explain how self-harm is related to emotional health.</source>
+        <target>Explicar cómo se relaciona la autolesión con la salud emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0015__list-item__L30">
+        <source>Describe the warning signs of suicide.</source>
+        <target>Describir las señales de alerta del suicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0016__list-item__L31">
+        <source>Describe three suicide prevention strategies.</source>
+        <target>Describir tres estrategias de prevención del suicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0017__list-item__L32">
+        <source>Identify resources for suicide prevention.</source>
+        <target>Identificar recursos para la prevención del suicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0018__h3__L34">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0019__paragraph__L36">
+        <source>Case Study: Leo&apos;s Story (Social Awareness)</source>
+        <target>Estudio de caso: La historia de Leo (Conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0020__h3__L38">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0021__paragraph__L40">
+        <source>How do you think social media influences your (or your peers&apos;) perceptions of self-harm and suicide? Explain your response.</source>
+        <target>¿Cómo crees que las redes sociales influencian tu percepción (o la de tus compañeros) sobre la autolesión y el suicidio? Explica tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0022__h3__L42">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0023__paragraph__L44">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0024__h2__L48">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0025__paragraph__L52">
+        <source>**Alex** started self-harming a month ago. They cut their forearm with a razor once every few days. The cuts are not very deep, but they bleed and hurt. Alex has been wearing long sleeves every day to keep others from noticing. When Alex&apos;s mom noticed a bloody tissue in the trash, Alex just shrugged and said indifferently, &quot;I had a bloody nose.&quot; They have been feeling depressed and don&apos;t see much of a future ahead. All of their emotions are dull, but self-harming gives them the sense that they are alive and can feel again — despite the pain. Alex knows the behavior isn&apos;t helping them cope with the depression and hopelessness they feel, but they just don&apos;t know what else to do. If you saw the scars on Alex&apos;s arm, would you know what to say or do?</source>
+        <target>Alex empezó a autolesionarse hace un mes. Cada tanto se hace cortes en el antebrazo con una hoja de afeitar. Los cortes no son muy profundos, pero sangran y duelen. Alex usa mangas largas todos los días para evitar que otras personas se den cuenta. Cuando la mamá de Alex vio un pañuelo de papel con sangre en la basura, Alex se encogió de hombros y dijo con indiferencia: “Me sangró la nariz”. Se siente deprimido y no ve mucho futuro por delante. Siente un desánimo generalizado, pero la autolesión le da la sensación de que está vivo y puede volver a sentir, a pesar del dolor. Alex sabe que la conducta no lo está ayudando a lidiar con la depresión y la desesperanza que siente, pero no sabe qué más hacer. Si vieras las cicatrices en el brazo de Alex, ¿sabrías qué decir o hacer?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0026__h2__L56">
+        <source>Understanding Self-Harm</source>
+        <target>Comprender la autolesión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0027__paragraph__L58">
+        <source>**Self-harm** is the act of purposely causing injury to yourself. A common form of self-harm is cutting yourself with any sharp object; other examples include an impulse to burn yourself, to pull out hair, or to pick at wounds to prevent healing. This can be an issue for young people of any gender; in fact, it is estimated that 10 percent of U.S. teenagers engage in some form of self-harm.</source>
+        <target>**Autolesión** es el acto de causarse daño a uno mismo de manera intencional. Una forma común de autolesión es cortarse con cualquier objeto afilado; otros ejemplos son el impulso de quemarse, arrancarse cabello o hurgar en las heridas para evitar que cicatricen. Esto puede ser un problema para los jóvenes de cualquier género; de hecho, se estima que el 10 por ciento de los adolescentes de los EE. UU. se autolesionan de alguna manera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0028__paragraph__L60">
+        <source>Self-harm is a sign of emotional distress. People who self-harm often do so as a way of distracting themselves from overwhelming emotions that they are unable to cope with. Self-harm often results from a **trigger** — an external event or circumstance that affects your emotional state, often significantly, by causing extreme distress. Self-harm may release feelings of anxiety temporarily, but the emotions will come back. Engaging in self-harm also brings feelings of guilt and shame. These feelings will continue until the root of the problem is addressed and healthier coping skills are learned.</source>
+        <target>La autolesión es una señal de angustia emocional. Las personas que se autolesionan a menudo lo hacen como una forma de distraerse de las emociones abrumadoras que no pueden afrontar. Con frecuencia, la autolesión es el resultado de un **desencadenante**: un evento o una circunstancia externa que afecta tu estado emocional, a menudo de manera significativa causando una angustia extrema. La autolesión puede liberar sentimientos de ansiedad temporalmente, pero las emociones volverán. Autolesionarse también genera sentimientos de culpa y vergüenza. Estos sentimientos continuarán hasta que se aborde la raíz del problema y se aprendan habilidades de afrontamiento más saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0029__paragraph__L62">
+        <source>Self-harm is sometimes misunderstood as attention-seeking behavior. Most people who engage in self-harming behaviors are not trying to get attention. Many people hide their behavior from others for long periods of time. Self-harm is most often a misguided coping strategy, not a call for popularity or attention.</source>
+        <target>La autolesión a veces se malinterpreta como una conducta para llamar la atención. La mayoría de las personas que se autolesionan no están tratando de llamar la atención. Muchas personas ocultan su conducta a los demás durante largos períodos de tiempo. La autolesión con mayor frecuencia es una estrategia de afrontamiento equivocada, no un llamado de atención o un intento por ser popular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0030__h3__L64">
+        <source>Factors That Contribute to Self-Harm</source>
+        <target>Factores que contribuyen a la autolesión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0031__paragraph__L66">
+        <source>There are several contributing factors to why someone might self-harm. Among the most common are the following reasons:</source>
+        <target>Hay varios factores que explican por qué alguien podría autolesionarse. Las siguientes razones son las más comunes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0032__list-item__L68">
+        <source>Pressures at school or work</source>
+        <target>Presiones en la escuela o en el trabajo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0033__list-item__L69">
+        <source>Bullying</source>
+        <target>Hostigamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0034__list-item__L70">
+        <source>Financial challenges</source>
+        <target>Problemas financieros</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0035__list-item__L71">
+        <source>Sexual, physical, or emotional abuse</source>
+        <target>Abuso sexual, físico o emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0036__list-item__L72">
+        <source>Grieving</source>
+        <target>Duelo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0037__list-item__L73">
+        <source>Experiencing stigma or bias (e.g., homophobia, transphobia)</source>
+        <target>Experimentar el estigma o sesgo (ej. homofobia, transfobia)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0038__list-item__L74">
+        <source>Breakdown of a relationship</source>
+        <target>Ruptura de una relación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0039__list-item__L75">
+        <source>Loss of a job</source>
+        <target>Pérdida de un empleo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0040__list-item__L76">
+        <source>Illness or health problem</source>
+        <target>Enfermedad o problemas de salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0041__list-item__L77">
+        <source>Low self-esteem</source>
+        <target>Autoestima baja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0042__list-item__L78">
+        <source>Increased stress</source>
+        <target>Aumento del estrés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0043__list-item__L79">
+        <source>Inability to manage or express emotions and feelings</source>
+        <target>Incapacidad para manejar o expresar emociones y sentimientos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0044__h3__L81">
+        <source>Supporting Others Who Self-Harm</source>
+        <target>Ayudar a otros que se autolesionan</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0045__paragraph__L83">
+        <source>Finding out that someone you care about is self-harming can be emotionally challenging. It is common to feel upset, confused, responsible, and any number of other difficult emotions. It is important to be calm and not overreact. How you choose to respond to your friend or family member will have an impact on how much they open up to you and others about their self-harm in the future. Remember, self-harm is a way of managing and coping with emotions and experiences, and in the majority of cases, it is different than suicidal feelings.</source>
+        <target>Descubrir que alguien que te importa se está autolesionando puede ser muy difícil a nivel emocional. Es común sentirse molesto, confundido, responsable y tener muchas otras emociones difíciles. Es importante mantener la calma y no reaccionar de manera exagerada. La forma que elijas para responder a tu amigo o familiar tendrá un impacto sobre cómo se abrirán contigo y con los demás respecto de su autolesión en el futuro. Recuerda que la autolesión es una forma de manejar y afrontar las emociones y experiencias, y en la mayoría de los casos, es diferente a los sentimientos suicidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0046__paragraph__L85">
+        <source>Keep the following suggestions in mind if you discover a friend is self-harming:</source>
+        <target>Ten en cuenta las siguientes sugerencias si descubres que un amigo se autolesiona:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0047__list-item__L87">
+        <source>Try your best to be empathetic and nonjudgmental.</source>
+        <target>Haz lo mejor que puedas para ser empático y no juzgar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0048__list-item__L88">
+        <source>Let the person know that you are there to support them.</source>
+        <target>Hazle saber a la persona que estás para ayudarla.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0049__list-item__L89">
+        <source>Engage with them as a whole person; in other words, don&apos;t make everything about the self-harm.</source>
+        <target>Interactúa con la persona en su totalidad; es decir, que no ronde todo sobre la autolesión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0050__list-item__L90">
+        <source>Remember that they are in control of their decisions.</source>
+        <target>Recuerda que las personas tienen el control de sus decisiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0051__list-item__L91">
+        <source>Be supportive by offering to go with them if they want to tell a parent or other adult.</source>
+        <target>Ofrécete para acompañar a la persona si quiere hablar con uno de sus padres o con otro adulto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0052__list-item__L92">
+        <source>Offer to help them find a mental health professional in the community.</source>
+        <target>Ofrécele ayuda para encontrar un profesional de salud mental en la comunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0053__list-item__L93">
+        <source>Focus on their positive qualities and things they do well.</source>
+        <target>Concéntrate en sus cualidades positivas y en las cosas que hace bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0054__h2__L95">
+        <source>Suicide and Suicide Prevention</source>
+        <target>Suicidio y prevención del suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0055__paragraph__L97">
+        <source>**Suicide** is a deliberate act of violence against oneself as a means of death, whereas a **suicide attempt** is the act of trying to kill oneself but surviving the attempt despite one&apos;s actions. Suicide is a public health problem and the second leading cause of death among people ages 10 to 34 in the United States.</source>
+        <target>El **suicidio** es un acto deliberado de violencia contra uno mismo como medio de muerte, mientras que un **intento de suicidio** es el acto de intentar matarse pero sobrevivir al intento a pesar de las propias acciones. El suicidio es un problema de salud pública y la segunda causa de muerte entre las personas de 10 a 34 años en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0056__paragraph__L99">
+        <source>Sometimes people are influenced by other people&apos;s suicides. They become more likely to attempt suicide themselves, which is a phenomenon known as **suicide contagion**. A spate of suicide attempts or suicides within a community in a relatively short period of time is known as a **suicide cluster**.</source>
+        <target>A veces, las personas están influenciadas por los suicidios de otras personas. Se vuelven más propensos a intentar suicidarse, lo cual es un fenómeno conocido como **contagio del suicidio**. Una oleada de intentos de suicidio o suicidios dentro de una comunidad en un período de tiempo relativamente corto se conoce como **foco de suicidios**.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0057__h3__L103">
+        <source>Facts About Suicide in the United States</source>
+        <target>Datos sobre el suicidio en los Estados Unidos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0058__list-item__L105">
+        <source>Overall, suicide rates have increased 37 percent between 2000 and 2022.</source>
+        <target>En general, las tasas de suicidio aumentaron un 37 por ciento entre 2000 y 2022.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0059__list-item__L106">
+        <source>In 2022, there were 49,000 deaths by suicide.</source>
+        <target>En 2022, hubo 49 000 de muertes por suicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0060__list-item__L107">
+        <source>Suicide is the third leading cause of death for 15- to 24-year-old Americans.</source>
+        <target>El suicidio es la tercera causa principal de muerte entre los estadounidenses de 15 a 24 años.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0061__list-item__L108">
+        <source>There is one suicide death in the United States every 11.5 minutes.</source>
+        <target>Hay una muerte por suicidio en los Estados Unidos cada 11.5 minutos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0062__list-item__L109">
+        <source>In 2022, the suicide rate of males was four times higher than that of females. Males make up 50 percent of the population and 80 percent of suicides.</source>
+        <target>En 2022, la tasa de suicidio de los hombres fue cuatro veces más elevada que la de las mujeres. Los hombres representan el 50 por ciento de la población y el 80 por ciento de los suicidios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0063__image-alt__L112">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0064__h3__L117">
+        <source>Recognizing and Responding to Warning Signs of Suicide</source>
+        <target>Reconocer y responder a las señales de alerta del suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0065__paragraph__L119">
+        <source>The first step in preventing suicide is to recognize the warning signs. Most people show warning signs before attempting suicide. They may even hint at, or even share, their plans. It is very important to take any mention of suicide seriously and to talk to a trusted adult right away.</source>
+        <target>El primer paso para prevenir el suicidio es reconocer las señales de alerta. La mayoría de las personas muestran señales de alerta antes de intentar suicidarse. Incluso pueden insinuar o hasta compartir sus planes. Es muy importante tomar cada mención del suicidio seriamente y hablar con un adulto de confianza de inmediato.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0066__h3__L123">
+        <source>Warning Signs of Suicide</source>
+        <target>Señales de alerta del suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0067__list-item__L125">
+        <source>Talking about dying by suicide</source>
+        <target>Hablar acerca de suicidarse</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0068__list-item__L126">
+        <source>Writing poems or stories about suicide</source>
+        <target>Escribir poemas o historias sobre el suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0069__list-item__L127">
+        <source>Giving away valued possessions</source>
+        <target>Desprenderse de pertenencias valiosas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0070__list-item__L128">
+        <source>Engaging in reckless or dangerous behavior</source>
+        <target>Tener conductas imprudentes o peligrosas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0071__list-item__L129">
+        <source>Glamorizing or romanticizing death</source>
+        <target>Idealizar o fantasear con la muerte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0072__list-item__L130">
+        <source>Saying, posting, or writing goodbyes to friends and family</source>
+        <target>Decir, publicar o escribir despedidas a amigos y familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0073__list-item__L131">
+        <source>Referencing death or the end on social media</source>
+        <target>Hacer referencia a la muerte o el final en redes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0074__h3__L135">
+        <source>Suicide Prevention Strategies</source>
+        <target>Estrategias de prevención del suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0075__paragraph__L137">
+        <source>Suicide prevention is complex. People who are suicidal are in need of immediate mental health services and support. Anxiety, depression, and other mental health conditions often underlie the issue. In order to prevent a person from becoming suicidal, these underlying health conditions must be managed and treated by mental health professionals.</source>
+        <target>La prevención del suicidio es compleja. Las personas con tendencias suicidas necesitan apoyo y servicios de salud mental inmediatos. La ansiedad, la depresión y otras afecciones de salud mental a menudo subyacen al problema. Para prevenir que una persona tenga tendencias suicidas, estas afecciones de salud subyacentes deben ser manejadas y tratadas por profesionales de la salud mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0076__paragraph__L139">
+        <source>While suicide is ultimately an individual action, communities and society can help prevent or reduce the risk of suicides using the following strategies:</source>
+        <target>Si bien el suicidio es básicamente una acción individual, las comunidades y la sociedad pueden ayudar a prevenir o reducir el riesgo de suicidios utilizando las siguientes estrategias:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0077__list-item__L141">
+        <source>Institute policies and practices that strengthen economic supports in a community (access to low-income housing).</source>
+        <target>Establecer políticas y prácticas que fortalezcan la ayuda económica en una comunidad (acceso a vivienda para personas de bajos ingresos).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0078__list-item__L142">
+        <source>Provide reliable and affordable access to mental health care.</source>
+        <target>Brindar acceso confiable y asequible a la atención de la salud mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0079__list-item__L143">
+        <source>Establish protective environments that reduce access to contributing factors like firearms and alcohol.</source>
+        <target>Establecer ambientes de protección que reduzcan el acceso a factores contribuyentes como las armas de fuego y el alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0080__list-item__L144">
+        <source>Invest in opportunities for interpersonal connections (clubs, organizations, community events).</source>
+        <target>Invertir en oportunidades de conexiones interpersonales (clubes, organizaciones, eventos comunitarios).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0081__list-item__L145">
+        <source>Educate students and adults about effective coping skills.</source>
+        <target>Enseñar a los estudiantes y a los adultos habilidades de afrontamiento efectivas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0082__list-item__L146">
+        <source>Create public awareness about recognizing and responding to the warning signs of suicide.</source>
+        <target>Crear conciencia pública sobre cómo reconocer y responder a las señales de alerta del suicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0083__h2__L148">
+        <source>Reaching Out for Help</source>
+        <target>Pedir ayuda</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0084__paragraph__L150">
+        <source>Even among people who have risk factors for suicide, most never attempt suicide. It is hard to predict who will act on suicidal thoughts. If you have any of these warning signs or suspect that a friend is suicidal, take action right away. Call or text 9-8-8 any time and any day of the week for help through the Suicide and Crisis Prevention Lifeline. Calling options include dialing 2 for Spanish and 3 for LGBTQ+. Major social media outlets including Facebook, Instagram, Snapchat, and Tumblr provide guidance on how to respond if you see suicidal posts on their sites. If you are not sure where to go, talk to a trusted adult like a school nurse or counselor, a teacher, or a parent or relative.</source>
+        <target>Incluso entre las personas que tienen factores de riesgo de suicidio, la mayoría nunca intenta suicidarse. Es difícil predecir quién actuará en base a pensamientos suicidas. Si tienes alguna de estas señales de alerta o sospechas que un amigo tiene tendencias suicidas, actúa de inmediato. Llama o envía un mensaje de texto al 9-8-8 en cualquier momento y cualquier día de la semana para obtener ayuda a través de la Línea de Prevención de Suicidios y Crisis. Las opciones incluyen oprimir el 2 para español y el 3 para LGBTQ+. Las principales redes sociales como Facebook, Instagram, Snapchat y Tumblr ofrecen orientación sobre cómo responder si ves publicaciones suicidas en sus sitios. Si no estás seguro de dónde acudir, habla con un adulto de confianza, como una enfermera o consejero escolar, un docente, uno de tus padres o un familiar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0085__h3__L154">
+        <source>For Help</source>
+        <target>Para Ayuda</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0086__paragraph__L156">
+        <source>Call or text 24 hours: **9-8-8** or chat **988lifeline.org**</source>
+        <target>Llama o envía un texto las 24 horas al: **9-8-8** o chatea en **988lifeline.org**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0087__h3__L162">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0088__paragraph__L164">
+        <source>Create a Help card to keep in your backpack or bag. Put the Suicide Prevention Lifeline phone number on the card. If you are under the care of a counselor, add their name and number too. Identify other trusted adults you could talk to and list their names and contact information on the card. Having a Help card makes it easier to reach out for help when you need it.</source>
+        <target>Crea una tarjeta de ayuda y guárdala en tu mochila o bolso. Anota el número telefónico de la Red Nacional de Prevención del Suicidio en la tarjeta. Si estás bajo el cuidado de un consejero, anota también su nombre y teléfono en la tarjeta. Identifica a otros adultos de confianza con los que podrías hablar y anota sus nombres e información de contacto en la tarjeta. Tener una tarjeta de Ayuda hace que sea más fácil pedir ayuda cuando la necesites.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0089__h2__L168">
+        <source>Supporting Loss Survivors</source>
+        <target>Ayudar a los sobrevivientes de un suicida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0090__paragraph__L170">
+        <source>When someone dies by suicide, it has a challenging effect on loved ones who are left behind. Loss survivors may feel a sense of guilt if they think they could have done something to prevent the suicide from occurring. Thinking that their love for the victim was not enough to stop them from wanting to die by suicide produces feelings of anger, confusion, and anguish. Suicide can be very difficult to talk about as a result, and many loss survivors are too embarrassed or ashamed to seek help. Support groups for loss survivors can be extremely beneficial since most experience similar emotions and challenges.</source>
+        <target>Cuando una persona muere por suicidio, tiene un efecto difícil en los seres queridos que deja atrás. Los sobrevivientes de suicidas pueden tener un sentimiento de culpa si piensan que podrían haber hecho algo para evitar que ocurriera el suicidio. Pensar que su amor por la víctima no fue suficiente para evitar que quisiera suicidarse produce sentimientos de ira, confusión y angustia. Puede ser muy difícil hablar sobre el suicidio, y muchos sobrevivientes de suicidas se sienten demasiado avergonzados o apenados para buscar ayuda. Los grupos de apoyo para sobrevivientes de suicidas pueden ser muy beneficiosos ya que la mayoría experimenta emociones y problemas similares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0091__h3__L174">
+        <source>Case Study: Leo&apos;s Story</source>
+        <target>Estudio de caso: La historia de Leo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0092__image-alt__L177">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0093__paragraph__L180">
+        <source>When you had to move to a new state in the fifth grade, Leo was the first to befriend you, and the two of you have been friends ever since. You&apos;ve always admired Leo&apos;s positive outlook on life. He&apos;s patient and always kind to everyone, including total strangers. He&apos;s a high achiever and isn&apos;t embarrassed to admit he&apos;s a good student. In a lot of ways, you wish you could be more like him.</source>
+        <target>Cuando tuviste que mudarte a un nuevo estado en quinto grado, Leo fue el primero en hacerse amigo tuyo, y ustedes son amigos desde entonces. Siempre admiraste la actitud positiva que Leo tiene sobre la vida. Es paciente y siempre amable con todos, incluso con los extraños. Es muy buen alumno y no se avergüenza de admitirlo. En muchos sentidos, desearías parecerte más a él.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0094__paragraph__L182">
+        <source>As first-year high school students, neither of you had much difficulty transitioning to this new world, and making new friends was fairly easy. The following year, you both earned spots on the basketball team and celebrated the achievement by watching movies and playing video games practically all night.</source>
+        <target>Como estudiantes de primer año de preparatoria, ninguno de ustedes tuvo mucha dificultad para hacer la transición a este nuevo mundo, y hacer nuevos amigos fue bastante fácil. Al año siguiente, ambos consiguieron lugares en el equipo de baloncesto y celebraron el logro viendo películas y jugando videojuegos prácticamente toda la noche.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0095__paragraph__L184">
+        <source>Over the past month, you&apos;ve seen a dramatic shift in Leo&apos;s behavior. The first indication was when he suddenly stopped eating lunch with your mutual group of friends. It was strange seeing him by himself at a different table. You asked him why he wasn&apos;t eating with everyone, and he responded, &quot;What&apos;s the point really?&quot;</source>
+        <target>En el último mes, viste un cambio importante en la conducta de Leo. El primer indicio fue cuando de repente dejó de almorzar con el grupo de amigos que tienen en común. Era extraño verlo solo en otra mesa. Le preguntaste por qué no estaba comiendo con todos y él respondió: “¿Cuál es el problema?”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0096__paragraph__L186">
+        <source>Soon after this, Leo stopped meeting up with you at your locker after school. He now just walks straight home by himself. He said he has chores to do and can&apos;t waste time. You&apos;ve tried inviting him to come over after school to play video games, but Leo repeatedly says he&apos;s too tired or that he has chores to do. This past week, he missed two basketball practices, which is totally unlike him. Worse yet, last night you saw a couple of worrisome posts Leo made to his social media account that read &quot;I want out of this life&quot; and &quot;Callin&apos; it quits.&quot;</source>
+        <target>Después de esto, Leo dejó de encontrase contigo en el sector de tu casillero después de la escuela. Ahora va directo a su casa caminando solo. Intentaste invitarlo a que fuera después de la escuela a jugar videojuegos, pero Leo repite todo el tiempo que está demasiado cansado o que tiene tareas que hacer. La semana pasada se perdió dos prácticas de baloncesto, lo cual es totalmente extraño en él. Peor aún, anoche viste un par de publicaciones preocupantes que Leo hizo en su cuenta de redes sociales que decían: "Ya no quiero vivir más" y "Me rindo".</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0097__list-item__L190">
+        <source>What do you think is wrong with Leo?</source>
+        <target>¿Qué crees que le pasa a Leo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0098__list-item__L191">
+        <source>Are you worried about him? Why or why not?</source>
+        <target>¿Te preocupas por él? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0099__list-item__L192">
+        <source>How could you show support for Leo?</source>
+        <target>¿Cómo podrías demostrarle apoyo a Leo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0100__list-item__L193">
+        <source>What resources exist in your school or community that might help or support Leo?</source>
+        <target>¿Qué recursos existen en tu escuela o comunidad que podrían ayudar o apoyar a Leo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0101__list-item__L194">
+        <source>Should you tell anyone else about your concerns? If so, who would that be?</source>
+        <target>¿Deberías contarle a alguien más tus preocupaciones? De ser así, ¿a quién le contarías?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0102__h3__L200">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0103__paragraph__L202">
+        <source>Finding out that someone is self-harming or suspecting that someone might be suicidal is a stressful experience. Oftentimes friends and loved ones feel paralyzed with not knowing what to say or do. It is helpful to consider how you would respond before such a situation occurs. By practicing your communication now, you will be better able to support someone in the future. Remember to use I messages when talking to a person about a potentially sensitive topic. Start by expressing your own emotions and how you are feeling.</source>
+        <target>Descubrir que alguien se está autolesionando o sospechar que alguien podría tener tendencias suicidas es estresante. A menudo, los amigos y seres queridos se sienten paralizados y no saben qué decir o hacer. Es útil pensar cómo responderías antes de que ocurra tal situación. Practicando tu comunicación ahora, estarás mejor preparado para ayudar a alguien en el futuro. Recuerda usar mensajes en primera persona cuando hables con alguien sobre un tema posiblemente delicado. Comienza expresando tus propias emociones y cómo te sientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0104__paragraph__L204">
+        <source>**Scenario 1:** You noticed what appeared to be recent scars on a friend&apos;s arm that could be from self-harming behavior. During their parents&apos; divorce, the friend has been going through a hard time and doesn&apos;t seem like themselves.</source>
+        <target>**Escenario 1:** Notaste lo que parecían ser cicatrices recientes en el brazo de un amigo que podrían deberse a una conducta de autolesión. Durante el divorcio de sus padres, tu amigo estuvo atravesando un momento difícil y no parece ser él mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0105__list-item__L206">
+        <source>How would you share your concerns, and what would you say to your friend?</source>
+        <target>¿Cómo compartirías tus preocupaciones y qué le dirías a tu amigo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0106__list-item__L207">
+        <source>How else might you support your friend?</source>
+        <target>¿De qué otra manera podrías ayudar a tu amigo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0107__paragraph__L209">
+        <source>**Scenario 2:** You noticed a friend was posting statements like &quot;I just want to die,&quot; &quot;Time to check out,&quot; &quot;I want to kill myself,&quot; and &quot;I&apos;ve had enough of this stupid existence&quot; on their social media. It isn&apos;t like them, and you&apos;ve also noticed that they seem quieter and more withdrawn.</source>
+        <target>**Escenario 2:** Te diste cuenta de que un amigo estaba publicando frases como: &quot;Solo quiero morir&quot;, &quot;Es hora de irse&quot;, &quot;Quiero matarme&quot; y &quot;Ya tuve suficiente de esta estúpida existencia&quot; en sus redes sociales. No parece ser él mismo, y también notaste que está más silencioso y retraído.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0108__list-item__L211">
+        <source>How would you respond on social media?</source>
+        <target>¿Cómo responderías en las redes sociales?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0109__list-item__L212">
+        <source>What would you say to the friend in person?</source>
+        <target>¿Qué le dirías a tu amigo en persona?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0110__list-item__L213">
+        <source>How would you communicate your concerns with a trusted adult?</source>
+        <target>¿Cómo le comunicarías tus preocupaciones a un adulto de confianza?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0111__h3__L219">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0112__paragraph__L221">
+        <source>This lesson focused on interpersonal communication. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la comunicación interpersonal. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0113__paragraph__L225">
+        <source>How do you think access to online sites such as TikTok or YouTube influences young people&apos;s understanding of self-harm and suicide? Identify the positive and negative impacts of this technology on self-harm and suicide risk.</source>
+        <target>¿Cómo crees que el acceso a sitios en Internet como TikTok o YouTube influye en la comprensión de los jóvenes sobre las autolesiones y el suicidio? Identifica los impactos positivos y negativos de esta tecnología en el riesgo de autolesión y suicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0114__paragraph__L229">
+        <source>How could you advocate for better suicide prevention services in your community? Use the Advocacy Skill Cue to help you write a brief speech that you could deliver to your local city council, mayor, or other leaders and officials.</source>
+        <target>¿Cómo podrías promover mejores servicios de prevención del suicidio en tu comunidad? Utiliza los Pasos para la habilidad de apoyo y promoción para escribir un discurso breve que puedas pronunciar ante el concejo municipal local, el alcalde u otros líderes y funcionarios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0115__h2__L235">
+        <source>Lesson Review: Self-Harm and Suicide</source>
+        <target>Revisión de la lección: Autolesión y suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0116__h3__L237">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0117__list-item__L239">
+        <source>Self-harm is the act of hurting yourself on purpose. People use self-harm as a way of distracting themselves from overwhelming emotions.</source>
+        <target>La autolesión es el acto de lastimarse a sí mismo intencionalmente. Las personas se autolesionan como una forma de distraerse de las emociones abrumadoras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0118__list-item__L240">
+        <source>Suicide is when someone directs violence at themselves with the intent to end their life, and they die as a result of their actions. A suicide attempt is when someone harms themselves in an attempt to end their life, but they do not die because of their actions.</source>
+        <target>El suicidio es cuando alguien dirige la violencia contra sí mismo con la intención de terminar con su vida y muere como consecuencia de sus acciones. Un intento de suicidio es cuando alguien se daña a sí mismo en un intento de terminar con su vida pero no muere debido a sus acciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0119__list-item__L241">
+        <source>An external event or circumstance that affects your emotional state, often significantly, by causing extreme distress is called a trigger. Triggers can result in self-harming behaviors.</source>
+        <target>Un evento o una circunstancia externa que afecta tu estado emocional, a menudo de manera significativa, causando una angustia extrema se llama desencadenante. Los desencadenantes pueden generar conductas de autolesión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0120__list-item__L242">
+        <source>Warning signs of suicide include talking about dying by suicide, giving away possessions, saying goodbye to family and friends, and making social media posts that reference death or the end.</source>
+        <target>Las señales de alerta del suicidio incluyen hablar sobre suicidarse, regalar pertenencias, despedirse de familiares y amigos y hacer publicaciones en las redes sociales que hagan referencia a la muerte o al final.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0121__h3__L244">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0122__list-item__L246">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the second leading cause of death among people ages 10 to 34 in the United States.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es la segunda causa principal de muerte entre las personas de 10 a 34 años en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0123__list-item__L247">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is sometimes misunderstood as an attention-seeking behavior rather than as an attempt to create distraction from disturbing emotions.</source>
+        <target>El/La \_\_\_\_\_\_\_\_\_\_\_\_\__ a veces se malinterpreta como una conducta para llamar la atención en lugar de un intento de crear distracción de las emociones perturbadoras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0124__list-item__L248">
+        <source>When talking to someone about their self-harming behavior, it is important to be \_\_\_\_\_\_\_\_\_\_\_\_\_\_ and nonjudgmental.</source>
+        <target>Cuando hables con alguien sobre su conducta de autolesión, es importante ser \_\_\_\_\_\_\_\_\_\_\_\_\__ y no juzgar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0125__list-item__L249">
+        <source>When someone tries to end their own life, it is called a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando alguien intenta acabar con su propia vida, se le llama \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0126__list-item__L250">
+        <source>The first step in preventing suicide is to recognize the \_\_\_\_\_\_\_\_\_\_\_\_\_\_ signs.</source>
+        <target>El primer paso para prevenir el suicidio es reconocer las señales de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0127__h3__L252">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0128__paragraph__L254">
+        <source>Medically assisted suicide is legal in some states. Research what medically assisted suicide is and determine what laws exist in different states. Write a paragraph supporting people&apos;s right to medically assisted suicide and another paragraph that opposes it.</source>
+        <target>El suicidio médicamente asistido es legal en algunos estados. Investiga qué es el suicidio médicamente asistido y determina qué leyes existen en los diferentes estados. Escribe un párrafo que apoye el derecho de las personas al suicidio médicamente asistido y otro párrafo que se oponga.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0129__h3__L256">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-4__0130__paragraph__L258">
+        <source>Use the number for the National Suicide Prevention Hotline and other community resources you may find to create a graphic design, drawing, painting, or other creative art. Share your creation with a friend or family member.</source>
+        <target>Utiliza el número de la Línea Directa Nacional de Prevención del Suicidio y otros recursos comunitarios que puedas encontrar para crear un diseño gráfico, dibujo, pintura u otro arte creativo. Comparte tu creación con un amigo o familiar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-4.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

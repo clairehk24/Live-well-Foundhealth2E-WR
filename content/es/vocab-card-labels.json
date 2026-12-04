@@ -1,0 +1,39 @@
+{
+  "4.3": {
+    "Dietary Guidelines for Americans": "Pautas Alimentarias para Estadounidenses"
+  },
+  "6.2": {
+    "rating of perceived exertion (RPE) scale": "escala de índice de esfuerzo percibido"
+  },
+  "12.1": {
+    "carcinogen": "carcinógenos",
+    "e-cigarette": "cigarrillos electrónicos"
+  },
+  "13.1": {
+    "nonprescription or over-the-counter (OTC) drug": "medicamentos sin receta o de venta libre (en inglés OTC)",
+    "prescription drug": "medicamentos recetados",
+    "side effect": "efectos secundarios"
+  },
+  "13.2": {
+    "edible": "comestible",
+    "hallucinogen": "alucinógenos",
+    "illicit drug": "drogas ilegales",
+    "inhalant": "inhalantes",
+    "opioid": "opioides",
+    "stimulant": "estimulantes"
+  },
+  "14.1": {
+    "intentional injury": "lesiones intencionales",
+    "natural disaster": "desastres naturales",
+    "unintentional injury": "lesiones involuntarias"
+  },
+  "14.3": {
+    "phishing attack": "ataques de phishing"
+  },
+  "14.4": {
+    "wound": "heridas"
+  },
+  "15.2": {
+    "hazardous material": "materiales peligrosos"
+  }
+}

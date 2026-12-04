@@ -1,0 +1,1492 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-1-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-1-2__0001__h1__L7">
+        <source>LESSON 1.2: Developing Skills for Healthy Living</source>
+        <target>LECCIÓN 1.2: Desarrollar habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0004__list-item__L15">
+        <source>advocacy</source>
+        <target>advocacy</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0005__list-item__L16">
+        <source>community</source>
+        <target>comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0006__list-item__L17">
+        <source>disinformation</source>
+        <target>mala información</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0007__list-item__L18">
+        <source>habit</source>
+        <target>hábito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0008__list-item__L19">
+        <source>health literacy</source>
+        <target>alfabetización en salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0009__list-item__L20">
+        <source>long-term goals</source>
+        <target>metas a largo plazo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0010__list-item__L21">
+        <source>misinformation</source>
+        <target>desinformación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0011__list-item__L22">
+        <source>plain language</source>
+        <target>lenguaje sencillo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0012__list-item__L23">
+        <source>reliable information</source>
+        <target>información confiable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0013__list-item__L24">
+        <source>short-term goals</source>
+        <target>metas a corto plazo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0014__list-item__L25">
+        <source>valid information</source>
+        <target>información válida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0015__h3__L27">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0016__paragraph__L29">
+        <source>Imagine if a surgeon learned about the human body by memorizing details in a book but never practiced the necessary skills to actually perform a surgery. What if no one ever showed the surgeon how to make a clean incision, stop a vessel from bleeding, or stitch up the incision? Do you think the surgeon would be successful performing the surgery? Learning health skills is not that different. To be as healthy as possible, you need both knowledge and skills.</source>
+        <target>Imagina si un cirujano aprendiera sobre el cuerpo humano memorizando detalles de un libro pero nunca practicara las habilidades necesarias para realmente realizar una cirugía. ¿Qué pasaría si nunca nadie le mostrara al cirujano cómo hacer una incisión precisa, cómo detener la hemorragia de un vaso sanguíneo o cómo suturar la incisión? ¿Crees que el cirujano tendría éxito al realizar la cirugía? Aprender habilidades de salud no es tan diferente. Para ser lo más saludable posible debes tener no solo conocimientos sino también habilidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0017__h3__L31">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0018__list-item__L33">
+        <source>Explain what health literacy is and why it is important.</source>
+        <target>Explicar qué son los conocimientos sobre la salud y por qué son importantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0019__list-item__L34">
+        <source>Explain each of the eight health skills.</source>
+        <target>Explicar cada una de las ocho habilidades de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0020__list-item__L35">
+        <source>Explain the difference between reliable and valid health information.</source>
+        <target>Explicar la diferencia entre información de salud confiable y válida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0021__list-item__L36">
+        <source>Describe advocacy using a real-world example related to health.</source>
+        <target>Describir apoyo y promoción (advocacy) con un ejemplo de la vida real relacionado con la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0022__list-item__L37">
+        <source>Apply effective verbal communication skills to enhance health.</source>
+        <target>Aplicar habilidades de comunicación verbal efectivas para mejorar la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0023__h3__L39">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0024__paragraph__L41">
+        <source>Goal Setting (Self-Awareness)</source>
+        <target>Establecer metas saludables (conciencia de sí mismo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0025__h3__L43">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0026__paragraph__L45">
+        <source>How difficult or easy is it for you to say &quot;no&quot; when a friend wants you to do something unhealthy or risky like drinking alcohol, vaping, or texting while driving? Why do you think it is easy or hard for you? Explain your answer using an example from your own life if possible.</source>
+        <target>¿Cuán difícil o fácil es para ti decir que “no” cuando un amigo quiere que hagas algo no saludable o riesgoso, como beber alcohol, vapear o enviar mensajes de texto mientras conduces? ¿Por qué crees que es fácil o difícil para ti? Si es posible, explica tu respuesta mediante un ejemplo de tu propia vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0027__h3__L47">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0028__paragraph__L49">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0029__h2__L53">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0030__paragraph__L57">
+        <source>**Prisha** always got the highest grades in her classes. She was really good at memorizing information and understanding concepts. Even though she knew a lot, Prisha wasn&apos;t that healthy. She struggled to eat a well-balanced diet and hardly ever got any exercise. Last year, it seemed like she almost always had a cold. When her friend Scott asked her why she wasn&apos;t taking better care of herself, she said, &quot;I know everything I need to know about health. Besides, it&apos;s not like I&apos;m sick or anything.&quot; Scott knew that his friend had a lot of knowledge, but he didn&apos;t understand why Prisha couldn&apos;t actually be healthier. He considered this and realized that Prisha might not know how to make healthy decisions or set healthy goals. He also realized that Prisha wasn&apos;t very good at communicating how she felt. In fact, it seemed like she had a lot to learn about the skills she needed to use her knowledge and to practice healthy behaviors. Where could Prisha learn better health skills?</source>
+        <target>Prisha siempre obtenía las calificaciones más altas de su clase. Era realmente buena para memorizar información y comprender conceptos. Si bien sabía mucho, Prisha no era muy saludable. Tenía dificultades para seguir una dieta bien equilibrada y casi nunca hacía ejercicio. El año anterior parecía que casi siempre estaba resfriada. Cuando su amigo Scott le preguntó por qué no se cuidaba mejor, ella respondió “Sé todo lo que necesito saber sobre la salud. Además, no es que estoy enferma ni nada”. Scott sabía que su amiga tenía muchos conocimientos, pero no entendía por qué Prisha no podía realmente ser más saludable. Lo consideró y llegó a la conclusión de que Prisha tal vez no sabía cómo tomar decisiones saludables o establecer metas saludables. También se dio cuenta de que Prisha no era muy buena para comunicar cómo se sentía. De hecho, parecía que tenía mucho por aprender acerca de las habilidades que necesitaba para usar sus conocimientos y practicar conductas saludables. ¿Dónde podría Prisha aprender mejores habilidades de salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0031__h2__L61">
+        <source>What Are Health Skills?</source>
+        <target>¿Qué son las habilidades de salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0032__paragraph__L63">
+        <source>Of all the subjects you learn in school, health may be the most important when it comes to your day-to-day life. Your health decisions and behaviors are a part of your daily life, the quality of your life, and the longevity of your life. Developing health skills will allow you to engage in better health behaviors. You can practice healthy skills just like you can practice skills that make you better at writing, reading, sports, music, or art. Over time, the health skills you practice can become healthy habits. A **habit** is something you do automatically, without really thinking about it. This lesson introduces eight health skills (figure 1.4). For each skill, a step-by-step process, called skill cues, is provided to help you understand and remember the steps needed to do the skill well.</source>
+        <target>De todos los temas que aprendes en la escuela, la salud puede ser el más importante cuando se trata de tu vida diaria. Tus decisiones y conductas de salud son parte de tu vida diaria, de la calidad y la longevidad de tu vida. El desarrollo de habilidades de salud te permitirá adoptar mejores conductas de salud. Puedes practicar las habilidades de salud al igual que puedes practicar habilidades que te ayudan a mejorar en escritura, lectura, deportes, música o arte. Con el paso del tiempo, las habilidades de salud que practiques pueden transformarse en hábitos saludables. Un **hábito** es algo que se hace automáticamente sin pensar en ello. Esta lección presenta ocho habilidades de salud (figura 1.4). Para cada habilidad, se proporciona un proceso paso a paso, llamado pasos de la habilidad, para ayudarte a entender y recordar los pasos necesarios para realizar la habilidad bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0033__image-alt__L67">
+        <source>List of eight health skills, each accompanied by an icon: (1) Use functional health information to support health and well-being of self and others. (2) Analyze influences that affect health and well-being of self and others. (3) Access valid and reliable resources to support health and well-being of self and others. (4) Use interpersonal communication skills to support health and well-being of self and others. (5) Use a decision-making process to support health and well-being of self and others. (6) Use a goal-setting process to support health and well-being of self and others. (7) Demonstrate practices and behaviors to support health and well-being of self and others. (8) Advocate to promote health and well-being of self and others.</source>
+        <target>Lista de ocho habilidades relacionadas con la salud, cada una acompañada de un icono: (1) Utilizar información funcional de salud para apoyar la salud y el bienestar propio y de los demás (2) Analizar las influencias que afectan la salud y el bienestar propio y de los demás. (3) Acceder a recursos válidos y confiables para apoyar la salud y el bienestar propio y de los demás (4) Utilizar habilidades de comunicación interpersonal para apoyar la salud y el bienestar propio y de los demás (5) Utilizar un proceso de toma de decisiones para apoyar la salud y el bienestar propio y de los demás (6) Utilizar un proceso de establecimiento de metas para apoyar la salud y el bienestar propio y de los demás (7) Demostrar prácticas y conductas para apoyar la salud y el bienestar propio y de los demás (8) Abogar por promover la salud y el bienestar propio y de los demás</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0034__figure-caption__L69">
+        <source>Figure 1.4 Health skills can be learned and practiced and can help you develop healthy habits now and in your future.</source>
+        <target>Figura 1.4 Las habilidades de salud se pueden aprender y practicar y pueden ayudarte a desarrollar hábitos saludables ahora y en tu futuro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0035__image-alt__L75">
+        <source>Photograph of two people walking together on a path through a wooded park in autumn.</source>
+        <target>Fotografía de dos personas caminando juntas por un sendero que atraviesa un parque arbolado en otoño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0036__h2__L79">
+        <source>Health Skill 1: Health Information</source>
+        <target>Habilidad de salud 1: Información sobre la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0037__paragraph__L81">
+        <source>The first step in living a healthy life is to develop your knowledge of health information. Finding health information is not hard. In fact, the Internet seems filled with varying opinions about every health topic imaginable. Many websites claim to provide health information. Social media influencers often promote untested health plans or products for profit-driven reasons rather than for their audience&apos;s best interests. It is easy to get confused, overwhelmed, and taken advantage of if you don&apos;t understand some basic facts about health. Finding, processing, and understanding credible health information is how you develop **health literacy** (see figure 1.5). Learning to be healthy begins with developing health literacy. Use the Health Information Skill Cue provided here to help you understand and remember the steps needed to develop this skill.</source>
+        <target>El primer paso para vivir una vida saludable es desarrollar tu conocimiento de información sobre salud. Encontrar información sobre salud no es difícil. De hecho, Internet parece estar lleno de opiniones diversas sobre cada tema de salud imaginable. Muchos sitios web afirman brindar información de salud. Los influenciadores de las redes sociales a menudo promueven planes o productos de salud no probados con fines de lucro y no para el beneficio de su audiencia. Es fácil sentirse confundido, abrumado y que se aprovechen de ti si no entiendes algunos datos básicos sobre la salud. Encontrar, procesar y entender información de salud creíble es la manera de desarrollar **alfabetización en salud** (figura 1.5). Aprender a ser saludable comienza con el desarrollo de alfabetización en salud. Usa los Pasos para la habilidad de información sobre salud que se incluyen aquí para ayudarte a comprender y recordar los pasos necesarios para desarrollar esta habilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0038__image-alt__L85">
+        <source>Circular diagram showing the characteristics of a person with health literacy. Five components surround a central figure: Obtain health information, Process health information, Understand health information, Make appropriate health decisions, and Identify and choose health services.</source>
+        <target>Diagrama circular que muestra las características de alfabetización en salud. Cinco componentes rodean una figura central: Obtener información sobre la salud, Procesar información sobre la salud, Comprender información sobre la salud, Tomar decisiones apropiadas sobre la salud, y Identificar y elegir servicios de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0039__figure-caption__L87">
+        <source>Figure 1.5 The characteristics of health literacy.</source>
+        <target>Figura 1.5 Las características de la alfabetización en salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0040__image-alt__L93">
+        <source>Health Information Skill Cue diagram showing four steps in sequence: Identify a concept or topic, Obtain background information, Deepen understanding, Apply information to the skill.</source>
+        <target>Diagrama de la señal de la habilidad de información de salud que muestra cuatro pasos en secuencia: Identificar el concepto o tema, Obtener conocimiento general, Profundizar la comprensión, Aplicar el conocimiento a la habilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0041__h2__L97">
+        <source>Health Skill 2: Analyzing Influences</source>
+        <target>Habilidad de salud 2: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0042__paragraph__L99">
+        <source>Have you ever wondered: Why do I do certain things? What makes me want to eat the way I do? Why am I active (or not active)? What makes me feel sad or frustrated? How do my family and friends influence my behaviors? How do advertisements affect my decisions about what I buy or how I expect others to behave? The reality is that we are all influenced by other people and other things all the time (see figure 1.6). It is very difficult to change our own behaviors or choices if we don&apos;t know what makes us do something in the first place. Identifying influences and evaluating their impact is a critical health skill that will help you make healthy choices. The Analyzing Influences Skill Cue shown here will be referenced in later lessons.</source>
+        <target>¿Alguna vez te has preguntado lo siguiente? *¿Por qué hago ciertas cosas? ¿Qué me lleva a comer de la manera en que lo hago? ¿Por qué soy activo (o no)? ¿Qué me hace sentir triste o frustrado? ¿Cómo influyen mis familiares y amigos sobre mis conductas? ¿Cómo afectan los anuncios publicitarios mis decisiones sobre lo que compro o sobre cómo espero que se comporten los demás?* Lo cierto es que todos estamos permanentemente influenciados por otras personas y otras cosas (figura 1.6). Es muy difícil cambiar nuestras propias conductas o elecciones si primero no sabemos qué nos lleva a hacer alguna cosa determinada. Identificar las influencias y evaluar su impacto es una habilidad de salud fundamental que te ayudará a hacer elecciones saludables. Los pasos para la habilidad de analizar influencias que se muestran aquí se volverán a mencionar en lecciones posteriores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0043__image-alt__L103">
+        <source>Web diagram showing factors that influence your health behaviors, with &quot;Your Health Behaviors&quot; at the center. Surrounding factors include: Family, Culture, School, Media, Norms and expectations, Policies, rules, and laws, Values and beliefs, Community, and Peers.</source>
+        <target>Diagrama de red que muestra los factores que influyen en tus hábitos de salud, con &quot;Tus conductas de salud&quot; en el centro. Los factores circundantes incluyen: Familia; cultura; escuela; medios de comunicación; normas y expectativas; políticas, normas y leyes; valores y creencias; comunidad; y compañeros</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0044__figure-caption__L105">
+        <source>Figure 1.6 What influences your health behaviors?</source>
+        <target>Figura 1.6 ¿Qué cosas influyen en tus conductas de salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0045__image-alt__L111">
+        <source>Analyzing Influences Skill Cue diagram showing three steps in sequence: Identify the influence, Analyze the influence on self or others, Apply strategies to manage the influences and make a healthy choice.</source>
+        <target>Diagrama de señales de habilidad para analizar influencias que muestra tres pasos en secuencia: Identificar la influencia, Analizar la influencia sobre uno mismo o los demás, Aplicar estrategias para manejar las influencias y tomar una decisión saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0046__h2__L115">
+        <source>Health Skill 3: Accessing Valid and Reliable Resources</source>
+        <target>Habilidad de salud 3: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0047__paragraph__L117">
+        <source>Finding accurate health information can be a challenge. Not everything on the Internet or on social media is good information. It can be hard to tell good information from **misinformation** and **disinformation**, and it can be challenging to know who to trust. Learning how to find and evaluate health information and resources takes time and practice. Medical and health professionals such as doctors, nurses, and therapists can be good sources of information. When gathering information it is important that the information is both valid and reliable. **Valid information** is logical and factually accurate. **Reliable information** is consistent (similar) across sources and is dependable. The Accessing Valid and Reliable Resources Skill Cue shown here will be referenced in later lessons.</source>
+        <target>Encontrar información de salud exacta puede ser un desafío. No todo lo que aparece en Internet o en las redes sociales es buena información. Puede ser difícil distinguir entre la buena información y la **desinformación** o la **mala información**, y puede ser complicado saber en quién confiar. Aprender a encontrar y evaluar información y recursos de salud lleva tiempo y práctica. Los profesionales de la salud, como médicos, enfermeros y terapeutas pueden ser buenas fuentes de información. Cuando se recoge información, es importante que la información sea tanto válida como confiable. La **información válida** es lógica y objetivamente correcta. La **información confiable** es coherente (similar) en todas las fuentes y es segura. Los pasos para la habilidad de acceder a recursos válidos y confiables que se muestran aquí se volverán a mencionar en las próximas lecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0048__image-alt__L121">
+        <source>Accessing Valid and Reliable Resources Skill Cue diagram showing five steps in sequence: Identify the information, product, or service needed; Identify supports and barriers and consider their impact; Access valid and reliable information, products, or services; Analyze validity and reliability of information, products, or services; Apply or use the information, products, or services.</source>
+        <target>Diagrama de señales para la habilidad de acceder a recursos válidos y confiables, que muestra cinco pasos en secuencia: Identificar la información, producto o servicio necesario; Identificar apoyos y barreras y considerar su impacto; Acceder a información, productos o servicios válidos y confiables; Analizar la validez y confiabilidad de la información, los productos o los servicios; Aplicar o usar la información, los productos o los servicios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0049__h3__L125">
+        <source>Valid and Reliable Websites</source>
+        <target>Sitios web válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0050__paragraph__L127">
+        <source>Learning to find the information, products, and services you need to stay healthy is a big task. Sometimes you can find what you need by searching the Internet. Other times you may need to talk to a friend, trusted adult, or health professional like a doctor. Finding these things may also require support from others, like if a parent needs to drive you to a health facility or medical office. Other times you may experience barriers to accessing resources. Where you live, whether or not you have health insurance, and your access to the Internet are examples of things that may be barriers. Paying attention to the supports and the barriers you have when trying to access resources can help you.</source>
+        <target>Aprender a encontrar la información, los productos y los servicios que necesitas para mantenerte saludable es una tarea importante. A veces puedes encontrar lo que necesitas haciendo una búsqueda en Internet. Otras veces puedes necesitar hablar con un amigo, un adulto de confianza o un profesional de la salud como un médico. Encontrar estas cosas también puede requerir apoyo de otros, como si uno de tus padres necesita llevarte a un centro médico o un consultorio. Otras veces puedes enfrentar barreras para acceder a los recursos. Dónde vives, si tienes seguro de salud o no, y tu acceso a Internet son ejemplos de cosas que pueden ser barreras. Prestar atención a los apoyos y las barreras que tienes cuando tratas de acceder a recursos puede ayudarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0051__paragraph__L129">
+        <source>Most people look for health information online. The quality of online information can vary. Some websites are meticulously designed to provide facts and accurate information. Other sites are created to sell or promote products and services or to push political or social agendas and may not provide valid and reliable facts and information. You may notice that websites have different letters at the end of their address. These are called top-level domains. Which domain a website uses can tell you something about the type of information you may find.</source>
+        <target>Muchas personas buscan información de salud en línea. La calidad de la información que se encuentra en línea puede variar. Algunos sitios web están diseñados meticulosamente para brindar datos fácticos e información precisa. Otros sitios están creados para vender o promocionar productos y servicios o para impulsar agendas políticas o sociales y es posible que no brinden datos e información válidos y confiables. Verás que los sitios web tienen letras diferentes al final de su dirección. Esos se llaman dominios de nivel superior. El dominio que use el sitio web te indicará algo acerca del tipo de información que puedes encontrar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0052__h3__L133">
+        <source>Types of Web Domains</source>
+        <target>Tipos de dominios web</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0053__paragraph__L135">
+        <source>**.gov is only for government use**</source>
+        <target>**.gov es solo para uso gubernamental**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0054__paragraph__L136">
+        <source>There are some accurate and reliable government websites that may provide health information on select topics. Examples include the National Institutes of Health at www.nih.gov and the Centers for Disease Control and Prevention at www.cdc.gov.</source>
+        <target>Existen algunos sitios web del gobierno precisos y confiables que pueden ofrecer información de salud sobre temas específicos. Algunos ejemplos son los Institutos Nacionales de Salud, www.nih.gov y los Centros para el Control y la Prevención de Enfermedades, www.cdc.gov.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0055__paragraph__L138">
+        <source>**.edu is for use by educational institutions**</source>
+        <target>**.edu es para uso de instituciones educativas**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0056__paragraph__L139">
+        <source>If your school has a website, it uses this domain. Colleges and universities also use .edu.</source>
+        <target>Si tu escuela tiene un sitio web, usará este dominio. Las universidades e instituciones terciarias también usan .edu.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0057__paragraph__L141">
+        <source>**.org is for individual or organizational use**</source>
+        <target>**.org es para uso individual o de organizaciones**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0058__paragraph__L142">
+        <source>On these websites you should carefully evaluate information. Many sites using this domain provide accurate health information. The American Heart Association at www.heart.org is one example.</source>
+        <target>En estos sitios web debes evaluar cuidadosamente la información. Muchos sitios que usan este dominio ofrecen información de salud precisa. La American Heart Association (AHA), www.heart.org, es un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0059__paragraph__L144">
+        <source>**.com is for commercial use**</source>
+        <target>**.com es para uso comercial**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0060__paragraph__L145">
+        <source>Be careful of these websites. Often they are created to sell you a product or service and may not tell you the full truth. Some .com sites do provide health information, but they rely on advertising to pay for their sites. Companies that sell medicines and drugs often help pay for these sites, and they may influence what information is included.</source>
+        <target>Ten cuidado con estos sitios web. Con frecuencia se crean para venderte un producto o servicio y pueden no decirte toda la verdad. Algunos sitios .com brindan información de salud, pero dependen de la publicidad para mantener el sitio. Las compañías que venden medicamentos y fármacos suelen ayudar a pagar estos sitios, y pueden influenciar sobre qué información se incluye.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0061__paragraph__L147">
+        <source>**.net is only for use by network providers**</source>
+        <target>**.net es para uso exclusivo de proveedores de servicios de Internet**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0062__paragraph__L148">
+        <source>These sites normally don&apos;t provide any health information.</source>
+        <target>Estos sitios normalmente no ofrecen información de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0063__paragraph__L150">
+        <source>**.biz is for businesses**</source>
+        <target>**.biz es para empresas**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0064__paragraph__L151">
+        <source>These sites are often for small businesses. Generally, they don&apos;t provide health information; they may be created to promote a service like massage, personal training, or counseling.</source>
+        <target>Estos sitios suelen ser para pequeñas empresas. Generalmente no brindan información de salud; pueden crearse para promocionar un servicio como masajes, entrenamiento personal o terapia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0065__h3__L155">
+        <source>Identifying Misinformation and Disinformation</source>
+        <target>Identificar desinformación y mala información</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0066__paragraph__L157">
+        <source>It is common to get information from social media. Misinformation and disinformation can be especially challenging to identify in the social media environment. Whether you are looking for information from websites or social media posts, there are some basic steps you can take to help you avoid poor-quality information that may harm your health:</source>
+        <target>Es común obtener información de las redes sociales. La desinformación y la mala información pueden ser especialmente difíciles de identificar en el entorno de las redes sociales. Ya sea que busques información en sitios web o en publicaciones en las redes sociales, hay algunos pasos básicos que puedes seguir para ayudarte a evitar información de mala calidad que puede perjudicar tu salud:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0067__list-item__L159">
+        <source>*Think before you click.* Pause and reflect, especially if the information seems too good to be true. Remember that social media influencers are often paid to push a perspective or product whether or not it works or is safe.</source>
+        <target>*Piensa antes de hacer clic.* Haz una pausa y reflexiona, especialmente si la información parece demasiado buena para ser verdad. Recuerda que a los influenciadores de la redes sociales a menudo se les paga para apoyar un punto de vista o un producto independientemente de si funciona o es seguro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0068__list-item__L160">
+        <source>*Consider the source.* Examine who is sharing the information. In addition to considering the website&apos;s domain (such as .gov or .edu), look for sources with expertise and authority.</source>
+        <target>*Considera la fuente.* Examina quién está compartiendo la información. Además de considerar el dominio del sitio web (como .gov o .edu), busca fuentes con experiencia y autoridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0069__list-item__L161">
+        <source>*Seek out proof.* Look for evidence such as links to scientific studies and be extra cautious when it looks or sounds like someone is simply sharing their opinion or individual experience. Just because someone claims something works does not mean it does, or that it will work for you.</source>
+        <target>*Busca una prueba.* Busca pruebas como enlaces a estudios científicos y ten mucho cuidado cuando parece que alguien simplemente está compartiendo su opinión o experiencia individual. Solo porque alguien sostiene que algo funciona no significa que sea así, o que funcione para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0070__list-item__L162">
+        <source>*Cross-check facts and information.* See if the same facts appear in other sources and websites. Use multiple sources that provide different perspectives to check facts. You may need to push yourself to go outside of sources that appear in your social media feed or beyond the first websites that show up on a search. Use fact-checking sites and services when you can.</source>
+        <target>*Verifica los datos y la información.* Fíjate si los mismos datos aparecen en otras fuentes y sitios web. Usa múltiples fuentes que brinden diferentes perspectivas para verificar los datos. Deberías obligarte a ir más allá de las fuentes que aparecen en tus redes sociales o más allá de los sitios web que aparecen en primer lugar en una búsqueda. Usa servicios y sitios de verificación de datos cuando puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0071__list-item__L163">
+        <source>*Be aware of common tricks.* Sensational headlines, emotional appeals (information designed to make you angry or scare you), and fake experts (having a lot of followers but little or no expertise) are all ways misinformation and disinformation may spread.</source>
+        <target>*Ten cuidado con los trucos comunes.* Titulares sensacionalistas, apelaciones a la emoción (información diseñada para hacerte enojar o asustarte) y falsos expertos (que tienen muchos seguidores pero poca o ninguna experiencia) son todas formas en las que se puede propagar la desinformación y la mala información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0072__list-item__L164">
+        <source>*Talk to your doctor.* Verify information with your doctor, especially when important health decisions depend on having the right information. Your doctor can also give you personalized information that is more specific to your situation.</source>
+        <target>*Habla con tu médico.* Verifica la información con tu médico, especialmente cuando decisiones importantes sobre la salud dependen de contar con la información correcta. Tu médico también puede darte información personalizada que sea más específica a tu situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0073__h3__L166">
+        <source>Checklist for Evaluating Health Websites</source>
+        <target>Lista de verificación para evaluar sitios web de salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0074__paragraph__L168">
+        <source>You can use the following checklist to help you evaluate all types of websites.</source>
+        <target>Puedes usar el listado siguiente para evaluar todos los tipos de sitios web.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0075__list-item__L170">
+        <source>*Who publishes the site?* Consider the domain and what it might suggest. Start with .gov, .edu, or .org sites.</source>
+        <target>*¿Quién publica el sitio?* Ten en cuenta el dominio y qué es lo que sugiere. Comienza con sitios .gov, .edu o .org.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0076__list-item__L171">
+        <source>*What is the purpose of the site?* Is it to sell a product? To provide information? To gather information? Try to get basic information first from sites that are not selling a product or service.</source>
+        <target>*¿Cuál es el propósito del sitio?* ¿Vender un producto? ¿Brindar información? ¿Recabar información? Trata primero de obtener información básica de sitios que no venden un producto o servicio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0077__list-item__L172">
+        <source>*What type of information is on the site?* Does the site use data based on research? Look for sites that provide data and tell you where the data comes from.</source>
+        <target>*¿Qué tipo de información contiene el sitio?* ¿El sitio usa datos basados en investigación? Busca sitios que provean datos y que te digan de dónde provienen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0078__list-item__L173">
+        <source>*Is the information reviewed by experts?* If there is health information on the site, who is the author? Does the site provide information about who wrote or reviewed the information? Use sites that tell you who wrote the information and what credentials they have.</source>
+        <target>*¿La información está revisada por expertos?* Si el sitio contiene información de salud, ¿quién es el autor? ¿El sitio brinda información sobre quién escribió o revisó el contenido? Usa sitios que te digan quién escribió la información y qué credenciales tiene.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0079__list-item__L174">
+        <source>*Is the information current?* Not all old information is bad, especially basic information that does not change much. Still, our knowledge about diseases, treatments, genetics, and other health topics changes quickly. Try to find sites that keep their information up to date. Using health information from the Internet that is no more than five years old is a good rule to follow.</source>
+        <target>*¿La información es actualizada?* No toda la información vieja es mala, en especial la información básica que no varía demasiado. Sin embargo, nuestros conocimientos sobre enfermedades, tratamientos, genética y otros temas de salud cambian muy rápido. Intenta buscar sitios que mantengan su información actualizada. Usar información de salud de Internet que no tenga más de cinco años de antigüedad es una buena regla a seguir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0080__h3__L178">
+        <source>Artificial Intelligence</source>
+        <target>Inteligencia artificial</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0081__paragraph__L180">
+        <source>Artificial intelligence provides answers to questions in ways that may sound accurate and authoritative. AI tools pull information from a wide range of websites and sources and may not separate good information from disinformation or misinformation. It is important to fact-check AI information in the same way you would a website.</source>
+        <target>La inteligencia artificial brinda respuestas a preguntas de maneras que pueden sonar precisas y autorizadas. Las herramientas de IA extraen información de una amplia gama de sitios web y fuentes y pueden no separar la buena información de la desinformación o la mala información. Es importante verificar la información de la IA de la misma manera que lo harías con un sitio web.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0082__h2__L184">
+        <source>Health Skill 4: Interpersonal Communication</source>
+        <target>Habilidad de salud 4: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0083__paragraph__L186">
+        <source>Your ability to communicate with others (interpersonal communication) can influence your health behaviors in many ways. Interpersonal communication can take many forms, including face-to-face interactions, social media posts, telephone calls, emails and text messages, and videoconferences. You may need to communicate how you feel to your parent or guardian, or your doctor. You may also need to communicate what you want or need in a way that gets others to listen and understand. Sometimes communication helps us avoid or manage conflict, and other times it helps us to build relationships. Poor communication can also be a source of stress, misunderstandings, and arguments with others. The Interpersonal Communication Skill Cue shown here will be referenced in later lessons.</source>
+        <target>Tu capacidad para comunicarte con otros (comunicación interpersonal) puede influenciar tus conductas de salud de muchas maneras. La comunicación interpersonal puede adoptar muchas formas, incluidas las interacciones cara a cara, publicaciones en las redes sociales, llamadas telefónicas, correos electrónicos y mensajes de texto, y videoconferencias. Es posible que necesites comunicar cómo te sientes a tus padres o tutores o a tu médico. También puedes necesitar comunicar lo que deseas o necesitas de una manera que los demás escuchen y entiendan. Algunas veces la comunicación nos ayuda a evitar o manejar conflictos y otras veces nos ayuda a desarrollar relaciones. La mala comunicación también puede ser una fuente de estrés, malos entendidos y discusiones con otros. Los pasos para la habilidad de comunicación interpersonal que se muestran aquí se volverán a mencionar en lecciones posteriores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0084__image-alt__L192">
+        <source>Interpersonal Communication Skill Cue diagram showing three steps in sequence: Identify the issue, problem, or need for communication; Identify the communication skills needed; Apply the skill or skills and examine the impact.</source>
+        <target>Diagrama de señales para la habilidad de comunicación interpersonal que muestra tres pasos en secuencia: Identificar el problema o la necesidad de comunicación; Identificar las habilidades de comunicación necesarias; Aplicar la habilidad o habilidades y examinar el impacto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0085__paragraph__L196">
+        <source>A variety of communication skills can help you make healthy decisions (figure 1.7). Communication skills may involve verbal and nonverbal elements. What you say and how you say it are elements of verbal communication. How you stand or gesture or the facial expressions you make are part of nonverbal communication. How you communicate, and what parts of communication you focus on, will be different based on the situation you are in and what you are trying to achieve. Part of communicating your needs is identifying which communication skill you need in a given situation. For example, when your opinion differs from that of your parents or guardians, using several different communication skills like *I* statements and empathy may help you and them understand each other&apos;s perspective. It is important to recognize that you can learn new ways to communicate and continue improving your communication skills throughout your life. Selecting the best communication skill for the situation is part of developing strong interpersonal communication. The Interpersonal Communication Skill Cue and Communication Skills Checklists in figure 1.7 can help you use the most effective communication skills for each situation.</source>
+        <target>Una variedad de habilidades de comunicación puede ayudarte a tomar decisiones saludables (figura 1.7). Las habilidades de comunicación pueden incluir elementos verbales y no verbales. Lo que dices y cómo lo dices son elementos de la comunicación verbal. Cómo te paras o los gestos o las expresiones faciales que usas son parte de la comunicación no verbal. La forma en que te comunicas, y en qué partes de la comunicación te concentras, será diferente según la situación en que te encuentres y lo que estés tratando de lograr. Una parte de comunicar tus necesidades es identificar cuál es la habilidad de comunicación que necesitas en determinada situación. Por ejemplo, cuando tu opinión difiere de la de tus padres o tutores, usar varias habilidades de comunicación diferentes, como los enunciados* *en primera persona y la empatía, puede ayudarte a ti y a ellos a entender la perspectiva del otro. Es importante reconocer que puedes aprender nuevas formas de comunicarte y seguir mejorando tus habilidades de comunicación a lo largo de toda la vida. Seleccionar la mejor habilidad de comunicación para la situación es parte de desarrollar una fuerte comunicación interpersonal. Los Pasos para la habilidad de comunicación interpersonal y las Listas de verificación de habilidades de comunicación en la figura 1.7 pueden ayudarte a usar las habilidades de comunicación más efectivas para cada situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0086__image-alt__L200">
+        <source>Six communication skills checklists displayed as colored boxes. Refusal skills: Say no, use an I message, be assertive, stick with your position, if you have to, leave the situation. Active listening and respectful communication: make eye contact, show interest, restate what you heard, ask clarifying questions, respond. I messages: state your feelings using the word I, describe what happened from your perspective, explain why you feel the way you do, ask for what you need. Conflict resolution: take a deep breath, listen before speaking, brainstorm all options, identify the best options for all parties, reach a decision. Collaboration and negotiation: know your goals and have alternatives, use active listening, understand the other party&apos;s needs and motivations, find shared interests and build trust, be willing to consider other ideas and change your mind, be authentic, respectful, and compassionate, aim for a mutually beneficial outcome, acknowledge and celebrate successes. Empathy and compassion: use active listening, validate the other person&apos;s emotions, avoid judgment, seek common ground, use I messages when responding.</source>
+        <target>Seis listas de verificación de habilidades de comunicación presentadas como recuadros de colores. Habilidades de rechazo: Dí que no; exprésate en primera persona; sé asertivo; mantén tu posición; si es necesario, abandona la situación. Escucha activa y comunicación respetuosa: Establece contacto visual, muestra interés, replantea, formula preguntas, responde. Mensajes en primera persona: Expresa tus sentimientos usando la palabra «yo», describe lo que sucedió desde tu perspectiva, explica por qué te sientes así, pide lo que necesites. Resolución de conflictos: respira profundo, escucha antes de hablar., piensa todas las opciones, identifica las mejores opciones para todas las partes, toma una decisión. Colaboración y negociación: conoce tus metas y cuenta con alternativas, usa la escucha activa, comprende las necesidades y motivaciones de la otra parte, encuentra intereses compartidos y construye confianza, muéstrate dispuesto a considerar otras ideas y cambiar de opinión, sé auténtico, respetuoso y compasivo, apunta a un resultado beneficioso para todos, reconoce y celebra los éxitos. Empatía y compasión: usa la escucha activa, valida las emociones de la otra persona, evita el juicio, busca puntos en común, usa mensajes en primera persona al responder.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0087__figure-caption__L202">
+        <source>Figure 1.7 Communication skills checklists.</source>
+        <target>Figura 1.7 Listas de verificación de habilidades de comunicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0088__h2__L206">
+        <source>Health Skill 5: Decision Making</source>
+        <target>Habilidad de salud 5: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0089__paragraph__L208">
+        <source>You make decisions that affect your health every day (see figure 1.8). For example, you decide what to eat, whether you&apos;ll exercise, when to go to sleep, and how you will respond if you are offered alcohol or drugs. The decisions you make can be influenced by different things. Your knowledge about health influences some decisions, like when to see a doctor. Your friends and family influence others, like what you eat or whether you choose to vape. Some decisions are connected to your personal values and beliefs, and others may be influenced by your culture and traditions.</source>
+        <target>Todos los días tomas decisiones que afectan tu salud (figura 1.8). Por ejemplo, decides qué comer, si harás ejercicio, cuándo te irás a dormir y cómo responderás si te ofrecen alcohol o drogas. Las decisiones que tomas pueden estar influenciadas por diferentes cosas. Tus conocimientos sobre salud influyen sobre algunas decisiones, como cuándo consultar a un médico. Tus amigos y familiares influyen sobre otras, como lo que comes o si eliges vapear. Algunas decisiones están relacionadas con tus valores y creencias personales, y otras pueden estar influenciadas por tu cultura y tus tradiciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0090__paragraph__L210">
+        <source>Some of the decisions you make might seem easy and may not require you to use a formal decision-making process. Deciding between apple slices and potato chips at lunch is not hard if you are trying to make a healthy choice. Other decisions require more thought and carry bigger consequences. It isn&apos;t always easy to decide not to do something potentially dangerous when all of your friends are doing it. It can also be difficult to make a decision that requires hard work or effort, like starting an exercise program. Following a decision-making process can be helpful when you need to make an important decision that may have a more serious consequence or when consequences aren&apos;t very clear and they need further examination. Some decisions may require you to consult with others (get input from others), and some may need to be collaborative (a shared decision that may require compromise). You may also want to use the decision-making process when there are different influences affecting you and making the decision harder. The Decision Making Skill Cue shown here will be referenced in later lessons.</source>
+        <target>Algunas de las decisiones que tomas podrían parecer sencillas y no requerir que uses un proceso de toma de decisiones formal. Decidir entre rodajas de manzana o papas fritas para el almuerzo no es difícil si estás intentando hacer una elección saludable. Otras decisiones requieren más pensamiento y traen consecuencias más grandes. No siempre es fácil decidir no hacer algo potencialmente peligroso cuando todos tus amigos lo hacen. También puede ser difícil tomar una decisión que requiera mucho trabajo o esfuerzo, como empezar un programa de ejercicios. Seguir un proceso de toma de decisiones puede resultar útil cuando necesitas tomar una decisión importante que puede tener una consecuencia más seria o cuando las consecuencias no son muy claras y necesitan más explicación. Algunas decisiones pueden requerir que consultes a otros (recibir aportes de otros), y algunas pueden requerir ser colaborativas (una decisión compartida que puede requerir hacer concesiones y llegar a un compromiso). También puedes usar el proceso de toma de decisiones cuando hay diferentes influencias que te afectan y hacen que la decisión sea más difícil. Los pasos para la habilidad de tomar decisiones que se muestran aquí se volverán a mencionar en lecciones posteriores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0091__image-alt__L214">
+        <source>Circular diagram showing factors that influence decision making. The word Decisions appears in the center, surrounded by five factors: Wants — things you would like to have but that are not essential to survive; Values — things that are important to you; Priorities — things that you value and want to put first; Attitude — feelings you have toward things; Needs — things you must have, like air, shelter, food, and water.</source>
+        <target>Diagrama circular que muestra los factores que influyen en la toma de decisiones. La palabra Decisiones aparece en el centro, rodeada de cinco factores: Deseos: cosas que te gustaría tener pero que no son esenciales para sobrevivir; Valores: cosas que son importantes para ti.; Prioridades: cosas que valoras y quieres poner adelante; Actitud: sentimientos que tienes hacia las cosas; Necesidades: cosas que debes tener, como aire, casa, comida y agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0092__figure-caption__L216">
+        <source>Figure 1.8 What influences your decision making?</source>
+        <target>Figura 1.8 ¿Qué cosas influyen en tu toma de decisiones?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0093__image-alt__L222">
+        <source>Decision Making Skill Cue diagram showing six steps in sequence: Understand the issue, Consider your options, Know the consequences, Examine supports and barriers, Make the decision, Evaluate the outcome.</source>
+        <target>Diagrama de señales para la toma de decisiones que muestra seis pasos en secuencia: Comprende el problema, Considerar tus opciones, Conocer las consecuencias, Examinar apoyos y barreras, Tomar la decisión, Evalúa el resultado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0094__h2__L226">
+        <source>Health Skill 6: Goal Setting</source>
+        <target>Habilidad de salud 6: Establecer metas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0095__paragraph__L228">
+        <source>We often set goals in our life to motivate our behavior or to help us achieve something important. Setting goals for your health is no different. If a person wants to give up smoking or drinking alcohol, setting short-term goals and a long-term goal may help them succeed. **Short-term goals** create smaller targets that can be reached in a small amount of time — often one day to one month. You may have several short-term goals, depending on the situation. **Long-term goals** typically take one to six months or longer to achieve. If you want to quit drinking sugary soda, you might start by setting a goal to drink less soda each day. Eventually, you may be able to go a full day without having any. Finally, you may be able to quit drinking soda completely.</source>
+        <target>Solemos establecer metas en la vida para motivar nuestra conducta o para ayudarnos a lograr algo importante. Fijar metas para tu salud no es diferente. Si una persona quiere dejar de fumar o de beber alcohol, fijar metas a corto plazo y una meta a largo plazo puede ayudarla a lograrlo. Las **metas a corto plazo** plantean objetivos más pequeños que se pueden alcanzar en un plazo menor, generalmente entre un día y un mes. Puedes tener varias metas a corto plazo, según la situación. Las **metas a largo plazo** normalmente llevan entre un mes y seis meses, o incluso más. Si quieres dejar de beber gaseosas azucaradas, podrías empezar con una meta de beber menos gaseosas por día. En algún momento podrás pasar un día entero sin beber ninguna gaseosa. Finalmente, podrás abandonar las gaseosas por completo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0096__paragraph__L230">
+        <source>Goals can also be categorized as outcome (final result) or process (how you are doing something) goals. Many long-term goals are outcome goals because their focus is on the final behavior or result you want to achieve. For example, you may have an outcome goal to quit drinking soda altogether. Many short-term goals are process goals, meaning that the goal is about a step you will take on your way to your final outcome. Reducing how often you drink soda from twice per day, to once per day, then to once every other day, and so on, is a process goal. However, it is possible to have a short-term outcome goal or a long-term process goal.</source>
+        <target>Las metas también se pueden categorizar como metas de resultado (resultado final) o como metas de proceso (cómo estás haciendo algo). Muchas metas a largo plazo son metas de resultado ya que se centran en la conducta final o en el resultado que quieres alcanzar. Por ejemplo, puedes tener una meta de resultado de dejar de tomar bebidas gaseosas. Muchas metas a corto plazo son metas de proceso, es decir que la meta es sobre el paso que darás en tu camino al resultado final. Reducir la frecuencia con la que bebes gaseosas de dos veces por día a una vez por día y luego una vez cada dos días y así sucesivamente, es una meta de proceso. Sin embargo, es posible tener una meta de resultado de corto plazo o una meta de proceso de largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0097__paragraph__L232">
+        <source>When it comes to setting goals, there are different approaches you can use depending on what you&apos;re trying to achieve. Individual goals are those you work toward on your own, like improving a personal skill or habit. Supported goals still focus on your own improvement, but involve seeking help from others, like getting advice from a mentor or having a friend keep you accountable. Finally, collaborative goals require teamwork and depend on working with others toward a shared outcome, like organizing activities for classmates to do together on weekend nights that don&apos;t involve alcohol or drugs. Understanding these differences can help you choose the right approach and increase your chances of success.</source>
+        <target>Cuando se trata de establecer metas, hay diferentes enfoques que puedes usar según qué estás tratando de lograr. Las metas individuales son aquellas para las que trabajas por tu cuenta, como mejorar una habilidad o un hábito personal. Las metas con apoyo también se concentran en tu propia mejora, pero implican buscar ayuda de otros, como obtener consejo de un mentor o hacer que un amigo te haga rendir cuentas de tu progreso. Finalmente, las metas colaborativas requieren trabajo en equipo y dependen de trabajar con otros hacia un resultado compartido, como organizar actividades para que los compañeros de clase las hagan juntos los fines de semana por la noche y que no impliquen alcohol o drogas. Comprender estas diferencias puede ayudarte a elegir el enfoque correcto y aumentar tus probabilidades de éxito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0098__paragraph__L234">
+        <source>Before setting any health goals, it is a good idea to reflect on where you are now with the behavior you want to modify. The process of evaluating your own behaviors and actions is called a *self-assessment*. Self-assessments help you gauge where you are and think more clearly about where you want to go. Once you have set a goal it is also important to create an action plan. A plan helps to identify each step you need to take in order to make progress toward the goal.</source>
+        <target>Antes de establecer cualquier meta de salud, es conveniente reflexionar sobre dónde estás ahora con la conducta que deseas modificar. El proceso de evaluar tus propias conductas y acciones se llama *autoevaluación*. Las autoevaluaciones te ayudan a determinar dónde estás y a pensar con más claridad hacia dónde quieres ir. Una vez que has establecido una meta, también es importante crear un plan de acción. Un plan ayuda a identificar cada paso que necesitas dar para avanzar hacia la meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0099__h3__L236">
+        <source>Setting SMART Goals</source>
+        <target>Establecer metas SMART</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0100__paragraph__L238">
+        <source>When creating significant or longer-term goals, you should use SMART goals, which are *s*pecific, *m*easurable, *a*ttainable, *r*ealistic, and *t*imely (see figure 1.9). You will get better at setting SMART goals the more you practice. It is important to remember that your goals should reflect your values and priorities. It can be very difficult to attain a goal that someone else set or that you don&apos;t believe in. The Goal Setting Skill Cue shown here will be referenced in later lessons.</source>
+        <target>Cuando estás creando metas significativas o a más largo plazo, deberías usar metas SMART, que son e*s*pecíficas, *m*edibles, *a*lcanzables, *r*ealistas y limitadas en el *t*iempo (figura 1.9). Cuanto más practiques, mayor dominio tendrás sobre la habilidad de establecer metas SMART. Es importante recordar que tus metas deben reflejar tus valores y prioridades. Puede ser muy difícil alcanzar una meta establecida por otra persona o en la que no crees. Los pasos para la habilidad de establecer metas que se muestran aquí se volverán a mencionar en lecciones posteriores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0101__image-alt__L242">
+        <source>Goal Setting Skill Cue diagram showing five steps in sequence: Identify the type of goal needed, Create a SMART goal, Make an action plan, Monitor your progress, Evaluate the process and outcome.</source>
+        <target>Diagrama de señales para la habilidad de establecer objetivos que muestra cinco pasos en secuencia: Identificar el tipo de meta necesaria, Crear una meta SMART, Elaborar un plan de acción, Monitorear tu progreso, Evaluar el proceso y el resultado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0102__image-alt__L248">
+        <source>SMART Goal diagram with each letter labeled: S = Specific — What exactly will you do? M = Measurable — How much or how often will you do this? A = Attainable — Is the goal something you can actually do with some effort? R = Realistic — Does the goal make sense, and will it help you achieve what you want? T = Timely — When will the goal be met? How long will it take?</source>
+        <target>Diagrama de objetivos SMART con cada letra etiquetada: S = eSpecífica. ¿Qué es lo que harás exactamente? M = Medible. ¿Cuánto o con qué frecuencia lo harás? A = Alcanzable. ¿La meta es algo que realmente puedes hacer con un poco de esfuerzo? R = Realista. ¿Tiene sentido la meta y te ayudará a alcanzar lo que deseas? T = oporTuna. ¿Cuándo se alcanzará la meta? ¿Cuánto tiempo llevará?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0103__figure-caption__L250">
+        <source>Figure 1.9 When creating goals, you should practice using SMART goals.</source>
+        <target>Figura 1.9 Cuando estás creando metas, debes practicar el uso de metas SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0104__h2__L254">
+        <source>Health Skill 7: Demonstrating Practices and Behaviors</source>
+        <target>Habilidad de salud 7: Demostrar prácticas y conductas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0105__paragraph__L256">
+        <source>Being healthy is something you must do on a daily basis. It is not enough to just think about being healthy or talk about how you want to be healthy. Health is a series of small and large choices and actions you make every day. To become healthier, you must practice being healthy, which ultimately leads to establishing healthy habits over the long term. It is important to distinguish good habits, like exercising and getting enough sleep, from bad ones, like overexercising or using drugs (see figure 1.10).</source>
+        <target>Ser saludable es algo que debes hacer a diario. No es suficiente solo pensar en ser saludable o hablar sobre cuánto aspiras a ser saludable. La salud es una serie de elecciones y acciones grandes y pequeñas que realizas todos los días. Para ser más saludable, debes practicar ser saludable, lo que en última instancia lleva a establecer hábitos saludables en el largo plazo. Es importante distinguir los buenos hábitos, como hacer ejercicio y dormir lo suficiente, de los malos hábitos, como ejercitarte en exceso o consumir drogas (figura 1.10).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0106__paragraph__L258">
+        <source>When you are ready to change a health behavior, start by identifying the behavior and then making a checklist of what you need to do to accomplish that behavior. Identify what will support your behavior and make sure those supports are in place. A friend who can drive you to practice or a parent who provides you with encouragement are examples of supports that can help you practice healthy behaviors. If there are things that might get in the way of your progress, identify those barriers and make a plan to minimize their impact. Lack of time or resources are common barriers. Using good time management or seeking out available community resources are examples of how to minimize the impact of those barriers. Once you&apos;ve begun practicing the behavior, keep track of your progress and reflect on how well you are doing. The Demonstrating Practices and Behaviors Skill Cue shown here will be referenced in later lessons.</source>
+        <target>Cuando estés listo para cambiar una conducta de salud, empieza por identificar la conducta y luego realiza un listado de lo que debes hacer para lograr esa conducta. Identifica qué apoyará tu conducta y asegúrate de contar con esos apoyos. Un amigo que te puede llevar a la práctica o un padre que te alienta son ejemplos de apoyos que pueden ayudarte a practicar conductas saludables. Si hay cosas que podrían interponerse en tu progreso, identifica esas barreras y diseña un plan para minimizar su impacto. La falta de tiempo o recursos son barreras comunes. Usar un buen manejo del tiempo o buscar recursos disponibles en la comunidad son ejemplos de cómo minimizar el impacto de esas barreras. Una vez que empieces a practicar la conducta, lleva un registro de tu progreso y reflexiona sobre cómo te vas desempeñando. Los pasos para la habilidad de demostrar prácticas y conductas que se muestran aquí se volverán a mencionar en las próximas lecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0107__image-alt__L262">
+        <source>Two-panel illustrated diagram. Left panel labeled Examples of Healthy Habits shows icons for: being physically active, eating plenty of fruits and vegetables, getting enough quality sleep, being supportive and kind to others, being mindful and self-aware, drinking water. Right panel labeled Examples of Unhealthy Habits shows icons for: smoking (including e-cigarettes), using illicit drugs, being sedentary, excessive drinking, being aggressive toward others, drinking energy drinks.</source>
+        <target>Diagrama ilustrado de dos paneles. El panel izquierdo, titulado Ejemplos de hábitos saludables, muestra iconos para: estar físicamente activo, comer muchas frutas y verduras, tener una buena rutina de sueño, ser colaborador y amable con los demás, ser consciente de uno mismo y de lo que nos rodea, y beber agua. El panel derecho, titulado Ejemplos de hábitos poco saludables, muestra iconos para: fumar (incluidos los cigarrillos electrónicos), consumir drogas, ser sedentario, beber en exceso, ser agresivo con los demás y consumir bebidas energéticas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0108__figure-caption__L264">
+        <source>Figure 1.10 Habits can be healthy or unhealthy.</source>
+        <target>Figura 1.10 Los hábitos pueden ser saludables o poco saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0109__image-alt__L270">
+        <source>Demonstrating Practices and Behaviors Skill Cue diagram showing four steps in sequence: Identify the behavior, Evaluate the supports and barriers, Practice the behavior, Monitor and reflect on your progress.</source>
+        <target>Diagrama de señales de habilidades para la demostración de prácticas y comportamientos que muestra cuatro pasos en secuencia: Identifica la conducta, evalúa los apoyos y las barreras, practica la conducta, supervisa y reflexiona sobre tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0110__h2__L274">
+        <source>Healthy Skill 8: Advocacy</source>
+        <target>Habilidad de salud 8: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0111__paragraph__L276">
+        <source>Part of being healthy is learning how to advocate for yourself and others. **Advocacy** is the act or process of supporting or promoting a cause or an issue. Advocacy requires you to organize your thoughts and to communicate effectively. The Advocacy Skill Cue shown here will be referenced in later lessons.</source>
+        <target>Parte de ser saludable es aprender a apoyar y promover buenos hábitos para ti mismo y los demás. El **advocacy** es el acto o proceso de apoyar o promover una causa o un asunto. Requiere de una capacidad de organizar tus ideas y comunicarte de manera efectiva. Los pasos para la habilidad de apoyo y promoción (advocacy) que se muestran aquí se volverán a mencionar en lecciones posteriores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0112__h3__L280">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0113__paragraph__L282">
+        <source>Carry your own water bottle to school to help you drink plenty of water throughout the day. Make sure the bottle is full when you leave for school and try to drink all the water before you get back home.</source>
+        <target>Lleva tu propia botella de agua a la escuela para ayudarte a beber una buena cantidad durante el día. Asegúrate de que la botella esté llena cuando salgas para la escuela e intenta beber toda el agua antes de regresar a casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0114__image-alt__L288">
+        <source>Advocacy Skill Cue diagram showing six steps in sequence: Identify the issue, Understand the issue, Identify supports and barriers, Know your audience and create your message, Deliver your message, Evaluate the effectiveness of your advocacy.</source>
+        <target>Diagrama de señales de habilidades de defensa que muestra seis pasos en secuencia: Identificar el problema, Comprender el problema, Identificar apoyos y barreras, Conocer a tu audiencia y crear tu mensaje, Transmitir tu mensaje, Evaluar la efectividad de tu apoyo y promoción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">288</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0115__h3__L292">
+        <source>Advocating for Yourself and Others</source>
+        <target>Abogar por ti mismo y otros</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0116__paragraph__L294">
+        <source>Supporting your own health and the health of others is a form of advocacy. It is important to communicate your needs clearly. For example, you have the opportunity to advocate for your needs at doctor&apos;s appointments by being prepared for your visit. One way to achieve this is by bringing a written list of your symptoms that indicates how long you have had them and describes what actions you&apos;ve already taken to improve your health. Asking questions such as &quot;What else can I do to feel better?&quot; or &quot;Are there any treatments that might help me?&quot; is another way to advocate for your health needs. You can do these same things for someone else.</source>
+        <target>Apoyar tu propia salud y la salud de los demás es una forma de apoyo y promoción. Es importante comunicar claramente tus necesidades. Por ejemplo, tienes la oportunidad de apoyar y promover tus necesidades durante citas con el médico si te preparas para tu visita. Una manera de lograr esto es llevar una lista escrita de tus síntomas que indique durante cuánto tiempo los has tenido y describa qué medidas ya has tomado para mejorar tu salud. Formular preguntas como “¿Qué más puedo hacer para sentirme mejor?” o “¿Existen tratamientos que puedan ayudarme?” es otra forma de abogar por tus necesidades de salud. Puedes hacer estas mismas cosas por alguien más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0117__paragraph__L296">
+        <source>You may have a close relative or friend who experiences a health issue and needs someone to advocate for them. For someone with a more serious health issue, attending medical appointments with them may be crucial. Being diagnosed, feeling unwell, or being confused and overwhelmed during a consultation can disrupt a person&apos;s ability to process the information they receive from a medical professional. By listening, taking notes, and asking questions to clarify information, you are being a good advocate on your relative or friend&apos;s behalf.</source>
+        <target>Puedes tener un pariente cercano o amigo que sufre un problema de salud y necesita alguien que abogue por él. Para alguien que tiene un problema de salud más grave, acompañarlo a las citas médicas puede ser vital. Recibir un diagnóstico, sentirse mal o confundido y abrumado durante una consulta puede obstruir la capacidad de la persona para procesar la información que recibe de un profesional médico. Escuchar, tomar notas y formular preguntas para aclarar la información te convierte en un buen defensor de tu pariente o amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">296</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0118__h3__L300">
+        <source>Career Connection: Health Educator</source>
+        <target>Orientación vocacional: Educador de la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">300</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0119__paragraph__L302">
+        <source>A person who teaches people about behaviors that promote wellness is called a *health educator*. Health educators design and create strategies that help people and communities improve their health behaviors. They also educate people about basic health skills. Health educators generally work full time in a variety of settings, including hospitals, nonprofit organizations, government, doctors&apos; offices, private businesses, and educational institutions. Some health educators hold teaching credentials and also serve as teachers. Other health educators who work with the public can hold a CHES certification, which stands for *certified health education specialist*. To qualify for this certification, you must have a college degree in health education and pass a national certification exam.</source>
+        <target>Una persona que enseña a otras acerca de conductas que promueven el bienestar es un *educador de la salud*. Los educadores de la salud diseñan y crean estrategias que ayudan a las personas y comunidades a mejorar sus conductas de salud. También educan a las personas sobre habilidades de salud básicas. Los educadores de la salud generalmente trabajan a tiempo completo en una variedad de ámbitos, incluidos hospitales, organizaciones sin fines de lucro, el gobierno, consultorios médicos, empresas privadas e instituciones educativas. Algunos educadores de la salud cuentan con credenciales docentes y también se desempeñan como maestros. Otros educadores de la salud que trabajan con el público pueden tener una certificación de CHES, siglas que en inglés significan *especialista certificado en educación para la salud*. Para cumplir con los requisitos de esta certificación, debes tener un título universitario en educación de salud y aprobar un examen nacional de certificación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">302</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0120__h3__L306">
+        <source>Advocating for Your Community</source>
+        <target>En defensa de tu comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0121__paragraph__L308">
+        <source>If you are concerned with the health of your community, you may become involved in community advocacy. A **community** is any group of people who share common characteristics or interests. Examples of communities include your town or city, your neighborhood, your school, and your cultural groups. Communities might also exist around health topics or issues. For example, the people in a cancer support group are a type of community.</source>
+        <target>Si te preocupa la salud de tu comunidad puedes involucrarte en un activismo comunitario. Una **comunidad** es un grupo de personas que comparten características o intereses comunes. Los ejemplos de comunidades incluyen tu pueblo o ciudad, tu vecindario, tu escuela y tus grupos culturales. Las comunidades también pueden formarse en torno a temas o problema de salud. Por ejemplo, las personas que integran un grupo de apoyo de pacientes de cáncer forman un tipo de comunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">308</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0122__paragraph__L310">
+        <source>Advocating for the concerns of a community is often more formal than advocating for individual people. You may participate in an organized rally at your state capitol supporting a proposed law, a public gathering designed to raise awareness on a topic, or a social media campaign designed to raise money for a community health issue or cause. Community advocacy is almost always a collaborative activity.</source>
+        <target>Apoyar las inquietudes de una comunidad es a menudo más formal que apoyar a personas individuales. Puedes participar de una manifestación organizada en el capitolio de tu estado para apoyar un proyecto de ley, un acto público diseñado para concientizar sobre un tema, o una campaña en redes sociales diseñada para recaudar dinero para un problema o causa sanitaria de una comunidad. Este activismo comunitario es casi siempre una actividad colaborativa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">310</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0123__paragraph__L312">
+        <source>To effectively support members of a community, you have to engage with them to understand their needs and to maximize available resources. Figure 1.11 provides steps to follow that can help you learn to be a more effective community advocate.</source>
+        <target>Para apoyar de manera eficaz a los miembros de una comunidad, necesitas involucrarte con ellos para comprender sus necesidades y maximizar los recursos disponibles. La figura 1.11 ilustra los pasos a seguir que pueden ayudarte a aprender a ser un activista comunitario más efectivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">312</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0124__image-alt__L316">
+        <source>Four-step illustrated diagram showing steps to community advocacy. Step 1 Understand and define the issue — Learn what issues matter to the community you are involved in. Ask a lot of questions. Work to understand the issue from as many different points of view as possible. Step 2 Create solutions — Identify as many realistic solutions to the problem as you can. Brainstorm ideas, check your resources, know the law, and follow it. Step 3 Gather support — Each situation will be different when it comes to gathering support. Find influencers on social media and in the community who can help you. Always be thoughtful, respectful, and honest in your message. Step 4 Implement your plan — Take action and be persistent. Often, advocacy work takes more than one effort. Stay positive and expect to face challenges and speed bumps along your way.</source>
+        <target>Diagrama ilustrado de cuatro pasos que muestra las etapas de la defensa de la comunidad. Etapa 1 Entiende y define el problema: averigua cuáles son los problemas que le importan a la comunidad en la que participas. Formula muchas preguntas. Trabaja para entender el problema desde todos los puntos de vista posibles. Etapa 2 Crea soluciones: identifica tantas soluciones realistas al problema como puedas. Intercambia ideas, consulta tus recursos, conoce las leyes y cúmplelas. Etapa 3 Consigue apoyo: cada situación será diferente a la hora de conseguir apoyo. Encuentra influenciadores en las redes sociales y en la comunidad que puedan ayudarte. Siempre debes ser reflexivo, respetuoso y honesto en tu mensaje. Etapa 4 Implementa tu plan: Actúa y sé persistente. Con frecuencia, la tarea de apoyo y promoción requiere más de un esfuerzo. Debes mantenerte positivo y esperar encontrar desafíos y obstáculos en el camino.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">316</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0125__figure-caption__L318">
+        <source>Figure 1.11 Steps to community advocacy.</source>
+        <target>Figura 1.11 Pasos hacia el activismo comunitario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">318</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0126__h3__L322">
+        <source>Understanding Your Advocacy Efforts: Influences and Impacts</source>
+        <target>Comprender tus esfuerzos de apoyo y promoción: influencias e impactos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">322</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0127__paragraph__L324">
+        <source>Regardless of the type of advocacy you are doing, there are many factors that can influence your efforts and affect your results. These include:</source>
+        <target>Independientemente del tipo de apoyo y promoción que estés haciendo, hay muchos factores que pueden influenciar tus esfuerzos y afectar tus resultados. Estos incluyen:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">324</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0128__list-item__L326">
+        <source>Individual factors: your own knowledge, skills, confidence, and resources</source>
+        <target>Factores individuales: tu propio conocimiento, habilidades, seguridad y recursos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">326</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0129__list-item__L327">
+        <source>Interpersonal factors: your relationships with others, peer pressure, and role models</source>
+        <target>Factores interpersonales: tus relaciones con otros, la presión de los pares y los modelos de rol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">327</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0130__list-item__L328">
+        <source>Community factors: community values, resources, laws, and policies</source>
+        <target>Factores comunitarios: valores comunitarios, recursos, leyes y políticas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">328</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0131__list-item__L329">
+        <source>Societal factors: public opinion, media coverage, laws, and regulations</source>
+        <target>Factores sociales: opinión pública, cobertura de los medios, leyes y normativas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">329</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0132__paragraph__L331">
+        <source>You may also find that your advocacy efforts are more or less successful in different ways. Consider each of the following areas when evaluating your advocacy:</source>
+        <target>También puedes encontrar que tus esfuerzos de apoyo y promoción son más o menos exitosos de diferentes maneras. Considera cada una de las siguientes áreas cuando evalúes tu apoyo y promoción:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">331</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0133__list-item__L333">
+        <source>**Process:** What steps did you take? What worked well? What didn&apos;t? What factors influenced your process?</source>
+        <target>**Proceso:** ¿Qué pasos diste? ¿Qué funcionó bien? ¿Qué no funcionó bien? ¿Qué factores influyeron en tu proceso?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">333</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0134__list-item__L334">
+        <source>**Outcomes:** What were the immediate results of your efforts and who was affected? Were there unexpected outcomes (positive or negative)?</source>
+        <target>**Resultados:** ¿Cuáles fueron los resultados inmediatos de tus esfuerzos y quién se vio afectado? ¿Hubo resultados inesperados (positivos o negativos)?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">334</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0135__list-item__L335">
+        <source>**Impact:** What is the long-term effect of your advocacy? Did your advocacy lead to broader changes in the community or society?</source>
+        <target>**Impacto:** ¿Cuál es el efecto a largo plazo de tu apoyo y promoción? ¿Tu apoyo y promoción llevó a cambios más amplios en la comunidad o sociedad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">335</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0136__h3__L339">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">339</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0137__paragraph__L341">
+        <source>We can help others develop their health literacy by communicating health information in clear ways. Using **plain language** is a strategy for making written and oral information easier for a given population to understand on the first reading. It is one important tool for improving health literacy, and communicators should consider the audience receiving the information. A document using plain language is one in which people can find what they need, understand what they find, and make a good decision based on what they know. When the language used is unclear and difficult to understand it can be a barrier to a person&apos;s ability to find and use available resources.</source>
+        <target>Podemos ayudar a otros a desarrollar su alfabetización en salud si comunicamos información de salud de manera clara. Usar **lenguaje sencillo** es una estrategia para que la información escrita y oral sea más fácil de entender para una población determinada a la primera lectura. Es una herramienta importante para mejorar la alfabetización en salud y los comunicadores deben tener en cuenta a la audiencia que recibe la información. Un documento redactado en lenguaje sencillo es aquel en que la persona puede encontrar lo que necesita, entender lo que encuentra y tomar una buena decisión basada en lo que sabe. Cuando el lenguaje utilizado es poco claro y difícil de entender, puede ser una barrera para la capacidad de una persona de encontrar y usar los recursos disponibles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">341</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0138__paragraph__L343">
+        <source>Key elements of plain language include</source>
+        <target>Los elementos clave del lenguaje sencillo incluyen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">343</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0139__list-item__L345">
+        <source>organizing information so that the most important points come first,</source>
+        <target>organizar la información de modo que los puntos más importantes aparezcan primero,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">345</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0140__list-item__L346">
+        <source>breaking complex information into understandable chunks or parts, and</source>
+        <target>fraccionar la información compleja en secciones o partes comprensibles, y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">346</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0141__list-item__L347">
+        <source>using simple language and either avoiding or defining technical terms.</source>
+        <target>usar lenguaje simple y evitar o definir los términos técnicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">347</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0142__paragraph__L349">
+        <source>**Task:** Conduct some research on the concept of wellness. Read through a few different reliable sources of information and gather some facts about what wellness is, why it is important, and what we can do to improve it. Remember to use the Accessing Valid and Reliable Resources Skill Cue to help you. Once you have gathered the information, create a brochure or handout that presents the information in plain language. Focus on the key elements of plain language when sharing the information.</source>
+        <target>**Tarea:** Investiga el concepto de bienestar. Lee varias fuentes diferentes de información confiables y reúne algunos datos sobre qué es el bienestar, por qué es importante y qué podemos hacer para mejorarlo. Recuerda utilizar los pasos para la habilidad de acceder a recursos válidos y confiables para ayudarte. Una vez reunida la información, diseña un folleto o panfleto que presente la información en lenguaje sencillo. Concéntrate en los elementos clave del lenguaje sencillo cuando compartas la información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">349</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0143__h3__L355">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">355</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0144__paragraph__L357">
+        <source>This lesson focused on accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el acceso a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">357</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0145__paragraph__L361">
+        <source>Your culture and its traditions influence what you know and believe about health. Develop a list of six ways that your culture influences your health beliefs. Compare your list with those of two or three other classmates and discuss similarities and differences. Then compare and contrast your lists to determine common categories or types of cultural influences on health.</source>
+        <target>Tu cultura y sus tradiciones influyen sobre lo que sabes y crees sobre la salud. Desarrolla una lista de seis maneras en que tu cultura influye sobre tus creencias de salud. Compara tu lista con la de otros dos o tres compañeros y debatan similitudes y diferencias. Luego compara y contrasta las listas para determinar categorías o tipos comunes de influencias culturales sobre la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">361</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0146__paragraph__L365">
+        <source>Think about a health-related decision you made recently. It could be a small decision, or it could be something that was relatively important. Review the decision-making steps from this chapter. Which steps did you follow? If you were to make the decision again, how might you make it differently? Explain your decision in a paragraph.</source>
+        <target>Reflexiona sobre una decisión relacionada con la salud que hayas tomado recientemente. Puede tratarse de una decisión trivial o puede ser algo relativamente importante. Revisa los pasos para la toma de decisiones de este capítulo. ¿Qué pasos seguiste? Si tuvieras que volver a tomar esa decisión, ¿qué cambiarías? Explica tu decisión en un párrafo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">365</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0147__h2__L371">
+        <source>Lesson Review: Developing Skills for Healthy Living</source>
+        <target>Revisión de la lección: Desarrollar habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">371</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0148__h3__L373">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">373</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0149__list-item__L375">
+        <source>Health literacy is the ability to find and understand basic health information and use that information to make well-informed health decisions.</source>
+        <target>La alfabetización en salud es la capacidad de encontrar y comprender información básica de salud y usarla para tomar decisiones de salud bien informadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">375</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0150__list-item__L376">
+        <source>Major influences on health include family, culture, peers, school, community, technology and media, norms and expectations, values and beliefs, policies, rules, and laws.</source>
+        <target>Las influencias más importantes sobre la salud incluyen la familia, la cultura, los pares, la escuela, la comunidad, la tecnología y los medios, las normas y expectativas, los valores y creencias, las políticas, las normas y las leyes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">376</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0151__list-item__L377">
+        <source>The eight health skills are (1) developing basic health knowledge, (2) analyzing and understanding what influences your health behaviors, (3) accessing valid and reliable health resources, (4) using effective interpersonal communication, (5) effectively using a decision-making process, (6) setting healthy goals, (7) engaging in healthy practices and behaviors, and (8) being an advocate for good health for yourself and others.</source>
+        <target>Las ocho habilidades de salud son (1) desarrollar conocimientos básicos de salud, (2) analizar y comprender qué influye sobre tus conductas de salud, (3) acceder a recursos de salud válidos y confiables, (4) usar una comunicación interpersonal efectiva, (5) usar de manera eficaz un proceso de toma de decisiones, (6) establecer metas saludables, (7) incorporar prácticas y conductas saludables y (8) ser un defensor de la buena salud para ti mismo y para los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">377</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0152__list-item__L378">
+        <source>Valid information is logical and factually accurate. Reliable information is similar across sources and is dependable.</source>
+        <target>La información válida es lógica y objetivamente correcta. La información confiable es similar en todas las fuentes y es seria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">378</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0153__list-item__L379">
+        <source>Advocacy is the act or process of supporting or promoting a cause or an issue.</source>
+        <target>El advocacy es el acto o proceso de apoyar o promover una causa o un asunto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">379</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0154__h3__L381">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">381</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0155__list-item__L383">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_ is something you do automatically without really thinking about it.</source>
+        <target>Un(a) \_\_\_\_\_\_\_\_\_\_\__ es algo que se hace automáticamente sin pensar en ello.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">383</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0156__list-item__L384">
+        <source>The first step in making a healthy decision is to \_\_\_\_\_\_\_\_\_\_\_\_ the problem.</source>
+        <target>El primer paso para tomar una decisión saludable es \_\_\_\_\_\_\_\_\_\_\__ el problema.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">384</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0157__list-item__L385">
+        <source>A small goal that you wanted to attain in two weeks would be a \_\_\_\_\_\_\_\_\_\_\_\_-term goal.</source>
+        <target>Una meta pequeña que querrías alcanzar en dos semanas sería una meta a \_\_\_\_\_\_\_\_\_\_\__ plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">385</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0158__list-item__L386">
+        <source>A SMART goal is specific, \_\_\_\_\_\_\_\_\_\_, attainable, realistic, and \_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una meta SMART es específica, \_\_\_\_\_\_\_\_\_\_\_, alcanzable, realista y \_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">386</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0159__list-item__L387">
+        <source>Web domains using .gov, .edu, and \_\_\_\_\_\_\_\_\_\_\_\_ often provide accurate health information.</source>
+        <target>Los dominios web que usan .gov, .edu y \_\_\_\_\_\_\_\_\_\_\__ suelen brindar información de salud precisa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">387</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0160__list-item__L388">
+        <source>A community is any group of people who share common characteristics or \_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una comunidad es un grupo de personas que comparten características o \_\_\_\_\_\_\_\_\_\_\__ comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">388</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0161__list-item__L389">
+        <source>Valid information is information that is \_\_\_\_\_\_\_\_\_\_\_\_ and factually accurate.</source>
+        <target>La información válida es información que es \_\_\_\_\_\_\_\_\_\_\__ y objetivamente correcta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">389</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0162__h3__L391">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">391</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0163__paragraph__L393">
+        <source>Select the one healthy living skill that you think is the most important. Write a short speech that convinces others why your skill choice is the most important. Include three supporting details or facts to defend your point of view.</source>
+        <target>Selecciona la habilidad de vida saludable que consideres la más importante. Escribe un breve discurso que convenza a los demás de por qué la habilidad que elegiste es la más importante. Incluye tres detalles o datos de respaldo para defender tu punto de vista.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">393</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0164__h3__L395">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">395</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-2__0165__paragraph__L397">
+        <source>Explain the eight health skills to a parent or guardian and discuss how family influences each skill. Together, identify one skill that your family wants to work on, set a SMART goal to help you reach your goal, and make an agreement with other family members to support each other and collaborate in reaching your goal.</source>
+        <target>Explica las ocho habilidades de salud a uno de tus padres o a tu tutor y conversen sobre cómo influye la familia en cada una de las habilidades. Juntos, identifiquen una habilidad sobre la cual la familia esté dispuesta a trabajar, establezcan una meta SMART que te ayude a alcanzar tu meta y lleguen a un acuerdo con otros miembros de la familia para apoyarse mutuamente y colaborar en el logro de tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-2.md</context>
+          <context context-type="linenumber">397</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

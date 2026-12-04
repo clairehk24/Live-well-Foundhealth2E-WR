@@ -1,0 +1,1123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-7-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-7-1__0001__h1__L7">
+        <source>LESSON 7.1: Your Emotional Health</source>
+        <target>LECCIÓN 7.1: Tu salud emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0004__list-item__L15">
+        <source>emotional health</source>
+        <target>salud emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0005__list-item__L16">
+        <source>emotional intelligence</source>
+        <target>inteligencia emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0006__list-item__L17">
+        <source>impulsiveness</source>
+        <target>impulsividad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0007__list-item__L18">
+        <source>mental health</source>
+        <target>salud mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0008__h3__L20">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0009__paragraph__L22">
+        <source>Your emotions are a big part of your experience as a person. The feelings we experience color our daily lives and motivate our behaviors. How well you identify and manage the emotions you have will influence all the other parts of your health and well-being. This lesson explains what emotional health is and focuses on fundamental emotional skills like communicating emotion, showing empathy, and developing impulse control.</source>
+        <target>Tus emociones son una gran parte de tu experiencia como persona. Los sentimientos que experimentamos dan color a nuestra vida cotidiana y motivan nuestras conductas. Lo bien que identifiques y manejes las emociones que tienes influirá en todas las demás partes de tu salud y bienestar. Esta lección explica qué es la salud emocional y se centra en las habilidades emocionales fundamentales, como comunicar las emociones, demostrar empatía y desarrollar el control de los impulsos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0010__h3__L24">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0011__list-item__L26">
+        <source>Explain how emotional health relates to overall health and wellness.</source>
+        <target>Explicar cómo se relaciona la salud emocional con la salud y el bienestar general.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0012__list-item__L27">
+        <source>Describe influences on emotional health.</source>
+        <target>Describir las influencias en la salud emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0013__list-item__L28">
+        <source>Explain each of the four parts of emotional intelligence.</source>
+        <target>Explicar cada una de las cuatro partes de la inteligencia emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0014__list-item__L29">
+        <source>Explain why empathy is important to relationships.</source>
+        <target>Explicar por qué la empatía es importante en las relaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0015__list-item__L30">
+        <source>Describe the risks of not having good impulse control.</source>
+        <target>Describir los riesgos de no tener un buen control sobre los impulsos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0016__h3__L32">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0017__paragraph__L34">
+        <source>Healthy Ways to Manage Emotions (Self-Awareness)</source>
+        <target>Maneras saludables de manejar las emociones (conciencia de sí mismo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0018__h3__L36">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0019__paragraph__L38">
+        <source>When is the last time you felt empathy from someone else? Describe the situation and explain how their response affected how you felt in the situation.</source>
+        <target>¿Cuándo fue la última vez que sentiste la empatía de alguien? Describe la situación y explica cómo su respuesta afectó cómo te sentiste en la situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0020__h3__L40">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0021__paragraph__L42">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0022__h2__L46">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0023__paragraph__L50">
+        <source>**Alexis** felt really angry toward her younger sister Emilia after Emilia used her makeup and didn&apos;t put it back. Alexis had an important event after school, and she couldn&apos;t afford to look anything but her best. Without her makeup, Alexis felt vulnerable and insecure. She was so angry that she stormed into Emilia&apos;s room and knocked over her dresser. It fell on the nightstand nearby and broke Emilia&apos;s new phone.</source>
+        <target>Alexis se sentía realmente enojada con su hermana menor Emilia luego de que Emilia usara su maquillaje y no lo pusiera nuevamente en su lugar. Alexis tenía un evento importante después de clase y no podía permitirse no lucir perfecta. Sin su maquillaje, Alexis se sentía vulnerable e insegura. Estaba tan enojada que irrumpió en la habitación de Emilia y derribó su tocador. Cayó sobre la mesa de luz cercana y rompió el teléfono nuevo de Emilia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0024__paragraph__L52">
+        <source>After hearing the noise, their parents ran up the stairs, saw what happened, and told Alexis she was grounded. She also would have to pay to replace her sister&apos;s phone. Alexis missed her event, and her sister wouldn&apos;t speak to her for weeks. Have you ever felt angry enough to do something reckless like Alexis did? How did you manage your emotions? What did you learn from the experience?</source>
+        <target>Al escuchar el ruido, sus padres subieron corriendo las escaleras, vieron lo sucedido y le dijeron a Alexis que estaba en penitencia. Además tendría que pagar el reemplazo del teléfono de su hermana. Alexis se perdió el evento y su hermana no le habló durante semanas. ¿Alguna vez te sentiste tan enojado como para hacer algo insensato como lo que hizo Alexis? ¿Cómo controlaste tus emociones? ¿Qué aprendiste de la experiencia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0025__h2__L56">
+        <source>What Is Emotional Health?</source>
+        <target>¿Qué es la salud emocional?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0026__paragraph__L58">
+        <source>Having good **emotional health** means that you have a positive state of well-being that allows you to function in society and meet the demands of your daily life. Emotional health is focused on maximizing your potential and living your best life. It is an important part of overall wellness and includes self-esteem, identity, body image, resilience, empathy, and impulse control.</source>
+        <target>Tener una buena **salud emocional** significa que tienes un estado positivo de bienestar que te permite desenvolverte en la sociedad y satisfacer las exigencias de tu vida diaria. La salud emocional se centra en maximizar tu potencial y vivir la mejor vida posible. Es una parte importante del bienestar general e incluye autoestima, identidad, imagen corporal, resiliencia, empatía y control de impulsos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0027__paragraph__L60">
+        <source>The terms *emotional health* and *mental health* are often designated as meaning the same thing, but they are slightly different. **Mental health** involves successful thinking and mental processing. It includes your ability to stay focused, process information, store and retrieve information, understand what you see and hear, and reason and make decisions. Mental health exists on a spectrum from optimal functioning to serious mental illness.</source>
+        <target>Los términos *salud emocional* y *salud mental* se utilizan a menudo para significar lo mismo, pero son ligeramente diferentes. **Salud mental** implica un pensamiento y procesamiento mental exitosos. Incluye tu capacidad para mantenerte concentrado, procesar información, almacenar y recuperar información, comprender lo que ves y oyes, y razonar y tomar decisiones. La salud mental existe en un espectro que va desde un funcionamiento óptimo hasta una enfermedad mental grave.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0028__h2__L62">
+        <source>What Are Emotions?</source>
+        <target>¿Qué son las emociones?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0029__paragraph__L64">
+        <source>Emotions are physiological; in other words, emotions are electrochemical signals that flow through the body in an unending cycle. The purpose of emotions is to help us focus our attention and motivate our behavior. In this way, emotions themselves are neither positive nor negative. How we choose to respond to emotions is what affects our emotional health. Emotions can help us survive and thrive just as easily as they can interfere with our decision making and cause us to make bad choices. Emotions are also contagious in that how we experience and express our emotions can directly affect others around us.</source>
+        <target>Las emociones son fisiológicas; en otras palabras, las emociones son señales electroquímicas que fluyen por el cuerpo en un ciclo interminable. El propósito de las emociones es ayudarnos a centrar nuestra atención y motivar nuestra conducta. De esta manera, las emociones de por sí no son positivas ni negativas. La forma en que decidimos responder a las emociones es lo que afecta nuestra salud emocional. Las emociones pueden ayudarnos a sobrevivir y prosperar con la misma facilidad con la que pueden interferir en nuestra toma de decisiones y hacernos tomar malas decisiones. Las emociones también son contagiosas en el sentido de que la forma en que experimentamos y expresamos nuestras emociones puede afectar directamente a los que nos rodean.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0030__h2__L66">
+        <source>What Makes Me Emotionally Healthy?</source>
+        <target>¿Qué me hace emocionalmente saludable?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0031__paragraph__L68">
+        <source>Several factors are at play in having good emotional health. Emotional health deals with optimum functioning, so it should come as no surprise that people with good emotional health share many strong and positive characteristics (see figure 7.1). Good emotional health is also connected to the other parts of wellness. When you are functioning at your best emotionally, you are also more likely to have better physical, spiritual, intellectual, and social wellness.</source>
+        <target>Hay varios factores en juego para tener una buena salud emocional. La salud emocional se relaciona con el funcionamiento óptimo, de modo que no es de extrañar que las personas con buena salud emocional compartan muchas características fuertes y positivas (figura 7.1). La buena salud emocional también está relacionada con otras partes del bienestar. Cuando estás funcionando mejor emocionalmente, también es más probable que tengas un mejor bienestar físico, espiritual, intelectual y social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0032__image-alt__L72">
+        <source>Illustrated staircase diagram showing eight characteristics of positive emotional health. Figures climb steps toward the top. Labels from bottom to top of the staircase: Having high self-esteem and confidence, Creating and having good relationships, Being adaptable or flexible, Balancing school and play, Having a sense of meaning or purpose, Having enthusiasm for life, Being able to deal with stress, Feeling content or satisfied (at the top).</source>
+        <target>Diagrama ilustrado en forma de escalera que muestra ocho características de la salud emocional positiva. Figuras suben los escalones hacia la parte superior. Las etiquetas, de abajo hacia arriba de la escalera, son: Tener alta autoestima y seguridad, Crear y tener buenas relaciones, Ser adaptable o flexible, Equilibrar la escuela y el juego, Tener un sentido de significado o propósito, Tener entusiasmo por la vida, Poder lidiar con el estrés, Sentirse contento o satisfecho (en la parte superior).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0033__figure-caption__L74">
+        <source>Figure 7.1 Characteristics of positive emotional health.</source>
+        <target>Figura 7.1 Características de la salud emocional positiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0034__paragraph__L78">
+        <source>Learning to identify and use emotions in productive ways is at the center of having good emotional health and **emotional intelligence**. Emotional intelligence refers to your ability to perceive, manage, and regulate emotions and includes self-awareness, self-management, social awareness, and social skills (see figure 7.2).</source>
+        <target>Aprender a identificar y utilizar las emociones de manera productiva es la clave de tener una buena salud emocional e **inteligencia emocional**. Inteligencia emocional se refiere a tu capacidad para percibir, manejar y regular las emociones e incluye conciencia de sí mismo, automanejo, conciencia social y habilidades sociales (figura 7.2).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0035__image-alt__L82">
+        <source>Circular diagram illustrating the four components of emotional intelligence, organized under two axes: Recognition (top) and Regulation (bottom). Self-awareness (upper left) — Knowing your own strengths, weaknesses, thoughts, beliefs, motivations, and emotions. Social awareness (upper right) — How well you recognize and understand the emotions of others. Self-management (lower center) — How well you control your own emotions. Social skills (center right) — How you handle relationships and build connections with others. Arrows connect a central figure to each quadrant, with the Recognition label at the top and the Regulation label at the bottom.</source>
+        <target>Diagrama circular que ilustra los cuatro componentes de la inteligencia emocional, organizados bajo dos ejes: Reconocimiento (parte superior) y Regulación (parte inferior). Autoconciencia (parte superior izquierda): Conocer tus propias fortalezas, debilidades, ideas, creencias, motivaciones y emociones. Conciencia social (parte superior derecha): En qué medida reconoces y comprendes las emociones de los demás. Automanejo (parte inferior central): Cuán bien controlas tus propias emociones. Habilidades sociales (centro a la derecha): Cómo manejas las relaciones y estableces conexiones con los demás. Flechas conectan una figura central con cada cuadrante, con la etiqueta Reconocimiento en la parte superior y la etiqueta Regulación en la parte inferior.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0036__figure-caption__L84">
+        <source>Figure 7.2 Emotional intelligence requires the ability to accurately recognize and effectively regulate emotions.</source>
+        <target>Figura 7.2 La inteligencia emocional requiere la capacidad de reconocer con precisión y regular con eficacia las emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0037__paragraph__L90">
+        <source>Having good emotional health and being emotionally intelligent affects things like</source>
+        <target>Tener una buena salud emocional y ser emocionalmente inteligente afecta cosas como</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0038__list-item__L92">
+        <source>your ability to manage stress, </source>
+        <target>tu capacidad para manejar el estrés,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0039__list-item__L93">
+        <source>your ability to build relationships and manage conflict, </source>
+        <target>tu capacidad para entablar relaciones y gestionar conflictos,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0040__list-item__L94">
+        <source>your ability to keep emotions under control, </source>
+        <target>tu capacidad para mantener las emociones bajo control,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0041__list-item__L95">
+        <source>your self-confidence and self-motivation, </source>
+        <target>tu autoconfianza y automotivación,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0042__list-item__L96">
+        <source>your leadership abilities, and </source>
+        <target>tus habilidades de liderazgo, y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0043__list-item__L97">
+        <source>your success in academics and work life.</source>
+        <target>tu éxito en la vida académica y laboral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0044__h2__L101">
+        <source>Communicating Your Emotions</source>
+        <target>Comunicar tus emociones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0045__paragraph__L103">
+        <source>People are social beings, and emotions drive much of our connection with others. When we share an emotional experience with others, it can strengthen and bond the relationship. When we are struggling with our emotions, talking to other people can have beneficial effects. Both positive and negative emotions should be shared and expressed with others (see figure 7.3). It can be especially hard to express emotions like pain and sadness. Sometimes people are afraid that others will judge them as being weak or unable to control their emotions. The truth is, expressing pain and sadness is the best way to make the feelings stop, and it is how others come to understand how you are feeling. When others understand what you are going through, they can provide the support and encouragement you need to manage your emotions successfully.</source>
+        <target>Las personas son seres sociales y las emociones impulsan gran parte de nuestra conexión con los demás. Cuando compartimos una experiencia emocional con otros, puede fortalecer y afianzar la relación. Cuando luchamos con nuestras emociones, hablar con otras personas puede tener efectos beneficiosos. Tanto las emociones positivas como las negativas deben compartirse y expresarse con los demás (figura 7.3). Puede ser especialmente difícil expresar emociones como el dolor y la tristeza. A veces las personas tienen miedo de que los demás las juzguen como débiles o incapaces de controlar sus emociones. La verdad es que expresar dolor y tristeza es la mejor manera de hacer que los sentimientos se detengan y es la forma en que los demás llegan a entender cómo te sientes. Cuando otros entienden por lo que estás pasando, pueden brindarte el apoyo y el aliento que necesitas para manejar tus emociones con éxito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0046__image-alt__L107">
+        <source>Circular emotion wheel showing eight primary emotion categories, each with a list of related emotions. Happy — thankful, comfortable, excited, relieved, confident, elated, relaxed. Surprised — shocked, uncertain, upset, shy, embarrassed, unsure, indecisive. Confused — curious, passionate, playful, impressed, enchanted. Angry — grumpy, frustrated, annoyed, offended, disgusted, irritated. Hurt — betrayed, abandoned, isolated, jealous, regretful. Sad — depressed, disappointed, tearful. Afraid — stressed, confused, worried, nervous, annoyed, anxious, helpless, panicked, tense, terrified, uneasy. Anxious (overlaps with Afraid).</source>
+        <target>Rueda circular de emociones que muestra ocho categorías primarias de emociones, cada una con una lista de emociones relacionadas. Feliz: agradecido, cómodo, emocionado, aliviado, confiado, eufórico, relajado. Sorprendido: conmocionado, dubitativo, disgustado, tímido, avergonzado, inseguro, indeciso. Confundido: curioso, apasionado, alegre, impresionado, encantado. Enojado: gruñón, frustrado, molesto, ofendido, disgustado, irritado. Herido: traicionado, abandonado, aislado, celoso, arrepentido. Triste: deprimido, decepcionado, emotivo. Temeroso: estresado, confundido, preocupado, nervioso, molesto, ansioso, desamparado, asustado, tenso, aterrorizado, inquieto. Ansioso (se superpone con Temeroso).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0047__figure-caption__L109">
+        <source>Figure 7.3 Building a varied and robust emotional vocabulary helps us communicate emotions more effectively.</source>
+        <target>Figura 7.3 Desarrollar un vocabulario emocional variado y sólido nos ayuda a comunicar las emociones de manera más efectiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0048__h2__L113">
+        <source>Developing Empathy</source>
+        <target>Desarrollar la empatía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0049__paragraph__L115">
+        <source>Empathy is your awareness of the feelings and emotions of other people. It involves feeling the way and understanding how someone else feels. Empathy is at the center of every relationship you have in life and is essential for good emotional health. If you are unable to relate to the emotions of others, it is challenging to develop meaningful relationships or to function fully in society.</source>
+        <target>La empatía es tu conciencia de los sentimientos y emociones de otras personas. Implica sentir lo que siente otra persona y comprender cómo se siente. La empatía está en el centro de toda relación que tienes en la vida y es esencial para la buena salud emocional. Si no eres capaz de relacionarte con las emociones de los demás, es muy difícil desarrollar relaciones significativas o funcionar plenamente en la sociedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0050__paragraph__L117">
+        <source>Here are some ways we can develop empathy.</source>
+        <target>Aquí hay algunas formas en las que podemos desarrollar la empatía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0051__list-item__L119">
+        <source>*Share in the life stories of others.* Seeing how another person experiences life causes us to imagine and wonder what it feels like.</source>
+        <target>*Participar en las historias de vida de otros.* Ver cómo otra persona experimenta la vida hace que nos imaginemos y nos preguntemos cómo se siente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0052__list-item__L120">
+        <source>*Make an effort to understand differences in social cultures, values, and traditions.* The more you reach out and get to know other people who are different from yourself, the more empathy you can develop.</source>
+        <target>*Hacer un esfuerzo por comprender las diferencias entre culturas, valores y tradiciones sociales.* Cuanto más te acerques y conozcas a otras personas que son diferentes a ti, más empatía podrás desarrollar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0053__list-item__L121">
+        <source>*Ask questions and learn about situations different from your own.* Understand what it is like to have a particular disability, live in a different neighborhood, be adopted, or be of a different economic status. The more you learn about different circumstances, the more empathy you can develop for others in those circumstances.</source>
+        <target>*Formular preguntas y aprender sobre situaciones diferentes a la tuya.* Comprender lo que es tener una discapacidad en particular, vivir en un vecindario diferente, ser adoptado o tener una posición económica diferente. Cuanto más aprendas sobre las diferentes circunstancias, más empatía podrás desarrollar por los demás en esas circunstancias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0054__paragraph__L123">
+        <source>Sometimes we don&apos;t value others who are different from us because we assume they don&apos;t feel or behave like we do. We also are less likely to feel empathy if we blame someone for their circumstances. For example, if someone is robbed at night and we blame them for being out late, we are less likely to feel empathy toward them or their situation. It is important to keep circumstances from getting in the way of having empathy toward others.</source>
+        <target>A veces no valoramos a otros que son diferentes a nosotros porque asumimos que no se sienten ni se comportan como nosotros. También es menos probable que sintamos empatía si culpamos a alguien por sus circunstancias. Por ejemplo, si a alguien lo asaltan por la noche y lo culpamos por salir tarde, es menos probable que sintamos empatía hacia esa persona o su situación. Es importante impedir que las circunstancias se interpongan en tener empatía hacia los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0055__h3__L127">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0056__paragraph__L129">
+        <source>Read books about the lives of others. Being exposed to differences in culture, lifestyle, and experience can help you expand your capacity for empathy.</source>
+        <target>Lee libros sobre las vidas de otras personas. Estar expuesto a diferencias en cultura, estilo de vida y experiencia puede ayudarte a ampliar tu capacidad de empatía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0057__h2__L133">
+        <source>Influences on Emotions</source>
+        <target>Influencias en las emociones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0058__paragraph__L135">
+        <source>There are several influences on the emotions we experience. As a teen, emotions are most influenced by physical changes associated with maturation and through interactions with peers, especially on social media.</source>
+        <target>Existen varias influencias en las emociones que experimentamos. Como adolescente, las emociones están más influenciadas por cambios físicos asociados con la maduración y a través de interacciones con compañeros, especialmente en redes sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0059__h3__L137">
+        <source>Physical Influences</source>
+        <target>Influencias físicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0060__paragraph__L139">
+        <source>The physical changes you go through during puberty can change how you experience emotions. Your emotions can change for any of the following reasons.</source>
+        <target>Los cambios físicos que atraviesas durante la pubertad pueden cambiar la forma en que experimentas las emociones. Tus emociones pueden cambiar por cualquiera de las siguientes razones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0061__list-item__L141">
+        <source>*Your hormone levels are changing.* These changes can make emotions feel more intense. You may notice that you have bigger mood swings (moving from one extreme emotion to another). You may also experience more irritability or anxiety.</source>
+        <target>*Tus niveles hormonales están cambiando.* Estos cambios pueden hacer que las emociones se sientan más intensas. Puedes notar que tienes cambios de humor más grandes (pasando de una emoción extrema a otra). También puedes experimentar más irritabilidad o ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0062__list-item__L142">
+        <source>*Your sleeping is disrupted.* Physical changes occur that can disrupt your sleeping patterns. Not sleeping well generally leads to more moodiness and irritability.</source>
+        <target>*Tu sueño se ve alterado.* Se producen cambios físicos que pueden alterar tus patrones de sueño. No dormir bien generalmente conduce a más mal humor e irritabilidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0063__list-item__L143">
+        <source>*Your brain is not fully developed.* The human brain does not reach maturity until the early 20s. As a result, kids and teenagers have a more difficult time managing, or regulating, emotions.</source>
+        <target>*Tu cerebro no está completamente desarrollado.* El cerebro humano no alcanza la madurez hasta los 20 años. Como resultado, los niños y adolescentes tienen más dificultades para manejar o regular sus emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0064__list-item__L144">
+        <source>*You are going through social changes.* During adolescence, you also go through a lot of social changes. Friendships can shift when you change schools, sport teams, or groups; popularity can shift as people develop and grow at different rates; and social media use can increase and trigger more frequent and more intense emotional reactions. All of these changes can make your emotions feel scary and out of control.</source>
+        <target>*Estás atravesando cambios sociales.* Durante la adolescencia también atraviesas muchos cambios sociales. Las amistades pueden cambiar cuando cambias de escuela, de equipo deportivo o de grupo; la popularidad puede cambiar a medida que las personas se desarrollan y crecen a diferentes ritmos; y el uso de las redes sociales puede aumentar y desencadenar reacciones emocionales más frecuentes e intensas. Todos estos cambios pueden hacer que tus emociones se sientan aterradoras y fuera de control.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0065__h3__L146">
+        <source>Peer and Technology Influences</source>
+        <target>Influencias de los compañeros y la tecnología</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0066__paragraph__L148">
+        <source>Social media affect the way we express our emotions and influence how we feel. Research shows that we use emotion as a way to get the attention of others on social media. Strong emotional reactions increasingly are used to draw attention to sociopolitical issues too. This is particularly true of anger and frustration. In addition, how your peers and social groups react on social media has a bigger influence on your emotions than the reactions of strangers do. If you find yourself feeling more negative emotions than you once did, consider cutting back on social media use.</source>
+        <target>Las redes sociales afectan la forma en que expresamos nuestras emociones e influyen en la manera en que nos sentimos. Las investigaciones demuestran que usamos la emoción como una forma de atraer la atención de los demás en las redes sociales. Además, las reacciones emocionales fuertes se usan cada vez más para llamar la atención sobre cuestiones sociopolíticas. Esto es especialmente cierto sobre la ira y la frustración. Además, la forma en que reaccionan tus compañeros y los grupos sociales en las redes sociales influye más en tus emociones que las reacciones de desconocidos. Si encuentras que tienes más emociones negativas que antes, considera reducir el uso de redes sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0067__h2__L150">
+        <source>Taking Control of Your Emotions</source>
+        <target>Tomar el control de tus emociones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0068__paragraph__L152">
+        <source>It is important to learn how to control your emotions, especially when you feel angry or frustrated. We all feel urges and extreme emotions now and then. It is okay to feel — in fact, feeling things deeply probably means that you care. The challenge is not in trying to avoid emotions; it is in learning to apply the brakes before you respond recklessly to what you feel. Our thoughts, emotions, and behaviors are all connected. Reacting to emotions without stopping to think, evaluate, and respond appropriately can result in behaviors that have negative and unintended consequences (see figure 7.4).</source>
+        <target>Es importante aprender a controlar tus emociones, especialmente cuando te sientes enojado o frustrado. Todos sentimos impulsos y emociones extremas de vez en cuando. Está bien sentirse así, de hecho sentir muy fuerte por algo probablemente quiere decir que te importa. El desafío no está en tratar de evitar las emociones, sino en aprender a aplicar los frenos antes de responder precipitadamente a lo que sientes. Nuestros pensamientos, emociones y conductas están todos conectados. Reaccionar a las emociones sin detenerte a pensar, evaluar y responder adecuadamente puede resultar en conductas que tienen consecuencias negativas e imprevistas (figura 7.4).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0069__image-alt__L156">
+        <source>Five-step horizontal flow diagram illustrating how uncontrolled emotions lead to negative consequences. Step 1 — Situation: You think a friend ignored you in the hallway. Step 2 — Thoughts: You think she doesn&apos;t like you, but she just didn&apos;t see you. Step 3 — Emotions: You feel angry, confused, and sad. Step 4 — Physiology: Your heartbeat is faster, your mouth is dry, and your hands are shaky. Step 5 — Behaviors: You make a mean social media post, and your other friends get mad at you. Each step is illustrated with a small icon.</source>
+        <target>Diagrama de flujo horizontal de cinco pasos que ilustra cómo las emociones descontroladas conducen a consecuencias negativas. Paso 1 — Situación: Crees que una amiga te ignoró en el pasillo. Paso 2 — Creencias: Crees que no le caes bien, pero ella simplemente no te vio. Paso 3 — Emociones: Te sientes enojada, confundida y triste. Paso 4 — Fisiología: Tus latidos se aceleran, tienes la boca seca y te tiemblan las manos. Paso 5 — Conductas: Publicas algo agresivo en las redes sociales y tus otros amigos se enojan contigo. Cada paso está ilustrado con un pequeño icono.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0070__figure-caption__L158">
+        <source>Figure 7.4 There can be unintended and negative consequences when you don&apos;t control your emotions.</source>
+        <target>Figura 7.4 Puede haber consecuencias imprevistas y negativas cuando no controlas tus emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0071__paragraph__L162">
+        <source>No single strategy for controlling emotions works for everyone. In fact, no single strategy works in every situation. Developing a box of tools will help you to find the right tool for the right situation. Controlling intense emotions like anger, frustration, and anxiety is hard work. Read through the Healthy Ways to Manage Emotions on the following pages and think about which approaches might work best for you.</source>
+        <target>No hay una estrategia única para controlar las emociones que funcione igual para todos. De hecho, no hay una estrategia única que funcione en todas las situaciones. Desarrollar una caja de herramientas te ayudará a encontrar la herramienta adecuada para la situación adecuada. Controlar emociones intensas como la ira, la frustración y la ansiedad es un trabajo duro. Lee las Maneras saludables de manejar las emociones en las páginas siguientes y reflexiona sobre qué estrategias podrían funcionar mejor para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0072__h3__L164">
+        <source>Managing Impulses</source>
+        <target>Manejar los impulsos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0073__paragraph__L166">
+        <source>Being impulsive is one consequence of not being able to manage emotions well. **Impulsiveness** refers to acting suddenly while ignoring the consequences of the decision or behavior. It is important to recognize that impulsive behaviors are usually dangerous or risky (see figure 7.5). In recent years, studies have linked impulsiveness to higher risks of smoking, drinking, drug abuse, compulsive gambling, aggressive behaviors, and eating disorders. Being a teenager, experiencing intense emotions, and being influenced by peers are not excuses for being impulsive. You are always responsible for your own actions, even when you don&apos;t take time to really think them through.</source>
+        <target>Ser impulsivo es una consecuencia de no poder manejar bien las emociones. La **impulsividad** se refiere a actuar repentinamente mientras ignoras las consecuencias de la decisión o la conducta. Es importante reconocer que las conductas impulsivas suelen ser peligrosas o arriesgadas (figura 7.5). En los últimos años, los estudios han relacionado la impulsividad con mayores riesgos de fumar, beber, abuso de drogas, juego compulsivo, comportamientos agresivos y trastornos alimentarios. Ser adolescente, experimentar emociones intensas y estar influenciado por los compañeros no son excusas para ser impulsivo. Siempre eres responsable de tus propias acciones, incluso cuando no te tomaste el tiempo para pensar en ellas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0074__image-alt__L170">
+        <source>Titled list graphic reading &quot;Examples of Impulsive Behavior.&quot; A photograph of teens in a school hallway is embedded in the lower right corner. The listed behaviors are: Being dishonest, Breaking the rules, Having tantrums (slamming doors, throwing things, hitting walls), Destroying property when angry, Being mean or putting others down, Cyberbullying, Punching something or someone, Being verbally aggressive, Stealing, Borrowing without asking, Running away, Overeating, Smoking cigarettes or vaping, Using drugs, Drinking alcohol, Gambling, Cutting yourself or doing other self-harming behaviors.</source>
+        <target>Gráfico con lista titulada que dice &quot;Ejemplos de conductas impulsivas&quot;. En la esquina inferior derecha hay una fotografía de adolescentes en el pasillo de una escuela. Los comportamientos mencionados son: Ser deshonesto, romper las reglas, tener berrinches (dar portazos, arrojar cosas, golpear paredes), destruir cosas, ser mezquino o menospreciar a los demás, acoso cibernético, golpear algo o alguien, ser verbalmente agresivo, robar, tomar algo prestado sin preguntar, escaparse, comer en exceso, fumar cigarrillos o vapear, consumir drogas, beber alcohol, apostar, cortarse o autolesionarse.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0075__figure-caption__L172">
+        <source>Figure 7.5 Impulsive behaviors are usually dangerous.</source>
+        <target>Figura 7.5 Las conductas impulsivas suelen ser peligrosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0076__h3__L178">
+        <source>Healthy Ways to Manage Emotions</source>
+        <target>Maneras saludables de manejar las emociones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0077__paragraph__L180">
+        <source>**Breathe and Pause** — When a situation makes you feel angry or frustrated, pause immediately to take a deep breath. As you inhale, count to yourself until you get to the count of four. Exhale fully before reacting. If you need a little bit more, try saying *relax* or *stay calm* to yourself as you exhale. Taking a slow, deep breath is especially effective if you feel angry and are likely to be physically aggressive.</source>
+        <target>**Respira y haz una pausa**: Cuando una situación te hace sentir enojado o frustrado, haz una pausa de inmediato para respirar profundo. Mientras inhalas, cuenta internamente hasta cuatro. Exhala completamente antes de reaccionar. Si necesitas un poco más de tiempo, intenta decirte *relájate* o *mantén la calma* mientras exhalas. Respirar lento y profundo es especialmente eficaz si te sientes enojado y es probable que te vuelvas físicamente agresivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0078__paragraph__L182">
+        <source>**Collect Your Thoughts** — When you want to make a quick response to a situation, take a moment to collect your thoughts. Making sure you know what to say and how you want to say it will help keep you from saying something impulsive that worsens the situation. Try saying, &quot;Just give me a second here,&quot; so that those around you know you are collecting your thoughts.</source>
+        <target>**Ordena tus pensamientos**: Cuando desees dar una respuesta rápida a una situación, tómate un momento para ordenar tus pensamientos. Asegurarte de saber qué decir y cómo quieres decirlo te ayudará a evitar decir algo impulsivo que empeore la situación. Intenta decir &quot;Solo dame un segundo&quot; para que los que te rodean sepan que estás ordenando tus pensamientos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0079__paragraph__L184">
+        <source>**Express Your Anger Calmly** — Once you are thinking clearly, express what you are feeling in a way that is assertive and not aggressive. Use *I* messages; redirect your focus away from placing blame on others to how you feel. Remind yourself that anger won&apos;t fix anything and is likely to make the situation worse.</source>
+        <target>**Expresa tu ira con calma**: Una vez que estés pensando con claridad, expresa lo que sientes de una manera asertiva y no agresiva. Usa* *mensajes en primera persona; reorienta tu atención de culpar a los demás hacia lo que tú sientes. Recuérdate que la ira no solucionará nada y que probablemente empeore la situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0080__paragraph__L186">
+        <source>**Take a Time-Out** — If you find yourself in a situation that has you feeling tense or on edge, take time to get out of the situation briefly. Step away and go outside or into another room. If social media is the source of your emotions, unplug for a few hours. A short break from a stressful environment allows you to collect yourself and will help you keep things in perspective.</source>
+        <target>**Tómate un tiempo**: Si te encuentras en una situación que te hace sentir tenso o nervioso, tómate un tiempo para salir de la situación brevemente. Aléjate y sal del lugar o dirígete a otra habitación. Si las redes sociales son la fuente de tus emociones, desconéctate durante unas horas. Un breve descanso de un entorno estresante te permitirá recuperarte y te ayudará a mantener las cosas en perspectiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0081__paragraph__L188">
+        <source>**Stop Your Thoughts** — If you feel your emotions rising up, silently tell yourself to *stop* as soon as you feel yourself beginning to react. Repeat the word *stop* as often as you need to as a way to collect your thoughts and refocus your energy.</source>
+        <target>**Pon un freno a tus pensamientos**: Si sientes que tus emociones aumentan, di en silencio *deténte* tan pronto como sientas que comienzas a reaccionar. Repite la palabra *deténte* tantas veces como sea necesario como una forma de ordenar tus pensamientos y reenfocar tu energía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0082__paragraph__L190">
+        <source>**Distract Yourself** — When you are in an ongoing situation that creates anger or frustration, find something that will distract you from that situation. Listen to music, repeat a favorite poem or song lyric, focus on something in your environment, or use all of your senses to imagine being in a peaceful place.</source>
+        <target>**Distráete**: Cuando te encuentres en una situación continua que genere enojo o frustración, busca algo que te distraiga de esa situación. Escucha música, repite un poema favorito o la letra de una canción, concéntrate en algo de tu entorno o usa todos tus sentidos para imaginarte que te encuentras en un lugar tranquilo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0083__paragraph__L192">
+        <source>**Listen Actively and Carefully** — Poor listening skills are at the root of most miscommunications. When others are speaking, listen to what they are saying and try not to focus on your own response. If you are thinking about yourself when someone else is talking, you are probably missing out on what it is they are really trying to say.</source>
+        <target>**Escucha activamente y con atención**: Las malas habilidades de escucha son la raíz de la mayoría de los problemas de comunicación. Cuando otros hablen, escucha lo que están diciendo y trata de no concentrarte en tu propia respuesta. Si estás pensando en ti mismo cuando alguien más está hablando, probablemente te estés perdiendo lo que realmente están tratando de decir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0084__paragraph__L194">
+        <source>**Practice Empathy** — If another person is the source of your anger or frustration, try your best to imagine the situation from their perspective. Oftentimes there is no clear right or wrong in a stressful situation. Simply acknowledging that the other person genuinely does feel a certain way and then trying to understand why they do can often calm the situation down.</source>
+        <target>**Practica la empatía**: Si otra persona es la fuente de tu enojo o frustración, haz todo lo posible por imaginar la situación desde su perspectiva. A menudo, no existe una distinción clara entre qué es correcto o incorrecto en una situación estresante. Simplemente reconocer que la otra persona genuinamente se siente de determinada manera y luego intentar entender por qué lo hace, a menudo puede calmar la situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0085__paragraph__L196">
+        <source>**Do Regular Physical Activity** — Exercise is one of the best ways to keep your stress levels down. When you feel less stress in general, you are less likely to feel frustrated or angry when things intensify. The body is built to move when situations are stressful or dangerous (fight or flight). Take advantage of that natural reality.</source>
+        <target>**Haz actividad física con regularidad**: El ejercicio es una de las mejores formas de mantener bajos los niveles de estrés. Cuando sientes menos estrés en general, es menos probable que te sientas frustrado o enojado cuando las cosas se intensifican. El cuerpo está diseñado para moverse cuando las situaciones son estresantes o peligrosas (lucha o huida). Aprovecha esa realidad natural.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0086__paragraph__L198">
+        <source>**Focus on Solving the Problem** — People often get stuck focusing on what happened rather than thinking about how to resolve a situation calmly. If you feel angry with someone or something, don&apos;t keep reliving the trigger over and over. Instead, focus on what you can do to resolve the situation and calm your emotions.</source>
+        <target>**Concéntrate en resolver el problema**: Las personas a menudo se quedan estancadas y se concentran en lo que sucedió en lugar de pensar en cómo resolver una situación con calma. Si te sientes enojado con alguien o con algo, no sigas reviviendo la situación una y otra vez. En cambio, concéntrate en lo que puedes hacer para resolver la situación y calmar tus emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0087__paragraph__L200">
+        <source>**Forgive and Let It Go** — If you feel angry because of something someone did to you, try your best to understand what happened and then work to forgive the other person. Everyone makes mistakes. When we hold a grudge against another person, we let our anger grow until it eventually explodes again.</source>
+        <target>**Perdona y déjalo ir**: Si te sientes enojado por algo que alguien te hizo, haz todo lo posible por comprender lo que sucedió y luego esfuérzate por perdonar a la otra persona. Todos cometemos errores. Cuando guardamos rencor contra otra persona, dejamos que nuestro enojo crezca hasta que finalmente estalla de nuevo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0088__paragraph__L202">
+        <source>**Try to Laugh About It** — Sometimes we realize we reacted to a situation in a way that was unnecessary. If you&apos;ve let your emotions get the best of you, try to laugh at yourself. Acknowledging your own shortcoming and laughing about it will help others feel calmer and can quickly help angry feelings go away. When using humor to calm your anger, direct it only at yourself and avoid sarcasm.</source>
+        <target>**Trata de reírte de la situación**: A veces nos damos cuenta de que reaccionamos a una situación de una manera innecesaria. Si dejaste que tus emociones se apoderen de ti, trata de reírte de ti mismo. Reconocer tu propio defecto y reírte de él ayudará a los demás a sentirse más tranquilos y puede ayudar a que los sentimientos de ira desaparezcan rápidamente. Cuando uses el humor para calmar tu enojo, dirígelo solo a ti mismo y evita el sarcasmo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0089__paragraph__L204">
+        <source>**Keep a Journal** — If you feel angry often, try keeping a journal. Writing down what you are feeling will help you understand what is making you angry, frustrated, anxious, or scared. Journaling is a way of processing emotions. When you make sense of your emotions, you allow your brain to let things go.</source>
+        <target>**Lleva un diario**: Si te sientes enojado con frecuencia, intenta llevar un diario. Anotar lo que estás sintiendo te ayudará a comprender qué es lo que te enoja, te frustra, te da ansiedad o te asusta. Llevar un diario es una forma de procesar las emociones. Cuando le encuentras sentido a tus emociones, permites que tu cerebro deje pasar las cosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0090__paragraph__L206">
+        <source>**Seek Help If You Need It** — One of the most important things you can do if you aren&apos;t feeling in control of your emotions is to seek help. Talking to a trusted adult is an important first step. Or you may need to see a professional therapist to help you get full control over your emotions.</source>
+        <target>**Busca ayuda si la necesitas**: Una de las cosas más importantes que puedes hacer si no te sientes en control de tus emociones es buscar ayuda. Hablar con un adulto de confianza es un primer paso importante. También puede que necesites ver a un terapeuta profesional para que te ayude a tener un control total sobre tus emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0091__h3__L212">
+        <source>Skill-Building Challenge: Demonstrating Practices and Behaviors</source>
+        <target>Estímulo para el desarrollo de la habilidad: Demostrar prácticas y conductas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0092__paragraph__L214">
+        <source>Look over the three scenarios shown in the following chart. For each scenario, identify a strategy that the person could use to help control their emotions and then explain how that strategy might affect the outcome. An example is provided for you. Once you have completed the scenarios, describe a situation you have been in where you did not use good emotional control. Identify a strategy you could try next time you are faced with a similar situation.</source>
+        <target>Examina los tres escenarios que se muestran en el siguiente cuadro. Para cada escenario, identifica una estrategia que la persona pueda usar para ayudar a controlar sus emociones y luego explica cómo esa estrategia podría afectar el resultado. Se incluye un ejemplo. Una vez que hayas completado los escenarios, describe una situación en la que hayas estado en la que no hayas usado un buen control emocional. Identifica una estrategia que podrías intentar la próxima vez que te enfrentes a una situación similar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0093__table-cell__L216">
+        <source>Scenario</source>
+        <target>Escenario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0094__table-cell__L216">
+        <source>Strategy</source>
+        <target>Estrategia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0095__table-cell__L216">
+        <source>Possible outcome</source>
+        <target>Posible resultado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0096__table-cell__L218">
+        <source>Julia was so mad at her friend she could feel her body get tense, and she just wanted to hit or break something.</source>
+        <target>Julia estaba tan enojada con su amiga que podía sentir que su cuerpo se ponía tenso y solo tenía ganas de golpear o romper algo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0097__table-cell__L218">
+        <source>Julia could take a deep breath and count to four before she responds.</source>
+        <target>Julia podría respirar profundo y contar hasta cuatro antes de responder.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0098__table-cell__L218">
+        <source>Julia might feel her body relax, and she might be able to avoid doing something impulsive.</source>
+        <target>Julia podría sentir su cuerpo relajarse y podría evitar hacer algo impulsivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0099__table-cell__L219">
+        <source>Mario can tell he is mad at his friend, but he is trying to keep it hidden so that their friendship won&apos;t be hurt. His anger is making him impatient with others.</source>
+        <target>Mario se da cuenta de que está enojado con su amigo, pero está tratando de mantenerlo oculto para que su amistad no se vea lastimada. Su ira lo está volviendo impaciente con los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0100__table-cell__L220">
+        <source>David&apos;s home life is hard. His brothers fight all the time, and he feels angry when he hears the way they talk to each other.</source>
+        <target>La vida en la casa de David es difícil. Sus hermanos se pelean todo el tiempo y él se enoja cuando escucha la forma en que se hablan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0101__table-cell__L221">
+        <source>Kwan accidentally typed the wrong word in a post, and her friends are all making fun of her. She feels stupid and is mad at herself for looking foolish.</source>
+        <target>Kwan escribió accidentalmente la palabra incorrecta en una publicación y sus amigos se burlan de ella. Se siente estúpida y está enojada consigo misma por parecer tonta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0102__h3__L227">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0103__paragraph__L229">
+        <source>In this lesson, you focused on demonstrating practices and behaviors. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>En esta lección, te enfocaste en la demostración de prácticas y conductas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0104__paragraph__L233">
+        <source>Conduct online research on how the brain develops over the lifespan, with special attention focused on the adolescent and early adult years. Search for articles, images, and graphics that summarize (1) the major changes to the brain&apos;s structure over time and (2) how brain function changes as a result. Create a visual time line (graphic) that runs from infancy through age 25 and highlights your findings. Make sure your graphic includes information about how cognitive, social, and emotional health may be affected.</source>
+        <target>Realiza una investigación en línea sobre cómo se desarrolla el cerebro a lo largo de la vida, con especial atención puesta en los años de la adolescencia y los primeros años de la adultez. Busca artículos, imágenes y gráficos que resuman (1) los principales cambios en la estructura del cerebro a lo largo del tiempo y (2) cómo cambia la función del cerebro en consecuencia. Crea un cronograma visual (gráfico) que abarque desde la infancia hasta los 25 años y resalte tus conclusiones. Asegúrate de que tu gráfico incluya información sobre cómo se pueden ver afectadas la salud cognitiva, la social y la emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0105__paragraph__L237">
+        <source>Pick one of the emotional control strategies in this lesson that you would like to try. Set a SMART goal that will help you practice the behavior you chose. Create your action plan and monitor your progress, and then evaluate how you did at setting the goal and achieving the goal.</source>
+        <target>Elige una de las estrategias de control emocional de esta lección que te gustaría probar. Establece una meta SMART que te ayudará a practicar la conducta que escogiste. Crea tu plan de acción y monitorea tu progreso, y luego evalúa cómo lo hiciste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0106__h2__L243">
+        <source>Lesson Review: Your Emotional Health</source>
+        <target>Revisión de la lección: Tu salud emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0107__h3__L245">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0108__list-item__L247">
+        <source>An emotionally healthy person meets the demands of daily life and shows characteristics like enthusiasm, the ability to deal with stress, flexibility, high self-esteem, and a sense of purpose in life.</source>
+        <target>Una persona emocionalmente saludable responde a las exigencias de la vida diaria y presenta características como entusiasmo, capacidad de afrontar el estrés, flexibilidad, autoestima alta y un sentido de propósito en la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0109__list-item__L248">
+        <source>Teenagers often struggle with managing emotions and can be negatively affected by sharing their emotions on social media.</source>
+        <target>Los adolescentes suelen tener dificultades para manejar las emociones y pueden resultar afectados negativamente al compartir sus emociones en las redes sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0110__list-item__L249">
+        <source>Emotional intelligence involves self-awareness of emotions, self-management of emotions, awareness of others&apos; emotions, and the social skills necessary to develop and maintain relationships.</source>
+        <target>La inteligencia emocional incluye conciencia de sí mismo de las emociones, automanejo de las emociones, conciencia de las emociones de los demás y las habilidades sociales necesarias para desarrollar y mantener relaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0111__list-item__L250">
+        <source>Empathy is your awareness of the feelings and emotions of other people. It involves feeling the way and understanding how someone else feels and it is at the center of every relationship you have in life.</source>
+        <target>La empatía es tu conciencia de los sentimientos y emociones de otras personas. Implica sentir de la manera en que se siente otro y entenderla y está en el centro de toda relación que tengas en la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0112__list-item__L251">
+        <source>When you act suddenly while ignoring the consequences of the decision or behavior, you are displaying impulsiveness.</source>
+        <target>Cuando actúas de manera repentina ignorando las consecuencias de la decisión o conducta, estás demostrando impulsividad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0113__list-item__L252">
+        <source>Impulsive behaviors include being dishonest, breaking the rules, being a hater on social media, and drinking alcohol. Being impulsive can result in risky decisions that can cause harm to your health and relationships. Substance use, dangerous or aggressive activities, conflict, and violence can all result from a lack of impulse control.</source>
+        <target>Las conductas impulsivas incluyen ser deshonesto, quebrar las reglas, ser odiador en las redes sociales y beber alcohol. Ser impulsivo puede resultar en decisiones arriesgadas que pueden causar daño a tu salud y a tus relaciones. El consumo de sustancias, las actividades peligrosas o agresivas, los conflictos y la violencia pueden ser el resultado de una falta de control de los impulsos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0114__list-item__L253">
+        <source>Ways to manage emotions include taking a deep breath and counting to four before reacting, engaging in regular exercise, distracting yourself from an emotional environment, and keeping a journal.</source>
+        <target>Las formas de controlar las emociones incluyen respirar profundo y contar hasta cuatro antes de reaccionar, hacer ejercicio con regularidad, distraerte de un entorno emocional y llevar un diario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0115__h3__L255">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0116__list-item__L257">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ health focuses on maximizing your potential and living your best life; it is an important part of overall wellness.</source>
+        <target>La salud \_\_\_\_\_\_\_\_\_\_\_\_\__ se centra en maximizar tu potencial y vivir una vida mejor; es una parte importante del bienestar general.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0117__list-item__L258">
+        <source>Your ability to stay focused, reason, and make decisions are part of your \_\_\_\_\_\_\_\_\_\_\_\_\_\_ health.</source>
+        <target>Tu capacidad para mantenerte concentrado, razonar y tomar decisiones son parte de tu salud \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0118__list-item__L259">
+        <source>A person with good \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is aware of and manages their own emotions and can understand and respond appropriately to the emotions of others.</source>
+        <target>Una persona con buen/buena \_\_\_\_\_\_\_\_\_\_\_\_\__ es consciente y maneja sus propias emociones y puede comprender y responder apropiadamente a las emociones de los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0119__list-item__L260">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is when you do something without thinking about the consequences of the decision or behavior.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es cuando haces algo sin pensar en las consecuencias de la decisión o conducta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0120__list-item__L261">
+        <source>Being dishonest and breaking rules are examples of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ behaviors.</source>
+        <target>Ser deshonesto y quebrar las reglas son ejemplos de conductas \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0121__h3__L263">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0122__paragraph__L265">
+        <source>Research cultural differences in emotional expression. Focus on two different cultures. Explain how the differences in emotional expression might lead to misunderstandings between people. Reflect on how taking the time to get to know other people and cultures might help you improve your own emotional well-being.</source>
+        <target>Investiga diferencias culturales en la expresión emocional. Concéntrate en dos culturas diferentes. Explica cómo las diferencias en la expresión emocional podrían llevar a malentendidos entre las personas. Reflexiona sobre cómo tomarse el tiempo para conocer otras personas y culturas podría ayudarte a mejorar tu propio bienestar emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0123__h3__L267">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-1__0124__paragraph__L269">
+        <source>Share the strategies for managing emotions with someone in your home or family. Find out which strategy or strategies they use to help them regulate emotion and why.</source>
+        <target>Comparte las estrategias para controlar las emociones con alguien de tu hogar o tu familia. Averigua qué estrategia o estrategias usan para ayudarlos a regular las emociones y por qué.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-1.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

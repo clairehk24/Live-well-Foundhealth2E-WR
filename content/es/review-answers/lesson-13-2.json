@@ -1,0 +1,63 @@
+{
+  "lesson": "13.2",
+  "title": "Drogas ilegales",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "ilegales"
+      ]
+    },
+    {
+      "answers": [
+        "comestible"
+      ]
+    },
+    {
+      "answers": [
+        "alucinógeno"
+      ],
+      "accepts": [
+        "de alucinaciones",
+        "alucinogeno"
+      ]
+    },
+    {
+      "answers": [
+        "marihuana"
+      ]
+    },
+    {
+      "answers": [
+        "estimulante"
+      ]
+    },
+    {
+      "answers": [
+        "metanfetamina"
+      ]
+    },
+    {
+      "answers": [
+        "opioides"
+      ]
+    },
+    {
+      "answers": [
+        "esteroides anabólicos"
+      ],
+      "accepts": [
+        "esteroides anabolicos"
+      ]
+    },
+    {
+      "answers": [
+        "MDMA"
+      ]
+    },
+    {
+      "answers": [
+        "depresores"
+      ]
+    }
+  ]
+}

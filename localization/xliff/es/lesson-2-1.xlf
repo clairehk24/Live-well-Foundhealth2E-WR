@@ -1,0 +1,1411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-2-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-2-1__0001__h1__L7">
+        <source>LESSON 2.1: Personal Health Habits</source>
+        <target>LECCIÓN 2.1: Hábitos de salud personal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0004__list-item__L15">
+        <source>acne</source>
+        <target>acné</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0005__list-item__L16">
+        <source>bruxism</source>
+        <target>bruxismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0006__list-item__L17">
+        <source>cavity</source>
+        <target>caries</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0007__list-item__L18">
+        <source>cold sores</source>
+        <target>herpes labial</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0008__list-item__L19">
+        <source>dermis</source>
+        <target>dermis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0009__list-item__L20">
+        <source>eczema</source>
+        <target>eczema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0010__list-item__L21">
+        <source>enamel</source>
+        <target>esmalte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0011__list-item__L22">
+        <source>epidermis</source>
+        <target>epidermis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0012__list-item__L23">
+        <source>gingivitis</source>
+        <target>gingivitis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0013__list-item__L24">
+        <source>halitosis</source>
+        <target>halitosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0014__list-item__L25">
+        <source>hygiene</source>
+        <target>higiene</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0015__list-item__L26">
+        <source>hypodermis</source>
+        <target>queratina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0016__list-item__L27">
+        <source>keratin</source>
+        <target>hipodermis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0017__list-item__L28">
+        <source>tooth decay</source>
+        <target>deterioro dental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0018__h3__L30">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0019__paragraph__L32">
+        <source>Your skin, hair, nails, and teeth are often the first things other people notice about you. When you are healthy and are taking good care of yourself, people might notice that your skin glows and that your hair is soft and shiny or that your smile is bright. They also might see that your nails are well groomed and clean. The personal health habits you follow will help you stay, look, and feel healthy now and into the future.</source>
+        <target>Tu piel, tu cabello, tus uñas y tus dientes suelen ser las primeras cosas que las personas notan cuando te ven. Cuando estás saludable y te cuidas bien, las personas podrán notar que tu piel resplandece y que tu cabello es suave y luminoso o que tu sonrisa es brillante. También podrán ver que tus uñas están bien arregladas y limpias. Los hábitos de salud personal que sigas te ayudarán a permanecer, verte y sentirte saludable ahora y en el futuro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0020__h3__L34">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0021__list-item__L36">
+        <source>Define what hygiene is and explain why it is important.</source>
+        <target>Definir qué es la higiene y por qué es importante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0022__list-item__L37">
+        <source>Understand the anatomy of the skin, hair, and nails.</source>
+        <target>Comprender la anatomía de la piel, del cabello y de las uñas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0023__list-item__L38">
+        <source>Explain common problems with skin, hair, nails, and teeth.</source>
+        <target>Explicar problemas comunes de la piel, el cabello, las uñas y los dientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0024__list-item__L39">
+        <source>Evaluate the effects media have on our decisions about skin and hair care.</source>
+        <target>Evaluar los efectos que tienen los medios en tus decisiones sobre el cuidado de la piel y el cabello.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0025__h3__L41">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0026__paragraph__L43">
+        <source>Case Study: Arianna&apos;s Acne (Relationship Skills)</source>
+        <target>Estudio de caso: El acné de Arianna (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0027__h3__L45">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0028__paragraph__L47">
+        <source>Have you ever used technology to enhance the look of your hair or skin on an image? If so, describe the situation and explain what you were trying to achieve. If you haven&apos;t used technology in this way, why do you think you haven&apos;t? Is it something you might consider doing in the future?</source>
+        <target>¿Alguna vez has usado tecnología para mejorar la apariencia de tu cabello o tu piel en una imagen? Si es así, describe la situación y explica qué intentabas lograr. Si no has usado tecnología de esta forma, ¿por qué crees que no lo has hecho? ¿Es algo que considerarías hacer en el futuro?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0029__h3__L49">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0030__paragraph__L51">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0031__h2__L55">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0032__paragraph__L59">
+        <source>**Daniel&apos;s** mom works three jobs just to pay the bills, and his brother works after school to help her out. Sometimes their house has the lights or water cut off when they can&apos;t pay the bill. Daniel knows he can&apos;t always shower or brush his teeth before school, or he can&apos;t really see how he looks if things are dark. Even though he usually has clean clothes and splashes water on his face once he gets to school, he worries that his friends will think he smells or won&apos;t want to hang around him if he looks dirty. He is especially stressed about this when he runs out of deodorant and can&apos;t afford to buy more.</source>
+        <target>La madre de Daniel tiene tres trabajos solo para pagar las cuentas y su hermano trabaja después de clase para ayudarla. Algunas veces les cortan la luz o el agua de su casa cuando no pueden pagar la factura. Daniel sabe que no siempre puede ducharse o lavarse los dientes antes de ir a la escuela, o no puede verse en el espejo si está oscuro. Si bien por lo general tiene ropa limpia y se moja la cara con agua cuando llega a la escuela, le preocupa que sus amigos piensen que tiene mal olor o que no quieran estar cerca de él si parece sucio. Se angustia especialmente cuando se queda sin desodorante y no puede comprar más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0033__paragraph__L61">
+        <source>Daniel&apos;s best friend gives him gum to chew in the morning when he hasn&apos;t been able to brush his teeth, and it helps him feel a little better about the situation. Recently Daniel started growing his hair out so that he could just put it in a pony tail and not worry about it. It is hard because he doesn&apos;t really know what to do and he doesn&apos;t want his mom or brother to feel bad about things. How are Daniel&apos;s environment and circumstances contributing to the health of his hair, skin, and teeth? What advice could you offer Daniel to help him manage his situation a little easier?</source>
+        <target>El mejor amigo de Daniel le da goma de mascar para que la mastique a la mañana cuando no ha podido lavarse los dientes, y lo ayuda a sentirse un poco mejor con la situación. Recientemente Daniel ha empezado a dejarse crecer el pelo para poder hacerse una cola de caballo y no tener que preocuparse. Es difícil porque realmente no sabe qué hacer y no quiere que su madre o su hermano se sientan mal por la situación. ¿Cómo contribuyen el ambiente y las circunstancias de Daniel a la salud de su cabello, su piel y sus dientes? ¿Qué consejo podrías ofrecerle a Daniel para ayudarlo a manejar su situación de manera un poco más fácil?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0034__image-alt__L67">
+        <source>Photograph of two teenage boys, one looking in a mirror while the other looks on.</source>
+        <target>Fotografía de dos chicos adolescentes, uno mirándose en un espejo mientras el otro lo observa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0035__h2__L71">
+        <source>Developing Good Hygiene</source>
+        <target>Desarrollar buenos hábitos de higiene</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0036__paragraph__L73">
+        <source>It is important to practice good hygiene if you want to stay healthy. **Hygiene** is the practice of keeping yourself in good health by maintaining your personal cleanliness. Brushing your teeth, washing your face and hands, showering, and trimming your toenails are all examples of ways you maintain your hygiene.</source>
+        <target>Es importante practicar la buena higiene si quieres mantenerte saludable. La **higiene** es la práctica de mantenerse en buena salud mediante el aseo personal. Cepillarse los dientes, lavarse la cara y las manos, ducharse y cortarse las uñas de los pies son todos ejemplos de maneras de mantener tu higiene.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0037__h2__L75">
+        <source>Your Skin</source>
+        <target>Tu piel</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0038__paragraph__L77">
+        <source>Your skin is the largest organ you have. It plays an important role in keeping you healthy because it provides a barrier to all sorts of pathogens in the environment. Skin also helps to protect every other organ in your body and to keep your body temperature normal.</source>
+        <target>Tu piel es el órgano más grande que tienes. Juega un rol importante en tu salud ya que actúa como barrera para todo tipo de patógenos que hay en el ambiente. La piel también ayuda a proteger todos los otros órganos de tu cuerpo y a mantener la temperatura corporal normal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0039__paragraph__L79">
+        <source>The skin comprises three layers: the epidermis, dermis, and hypodermis (see figure 2.1). The **epidermis**, or outer layer, functions to protect you from the environment. It also contains melanin, the cells that give skin its color.</source>
+        <target>La piel está formada por tres capas: la epidermis, la dermis y la hipodermis (figura 2.1). La **epidermis**, o capa exterior, te protege del ambiente. También contiene melanina, las células que le dan color a la piel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0040__paragraph__L81">
+        <source>The middle layer, or **dermis**, has several functions. It contains the hairs that you see on your skin. Their follicles (roots) determine whether your hair is curly or straight, thick or thin, and light or dark. The dermis produces oil that serves as a protectant of the hair and skin. The dermis also houses your sweat glands, blood vessels, and nerves. Two proteins found within the dermis layer — collagen and elastin — help the skin stay flexible and strong. As you age, you don&apos;t make as many of these proteins. That&apos;s why skin wrinkles as you get older.</source>
+        <target>La capa media, o **dermis**, cumple varias funciones. Contiene el vello que ves sobre tu piel. Sus folículos (raíces) determinan si tu cabello es rizado o lacio, grueso o fino, claro u oscuro. La dermis produce aceite que actúa como protección del cabello y la piel. La dermis también aloja las glándulas sudoríparas, vasos sanguíneos y nervios. Dos proteínas que se encuentran en la capa de la dermis, el colágeno y la elastina, ayudan a la piel a mantenerse fuerte y flexible. A medida que envejeces, no produces tantas de estas proteínas. Es por eso que la piel se arruga cuando envejeces.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0041__paragraph__L83">
+        <source>The innermost layer of skin is the **hypodermis**. This layer consists of blood vessels, fat, and more nerves. It connects the skin to the muscles and bones underneath.</source>
+        <target>La capa más interna de la piel es la **hipodermis**. Esta capa consiste en vasos sanguíneos, grasa y más nervios. Conecta la piel con los músculos y los huesos que están abajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0042__image-alt__L87">
+        <source>Detailed cross-section diagram of the three layers of skin. Labels include: Epidermis (outer layer), Dermis (middle layer), Hypodermis (inner layer), as well as Pores, Hair, Hair follicle, Nerve endings, Sweat gland, Vein, and Artery.</source>
+        <target>Diagrama detallado de la sección transversal de las tres capas de la piel. Las etiquetas incluyen: Epidermis (capa externa), dermis (capa intermedia), hipodermis (capa interna), así como poros, cabello, folículo piloso, terminaciones nerviosas, glándula sudorípara, vena y arteria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0043__figure-caption__L89">
+        <source>Figure 2.1 Layers of the skin.</source>
+        <target>Figura 2.1 Capas de la piel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0044__h3__L93">
+        <source>Caring for Your Skin</source>
+        <target>Cuidado de la piel</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0045__paragraph__L95">
+        <source>Your skin is a part of your body, and it responds to the choices you make. Following a good skin care regimen is important. Skin is healthiest when you drink plenty of water, eat a healthy diet, and get regular physical activity. Washing with mild soap, using clean razors and shaving cream when shaving, using oil or lotion on dry skin, and applying deodorant to help control body odors are all important parts of skin-related hygiene. Smoking, being exposed to too much sunlight, and experiencing a lot of stress make the skin less healthy.</source>
+        <target>Tu piel es parte de tu cuerpo, y responde a las elecciones que hagas. Es importante seguir un buen régimen de cuidado de la piel. La piel está más saludable cuando bebes mucha agua, sigues una dieta saludable y realizas actividad física regular. Lavarse con jabón suave, afeitarse con rasuradoras limpias y crema de afeitar, usar aceite o loción en la piel seca y aplicar desodorante para ayudar a controlar los olores corporales son todas partes importantes de la higiene relacionada con la piel. Fumar, exponerte demasiado al sol y sufrir mucho estrés hacen que la piel esté menos saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0046__h3__L99">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0047__paragraph__L101">
+        <source>Wear SPF 15 or higher sunscreen on your face and ears every day, even if you don&apos;t think you will be outside often.</source>
+        <target>Usa FPS 15 o superior sobre la cara y las orejas todos los días, aunque no pienses estar mucho al aire libre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0048__h3__L105">
+        <source>Recognizing and Treating Common Skin Problems</source>
+        <target>Reconocer y tratar problemas comunes de la piel</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0049__paragraph__L107">
+        <source>Everyone will experience skin problems or skin irritations at some point in their life. Skin issues can occur for numerous reasons aside from hygiene habit. Environmental circumstances, exposure to irritants and chemicals, aging processes, and side effects from medicines and medical treatments all play roles in causing skin conditions. Sometimes the appearance of the skin can also serve as a clue that other medical conditions like hepatitis might be present. Most skin problems are temporary and can be treated. The next section describes a few of the most common skin conditions.</source>
+        <target>Todos experimentaremos problemas o irritaciones de la piel en algún momento de la vida. Los problemas de la piel pueden deberse a varias razones, además de los hábitos de higiene. Las circunstancias ambientales, la exposición a sustancias químicas e irritantes, los procesos de envejecimiento y los efectos secundarios de los medicamentos y los tratamientos médicos contribuyen a provocar afecciones cutáneas. A veces la apariencia de la piel también puede ser una señal de la posible presencia de otras afecciones de salud, como la hepatitis. La mayoría de los problemas de la piel son transitorios y se pueden tratar. La próxima sección describe algunas de las afecciones cutáneas más comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0050__paragraph__L111">
+        <source>**Acne** is a condition that affects your skin&apos;s oil glands and hair follicles. These glands make oil, and they push dead skin cells to the surface of the skin. The mixture of oil and dead skin cells sometimes forms a plug. When this happens, the area can become infected and form a pimple. Acne is a collection of pimples that mostly occurs on the face, neck, back, chest, and shoulders. The best way to prevent and treat pimples is to keep the skin clean. Acne is most likely to result from hormone changes during puberty combined with personal hygiene practices. Acne is not, however, the result of commonly misunderstood causes such as caffeine and chocolate. Washing your face two times a day with warm water and gentle soap can help prevent acne. If you have severe acne, it is a good idea to see a dermatologist. Both over-the-counter (OTC) and prescription medications may help treat acne.</source>
+        <target>El **acné** es un trastorno que afecta las glándulas sebáceas y los folículos pilosos de tu piel. Estas glándulas producen aceite y empujan las células muertas de la piel hacia la superficie. La mezcla del aceite y las células muertas de la piel a veces forma un tapón. Cuando ocurre esto, la zona se infecta y forma un granito. El acné es una colección de granitos que se producen principalmente en la cara, el cuello, la espalda, el pecho y los hombros. La mejor manera de prevenir y tratar los granitos es mantener la piel limpia. Lo más probable es que el acné sea el resultado de cambios hormonales durante la pubertad combinados con prácticas de higiene personal. El acné, sin embargo, no es el resultado de causas habitualmente mal entendidas, como la cafeína y el chocolate. Lavarse la cara dos veces por día con agua tibia y jabón suave puede ayudar a prevenir el acné. Si tienes un caso severo de acné, lo recomendable es consultar a un dermatólogo. Tanto los medicamentos de venta libre como los recetados pueden ayudar a tratar el acné.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0051__paragraph__L117">
+        <source>Over-the-counter acne medicines typically include one of the following active ingredients.</source>
+        <target>Los medicamentos de venta libre para el acné generalmente incluyen uno de los siguientes ingredientes activos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0052__list-item__L119">
+        <source>*Benzoyl peroxide.* This ingredient kills the bacteria that cause acne and helps remove excess oil that can clog pores. With concentrations ranging from 2.5 to 10 percent, possible side effects can include dry skin, scaling, burning, redness, and stinging. Use care when applying these products because they can bleach your hair and clothing. If your skin shows irritation, select a product with a lower concentration.</source>
+        <target>*Peróxido de benzoílo.* Este ingrediente mata las bacterias que causan el acné y ayuda a eliminar el exceso de aceite que puede obstruir los poros. Con concentraciones que van desde 2.5 a 10 por ciento, los posibles efectos secundarios puede incluir piel reseca, descamación, ardor, enrojecimiento y escozor. Ten cuidado al aplicar estos productos ya que pueden decolorar tu cabello y la ropa. Si tu piel presenta irritación, selecciona un producto con una concentración menor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0053__list-item__L120">
+        <source>*Salicylic acid.* This ingredient helps prevent pores from becoming plugged but can cause mild stinging and skin irritation. Products that contain salicylic acid are available in strengths from 0.5 to 5 percent.</source>
+        <target>*Ácido salicílico.* Este ingrediente ayuda a impedir que los poros se taponen pero puede causar un leve escozor e irritación de la piel. Los productos que contienen ácido salicílico están disponibles en concentraciones de 0.5 a 5 por ciento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0054__list-item__L121">
+        <source>*Alpha hydroxy acids.* Glycolic acid and lactic acid are the two acids found in OTC medication. They treat acne by helping to remove dead skin cells and by reducing inflammation. They can also stimulate the growth of new, smoother skin. These products can help the overall appearance of skin.</source>
+        <target>*Alfa hidroxiácidos.* El ácido glicólico y el ácido láctico son los dos ácidos que se encuentran en los medicamentos de venta libre. Tratan el acné ayudando a eliminar células muertas de la piel y reduciendo la inflamación. También pueden estimular el crecimiento de piel nueva más suave. Estos productos pueden contribuir a la apariencia general de la piel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0055__paragraph__L123">
+        <source>When choosing an acne product, consider the following information from the Centers for Disease Control and Prevention (CDC). The acne product that&apos;s best for you depends on many factors, including your skin type, the type and severity of your acne, and your skin care preferences. Here are some general guidelines for choosing and using acne products:</source>
+        <target>Cuando elijas un producto para el acné, ten en cuenta la siguiente información de los Centros para el Control y la Prevención de Enfermedades (CDC). El producto para el acné mejor para ti depende de muchos factores, incluido tu tipo de piel, el tipo y gravedad de tu acné y tus preferencias para el cuidado de la piel. Estas son algunas pautas generales para elegir y usar productos para el acné:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0056__list-item__L125">
+        <source>*Begin with benzoyl peroxide.* If you&apos;re not sure which acne product to buy, start with one that contains benzoyl peroxide. It is effective and often well tolerated.</source>
+        <target>*Comienza con peróxido de benzoílo.* Si no estás seguro sobre qué producto para el acné comprar, empieza con uno que contenga peróxido de benzoílo. Es efectivo y generalmente bien tolerado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0057__list-item__L126">
+        <source>*Start with lower strength acne products.* This can help minimize redness, dry skin, and other skin problems. If the product doesn&apos;t seem to help, gradually select products with higher concentrations.</source>
+        <target>*Comienza con productos para el acné más suaves.* Esto puede ayudar a reducir el enrojecimiento, la piel reseca y otros problemas cutáneos. Si el producto no parece dar resultados, selecciona gradualmente productos con concentraciones más altas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0058__list-item__L127">
+        <source>*Use products with different active ingredients to treat stubborn acne.* Acne ingredients work in different ways, and using more than one can be helpful. Try one at night and another in the morning.</source>
+        <target>*Usa productos con diferentes ingredientes activos para tratar acné persistente.* Los ingredientes para el acné funcionan de diferentes formas, y puede ser útil usar más de uno. Prueba uno por la noche y otro por la mañana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0059__list-item__L128">
+        <source>*Be patient.* Treating acne with acne products takes time and patience. It may take two or three months of daily use for a result to be seen.</source>
+        <target>*Sé paciente.* Tratar el acné con productos para el acné requiere tiempo y paciencia. Pueden pasar entre dos y tres meses de uso diario hasta ver un resultado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0060__h3__L134">
+        <source>Arianna&apos;s Acne</source>
+        <target>El acné de Arianna</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0061__paragraph__L136">
+        <source>Arianna has always been quite comfortable in her own skin. As a young girl, she loved to play outside and didn&apos;t mind getting dirty or sweaty. She has always been athletic and isn&apos;t afraid of getting bruised or scraped when she is practicing or competing. Arianna recently started wearing makeup, and it is making her face break out more than usual. Arianna is bothered by her pimples.</source>
+        <target>Arianna siempre se ha sentido a gusto consigo misma. De pequeña le encantaba jugar al aire libre y no le importaba ensuciarse o transpirar. Siempre ha sido deportista y no tiene miedo de hacerse moretones o raspones cuando practica o compite. Recientemente comenzó a usar maquillaje y eso hace que le salgan más granos de lo habitual. A Arianna le molestan sus granitos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0062__paragraph__L138">
+        <source>Lately Arianna has been trying out over-the-counter medicines to prevent pimples. She&apos;s seen blogs and social media posts that have tips on how to use makeup to hide acne cream and pimples. Arianna doesn&apos;t have a lot of money to spend on her makeup or various acne remedies, and she knows some of the cheap stuff she uses probably makes things worse. Arianna just really hates the way her pimples look. She knows that she can use apps to change how her skin looks in the pictures she posts on social media, or that she can just angle herself differently in the picture to look a little better. In fact, it seems like hiding imperfections on social media is what everyone does, and it&apos;s no big deal. Arianna is self-conscious at school, though, because she knows people will see her true self and worries that they will notice how different she looks from her social media image. Arianna really wishes she could just get rid of the makeup and be more natural in her appearance.</source>
+        <target>Últimamente Arianna ha estado probando medicamentos de venta libre para prevenir los granitos. Ha visto blogs y publicaciones en redes sociales que ofrecen consejos sobre cómo usar maquillaje para ocultar las cremas para el acné y los granitos. Arianna no tiene mucho dinero para gastar en maquillaje o en diversos remedios para el acné, y sabe que algunos de los productos baratos que usa probablemente empeoran las cosas. Arianna simplemente detesta cómo se ven sus granitos. Sabe que puede usar aplicaciones para cambiar el modo en que luce su piel en las fotos que publica en las redes sociales, o que puede ubicarse en un ángulo diferente en la foto para verse un poco mejor. De hecho, parece que ocultar imperfecciones en las redes sociales es lo que hacen todos, y no es nada del otro mundo. Sin embargo, Arianna se siente cohibida en la escuela porque sabe que las personas verán su verdadero yo y le preocupa que noten que se ve muy diferente a su imagen en las redes sociales. Arianna realmente desearía poder deshacerse del maquillaje y tener un aspecto más natural.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0063__list-item__L142">
+        <source>How are the school community, technology, and her peers influencing Arianna&apos;s health behaviors?</source>
+        <target>¿De qué manera influyen la comunidad escolar, la tecnología y sus compañeros en las conductas de salud de Arianna?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0064__list-item__L143">
+        <source>What are two things Arianna could do to feel better about her circumstances? Why do you think Arianna feels like she can&apos;t go to school without makeup on?</source>
+        <target>¿Cuáles son dos cosas que Arianna podría hacer para sentirse mejor acerca de su situación? ¿Por qué consideras que Arianna siente que no puede ir a la escuela sin maquillarse?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0065__list-item__L144">
+        <source>What could you say to Arianna to provide her with the support she needs so that she feels less anxious?</source>
+        <target>¿Qué le dirías a Arianna para brindarle el apoyo que necesita para sentirse menos ansiosa?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0066__paragraph__L150">
+        <source>**Eczema** is also called *dermatitis* (see figure 2.2). A majority of the different types of eczema causes dry, itchy skin and rashes either on the face, inside the elbows and behind the knees, or on the hands and feet. Eczema is not contagious. The cause is not known, but most doctors believe it is a result of both genetic and environmental factors. Eczema may get better or worse over time, but it is often a long-term condition. Treatments may include medicines, skin creams, light therapy, and good skin care.</source>
+        <target>El **eczema** también es conocido como *dermatitis* (figura 2.2). Una mayoría de los diferentes tipos de eczema causan sequedad y picazón en la piel y erupciones en la cara, en la parte interior de los codos y detrás de las rodillas o en las manos y los pies. El eczema no es contagioso. La causa es desconocida pero la mayoría de los médicos cree que es el resultado de factores genéticos y ambientales. El eczema puede mejorar o empeorar con el tiempo, pero suele ser una afección de largo plazo. Los tratamientos incluyen medicamentos, cremas para la piel, luminoterapia y buen cuidado de la piel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0067__image-alt__L154">
+        <source>Close-up photograph of a person&apos;s arm showing the red, inflamed, scaly rash characteristic of eczema.</source>
+        <target>Fotografía en primer plano del brazo de una persona que muestra la erupción roja, inflamada y escamosa característica del eczema.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0068__figure-caption__L156">
+        <source>Figure 2.2 Eczema rash on the arm.</source>
+        <target>Figura 2.2 Erupción de eczema en el brazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0069__paragraph__L162">
+        <source>Sunburns will make the skin turn red and hot to the touch. They typically fade on their own after a few days. If you are sunburned too often, it can cause dry or wrinkled skin, dark spots, rough spots, and skin cancers, such as melanoma. It is important to stay out of the sun and to protect your skin from the sun by wearing protective gear, clothing, and sunscreen when you are outside.</source>
+        <target>Las quemaduras de sol hacen que la piel se vuelva roja y caliente al tacto. Habitualmente se disipan solas después de unos días. Si te quemas con el sol muy seguido, la piel se secará o se arrugará y podrán aparecer manchas oscuras, manchas ásperas y cánceres de piel, como el melanoma. Es importante no exponerte al sol y proteger tu piel con equipo y ropa de protección y pantalla solar cuando estás al aire libre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0070__h3__L166">
+        <source>Preventing and Detecting Skin Cancer</source>
+        <target>Prevenir y detectar el cáncer de piel</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0071__paragraph__L168">
+        <source>Skin cancer (melanoma) is the most common cancer in the United States. Sun exposure is the leading cause of skin cancer. Only half of all teens report using sunscreen on a regular basis, and 80 percent believe that tan skin makes people look healthier. Unfortunately, sun exposure is especially risky for teenagers because the body is growing, and the cells are rapidly multiplying. Over the long term, tanning can also cause the skin to lose its elastic quality. This means that the skin will wrinkle. Sun spots or uneven skin tone can also occur. It is important to inspect your skin regularly for changes that might suggest skin cancer. When doing a skin check, be sure to check all visible parts of your skin along with your scalp, armpits, spaces between fingers and toes, and genitals and use the ABCDE method (see figure 2.3). To prevent skin cancer and to keep your skin looking as healthy as possible, you should also follow these recommendations from the CDC.</source>
+        <target>El cáncer de piel (melanoma) es el cáncer más común en los Estados Unidos. La exposición al sol es la causa principal de cáncer de piel. Solo la mitad de los adolescentes afirma que usa pantalla solar regularmente, y 80 por ciento cree que la piel bronceada los hace lucir más saludables. Lamentablemente, la exposición al sol es especialmente riesgosa para los adolescentes, ya que su cuerpo se está desarrollando y las células se multiplican con rapidez. En el largo plazo, el bronceado también puede hacer que la piel pierda su elasticidad. Esto significa que la piel se arrugará. También pueden aparecer manchas de sol o tono de piel desparejo. Es importante inspeccionar tu piel con regularidad para detectar cambios que podrían sugerir cáncer de piel. Cuando hagas un examen de la piel, asegúrate de revisar todas las partes visibles de la piel y también el cuero cabelludo, las axilas, los espacios entre los dedos de las manos y los pies, y los genitales y usa el método ABCDE (figura 2.3). Para prevenir el cáncer de piel y lograr que la piel siga luciendo lo más saludable posible, también debes seguir estas recomendaciones de los CDC.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0072__list-item__L170">
+        <source>Seek shade, especially in the middle of the day.</source>
+        <target>Busca la sombra, especialmente a la hora del mediodía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0073__list-item__L171">
+        <source>Wear clothing that covers and protects your skin, such as hats, long sleeves, and long pants. This includes looking for lightweight and breathable fabrics that are specially treated to keep dangerous rays from hitting your skin.</source>
+        <target>Usa ropa que cubra y proteja tu piel, como sombreros, mangas largas y pantalones largos. Esto incluye buscar telas livianas y porosas, tratadas especialmente para impedir que los rayos dañinos lleguen a tu piel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0074__list-item__L172">
+        <source>Wear a hat with a wide brim to protect your neck, ears, and face.</source>
+        <target>Usa un sombrero con ala ancha para proteger tu cuello, las orejas y el rostro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0075__list-item__L173">
+        <source>Wear sunglasses that block UVA (long wave) and UVB (short wave) sun rays.</source>
+        <target>Usa gafas para el sol que bloqueen los rayos UVA (onda larga) y UVB (onda corta).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0076__list-item__L174">
+        <source>Use sunscreen with a sun protection factor (SPF) of at least 15.</source>
+        <target>Usa pantalla solar con un factor de protección (FPS) de al menos 15.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0077__list-item__L175">
+        <source>Avoid tanning indoors or outdoors.</source>
+        <target>Evita broncearte, tanto al aire libre como en espacios interiores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0078__image-alt__L179">
+        <source>The ABCDE method for detecting skin cancer shown with five labeled examples. A — Asymmetry: the shape is unusual. B — Border: the mole or growth does not have a clean edge or end. C — Color: multiple shades and variations of tan, black, and brown. D — Diameter: larger than 1/4 inch or a pencil eraser. E — Evolve: grows bigger. Each letter is illustrated with a photo of a mole or skin growth showing that characteristic.</source>
+        <target>El método ABCDE para la detección del cáncer de piel se muestra con cinco ejemplos etiquetados. A — Asimetría: la forma no es habitual B — Borde: el lunar o bulto no tiene un borde o extremo definido C — Color: múltiples tonos y variaciones de tostado, negro y marrón. D — Diámetro: más grande que 1/4 de pulgada o una goma de borrar E — Evoluciona: aumenta de tamaño Cada letra está ilustrada con una fotografía de un lunar o crecimiento cutáneo que muestra esa característica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0079__paragraph__L181">
+        <source>*Figure 2.3 The ABCDE method.</source>
+        <target>*Figura 2.3 El método ABCDE.*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0080__figure-caption__L182">
+        <source>Reprinted from National Cancer Institute (1990).*</source>
+        <target>Reimpreso del Instituto Nacional del Cáncer (1990).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0081__h2__L189">
+        <source>Your Hair and Nails</source>
+        <target>Tu cabello y tus uñas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0082__paragraph__L191">
+        <source>Did you know that the average person has five million hairs on their body? Hair grows all over your body except on your lips, palms, and the soles of your feet. Your hair will grow about half an inch in one month. Most hair grows for up to six years, and then it falls out and is replaced by new hair. Hair helps keep you warm and protects openings like the eyes, ears, and nose from small particles in the air.</source>
+        <target>¿Sabías que una persona promedio tiene cinco millones de pelos en el cuerpo? El pelo crece sobre todo el cuerpo, excepto sobre los labios, las palmas de las manos y las plantas de los pies. Tu pelo crece alrededor de media pulgada por mes. La mayor parte del pelo crece durante seis años y luego se cae y es reemplazado por pelo nuevo. El pelo ayuda a mantener el calor y protege aberturas como los ojos, los oídos y la nariz de pequeñas partículas que se encuentran en el aire.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0083__paragraph__L193">
+        <source>Your nails are made up of **keratin**, a hard form of protein. Healthy nails are usually smooth and consistent in color. When the nails become discolored or have big pits on them, it can be a sign of other diseases like lung, heart, kidney, and liver diseases. It is normal to sometimes get white spots or to have vertical ridges on your nails. Keeping your nails clean, dry, and trimmed can help you avoid some problems. Be careful not to remove the cuticle (the skin at the base of each nail), because that can cause infection.</source>
+        <target>Tus uñas están formadas por **queratina**, una forma dura de proteína. Las uñas saludables generalmente son suaves y de color uniforme. Cuando las uñas se decoloran o tienen marcas, puede ser una señal de otros trastornos, como enfermedades pulmonares, cardíacas, renales y hepáticas. Es normal que a veces aparezcan manchas blancas o que haya crestas verticales en las uñas. Mantener tus uñas limpias, secas y cuidadas te puede ayudar a evitar algunos problemas. Ten cuidado de no quitar la cutícula (la piel que está en la base de las uñas) ya que podría causarte una infección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0084__image-alt__L197">
+        <source>Photograph of a person&apos;s hand holding a nail file while filing their nails.</source>
+        <target>Fotografía de la mano de una persona sosteniendo una lima de uñas mientras se lima las uñas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0085__h3__L201">
+        <source>Preventing Hair and Nail Problems</source>
+        <target>Prevenir problemas con el cabello y las uñas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0086__paragraph__L203">
+        <source>Keep your hair and nails healthy through regular bathing and washing and by eating a nutrient-rich diet high in vitamins E, A, and C; zinc; biotin; omega 3; protein; iron; and fiber. Even with healthy habits, most people will experience one or more problems with their hair and nails during their lifetime. Hair and nail problems can signal a more systemic issue in the body, so always talk to your doctor if you experience a problem. Figure 2.4 highlights common hair and nail problems.</source>
+        <target>Mantén tu cabello y tus uñas saludables mediante baños y lavados regulares y con una dieta rica en nutrientes y alto contenido de vitaminas E, A y C, zinc, biotina, omega 3, proteínas, hierro y fibra. Aun con hábitos saludables, la mayoría de las personas tendrán uno o más problemas con el cabello y las uñas durante sus vidas. Los problemas de cabello y uñas pueden indicar un problema más sistémico en el cuerpo, así que siempre habla con tu médico si tienes un problema. La figura 2.4 resalta problemas comunes del cabello y las uñas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0087__image-alt__L207">
+        <source>Illustrated diagram showing common hair and nail problems, each with a photo example. Hair problems: Head lice — small insects that live in the hair on the scalp or body; highly contagious. Hair loss — also called alopecia; can happen to any gender; caused by autoimmune disease. Dandruff — redness, itching, and flaking of the scalp; can be worse in winter or with stress; can be treated with medicated shampoo. Nail problems: Bacterial and fungal infections — caused by bacteria entering the skin near a nail that has been bitten, chewed, cut, or damaged. Ingrown nails — the nail grows into the flesh instead of over it; can be caused by cutting nails too short. Warts — small, rough, hard growths on the skin; caused by a virus.</source>
+        <target>Diagrama ilustrado que muestra problemas comunes del cabello y las uñas, cada uno con un ejemplo fotográfico. Problemas capilares: Piojos — pequeños insectos que viven en el cabello o en el cuero cabelludo o el cuerpo; altamente contagiosos. Caída del cabello — también conocida como alopecia; puede ocurrirle a cualquiera de los géneros; causada por enfermedad autoinmune. Caspa — enrojecimiento, picazón y descamado del cuero cabelludo; puede empeorar en invierno o con el estrés; se puede tratar con champú medicado. Problemas en las uñas: Infecciones bacterianas y micóticas — causadas por bacterias que ingresan a la piel cerca de una uña mordida, masticada, cortada o dañada. Uñas encarnadas — la uña crece dentro de la carne en lugar de crecer por encima; puede ocurrir cuando las uñas se cortan demasiado cortas. Verrugas — bultos pequeños, ásperos y duros que se forman sobre la piel; causadas por un virus.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0088__figure-caption__L209">
+        <source>Figure 2.4 You are likely to experience one or more of these common hair or nail problems in your lifetime.</source>
+        <target>Figura 2.4 Es probable que tengas uno o más de estos problemas comunes del cabello o las uñas durante tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0089__h2__L213">
+        <source>Your Mouth and Teeth</source>
+        <target>Tu boca y tus dientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0090__paragraph__L215">
+        <source>Your mouth is also called your *oral cavity*. It provides an opening into the body for food and air. Your mouth is home to several organs, including the tongue, salivary gland ducts, and teeth (see figure 2.5). The movements of your tongue, lips, and cheeks help you produce sounds and speech.</source>
+        <target>Tu boca también se llama tu *cavidad oral*. Provee una abertura a tu cuerpo para que ingresen el aire y los alimentos. Tu boca aloja varios órganos, incluida la lengua, los conductos de las glándulas salivales y los dientes (figura 2.5). Los movimientos de la lengua, los labios y las mejillas te ayudan a producir sonidos y habla.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0091__paragraph__L217">
+        <source>A normal adult mouth has 32 teeth. Teeth comprise three different parts: the crown, neck, and root (see figure 2.6). The crown is the visible outside part of your tooth. **Enamel** is a hard, white substance made of calcium that protects your teeth. The neck connects the crown to the root of the tooth. The root contains blood vessels and nerves and connects the tooth to the jaw. Sometimes people think that teeth are dead or are pieces of exposed bones. The reality is that teeth are complex, living organs like the rest of your body.</source>
+        <target>La boca de un adulto normal tiene 32 dientes. Los dientes están compuestos por tres partes diferentes: la corona, el cuello y la raíz (figura 2.6). La corona es la parte externa visible del diente. El **esmalte** es una sustancia blanca y dura hecha de calcio que protege tus dientes. El cuello conecta la corona con la raíz del diente. La raíz contiene vasos sanguíneos y nervios y conecta el diente al maxilar. Algunas personas creen que los dientes son piezas muertas o que son partes expuestas de hueso. La realidad es que los dientes son órganos vivos complejos, como el resto del cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0092__h3__L221">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0093__paragraph__L223">
+        <source>Carry floss sticks, toothpicks, or soft-tipped dental picks in your backpack and use them after lunch to remove food debris that might have gotten stuck in your teeth.</source>
+        <target>Lleva palillos de hilo dental, palillos escarbadientes o palillos dentales suaves en tu mochila y úsalos después de almorzar para retirar restos de comida que puedan haber quedado atrapados entre tus dientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0094__image-alt__L229">
+        <source>Anatomical illustration of the open mouth with labeled parts including: Lips, Hard palate, Soft palate, Uvula, Palatine tonsil, Papillae of tongue, Tongue, Gingiva (gums), Molars, Premolars, Canine, and Incisor.</source>
+        <target>Ilustración anatómica de la boca abierta con las partes etiquetadas, que incluyen: Labios, paladar duro, paladar blando, úvula, amígdala palatina, papilas de la lengua, lengua, encías, molares, premolares, canino e incisivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0095__figure-caption__L231">
+        <source>Figure 2.5 Anatomy of the mouth.</source>
+        <target>Figura 2.5 Anatomía de la boca.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0096__image-alt__L237">
+        <source>Anatomical cross-section illustration of a tooth showing three labeled parts: Crown (visible outer portion), Neck (connecting section), and Root (embedded portion). Additional labels include Gums, Bone, and Nerves and blood vessels.</source>
+        <target>Ilustración anatómica de un diente en sección transversal que muestra tres partes etiquetadas: Corona (porción externa visible), cuello (sección de conexión) y raíz (porción incrustada). Otras etiquetas incluyen encías, hueso, nervios y vasos sanguíneos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0097__figure-caption__L239">
+        <source>Figure 2.6 Anatomy of the tooth includes three different parts: the crown, neck, and root.</source>
+        <target>Figura 2.6 La anatomía del diente incluye tres partes diferentes: corona, cuello y raíz.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0098__h3__L243">
+        <source>Caring for Your Mouth and Teeth</source>
+        <target>Cuidado de la boca y los dientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0099__image-alt__L247">
+        <source>Photograph of a young man standing at a bathroom sink brushing his teeth.</source>
+        <target>Fotografía de un joven de pie frente al lavabo de un baño cepillándose los dientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0100__paragraph__L251">
+        <source>When it comes to your mouth and teeth, the most important things you can do are to regularly brush and floss your teeth. Brushing twice a day with a soft bristle brush and flossing every day will help remove food debris and bacteria from your teeth. This will keep the teeth from becoming damaged. Caring for your teeth will also help them stay healthy longer. As you get older, you may lose one or more teeth if they become damaged. When this happens, quality of life can go down because eating, drinking, and communicating become more difficult.</source>
+        <target>Cuando se trata de la boca y los dientes, lo mejor que puedes hacer es cepillar tus dientes y limpiarlos con hilo dental regularmente. Cepillar los dientes dos veces por día con un cepillo de cerda suave y limpiarlos todos los días con hilo dental ayudará a retirar restos de comida y bacterias. Esto impedirá que tus dientes se dañen. El cuidado de los dientes también ayuda a mantenerlos sanos durante más tiempo. Si se dañan, a medida que creces puedes perder uno o más dientes. Cuando ocurre esto, la calidad de vida puede disminuir ya que comer, beber y comunicarse se vuelve más difícil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0101__h3__L253">
+        <source>Common Problems With the Mouth and Teeth</source>
+        <target>Problemas comunes de la boca y los dientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0102__paragraph__L255">
+        <source>Most people will experience some sort of problem with their oral health in their lifetime. If any problem you experience causes you pain or discomfort, you should see a dentist right away.</source>
+        <target>La mayoría de las personas experimentará algún tipo de problema con su salud bucal a lo largo de la vida. Si tienes algún problema que provoca dolor o malestar, debes consultar al dentista de inmediato.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0103__paragraph__L259">
+        <source>Crooked teeth may only be a cosmetic (appearance) concern, or they may actually prevent someone from chewing food properly. If your teeth are not aligned properly, you may also experience pain in the jaw, or you may get frequent headaches. Crooked teeth can also make hygiene practices like flossing more difficult.</source>
+        <target>Los dientes torcidos pueden ser solo un problema estético (de apariencia), o pueden impedirle a la persona masticar correctamente la comida. Si tus dientes no están bien alineados, también podrás tener dolor en el maxilar o sufrir dolores de cabeza frecuentes. Los dientes torcidos también pueden dificultar las prácticas de higiene, como el uso del hilo dental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0104__paragraph__L261">
+        <source>When your wisdom teeth begin to grow in (around ages 18 to 20), you may experience crowding in your mouth. This means that there simply isn&apos;t enough room for all of the teeth to fit in without twisting or overlapping. Crowding often leads to wisdom teeth becoming impacted (unable to grow) or needing to be pulled after they have come in to allow enough space for the other teeth. Removing the wisdom teeth is a common procedure that does not negatively affect the function of the mouth.</source>
+        <target>Cuando empiezan a crecer las muelas de juicio (entre los 18 y los 20 años) se puede producir un amontonamiento en la boca. Esto significa que no hay espacio suficiente para que todos los dientes quepan sin torcerse o superponerse. El amontonamiento hace que las muelas de juicio se vean afectadas (imposibilitadas de crecer) o que haya que extraerlas para dejar espacio suficiente para el resto de los dientes. Extraer las muelas del juicio es un procedimiento frecuente que no afecta el buen funcionamiento de la boca.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0105__paragraph__L265">
+        <source>**Tooth decay** is the destruction of some part of the tooth and can affect the outer layer and inner part of the tooth. Decay occurs when foods containing carbohydrates, such as bread, cereal, milk, soda, fruit, and candy, are left on the teeth. Normal bacteria that live in the mouth digest these foods, turning them into acids. The acids combine with bacteria, food debris, and saliva to form plaque. This plaque is a colorless, sticky film that coats the tooth and dissolves the protective enamel on the tooth. Plaque that sits on the tooth causes a hole, or **cavity**. Cavities left untreated become painful and will eventually kill the tooth.</source>
+        <target>El **deterioro dental** es la destrucción de alguna parte del diente y puede afectar la capa exterior y la parte interior del diente. El deterioro ocurre cuando quedan alimentos sobre los dientes que contienen carbohidratos, como pan, cereales, leche, gaseosas, fruta y caramelos. Las bacterias normales que se alojan en la boca digieren estos alimentos y los transforman en ácidos. Los ácidos se combinan con las bacterias, restos de comida y saliva y forman la placa. La placa es una película incolora y pegajosa que recubre el diente y disuelve el esmalte que lo protege. La placa que se asienta en el diente provoca un orificio o **caries**. Las caries sin tratar causarán dolor y eventualmente matarán al diente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0106__paragraph__L269">
+        <source>The soft tissue around your teeth — your gums — helps to protect the root of the tooth and to keep your teeth in place. Gum disease occurs when plaque and tartar build up on the teeth. Bacteria in the plaque make the gums become swollen. This inflammation is called **gingivitis**.</source>
+        <target>El tejido blando que rodea tus dientes, tus encías, ayudan a proteger la raíz de los dientes y a mantener los dientes en su lugar. La enfermedad de las encías ocurre cuando se acumula placa y sarro sobre los dientes. Las bacterias de la placa producen la inflamación de las encías. Esta inflamación se llama **gingivitis**.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0107__paragraph__L273">
+        <source>**Cold sores** are small blisters that occur on and around your lips or sometimes in your mouth. The herpes simplex virus (HSV) causes this common infection. Blisters can appear in groups and form small patches. After a blister breaks, its interior fluid leaks out and dries up, causing a flaky crust. Cold sores usually heal in two to four weeks without leaving a scar. Cold sores are contagious and can be spread by close contact such as kissing. There&apos;s no cure for HSV infection, and the blisters may return. Taking an antiviral medication can help cold sores heal more quickly and may reduce how often they return.</source>
+        <target>El **herpes labial** consiste en pequeñas ampollas que se producen sobre o alrededor de los labios o a veces dentro de la boca. El virus del herpes simple (VHS) causa esta infección común. Las ampollas pueden presentarse en grupos y forman pequeñas manchas. Una vez que la ampolla se rompe, el fluido interior sale y al secarse forma una corteza de escamas. El herpes labial generalmente se cura en un plazo de dos a cuatro semanas y no deja cicatriz. El herpes labial es contagioso y se puede propagar por contacto cercano, como a través del beso. No existe cura para la infección del VHS y las ampollas pueden volver a aparecer. Los medicamentos antivirales pueden ayudar a curar el herpes labial más rápido y pueden retrasar su reaparición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0108__paragraph__L277">
+        <source>Bad breath is also called **halitosis**. A variety of hygiene factors or common diseases that can lead to halitosis include food in teeth, smoking or tobacco use, poor dental hygiene, dry mouth, medications, infections, chronic sinus infection, and metabolic diseases such as diabetes.</source>
+        <target>El mal aliento también se conoce como **halitosis**. Entre los diversos factores de higiene o enfermedades comunes que pueden provocar halitosis se incluyen la presencia de restos de comida entre los dientes, fumar o consumir tabaco, una higiene dental deficiente, la sequedad bucal, ciertos medicamentos, infecciones, sinusitis crónica y enfermedades metabólicas como la diabetes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0109__paragraph__L281">
+        <source>People with **bruxism** clench their jaw while awake, grind their teeth in their sleep, or do a combination of both. Stress and anxiety are common causes of this condition. Your dentist can help determine if you have bruxism by looking at the wear pattern of your teeth. Symptoms of tooth grinding include</source>
+        <target>Las personas con **bruxismo** aprietan la mandíbula mientras están despiertas, rechinan los dientes mientras duermen, o hacen una combinación de ambas cosas. El estrés y la ansiedad son causas comunes de esta afección. En función del patrón de desgaste de tus dientes, tu dentista puede determinar si tienes bruxismo. Los síntomas del rechinado de dientes incluyen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">281</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0110__list-item__L283">
+        <source>flattened, fractured, chipped, or loose teeth;</source>
+        <target>dientes aplanados, fracturados, astillados o flojos;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0111__list-item__L284">
+        <source>worn tooth enamel, exposing deeper layers of your tooth;</source>
+        <target>esmalte de los dientes desgastado, que expone las capas más profundas del diente;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">284</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0112__list-item__L285">
+        <source>increased tooth pain or sensitivity;</source>
+        <target>más dolor o sensibilidad dental;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0113__list-item__L286">
+        <source>tired or tight jaw muscles;</source>
+        <target>músculos de los maxilares cansados o tensos;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0114__list-item__L287">
+        <source>jaw, neck, or face pain or soreness;</source>
+        <target>dolor o molestia en el maxilar, el cuello o la cara;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">287</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0115__list-item__L288">
+        <source>pain that feels like an earache; and</source>
+        <target>dolor semejante a un dolor de oídos; y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">288</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0116__list-item__L289">
+        <source>dull headache.</source>
+        <target>dolor de cabeza sordo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0117__h2__L291">
+        <source>Visiting the Dentist</source>
+        <target>Visitar al dentista</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0118__image-alt__L295">
+        <source>Photograph of a person&apos;s face shown from above with a toothbrush held near their teeth, suggesting a dental care context.</source>
+        <target>Fotografía del rostro de una persona vista desde arriba, con un cepillo de dientes cerca de sus dientes, lo que sugiere un contexto de cuidado dental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0119__paragraph__L299">
+        <source>Many people don&apos;t enjoy visits to the dentist. Fear of pain or needles, anxiety about not being able to breathe, and jaw and neck discomfort are common concerns, and sometimes they get in the way of good oral health care. It is recommended that you visit a dentist every six months for a deep cleaning and a checkup. Dentists have access to specialized tools that remove plaque and tartar in areas that you can&apos;t remove yourself. The dentist can also inspect your gums to make sure they are healthy. Your dentist may also X-ray your teeth to find cavities before they cause any significant damage.</source>
+        <target>A muchas personas no les gusta ir al dentista. Lo que más suele preocupar es el miedo al dolor o a las jeringas, la ansiedad de no poder respirar y la incomodidad en el maxilar y el cuello, y a veces todo esto interfiere con la buena atención de la salud bucal. Se recomienda visitar al dentista cada seis meses para realizar una revisión y una limpieza profunda. Los dentistas tienen acceso a herramientas especializadas que eliminan la placa y el sarro en zonas a las que tú no puedes acceder. El dentista también puede examinar tus encías para asegurarse de que estén sanas. Tu dentista podrá tomar una radiografía de tus dientes para detectar caries antes de que provoquen un daño mayor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0120__paragraph__L301">
+        <source>If you are afraid of seeing the dentist, it is important to talk to your parent or guardian and to your dentist when you arrive for an appointment. Many dentists can provide a variety of ways to make your visit a pain-free experience. Some dental offices even provide entertainment like televisions on the ceiling that you can watch and listen to on headphones during your cleaning or dental procedure. Oral health care is critical to overall health. It is important to work toward overcoming any fears or barriers you may have so that you can get the dental care you need.</source>
+        <target>Si tienes miedo de ir al dentista, es importante hablar con tus padres o tu tutor y con tu dentista cuando llegues a la cita. Muchos dentistas pueden ofrecer una variedad de maneras de hacer que tu visita sea una experiencia indolora. Algunos consultorios dentales incluso ofrecen entretenimiento, como televisores en el techo que puedes mirar y escuchar con auriculares mientras dura la limpieza o el procedimiento. La salud bucal es crucial para la salud general. Es importante tratar de superar cualquier temor u obstáculo que tengas para que puedas obtener la atención odontológica que necesitas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0121__h2__L303">
+        <source>Analyzing Influences: Beauty, Media, and Technology</source>
+        <target>Analizar influencias: Belleza, medios y tecnología</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">303</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0122__paragraph__L305">
+        <source>Today&apos;s technology allows us to change photos of people in a lot of ways, including creating images of people who are not even real. When you see a photo in a magazine or on social media, it is difficult to know how realistic the image is. Almost all media images have been changed to look more attractive or appealing. Hair and skin are two of the most commonly altered parts of professional and everyday photos.</source>
+        <target>La tecnología de hoy en día nos permite cambiar las fotos de las personas de muchas maneras, incluyendo crear imágenes de personas que ni siquiera son reales. Cuando ves una foto en una revista o en las redes sociales, es difícil saber cuán realista es la imagen. Casi todas las imágenes de los medios han sido modificadas para que las personas luzcan más atractivas o interesantes. El cabello y la piel son dos de los rasgos más comúnmente alterados en las fotos profesionales y cotidianas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">305</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0123__paragraph__L307">
+        <source>It is important to understand that technology makes it incredibly easy for the media to portray unrealistic images of models and celebrities with flawless skin and ultra-shiny, fantastically thick hair (see figure 2.7). Simply put, these altered images are just part of the business. However, it is easy to fall into a cycle fixating on our own insecurities against these models of perfection. It&apos;s important to remember that even the people in the pictures do not actually look the way they appear.</source>
+        <target>Es importante entender que la tecnología hace que sea increíblemente fácil para los medios retratar imágenes irreales de modelos y celebridades con una piel impecable y un cabello ultra brillante y maravillosamente grueso (figura 2.7). Dicho de otra manera, estas imágenes alteradas son solo parte del negocio. No obstante, es fácil caer en un ciclo de aferrarnos a nuestras propias inseguridades frente estos modelos de perfección. Es importante recordar que incluso las personas que aparecen en las imágenes no tienen realmente el aspecto que parecen tener.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">307</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0124__paragraph__L309">
+        <source>It&apos;s important to be aware of the ways in which the steady stream of unrealistic images can influence your health behaviors toward your hair and skin. For example, you might feel pressure to use chemical peels on your face to try to create smoother skin, but they may actually cause irritation, create a rash, or even result in scarring. Hair dyes used for adding color or highlights to hair can dry out and split the hair. In addition, using these products exposes you to harsh and toxic chemicals that can irritate your skin, eyes, and lungs.</source>
+        <target>Es importante ser consciente de las formas en que el flujo constante de imágenes irreales puede influir en tus conductas de salud en cuanto a tu cabello y tu piel. Por ejemplo, puedes sentir la presión de usar exfoliaciones químicas en tu cara para tratar de crear una piel más suave, pero en realidad pueden causar irritación, erupción o incluso cicatrices. Las tinturas utilizadas para teñir o hacer mechas en el cabello pueden resecar y resquebrajar el cabello. Además, usar estos productos te expone a sustancias químicas agresivas y tóxicas que pueden irritar tu piel, tus ojos y tus pulmones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">309</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0125__image-alt__L313">
+        <source>Before-and-after comparison diagram showing how digital image editing alters photos of two people. For a young woman: Eyes enlarged and color altered, lines under eyes removed; Eyebrows — shape and color altered; Hair — lengthened, color altered, flyaways eliminated; Face — thinned, jaw line altered; Lips — color altered, shape thickened; Blouse — wrinkles removed, color altered. For a young man: Eyes enlarged, lines under eyes removed; Face — jaw line widened, nose thinned; Skin — tone evened out, imperfections removed; Teeth — whitened. A summary panel notes that skin alterations remove all pores, pimples, freckles, and imperfections; body hair is often removed; hair color, length, and thickness can be adjusted; and facial features like nose, eyes, and lips can be made bigger or smaller.</source>
+        <target>Diagrama comparativo de antes y después que muestra cómo la edición digital de imágenes altera las fotos de dos personas. Para una mujer joven: Ojos agrandados y con color alterado, líneas debajo de los ojos eliminadas; Cejas: forma y color alterados; Cabello: más largo, con color alterado, puntas electrizadas eliminadas; Cara: más delgada, línea del mentón alterada; Labios: color alterado, forma engrosada; Blusa: arrugas eliminadas, color alterado. Para un hombre joven: Ojos agrandados, líneas de expresión debajo de los ojos eliminadas; Cara: línea de mentón ensanchada, nariz afinada; Piel: color emparejado, imperfecciones eliminadas; Dientes: blanqueados. Un panel resumen señala que las alteraciones de la piel eliminan todos los poros, granos, pecas e imperfecciones; a menudo se elimina el vello corporal; se puede ajustar el color, la longitud y el grosor del cabello; y se pueden agrandar o reducir los rasgos faciales como la nariz, los ojos y los labios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">313</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0126__figure-caption__L315">
+        <source>Figure 2.7 The various ways images are altered.</source>
+        <target>Figura 2.7 Las diversas formas de alterar imágenes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">315</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0127__h3__L321">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">321</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0128__paragraph__L323">
+        <source>Use the handout your teacher provides to make a list of three different social media and traditional media sources you use or look at on a regular basis. For each, explain why you use the source and what it is you want to see or accomplish when using that media. Think about magazines, television, websites, and social media sites. Then, for each source, reflect on how you feel and act after you have been looking at the source or site. How does it affect your own self-image? Finally, consider how each media source affects your health behaviors. Use the following example as a guide for completing this challenge.</source>
+        <target>Usa el folleto provisto por tu profesor para hacer una lista de tres redes sociales y medios tradicionales de comunicación diferentes que uses o leas regularmente. Para cada uno, explica por qué usas la fuente y qué es lo que esperas ver o lograr cuando usas ese medio. Piensa en revistas, televisión, sitios web y redes sociales. Luego, por cada fuente, reflexiona sobre cómo te sientes después de consultar la fuente o el sitio. ¿Cómo afecta a tu propia autoimagen? Por último, considera cómo afecta cada fuente mediática tus conductas de salud. Usa el ejemplo siguiente como guía para completar este desafío.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">323</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0129__list-item__L325">
+        <source>My media source: *Instagram*</source>
+        <target>Mi medio de información: *Instagram*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">325</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0130__list-item__L326">
+        <source>Why I use this media source: *to keep track of what my friends are doing; to look at what is on sale at my favorite stores*</source>
+        <target>Por qué uso este medio: *para estar al tanto de lo que hacen mis amigos; para ver qué ofertas hay en mis tiendas favoritas*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">326</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0131__list-item__L327">
+        <source>How I feel when using it: *I feel okay looking at it. Sometimes I notice the models and don&apos;t feel like I am pretty enough.*</source>
+        <target>Cómo me siento cuando lo uso: *Me siento bien cuando lo miro. Algunas veces miro a las modelos y siento que no soy tan bonita.*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">327</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0132__list-item__L328">
+        <source>How does this influence my health behaviors and choices: *I sometimes go out and buy a new product to try on my skin or hair. I spend money I don&apos;t need to spend, and most of the products either don&apos;t work or they won&apos;t make me look the way someone else does.*</source>
+        <target>De qué manera influye esto en mis conductas y elecciones de salud: *A veces salgo y compro un producto nuevo para probar en mi piel o en mi cabello. Gasto dinero que no necesito gastar, y la mayoría de los productos no sirven o no me hacen lucir como lucen otras personas.*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">328</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0133__h3__L334">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">334</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0134__paragraph__L336">
+        <source>This lesson focused on analyzing influences. Here are some more healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en analizar influencias. Estas son otras habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">336</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0135__paragraph__L340">
+        <source>Going through puberty changes your skin. Let&apos;s say you have developed acne on your face and neck — what would you do? Use the five-step decision-making process to explain your options and to identify your next steps.</source>
+        <target>Atravesar la pubertad trae cambios a tu piel. Digamos que has desarrollado acné en la cara o el cuello, ¿qué harías? Aplica el proceso de cinco pasos para la toma de decisiones para explicar tus opciones e identificar los próximos pasos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">340</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0136__paragraph__L344">
+        <source>When you brush your teeth, challenge yourself to floss your teeth too. Make sure you bring the floss up in a C shape around the front and back of each tooth. Pay attention to how much debris you remove from your teeth. Try to floss once per day for a week and reflect on your progress.</source>
+        <target>Cuando te lavas los dientes, haz el propósito de usar hilo dental también. Asegúrate de envolver el hilo dental en forma de C alrededor de la parte delantera y trasera de cada diente. Presta atención a la cantidad de residuos que eliminas de tus dientes. Trata de usar el hilo dental una vez al día durante una semana y reflexiona sobre tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">344</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0137__paragraph__L348">
+        <source>Create a video clip that explains why it is important for people to check their skin for signs of skin cancer. It should show them how to check the skin properly using the ABCDE method described earlier in this lesson. Follow the Advocacy Skill Cue and focus your message for a particular audience, such as older adults, outdoor athletes, or children. Aim to be persuasive while presenting factually accurate information.</source>
+        <target>Crea un videoclip que explique por qué es importante que las personas revisen su piel para detectar señales de cáncer de piel. Debe mostrar cómo revisar la piel correctamente mediante el método ABCDE descrito anteriormente en esta lección. Sigue los Pasos para la habilidad de apoyo y promoción y enfoca tu mensaje en una audiencia en particular, como adultos mayores, personas que practican deportes al aire libre o niños. Apunta a ser persuasivo a la vez que presentas información fácticamente correcta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">348</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0138__h2__L354">
+        <source>Lesson Review: Personal Health Habits</source>
+        <target>Revisión de la lección: Hábitos de salud personal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">354</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0139__h3__L356">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">356</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0140__list-item__L358">
+        <source>Hygiene is the practice of keeping yourself in good health by maintaining your personal cleanliness. Good hygiene helps you stay healthy and look and feel your best.</source>
+        <target>La higiene es la práctica de mantenerse en buena salud mediante el aseo personal. La buena higiene te ayuda a mantenerte saludable y a verte y sentirte bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">358</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0141__list-item__L359">
+        <source>The skin is made up of three layers: the epidermis, dermis, and hypodermis.</source>
+        <target>La piel se compone de tres capas: la epidermis, la dermis y la hipodermis.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">359</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0142__list-item__L360">
+        <source>Keratin is the hard protein that makes up the nails.</source>
+        <target>La queratina es la proteína dura que forma las uñas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">360</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0143__list-item__L361">
+        <source>Common problems with the skin include acne, eczema, sunburn, and skin cancers.</source>
+        <target>Los problemas comunes de la piel incluyen acné, eczema, quemadura de sol y cáncer de piel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">361</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0144__list-item__L362">
+        <source>Poor brushing and flossing habits lead to oral health problems, including tooth decay, cavities, gum disease, and bad breath. Cold sores in or around your mouth form from the herpes simplex virus. Damage to your teeth can result from grinding them.</source>
+        <target>Los malos hábitos de cepillado y uso del hilo dental causan problemas de salud bucal, incluido el deterioro dental, las caries, la enfermedad de las encías y el mal aliento. Los herpes labiales dentro o alrededor de la boca se forman a partir del virus del herpes simple. Rechinar los dientes puede causar daño a tus dientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">362</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0145__list-item__L363">
+        <source>Despite what altered media images try to convey, no one has perfect skin and hair. Trying to achieve such unrealistic standards might lead to poor health decisions and behaviors, such as applying harsh chemicals to the face or hair.</source>
+        <target>A pesar de lo que intentan transmitir las imágenes alteradas de los medios, nadie tiene la piel y el cabello perfectos. Tratar de alcanzar estándares tan irreales puede derivar en malas decisiones y conductas de salud, como aplicar sustancias químicas agresivas a la cara o el cabello.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">363</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0146__h3__L365">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">365</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0147__list-item__L367">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the practice of keeping yourself in good health by maintaining your personal cleanliness.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es la práctica de mantenerse en buena salud mediante el aseo personal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">367</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0148__list-item__L368">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the outer layer of your skin.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es la capa exterior de la piel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">368</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0149__list-item__L369">
+        <source>Hair follicles and sweat glands are found in the \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los folículos pilosos y las glándulas sudoríparas se encuentran en el/la \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">369</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0150__list-item__L370">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a condition that results from the oil glands and hair follicles on your skin becoming clogged.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es un trastorno causado por las glándulas sebáceas y los folículos pilosos de la piel cuando se tapan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">370</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0151__list-item__L371">
+        <source>Tooth \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the destruction of some part of the tooth.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ dental es la destrucción de alguna parte del diente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">371</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0152__list-item__L372">
+        <source>When bacteria and plaque make the gums become swollen, it is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando las bacterias y la placa inflaman las encías, estamos hablando de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">372</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0153__h3__L374">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">374</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0154__paragraph__L376">
+        <source>Poor dental health can negatively affect your overall well-being. Research the relationship between oral health and general health to explore this connection. Summarize your findings using a graphic, table, or paragraph.</source>
+        <target>La salud dental deficiente puede afectar negativamente tu bienestar general. Investiga la relación entre la salud bucal y la salud general para explorar esta conexión. Resume tus hallazgos usando un gráfico, una tabla o un párrafo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">376</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0155__h3__L378">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">378</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-1__0156__paragraph__L380">
+        <source>Research common dental diseases and conditions and select one you want to learn more about. Identify the causes of the disease and learn how it is treated. Examine the potential consequences of leaving the disease or condition untreated. Write a short summary of your findings.</source>
+        <target>Investiga enfermedades y afecciones bucales comunes y selecciona una sobre la que quieras profundizar tus conocimientos. Identifica las causas de la enfermedad y aprende cómo se trata. Examina las consecuencias potenciales de dejar la enfermedad o afección sin tratar. Escribe un breve resumen de lo que encuentres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-1.md</context>
+          <context context-type="linenumber">380</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

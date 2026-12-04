@@ -1,0 +1,32 @@
+{
+  "lesson": "10.3",
+  "title": "Hostigamiento y novatadas",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "sociales"
+      ]
+    },
+    {
+      "answers": [
+        "acoso cibernético"
+      ],
+      "accepts": [
+        "acoso cibernetico"
+      ]
+    },
+    {
+      "answers": [
+        "derechos civiles"
+      ],
+      "accepts": [
+        "delitos de odio"
+      ]
+    },
+    {
+      "answers": [
+        "novatadas"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "lesson": "6.1",
+  "title": "Estar físicamente activo y físicamente apto",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "actividad física"
+      ],
+      "accepts": [
+        "actividad fisica"
+      ]
+    },
+    {
+      "answers": [
+        "Ejercicio"
+      ]
+    },
+    {
+      "answers": [
+        "aptitud física"
+      ],
+      "accepts": [
+        "aptitud fisica"
+      ]
+    },
+    {
+      "answers": [
+        "oxígeno"
+      ],
+      "accepts": [
+        "oxigeno"
+      ]
+    },
+    {
+      "answers": [
+        "actividad"
+      ]
+    }
+  ]
+}

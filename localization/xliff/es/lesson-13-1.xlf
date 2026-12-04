@@ -1,0 +1,1213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-13-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-13-1__0001__h1__L7">
+        <source>LESSON 13.1: Over-the-Counter and Prescription Drugs</source>
+        <target>LECCIÓN 13.1: Medicamentos recetados y de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0004__list-item__L15">
+        <source>addiction</source>
+        <target>adicción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0005__list-item__L16">
+        <source>creatine</source>
+        <target>creatina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0006__list-item__L17">
+        <source>drug facts label</source>
+        <target>prospecto de un medicamento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0007__list-item__L18">
+        <source>medicine</source>
+        <target>medicamento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0008__list-item__L19">
+        <source>nonprescription or over-the-counter (OTC) drugs</source>
+        <target>medicamentos sin receta o de venta libre (en inglés OTC)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0009__list-item__L20">
+        <source>prescription drugs</source>
+        <target>medicamentos recetados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0010__list-item__L21">
+        <source>side effects</source>
+        <target>efectos secundarios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0011__h3__L23">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0012__paragraph__L25">
+        <source>Medicines are drugs used to maintain health or treat health issues. Medicines are classified as either over-the-counter (OTC) or prescription. OTC means you can buy the medicine at a store, directly off the shelf, without a prescription. A prescription medicine is one for which a doctor writes a prescription, and which you must purchase at a pharmacy. It is important to use any type of medicine correctly by following the directions on the label.</source>
+        <target>Los medicamentos son fármacos o drogas que se utilizan para mantener la salud o tratar problemas de salud. Los medicamentos se clasifican como de venta libre (OTC por over-the-counter) o recetados. OTC significa que puedes comprar el medicamento en una tienda directamente del estante, sin una receta. Un medicamento recetado es el que prescribe un médico mediante una receta escrita y se debe comprar en una farmacia. Es importante utilizar todo tipo de medicamento de manera correcta siguiendo las instrucciones que se encuentran en la etiqueta o prospecto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0013__h3__L27">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0014__list-item__L29">
+        <source>Compare and contrast the similarities and differences between over-the-counter and prescription medications.</source>
+        <target>Comparar y contrastar las similitudes y diferencias entre medicamentos de venta libre y medicamentos recetados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0015__list-item__L30">
+        <source>Explain the general purpose of a drug facts label.</source>
+        <target>Explicar el objetivo general de un prospecto de un medicamento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0016__list-item__L31">
+        <source>Describe why teen use of prescription drugs is one of the major drug problems in the United States.</source>
+        <target>Describir por qué el consumo de medicamentos recetados por parte de los adolescentes es uno de los mayores problemas de drogas en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0017__list-item__L32">
+        <source>Analyze why teens might continue using OTC and prescription drugs other than the way they should be used.</source>
+        <target>Analizar por qué los adolescentes podrían continuar consumiendo medicamentos recetados y de venta libre de manera diferente a la indicada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0018__h3__L34">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0019__paragraph__L36">
+        <source>Healthy Living Skills: Interpersonal Communication (Relationship Skills)</source>
+        <target>Habilidades para una vida saludable: Comunicación interpersonal (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0020__h3__L38">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0021__paragraph__L40">
+        <source>Explain why teens might use a friend&apos;s prescription medicine.</source>
+        <target>Explica por qué los adolescentes podrían usar el medicamento recetado de un amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0022__h3__L42">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0023__paragraph__L44">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0024__h2__L48">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0025__paragraph__L52">
+        <source>**Fernando** hurt their arm pitching in the game on Friday. They don&apos;t want to tell anyone about it because state is next weekend and they want to play. Fernando&apos;s friend Jamie has some prescription pain medicine left over from their surgery a month ago and offers it to Fernando to help with the pain in their pitching arm. Fernando knows if they start using the pills, it will help their arm. Plus, it will only be for the week, so it&apos;s not a big deal. What could happen to Fernando and their arm if they decide to take the pills?</source>
+        <target>Fernando se lastimó el brazo lanzando en el partido del viernes. No quiere contárselo a nadie porque el torneo estatal es el próximo fin de semana y quiere jugar. El amigo de Fernando, Jamie, tiene un analgésico recetado que le sobró de su cirugía hace un mes y se lo ofrece a Fernando para ayudarlo con el dolor en el brazo. Fernando sabe que si comienza a tomar las pastillas, lo ayudará con el dolor de su brazo. Además, solo será por una semana, así que no es nada del otro mundo. ¿Qué le podría pasar a Fernando y a su brazo si decide tomar las pastillas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0026__h2__L56">
+        <source>Over-the-Counter and Prescription Drugs</source>
+        <target>Medicamentos recetados y de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0027__paragraph__L58">
+        <source>**Medicine** is not only the science of diagnosing and preventing disease and maintaining health but also a drug used to maintain health or treat a health issue. In this chapter, you will focus on the definition of medicine as a drug. Drugs can ease symptoms, help prevent or manage diseases, relieve pain, and treat multiple conditions. When used as a medicine, they are divided into two categories: **nonprescription or over-the-counter (OTC) drugs** and **prescription drugs** (see table 13.1). Prescription drugs are categorized as stimulants, opioids, or depressants.</source>
+        <target>La **medicina** no es solo la ciencia de diagnosticar y prevenir enfermedades y mantener la salud, sino también un medicamento que se usa para mantener la salud o tratar un problema de salud. En este capítulo te centrarás en la definición de la medicina como un medicamento. Los medicamentos pueden calmar síntomas, ayudar a prevenir o tratar enfermedades, aliviar dolores y tratar múltiples afecciones. Los medicamentos se dividen en dos categorías: **medicamentos sin receta o de venta libre (en inglés OTC)** y **medicamentos recetados** (tabla 13.1). Los medicamentos recetados se clasifican como estimulantes, opioides o depresores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0028__figure-caption__L60">
+        <source>Table 13.1 Comparing OTC and Prescription Drugs</source>
+        <target>Tabla 13.1 Comparación de medicamentos recetados y de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0029__table-cell__L62">
+        <source>OTC drug</source>
+        <target>Medicamento de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0030__table-cell__L62">
+        <source>Prescription drug</source>
+        <target>Medicamento recetado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0031__table-cell__L64">
+        <source>Does *not* require a doctor&apos;s prescription</source>
+        <target>*No* requiere la receta de un médico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0032__table-cell__L64">
+        <source>Prescribed by a doctor</source>
+        <target>Recetado por un médico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0033__table-cell__L65">
+        <source>Bought off the shelf in stores</source>
+        <target>Se obtiene directo del estante en las tiendas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0034__table-cell__L65">
+        <source>Bought at a pharmacy</source>
+        <target>Se compra en la farmacia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0035__table-cell__L66">
+        <source>Can be used by more than one person</source>
+        <target>Lo puede usar más de una persona</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0036__table-cell__L66">
+        <source>Prescribed for and to be used by only one person</source>
+        <target>Recetado para ser utilizado por una sola persona</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0037__table-cell__L67">
+        <source>Regulated by the FDA</source>
+        <target>Regulado por la FDA</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0038__table-cell__L67">
+        <source>Regulated by the FDA</source>
+        <target>Regulado por la FDA</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0039__h2__L69">
+        <source>Using OTC and Prescription Drugs Safely</source>
+        <target>Utilizar medicamentos recetados y de venta libre de manera segura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0040__paragraph__L71">
+        <source>The U.S. Food and Drug Administration (FDA) is the government agency that decides which drugs require a prescription and which drugs may be sold over the counter. The FDA allows new medicines to be used only if they are safe and do what they are supposed to. If the drug&apos;s benefits outweigh its risks, the FDA usually approves the sale of the drug. The FDA can take a drug off the market at any time if it is found to cause harmful **side effects**—the effects drugs have on your body that don&apos;t help your symptoms.</source>
+        <target>La Administración de Alimentos y Medicamentos (FDA) de los Estados Unidos es la agencia gubernamental que decide qué medicamentos requieren una receta y cuáles pueden ser de venta libre. La FDA solo permite que se utilicen nuevos medicamentos si son seguros y hacen lo que se supone que deben hacer. Si el beneficio de un medicamento supera sus riesgos, por lo general la FDA lo aprueba para la venta. La FDA puede retirar una droga del mercado en cualquier momento si se determina que causa **efectos secundarios** nocivos: los efectos que tienen los medicamentos en tu cuerpo que no alivian los síntomas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0041__paragraph__L73">
+        <source>To use an OTC drug safely means using the drug properly. Proper use includes reading the label of the drug and following the directions for use. While an OTC drug may be helpful for some injuries or illnesses, it is important for you to be able to properly determine when something is minor and when it requires medical attention. The most common OTC medicines are pain relievers such as acetaminophen (Tylenol) and ibuprofen (Advil), cough suppressants, antihistamines for allergies, and antacids for heartburn and acid reflux.</source>
+        <target>Utilizar un medicamento de venta libre de manera segura significa utilizarlo de manera correcta. El uso correcto incluye leer la etiqueta del medicamento y seguir las instrucciones. Si bien un medicamento de venta libre puede ayudar para algunas lesiones o enfermedades, es importante que seas capaz de determinar de manera correcta cuándo algo es menor y cuándo requiere atención médica. Los medicamentos de venta libre más comunes son los analgésicos como el paracetamol (Tylenol) y el ibuprofeno (Advil), los supresores de la tos, los antihistamínicos para las alergias y los antiácidos para la acidez estomacal y el reflujo ácido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0042__paragraph__L75">
+        <source>To use prescription drugs safely, it is important you use them as they are prescribed by your doctor. When you use them as prescribed you are at a very low risk for **addiction** or other side effects. Addiction can be a physiological (functions of the body) or psychological (functions of the mind) need for a substance that often has physical or psychological side effects or both. Teens sometimes think that because prescription drugs are prescribed by a doctor, they are safer to use than illicit drugs. Unfortunately, when misused, prescription drugs can be just as dangerous and deadly as illicit drugs.</source>
+        <target>Para utilizar los medicamentos recetados de manera segura, es importante que los utilices como te lo indique tu médico. Cuando los utilizas según las indicaciones existe un riesgo muy bajo de **adicción** u otros efectos secundarios. La adicción puede ser una necesidad fisiológica (funciones del cuerpo) o psicológica (funciones de la mente) de una sustancia que a menudo tiene efectos secundarios físicos o psicológicos o ambos. A veces los adolescentes piensan que porque los medicamentos recetados están indicados por un médico, son más seguros de utilizar que las drogas ilegales. Desafortunadamente, cuando se utilizan de manera incorrecta, los medicamentos recetados pueden ser tan peligrosos y letales como las drogas ilegales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0043__image-alt__L78">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0044__h2__L81">
+        <source>Reading Drug Labels</source>
+        <target>Leer las etiquetas de los medicamentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0045__paragraph__L83">
+        <source>In the United States, every OTC and prescription drug has a **drug facts label** that tells you what the drug is used for and how to use it safely. Any drug can cause side effects. Following the directions on the label can lower the chance of side effects. Taking a drug as prescribed will ensure that it works the way it is supposed to.</source>
+        <target>En los Estados Unidos, todos los medicamentos recetados y de venta libre tienen un **prospecto de medicamento** que indica para qué se usa y cómo usarlo de manera segura. Cualquier medicamento puede causar efectos secundarios. Seguir las instrucciones de la etiqueta o prospecto puede disminuir la posibilidad de efectos secundarios. Tomar un medicamento según las indicaciones asegurará que actúe de la manera esperada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0046__paragraph__L85">
+        <source>It is important that you understand the different parts of the label and what they mean. Figure 13.1 shows examples of an OTC label and a prescription label. While there are similarities on both labels, there are also sections that are very different. Make sure you understand how to read each label.</source>
+        <target>Es importante que comprendas las diferentes partes de la etiqueta y qué significan. La figura 13.1 muestra ejemplos de una etiqueta de un medicamento de venta libre y una etiqueta de un medicamento recetado. A pesar de que hay similitudes entre ambas etiquetas, también hay secciones que son muy diferentes. Asegúrate de comprender cómo se lee cada etiqueta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0047__image-alt__L89">
+        <source>Side-by-side annotated diagram comparing an OTC drug facts label and a prescription drug label. OTC label section — Active ingredients/Purposes: identifies the active ingredient, its purpose, and the amount per dose. Uses: the symptoms or disease the medicine will treat or prevent. Warnings: conditions requiring a doctor&apos;s advice, how the medicine might make you feel, when not to use it, things not to do while using it, and when to stop. Directions: how much to use, how to use it, and how often. Other information: how to store the drug. Inactive ingredients: parts of the drug that are not active ingredients, added to shape form, add flavor or color, or extend shelf life. Sample OTC label shown is for Chlorpheniramine maleate 2 mg antihistamine tablets with dosing instructions for adults and children. Prescription label section — Pharmacy name and address; drugstore phone number; doctor&apos;s name; prescription fill date; expiration date; number used by the drugstore to identify the drug for refills; instructions for how often and when to take the drug; name of drug and strength of drug; number of refills before certain date; person who gets the drug. Sample prescription label shown is for Jane Smith, Amoxicillin 500mg capsules, take one capsule by mouth three times daily for 10 days until all taken, no refills without doctor authorization.</source>
+        <target>Diagrama comparativo con anotaciones, en el que se comparan una etiqueta informativa de un medicamento de venta libre y una etiqueta de un medicamento recetado. Sección de la etiqueta de los medicamentos de venta libre — Principios activos/Finalidades: identifica el principio activo, su indicación y la cantidad por dosis. Usos: los síntomas o la enfermedad que trata o previene el medicamento. Advertencias: condiciones que requieren el consejo de un médico, cómo el medicamento podría hacerte sentir, cuándo no usarlo, cosas que no debes hacer mientras lo usas y cuándo dejar de tomarlo. Instrucciones: cuánto usar, cómo usarlo y con qué frecuencia. Otra información: cómo almacenar el fármaco. Ingredientes inactivos: las partes del fármaco que no son ingredientes activos, para darle forma, agregar sabor o color al fármaco o ayudar a que el fármaco dure más tiempo. La etiqueta de un medicamento de venta libre que se muestra a modo de ejemplo corresponde a comprimidos de maleato de clorfeniramina de 2 mg, un antihistamínico, con instrucciones de dosificación para adultos y niños. Sección de la etiqueta de la receta: nombre y dirección de la farmacia; número de teléfono de la farmacia; nombre del médico; fecha de emisión de la receta; fecha de vencimiento; número usado por la farmacia para identificar este medicamento para su renovación; instrucciones sobre cuándo y con qué frecuencia tomar este medicamento; nombre y concentración del medicamento; cantidad de renovaciones antes de determinada fecha; persona que recibe el medicamento. La etiqueta de receta que se muestra a modo de ejemplo corresponde a Jane Smith: cápsulas de amoxicilina de 500 mg. Tomar una cápsula por vía oral tres veces al día durante 10 días hasta terminar el tratamiento. No se permiten reposiciones sin autorización médica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0048__figure-caption__L91">
+        <source>Figure 13.1 Both OTC and prescription drugs require drug facts labels.</source>
+        <target>Figura 13.1 Tanto los medicamentos de venta libre como los recetados requieren prospectos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0049__h3__L95">
+        <source>Safely Storing and Disposing of OTC and Prescription Drugs</source>
+        <target>Guardar y desechar de manera segura los medicamentos recetados y de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0050__paragraph__L97">
+        <source>OTC and prescription drugs should be stored in a cool, dry place such as in a drawer or cabinet away from heat and moisture. Heat, air, light, and moisture may damage certain medicines. When exposed to heat and moisture, for example from the shower if kept in the bathroom, medicines can be damaged and lose their potency or break down and cause stomach irritation. Prescription and OTC drugs should always be kept in their original containers, so it is clear as to what they are. Some prescription medicines, such as insulin, must be kept in the refrigerator, so it is very important to read the information on how to properly store drugs to make sure they work as they are supposed to.</source>
+        <target>Los medicamentos de venta libre y recetados deben guardarse en un lugar fresco y seco, como en un cajón o gabinete, lejos del calor y la humedad. El calor, el aire, la luz y la humedad pueden dañar determinados medicamentos. Cuando están expuestos al calor y la humedad, por ejemplo de la ducha si se guardan en el baño, los medicamentos pueden dañarse y perder su potencia o descomponerse y causar irritación estomacal. Los medicamentos recetados y de venta libre siempre deben mantenerse en sus envases originales, para que sea claro qué son. Algunos medicamentos recetados, como la insulina, deben guardarse en el refrigerador, por lo que es muy importante leer la información sobre cómo guardar correctamente los medicamentos para asegurarse de que actúen de la manera esperada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0051__paragraph__L99">
+        <source>When OTC and prescription drugs expire or are no longer needed, they should be disposed of properly. Medicines should not be used after their expiration dates. The best ways to dispose of prescription and OTC drugs is to drop off medicines at a drug take-back site where the medicines are destroyed or at local pharmacies that will dispose of them for you. Depending on where you live, there may be a permanent drop off location, or it may be offered at different times during the year. Medicines can also be disposed of directly in your trash at home. To do this, you should scratch out with a permanent marker or take off the prescription label and then mix the medicine in a sealable plastic bag with an unappealing substance such as dirt, coffee grounds, or kitty litter before throwing it into the garbage. People often resort to flushing them down the toilet, but this may harm the water supply, so it&apos;s best to avoid disposal of this kind.</source>
+        <target>Cuando los medicamentos recetados y de venta libre vencen o ya no se necesitan, deben desecharse de manera adecuada. Los medicamentos no deben utilizarse después de su fecha de vencimiento. La mejor manera de desechar los medicamentos recetados y de venta libre es entregarlos en un lugar de devolución de medicamentos donde los mismos se destruyen o en las farmacias locales que los desecharán por ti. Según el lugar donde vivas, puede haber un lugar de entrega permanente o puede ofrecerse en diferentes momentos durante el año. Los medicamentos también se pueden desechar directamente en la basura de tu casa. Para hacer esto, debes rayar con un marcador indeleble o quitar la etiqueta de la receta y luego colocar el medicamento en una bolsa de plástico con cierre hermético y mezclarlo con una sustancia desagradable como tierra, posos de café o piedras sanitarias para gatos antes de tirarlo a la basura. Las personas a menudo los tiran por el inodoro, pero esto puede dañar el suministro de agua, por lo que es mejor evitar desecharlos de esta manera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0052__h2__L101">
+        <source>Potential Risks of Taking OTC and Prescription Drugs</source>
+        <target>Riesgos potenciales de tomar medicamentos recetados y de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0053__paragraph__L103">
+        <source>Although the benefits of taking an OTC or a prescription drug often outweigh the consequences, it is important to be aware of the following four main risks:</source>
+        <target>Aunque los beneficios de tomar un medicamento de venta libre o uno recetado a menudo superan las consecuencias, es importante que estés al tanto de los siguientes cuatro riesgos principales:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0054__list-item__L105">
+        <source>*Side effects.* Most side effects are unpleasant, and may include nausea, dizziness, diarrhea, dry mouth, skin irritations, and drowsiness. It is important that you read the labels of all drugs before taking them so you know the potential side effects.</source>
+        <target>*Efectos secundarios.* La mayoría de los efectos secundarios no son agradables, y pueden incluir náuseas, mareos, diarrea, sequedad en la boca, irritaciones de la piel y somnolencia. Es importante leer las etiquetas de todos los medicamentos antes de tomarlos para que conozcas los potenciales efectos secundarios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0055__list-item__L107">
+        <source>*Drug–drug interactions.* When two drugs are used together, it affects how your body processes them. When drugs interact, they sometimes make each drug stronger, which could create additional health problems; however, they also can cancel each other out and not work at all. Make sure you always tell your doctor all the medicines you are taking, including herbal supplements, vitamins, and minerals, because even these types of drugs can cause undesirable drug interactions.</source>
+        <target>*Interacciones medicamentosas.* Cuando se utilizan dos medicamentos juntos, la forma en la que el cuerpo los procesa se ve afectada. Cuando los medicamentos interactúan, a veces hacen que cada uno de ellos sea más fuerte, lo que puede ocasionar otros problemas de salud; sin embargo, también pueden cancelarse entre sí y no funcionar en absoluto. Asegúrate siempre de mencionarle a tu médico todos los medicamentos que tomes, incluidos suplementos herbales, vitaminas y minerales, porque incluso estos tipos de medicamentos pueden causar interacciones medicamentosas no deseadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0056__list-item__L109">
+        <source>*Drug–food interactions.* What you eat and drink can affect the ingredients in a drug and prevent it from working the way it should. If your drug should be taken on an empty stomach, you should typically take it an hour before or two hours after eating.</source>
+        <target>*Interacciones medicamento-alimento.* Lo que comes y lo que bebes puede afectar los ingredientes de un medicamento e impedir que funcione como debería. Si tu medicamento se debe tomar con el estómago vacío, por lo general deberías tomarlo una o dos horas después de las comidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0057__list-item__L111">
+        <source>*Allergic reactions.* Allergic reactions to medicines are fairly rare. Signs of an allergic reaction may include itching, hives, and breathing problems. Call your doctor or 911 right away if you think you are having an allergic reaction.</source>
+        <target>*Reacciones alérgicas.* Las reacciones alérgicas a los medicamentos son poco frecuentes. Los signos de una reacción alérgica pueden incluir picazón, urticaria y problemas respiratorios. Llama a tu médico o al 911 de inmediato si crees que tienes una reacción alérgica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0058__h2__L113">
+        <source>Abuse of OTC and Prescription Drugs</source>
+        <target>Abuso de medicamentos recetados y de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0059__paragraph__L115">
+        <source>Table 13.2 describes commonly abused OTC and prescription drugs. In the United States, prescription drugs are the fourth most commonly abused substance by teens, after alcohol, marijuana, and tobacco or vaping. Prescription drugs are categorized in the following ways:</source>
+        <target>La tabla 13.2 describe los medicamentos recetados y de venta libre de los cuales se abusa comúnmente. En los Estados Unidos, los medicamentos recetados son la cuarta sustancia de la que más abusan los adolescentes, después del alcohol, la marihuana y el tabaco o vapeo. Los medicamentos recetados se clasifican de las siguientes maneras:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0060__list-item__L117">
+        <source>Opioids, which are used primarily to relieve pain</source>
+        <target>Opioides, que se usan principalmente para aliviar el dolor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0061__list-item__L118">
+        <source>Depressants, which are mainly used to treat anxiety and sleep disorders</source>
+        <target>Depresores, que se utilizan principalmente para tratar los trastornos de ansiedad y del sueño</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0062__list-item__L119">
+        <source>Stimulants, which are largely used to treat ADHD</source>
+        <target>Estimulantes, que se utilizan sobre todo para tratar el TDAH</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0063__paragraph__L121">
+        <source>The use of prescription drugs, other than as prescribed, by teens is the fastest-growing drug problem in the United States, affecting teens&apos; mental and physical health. Teens abuse prescription drugs for a variety of reasons. Sometimes it is simply out of curiosity, especially when teens have easy access to prescription drugs from their home, family, or friends. Teens may abuse prescription drugs to feel better about themselves and their situations or to decrease physical and emotional pain. Other teens view using prescription drugs as a means to do better in school and sports.</source>
+        <target>El consumo de medicamentos recetados por parte de los adolescentes, de manera diferente a la indicada, es el problema de drogas de más rápido crecimiento en los Estados Unidos, y afecta la salud mental y física de este grupo de la población. Los adolescentes abusan de los medicamentos recetados por una variedad de razones. A veces es simplemente por curiosidad, en especial cuando los adolescentes tienen fácil acceso a los medicamentos recetados en su casa, a través de su familia o amigos. Puede que los adolescentes abusen de los medicamentos recetados para sentirse mejor consigo mismos y con su situación o para disminuir el dolor físico y emocional. Otros adolescentes ven el uso de medicamentos recetados como un medio para que les vaya mejor en la escuela y los deportes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0064__paragraph__L123">
+        <source>One in four teens reports having misused or abused a prescription drug at least once in their lifetime. Teens are abusing these medicines either by taking more than what is prescribed or by taking someone else&apos;s medicine. Teens may also use OTC and prescription drugs to be more alert or to relax after a stressful time over the next day or two. What they don&apos;t realize is that they can feel sluggish and tired after the effects of the drugs wear off. These feelings can sometimes trigger the cycle to use again because they want to get the good feeling back. Signs that may indicate abuse of an OTC or prescription drug may include changes in appearance, attitude, grades, or sleep; sudden anger outbursts; and lying or stealing.</source>
+        <target>Uno de cada cuatro adolescentes informa haber hecho uso indebido o haber abusado de un medicamento recetado al menos una vez en su vida. Los adolescentes abusan de estos medicamentos ya sea tomando más de lo recetado o tomando el medicamento de otra persona. Los adolescentes también usan los medicamentos recetados y de venta libre para estar más alertas o para relajarse después de un momento de estrés por uno o dos días. No se dan cuenta de que se pueden sentir lentos y cansados una vez que desaparecen los efectos del medicamento. A veces, estos sentimientos pueden desencadenar el ciclo de volver a tomar el medicamento porque quieren recuperar la buena sensación. Las señales que pueden indicar el abuso de un medicamento recetado o de venta libre pueden incluir cambios en el aspecto, la actitud, las calificaciones o el sueño; arrebatos repentinos de ira; y mentir o robar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0065__paragraph__L127">
+        <source>Reasons for abusing OTC and prescription drugs include the following:</source>
+        <target>Los motivos para abusar de los medicamentos recetados o de venta libre incluyen lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0066__list-item__L129">
+        <source>Prescription drugs can be easy to get from friends, family, and acquaintances.</source>
+        <target>Los medicamentos recetados pueden ser fáciles de conseguir por medio de amigos, familiares y conocidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0067__list-item__L130">
+        <source>Some drugs reduce appetite and are often used for weight loss.</source>
+        <target>Algunos medicamentos reducen el apetito y muchas veces se utilizan para perder peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0068__list-item__L131">
+        <source>Some drugs increase alertness and improve concentration.</source>
+        <target>Algunos medicamentos aumentan el estado de alerta y mejoran la concentración.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0069__list-item__L132">
+        <source>Some drugs can make people feel good or get high.</source>
+        <target>Algunos medicamentos pueden hacer que la persona se sienta bien o eufórica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0070__list-item__L133">
+        <source>Some drugs can help people relax.</source>
+        <target>Algunos medicamentos pueden ayudar a que la persona se relaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0071__image-alt__L136">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0072__figure-caption__L141">
+        <source>Table 13.2 Commonly Misused OTC and Prescription Drugs</source>
+        <target>Tabla 13.2 Medicamentos recetados y de venta libre frecuentemente mal utilizados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0073__table-cell__L143">
+        <source>Type of drug</source>
+        <target>Tipo de medicamento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0074__table-cell__L143">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0075__table-cell__L145">
+        <source>**Misused OTC drugs**</source>
+        <target>**Medicamentos de venta libre mal utilizados**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0076__table-cell__L146">
+        <source>Cough syrup</source>
+        <target>Jarabe para la tos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0077__table-cell__L146">
+        <source>Many OTC cough syrups contain dextromethorphan (DXM), which is a cough suppressant. DXM is either swallowed in its original form or mixed with soda for flavor; this is called Robotripping or skittling. Taking too much DXM can cause hallucinations or slow down brain function, particularly the part of the brain that controls breathing and heart function.</source>
+        <target>Muchos jarabes para la tos de venta libre contienen dextrometorfano (DXM), que es un antitusivo. El DXM se ingiere en su forma original o se mezcla con un refresco para darle sabor; esto se llama “Robotripping” o “skittling”. Ingerir mucho DXM puede causar alucinaciones o ralentizar la función cerebral, en particular la parte del cerebro que controla las funciones respiratoria y cardíaca.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0078__table-cell__L147">
+        <source>Cold medicine</source>
+        <target>Medicamento para el resfriado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0079__table-cell__L147">
+        <source>Pseudoephedrine is a stimulant in many cold medicines used to relieve nasal and sinus congestion from colds and allergies. A stimulant speeds up body systems, especially the brain and central nervous system. Taken in excess, it may cause hallucinations, an irregular heartbeat, shortness of breath, dizziness, or seizures.</source>
+        <target>La pseudoefedrina es un estimulante presente en muchos medicamentos para el resfriado que se utiliza para aliviar la congestión nasal y sinusal por resfríos y alergias. Un estimulante acelera los sistemas orgánicos, especialmente el cerebro y el sistema nervioso central. Si se toma en exceso, puede causar alucinaciones, un latido irregular del corazón, falta de aire, mareos o convulsiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0080__table-cell__L148">
+        <source>**Misused prescription drugs**</source>
+        <target>**Medicamentos recetados mal utilizados**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0081__table-cell__L149">
+        <source>Adderall and Ritalin</source>
+        <target>Adderall y Ritalin</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0082__table-cell__L149">
+        <source>These are stimulants often used to treat ADHD. Teens tend to use them, even if not prescribed to them, as so-called study drugs to feel more awake and alert. These drugs don&apos;t increase learning or thinking ability, and the effects last only for a short amount of time.</source>
+        <target>Estos son estimulantes que se utilizan a menudo para el tratamiento del TDAH. Los adolescentes tienden a usarlos, aún cuando no se los recetaron, a modo de “drogas para estudiar” para sentirse más despiertos y alertas. Estos medicamentos no aumentan la capacidad de aprendizaje o de razonamiento, y los efectos duran solo un corto periodo de tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0083__table-cell__L150">
+        <source>Vicodin and OxyContin</source>
+        <target>Vicodin y OxyContin</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0084__table-cell__L150">
+        <source>These opioids contain chemicals that relax the body and relieve pain, especially after severe injuries or surgeries. Opioids are a class of drugs found naturally in the opium poppy plant.</source>
+        <target>Estos opioides contienen sustancias químicas que relajan el cuerpo y alivian el dolor especialmente luego de lesiones graves o cirugías. Los opioides son una clase de drogas que se encuentran en forma natural en la planta de amapola o adormidera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0085__table-cell__L151">
+        <source>Xanax</source>
+        <target>Xanax</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0086__table-cell__L151">
+        <source>Benzodiazepine is a depressant in Xanax that works to calm or sedate a person. It is often used for treating anxiety and panic disorders. Xanax can slow or stop breathing if used with an opioid medication or alcohol.</source>
+        <target>La benzodiacepina es un depresor en el Xanax que funciona para calmar o sedar a una persona. A menudo se usa para tratar los trastornos de ansiedad y de pánico. El Xanax puede ralentizar o detener la respiración si se usa con un medicamento opioide o con alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0087__h3__L155">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0088__paragraph__L157">
+        <source>If you are using a prescription drug, make sure you use it only as directed and that you don&apos;t let anyone else use your medicine.</source>
+        <target>Si estás tomando un medicamento recetado, asegúrate de usarlo únicamente según las indicaciones y no dejes que nadie más lo tome.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0089__h2__L161">
+        <source>OTC Performance-Enhancing Drugs</source>
+        <target>Medicamentos de venta libre para mejorar el rendimiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0090__paragraph__L163">
+        <source>Performance-enhancing drugs are substances used to primarily improve athletic performance. The United States Drug Enforcement Administration (DEA) and athletic governing bodies consider some performance-enhancing drugs legal and others illicit. The two discussed here, caffeine and creatine, are currently legal to use.</source>
+        <target>Las drogas para mejorar el rendimiento son sustancias que se utilizan principalmente para mejorar el rendimiento deportivo. La Administración de Control de Drogas de los Estados Unidos (DEA, por sus siglas en inglés) y los órganos directivos deportivos consideran que algunas drogas para mejorar el rendimiento son legales y otras ilegales. Las dos que aquí discutimos, cafeína y creatina, actualmente son de uso legal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0091__h3__L165">
+        <source>Caffeine and Energy Drinks</source>
+        <target>Cafeína y bebidas energizantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0092__paragraph__L169">
+        <source>Caffeine is a stimulant most often found in coffee and energy drinks and may be used by athletes to speed up the central nervous system and increase heart rate and blood pressure. Stimulants can improve endurance, reduce fatigue, suppress appetite, and increase alertness and aggressiveness. Short-term side effects may include trouble sleeping and focusing, shakiness, headaches, and dizziness. Long-term side effects can include irritability, nervousness, and an irregular heart rate. Babies born to women who use caffeine while pregnant may have changes in sleep and movement patterns. While caffeine is not addictive, you can become dependent on it and experience withdrawal when you have less of it.</source>
+        <target>La cafeína es un estimulante que se encuentra con frecuencia en el café y en bebidas energizantes y los deportistas la pueden utilizar para acelerar el sistema nervioso central y aumentar la frecuencia cardíaca y la presión arterial. Los estimulantes pueden mejorar la resistencia, reducir la fatiga, quitar el apetito y aumentar el estado de alerta y agresividad. Los efectos secundarios a corto plazo pueden incluir problemas para dormir y de concentración, temblores, dolores de cabeza y mareos. Los efectos secundarios a largo plazo pueden incluir irritabilidad, nerviosismo y frecuencia cardíaca irregular. Los bebés que nacen de madres que consumen cafeína durante el embarazo pueden tener cambios en los patrones de sueño y movimiento. A pesar de que la cafeína no es adictiva, puedes volverte dependiente de ella y experimentar abstinencia cuando te falta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0093__image-alt__L172">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0094__figure-caption__L174">
+        <source>Caffeine is found in energy drinks and coffee, and while it’s not addictive, you can become dependent on it.</source>
+        <target>La cafeína se encuentra en las bebidas energizantes y el café; aunque no es adictiva, puedes volverte dependiente de ella.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0095__h3__L180">
+        <source>Creatine</source>
+        <target>Creatina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0096__paragraph__L184">
+        <source>Your body produces **creatine**, a substance found naturally in muscle cells that helps your muscles produce and release energy during heavy lifting, improves strength, and helps muscles recover more quickly. This may help athletes achieve bursts of speed and energy, especially in sprinting and weightlifting. Creatine is also available as an OTC nutritional supplement often used as a powder that is added to a liquid. Short-term side effects may include anxiety, weight gain, headache, and upset stomach. Caffeine use with creatine can increase the risk of the aforementioned side effects. Creatine is not physically addictive, but it may be psychologically addictive because you may think you *have* to use it if you see benefits in it.</source>
+        <target>Tu organismo produce **creatina**, una sustancia que se encuentra de manera natural en las células musculares que ayuda a los músculos a producir y liberar energía al levantar pesos, mejora la fuerza y ayuda a los músculos a recuperarse más rápido. Esto puede ayudar a los deportistas a alcanzar picos de velocidad y energía, en especial en carreras de velocidad y levantamiento de pesas. La creatina también está disponible como un suplemento nutricional de venta libre que a menudo se usa como un polvo que se agrega a un líquido. Los efectos secundarios a corto plazo pueden incluir ansiedad, aumento de peso, dolor de cabeza y malestar estomacal. El uso de cafeína con creatina puede aumentar el riesgo de los efectos secundarios antes mencionados. La creatina no es físicamente adictiva, pero puede serlo psicológicamente porque puedes pensar que *tienes que* usarla si ves beneficios en ella.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0097__image-alt__L187">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0098__figure-caption__L189">
+        <source>Creatine is an OTC nutritional supplement that can become psychologically addictive.</source>
+        <target>La creatina es un suplemento nutricional de venta libre que puede volverse psicológicamente adictivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0099__h3__L195">
+        <source>Diet Pills</source>
+        <target>Pastillas para adelgazar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0100__paragraph__L197">
+        <source>Diet pills often come with a large promise of significant weight loss. While diet pills may help with weight loss, they can also have health risks. The FDA does not review diet pills for safety and effectiveness before they are marketed. If the diet pill contains a new ingredient, manufacturers must notify the FDA about the ingredient prior to marketing the pill. Unfortunately, not all manufacturers follow this requirement.</source>
+        <target>Muchas veces las pastillas para adelgazar vienen con una gran promesa de pérdida significativa de peso. A pesar de que las pastillas para adelgazar pueden ayudar a perder peso, también pueden tener riesgos para la salud. La FDA no revisa la seguridad y eficacia de las pastillas para adelgazar antes de su comercialización. Si contienen un ingrediente nuevo, los fabricantes deben notificar a la FDA sobre el ingrediente antes de comercializar el producto. Lamentablemente, no todos los fabricantes cumplen con este requisito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0101__paragraph__L199">
+        <source>OTC diet pills are marketed to help you lose weight by increasing your metabolism. Metabolism is how your body converts what you eat and drink into energy your body needs to function. The primary ingredient of most diet pills is caffeine, but they may have other ingredients that may or may not be safe. Without FDA testing, there is no way to know if all the ingredients are safe. Over time, the FDA has banned many of the more popular ingredients in diet pills because of harmful side effects. Side effects include increased heart rate, high blood pressure, agitation, sleeplessness, kidney problems, and liver damage (see figure 13.2). Even with this information, if the manufacturer doesn&apos;t list those ingredients on the label, you have no way of knowing what is in the product.</source>
+        <target>Las pastillas para adelgazar de venta libre se comercializan para ayudar a perder peso mediante el aumento del metabolismo. El metabolismo es la forma en que tu cuerpo convierte lo que comes y bebes en la energía que necesita para funcionar. El ingrediente principal de la mayoría de las pastillas para adelgazar es la cafeína, pero pueden tener otros ingredientes que pueden o no ser seguros. Sin las pruebas de la FDA, no hay forma de saber si todos los ingredientes son seguros. Con el tiempo, la FDA prohibió muchos de los ingredientes más populares de las pastillas para adelgazar por tener efectos secundarios nocivos. Los efectos secundarios incluyen aumento de la frecuencia cardíaca, hipertensión arterial, agitación, insomnio, problemas renales y daño hepático (figura 13.2). Aún con esta información, si el fabricante no menciona los ingredientes en la etiqueta, no tienes manera de saber qué contiene el producto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0102__paragraph__L201">
+        <source>Taking more than the recommended dose, taking diet pills when you are at a normal weight or are underweight, and combining multiple weight loss pills and products are common ways diet pills are misused.</source>
+        <target>Tomar más que la dosis recomendada, tomar pastillas para adelgazar cuando se tiene un peso normal o por debajo del normal y combinar muchas pastillas y productos para bajar de peso son formas comunes de uso incorrecto de las pastillas para adelgazar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0103__image-alt__L205">
+        <source>Photograph of an assortment of pills, capsules, tablets, and supplements in various shapes, sizes, and colors arranged on a white surface, illustrating the variety of diet pill products.</source>
+        <target>Fotografía de una selección de pastillas, cápsulas, comprimidos y suplementos de diversas formas, tamaños y colores, dispuestos sobre una superficie blanca, que ilustra la variedad de productos de pastillas para adelgazar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0104__figure-caption__L207">
+        <source>Figure 13.2 Diet pills can have harmful side effects like increased heart rate, high blood pressure, agitation, sleeplessness, kidney problems, and liver damage.</source>
+        <target>Figura 13.2 Las pastillas para adelgazar pueden tener efectos secundarios dañinos como aumento de la frecuencia cardíaca, hipertensión arterial, agitación, insomnio, problemas renales y daño hepático.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0105__h3__L213">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0106__paragraph__L215">
+        <source>You have just heard that one of your classmates got arrested for selling her ADHD pills to some other students at school. The students were buying the pills to help them study for their finals. You read about students using Adderall to help them focus and stay awake in health class earlier in the year, but you didn&apos;t think it would ever happen at your school. Since your classmate&apos;s arrest, you&apos;ve begun hearing about other students also selling their prescription medications at school.</source>
+        <target>Acabas de enterarte de que una de tus compañeras de clase fue arrestada por vender sus pastillas de TDAH a otros alumnos de la escuela. Los alumnos le compraban las pastillas para poder estudiar para sus exámenes finales. A principios de año, en la clase de salud, leíste sobre estudiantes que usaban Adderall para ayudarse a concentrarse y mantenerse despiertos, pero no creíste que esto podía pasar alguna vez en tu escuela. Desde que arrestaron a tu compañera, te enteraste de que otros alumnos también vendían sus medicamentos recetados en la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0107__paragraph__L217">
+        <source>You want to do something to stop the selling of prescription drugs. You talk to a few of your friends and your teacher about what you could do to stop this from happening again. This is a problem that involves families, you realize, because the pills are coming from people&apos;s homes, therefore making this an issue you feel your community needs to know about.</source>
+        <target>Quieres hacer algo para detener la venta de medicamentos recetados. Hablas con algunos de tus amigos y tu docente sobre lo que podrías hacer para evitar que esto vuelva a suceder. Te das cuenta de que esto es un problema que involucra a las familias, porque las pastillas vienen de sus casas, de manera que es algo que tu comunidad necesita saber.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0108__paragraph__L219">
+        <source>You want to advocate for the students and their families to be aware of what is happening and to use prescription medicines properly. Use the Advocacy Skill Cue to complete the challenge.</source>
+        <target>Quieres hacer un trabajo de apoyo y promoción para que los alumnos y sus familiares estén al tanto de lo que está sucediendo y para que usen los medicamentos recetados de manera correcta. Utiliza los Pasos para la habilidad de apoyo y promoción para completar el desafío.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0109__h3__L225">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0110__paragraph__L227">
+        <source>This lesson focused on advocacy. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el apoyo y la promoción. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0111__paragraph__L231">
+        <source>Advertisements for all types of medicines are on television and the Internet. Choose two medicines for different illnesses or conditions you think might be helpful. Then answer the following questions about both medicines.</source>
+        <target>En televisión e Internet se encuentran anuncios de todo tipo de medicamentos. Elige dos medicamentos para diferentes enfermedades o afecciones que creas que podrían ser útiles. Luego responde las siguientes preguntas sobre ambos medicamentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0112__list-item__L233">
+        <source>What made you choose this medicine? For example, were you influenced by the packaging, by a commercial, or because a friend or family member uses it?</source>
+        <target>¿Qué te hizo elegir este medicamento? Por ejemplo, ¿influenció la presentación, un anuncio, o porque un amigo o familiar tuyo lo utiliza?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0113__list-item__L234">
+        <source>Thinking about your answer to question 1, is it a good reason to use this medicine? Explain why or why not.</source>
+        <target>Piensa en la respuesta a la pregunta 1, ¿es un buen motivo para utilizar este medicamento? Explica por qué o por qué no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0114__list-item__L235">
+        <source>Would you use this medicine? Why or why not?</source>
+        <target>Tomarías este medicamento? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0115__paragraph__L239">
+        <source>Your friend admits they have been taking their mom&apos;s diet pills and that they have a lot of energy, so they are working out every day, sometimes even twice a day. They offer you a handful of the diet pills and tell you to take them. You refuse, telling your friend you don&apos;t want to take the pills. Your friend doesn&apos;t back down and counters by saying the diet pills will help you lose weight faster. Use this scenario to practice your refusal skills with a classmate.</source>
+        <target>Tu amiga reconoce que ha estado tomando las pastillas para adelgazar de su madre y que tiene mucha energía, por lo que hace ejercicio todos los días, a veces incluso dos veces al día. Te ofrece un puñado de pastillas para adelgazar y te dice que las tomes. Te niegas y le dices a tu amiga que no quieres tomar las pastillas. Tu amiga no da el brazo a torcer e insiste diciendo que las pastillas para adelgazar te ayudarán a perder peso más rápido. Utiliza este escenario para practicar las habilidades de rechazo con un compañero de clase.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0116__h2__L245">
+        <source>Lesson Review: Over-the-Counter and Prescription Drugs</source>
+        <target>Revisión de la lección: Medicamentos recetados y de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0117__h3__L247">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0118__list-item__L249">
+        <source>OTC (nonprescription) and prescription (prescribed by a doctor) medicines can be used to maintain health or to treat health issues, ease symptoms, prevent or manage diseases, relieve pain, and treat multiple conditions; both are regulated by the FDA.</source>
+        <target>Los medicamentos de venta libre (sin receta) y los recetados (recetados por un médico) se pueden utilizar para mantener la salud o tratar problemas de salud, aliviar los síntomas, prevenir o manejar enfermedades, aliviar el dolor y tratar múltiples afecciones; ambos están regulados por la FDA.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0119__list-item__L250">
+        <source>A drug facts label tells you what the drug is used for and how to use it safely.</source>
+        <target>Un prospecto de un medicamento te dice para qué se utiliza el medicamento y cómo tomarlo de manera segura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0120__list-item__L251">
+        <source>The reasons why teen misuse and abuse of prescription drugs have become so prevalent in the United States are (1) prescription drugs are easily accessible, (2) teens may be curious about their effects, (3) teens use them to feel better about themselves and their situations or decrease physical and emotional pain, and (4) teens use them to improve their academics and sports.</source>
+        <target>Las razones por las que el uso indebido y el abuso de los medicamentos recetados por parte de los adolescentes se han vuelto tan frecuentes en los Estados Unidos son (1) se puede acceder fácilmente a los medicamentos recetados, (2) los adolescentes pueden sentir curiosidad acerca de sus efectos, (3) los adolescentes los usan para sentirse mejor consigo mismos y sus situaciones o disminuir el dolor físico y emocional y (4) los adolescentes los utilizan para mejorar en sus estudios y en los deportes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0121__list-item__L252">
+        <source>The energy and alertness teens can get from various OTC and prescription drugs cause teens to continue using them beyond what they&apos;re prescribed for because as the drugs wear off, teens want to get the good feeling back.</source>
+        <target>La energía y el estado de alerta que los adolescentes pueden obtener de varios medicamentos recetados y de venta libre hacen que continúen usándolos más allá de aquello para lo cual están indicados porque cuando desaparece el efecto de los medicamentos, los adolescentes quieren volver a sentirse bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0122__h3__L254">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0123__list-item__L256">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is considered both a science and a drug that is used to maintain health or to treat a health issue.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ se considera tanto una ciencia como un medicamento que se usa para mantener la salud o para tratar un problema de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0124__list-item__L257">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_, also known as OTC and nonprescription medicines, can be used by anyone.</source>
+        <target>Los/las \_\_\_\_\_\_\_\_\_\_\_\_\_\_, también conocidos como OTC y medicamentos sin receta, pueden ser utilizados por cualquier persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0125__list-item__L258">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ must be bought at a pharmacy and are prescribed by a doctor.</source>
+        <target>Los/las \_\_\_\_\_\_\_\_\_\_\_\_\__ se deben comprar en la farmacia y son recetados por un médico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0126__list-item__L259">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ can be a physiological or a psychological need for a substance.</source>
+        <target>Un/una \_\_\_\_\_\_\__ puede ser una necesidad fisiológica o psicológica de una sustancia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0127__list-item__L260">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the government agency that decides which drugs require a prescription and which may be sold over the counter.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es la agencia gubernamental que decide qué medicamentos requieren una receta y cuáles pueden ser de venta libre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0128__list-item__L261">
+        <source>Nausea and fatigue are possible \_\_\_\_\_\_\_\_\_\_\_\_\_\_ from using medicine to treat symptoms.</source>
+        <target>Las náuseas y la fatiga son posibles \_\_\_\_\_\_\_\_\_\_\_\_\__ por el uso de medicamentos para tratar los síntomas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0129__list-item__L262">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ tells you what the drug is used for and how to use it safely.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ dice para qué se utiliza el medicamento y cómo tomarlo de manera segura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0130__list-item__L263">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a substance found naturally in muscle cells that helps muscles produce and exert energy.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es una sustancia que se encuentra de manera natural en las células musculares y ayuda a los músculos a producir y ejercer energía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0131__h3__L265">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0132__paragraph__L267">
+        <source>Alex started taking a friend&apos;s prescription medication. Why might Alex be unlikely to tell their doctor or pharmacist about this?</source>
+        <target>Alex comenzó a tomar los medicamentos recetados de un amigo. ¿Por qué es poco probable que Alex le cuente esto a su médico o farmacéutico?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0133__h3__L269">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-1__0134__paragraph__L271">
+        <source>Talk to a family member about the OTC or prescription medicine they take and the dangers of misusing it. Ask the family member if they have ever asked their doctor or a pharmacist about whether it is safe to take it with other medicines.</source>
+        <target>Habla con un miembro de la familia sobre los medicamentos de venta libre o recetados que toma y los peligros de usarlos indebidamente. Pregúntale si alguna vez consultó con el médico o con un farmacéutico si es seguro tomarlo junto con otros medicamentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-1.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

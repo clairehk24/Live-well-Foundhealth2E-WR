@@ -1,0 +1,40 @@
+{
+  "lesson": "8.2",
+  "title": "Ansiedad y trastornos de ansiedad",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "ansiedad"
+      ]
+    },
+    {
+      "answers": [
+        "manejar"
+      ]
+    },
+    {
+      "answers": [
+        "medicación"
+      ],
+      "accepts": [
+        "medicamento",
+        "medicacion"
+      ]
+    },
+    {
+      "answers": [
+        "fobia"
+      ]
+    },
+    {
+      "answers": [
+        "social"
+      ]
+    },
+    {
+      "answers": [
+        "Gratitud"
+      ]
+    }
+  ]
+}

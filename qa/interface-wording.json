@@ -1,0 +1,543 @@
+{
+  "scope": "Interface only. Editorial titles, questions, vocabulary, definitions, answer keys and alternatives are covered by wording-audit.json. Dynamic text uses named placeholders.",
+  "newStringPolicy": "No Spanish control equivalent found in the Foundations templates/locale utilities. New hub descriptions, navigation and accessibility/audio labels retain the reviewed Spanish WR implementation wording. They are new Foundations interface text, not authorized editorial changes.",
+  "localizationInspected": "Foundations locale-utils.mjs and localization/xliff/es: 91 lesson/editorial XLIFF files, not an interface bundle. Markdown/TOC/glossary remain canonical; XLIFF was not reimported.",
+  "reusedFoundationsInterface": [
+    {
+      "text": "Capítulo {number}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:1119 (exact label; number from TOC)"
+      ]
+    },
+    {
+      "text": "Completa cada espacio en blanco y luego presiona",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:414"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:14"
+      ]
+    },
+    {
+      "text": "Comprobar respuestas",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:414",
+        "scripts/build-resource-hub.mjs:421",
+        "scripts/build-resource-hub.mjs:465"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/components.jsx:636",
+        "source-reference/prototype/directionA.jsx:29"
+      ]
+    },
+    {
+      "text": "EN",
+      "usedAt": [
+        "site/resource-hub.js:200"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/components.jsx:443",
+        "source-reference/prototype/directionA.jsx:36"
+      ]
+    },
+    {
+      "text": "ES",
+      "usedAt": [
+        "site/resource-hub.js:201"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/components.jsx:4",
+        "source-reference/prototype/directionA.jsx:4",
+        "source-reference/scripts/locale-utils.mjs:24"
+      ]
+    },
+    {
+      "text": "Lección {number}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:10 (exact label; number from TOC)"
+      ]
+    },
+    {
+      "text": "Mostrar todo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:422",
+        "scripts/build-resource-hub.mjs:466"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/components.jsx:637",
+        "source-reference/prototype/directionA.jsx:1077"
+      ]
+    },
+    {
+      "text": "No has ingresado una respuesta",
+      "usedAt": [
+        "site/resource-hub.js:278",
+        "site/resource-hub.js:373"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:974"
+      ]
+    },
+    {
+      "text": "No se califica automáticamente.",
+      "usedAt": [
+        "site/resource-hub.js:269",
+        "site/resource-hub.js:314",
+        "site/resource-hub.js:363",
+        "site/resource-hub.js:401"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:971"
+      ]
+    },
+    {
+      "text": "Pregunta {number}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:956 (exact label; number from TOC)"
+      ]
+    },
+    {
+      "text": "RESPUESTA CORRECTA: {key}. {choice}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:968 (label and answer template)"
+      ]
+    },
+    {
+      "text": "Restablecer",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:423",
+        "scripts/build-resource-hub.mjs:467"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/components.jsx:638",
+        "source-reference/prototype/directionA.jsx:1078"
+      ]
+    },
+    {
+      "text": "Revisión de conceptos y vocabulario",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:376"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:13"
+      ]
+    },
+    {
+      "text": "Revisión del capítulo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:337"
+      ],
+      "FoundationsSource": [
+        "content/es/toc.json:chapter review titles (exact recurring suffix)"
+      ]
+    },
+    {
+      "text": "Se muestran las respuestas correctas.",
+      "usedAt": [
+        "site/resource-hub.js:314",
+        "site/resource-hub.js:316",
+        "site/resource-hub.js:404"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:952"
+      ]
+    },
+    {
+      "text": "Toca una tarjeta para abrirla",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:367"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:23"
+      ]
+    },
+    {
+      "text": "Término · toca para abrir",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:403"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/components.jsx:316"
+      ]
+    },
+    {
+      "text": "Términos a aprender",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:365",
+        "scripts/build-resource-hub.mjs:366"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:22"
+      ]
+    },
+    {
+      "text": "Unidad {roman}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:1116 (exact label; number from TOC)"
+      ]
+    },
+    {
+      "text": "{correctCount} de {gradableCount} correctas. {answeredCount} de {totalCount} preguntas respondidas.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/directionA.jsx:947"
+      ]
+    },
+    {
+      "text": "{count} de {total} correctas.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ],
+      "FoundationsSource": [
+        "source-reference/prototype/components.jsx:641 (same template with variable names mapped)"
+      ]
+    }
+  ],
+  "newFoundationsInterface": [
+    {
+      "text": "Abrir la página de un capítulo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:285"
+      ]
+    },
+    {
+      "text": "Abrir tarjeta de vocabulario: {word}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "Audio no disponible: {word}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "Cada página de capítulo incluye su video introductorio, listo para reproducir.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:263"
+      ]
+    },
+    {
+      "text": "Cantidad de recursos",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:515"
+      ]
+    },
+    {
+      "text": "Cerrar diálogo",
+      "usedAt": [
+        "site/resource-hub.js:203"
+      ]
+    },
+    {
+      "text": "Completa los espacios en blanco y comprueba tus respuestas, muéstralas o vuelve a empezar.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:273"
+      ]
+    },
+    {
+      "text": "Contenido",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:259"
+      ]
+    },
+    {
+      "text": "Descripción general",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:524"
+      ]
+    },
+    {
+      "text": "Detener",
+      "usedAt": [
+        "site/resource-hub.js:167"
+      ]
+    },
+    {
+      "text": "ESC para cerrar · ← → para navegar",
+      "usedAt": [
+        "site/resource-hub.js:213"
+      ]
+    },
+    {
+      "text": "Elige un capítulo para ver el video introductorio, el vocabulario de las lecciones y las actividades de repaso de las lecciones y del capítulo.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:255"
+      ]
+    },
+    {
+      "text": "Espacio {blank} de la pregunta {question}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "Español",
+      "usedAt": [
+        "site/resource-hub.js:201"
+      ]
+    },
+    {
+      "text": "Esta página reúne el video introductorio, las tarjetas de vocabulario y los repasos de las lecciones y del capítulo.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:320"
+      ]
+    },
+    {
+      "text": "Idioma",
+      "usedAt": [
+        "site/resource-hub.js:199"
+      ]
+    },
+    {
+      "text": "Idioma de {word}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "Inglés",
+      "usedAt": [
+        "site/resource-hub.js:200"
+      ]
+    },
+    {
+      "text": "Inicio",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:522"
+      ]
+    },
+    {
+      "text": "Las preguntas de opción múltiple del repaso del capítulo incluyen comentarios y un puntaje.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:278"
+      ]
+    },
+    {
+      "text": "Las tarjetas de vocabulario muestran definiciones y permiten cambiar de idioma y reproducir el audio.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:268"
+      ]
+    },
+    {
+      "text": "Navegación del sitio",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:561"
+      ]
+    },
+    {
+      "text": "Navegación por capítulos",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:519"
+      ]
+    },
+    {
+      "text": "No disponible",
+      "usedAt": [
+        "site/resource-hub.js:123",
+        "site/resource-hub.js:209"
+      ]
+    },
+    {
+      "text": "No hay un video introductorio disponible para este capítulo.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:574"
+      ]
+    },
+    {
+      "text": "No se encontraron preguntas de repaso para esta lección.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:410"
+      ]
+    },
+    {
+      "text": "No se encontraron preguntas de repaso para este capítulo.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:456"
+      ]
+    },
+    {
+      "text": "No se encontraron términos para esta lección.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:351"
+      ]
+    },
+    {
+      "text": "No se pudo reproducir el audio. Inténtalo de nuevo.",
+      "usedAt": [
+        "site/resource-hub.js:92"
+      ]
+    },
+    {
+      "text": "Recursos de estudio por capítulo en un solo lugar accesible.",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:254"
+      ]
+    },
+    {
+      "text": "Recursos de las lecciones",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:331"
+      ]
+    },
+    {
+      "text": "Reproducir",
+      "usedAt": [
+        "site/resource-hub.js:123",
+        "site/resource-hub.js:161",
+        "site/resource-hub.js:85",
+        "site/resource-hub.js:95"
+      ]
+    },
+    {
+      "text": "Reproducir audio: {word}",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "Revisiones de capítulo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:276"
+      ]
+    },
+    {
+      "text": "Revisiones de la lección",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:271"
+      ]
+    },
+    {
+      "text": "Saltar al contenido principal",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:559"
+      ]
+    },
+    {
+      "text": "Selecciona un capítulo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:284"
+      ]
+    },
+    {
+      "text": "Siguiente →",
+      "usedAt": [
+        "site/resource-hub.js:214"
+      ]
+    },
+    {
+      "text": "Subtítulos",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:579"
+      ]
+    },
+    {
+      "text": "Transcripción",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:578"
+      ]
+    },
+    {
+      "text": "Ver capítulo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:303"
+      ]
+    },
+    {
+      "text": "Video introductorio del capítulo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:325"
+      ]
+    },
+    {
+      "text": "Videos introductorios de capítulo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:261"
+      ]
+    },
+    {
+      "text": "Vive bien: Fundamentos de la salud en la escuela preparatoria 2E — Recurso web en español",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:253"
+      ]
+    },
+    {
+      "text": "Vocabulario de las lecciones",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:266"
+      ]
+    },
+    {
+      "text": "capítulos",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:516"
+      ]
+    },
+    {
+      "text": "lecciones",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs:517"
+      ]
+    },
+    {
+      "text": "{count} conjuntos de vocabulario",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "{count} lecciones",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "{count} revisiones de capítulo",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "{count} revisiones de lección",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "{count} términos de vocabulario",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "{count} videos",
+      "usedAt": [
+        "scripts/build-resource-hub.mjs / site/resource-hub.js dynamic template"
+      ]
+    },
+    {
+      "text": "← Anterior",
+      "usedAt": [
+        "site/resource-hub.js:212"
+      ]
+    }
+  ]
+}

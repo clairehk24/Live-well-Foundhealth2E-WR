@@ -1,0 +1,835 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-7-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-7-2__0001__h1__L7">
+        <source>LESSON 7.2: Building Self-Awareness</source>
+        <target>LECCIÓN 7.2: Desarrollar conciencia de sí mismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0004__list-item__L15">
+        <source>identity</source>
+        <target>identidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0005__list-item__L16">
+        <source>self-awareness</source>
+        <target>conciencia de sí mismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0006__list-item__L17">
+        <source>self-confidence</source>
+        <target>autoconfianza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0007__list-item__L18">
+        <source>self-esteem</source>
+        <target>autoestima</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0008__list-item__L19">
+        <source>self-image</source>
+        <target>autoimagen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0009__h3__L21">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0010__paragraph__L23">
+        <source>You are unique and unlike any other person on the planet. Your experiences in life and the successes you have depend on how accurately and well you know yourself and how you feel about who you are. Developing self-awareness and self-esteem will help you be the best version of yourself that you can be.</source>
+        <target>Eres único y diferente a cualquier otra persona del planeta. Tus experiencias en la vida y los éxitos que tengas dependen de lo bien que te conozcas a ti mismo y de cómo te sientas sobre quién eres. Desarrollar la conciencia de sí mismo y la autoestima te ayudará a ser la mejor versión de ti mismo que puedas ser.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0011__h3__L25">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0012__list-item__L27">
+        <source>Explain what *identity* means and describe ways in which it varies.</source>
+        <target>Explicar el significado de *identidad* y describir formas en que varía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0013__list-item__L28">
+        <source>Compare and contrast self-image and self-esteem.</source>
+        <target>Comparar y contrastar la autoimagen y la autoestima.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0014__list-item__L29">
+        <source>Explain how self-esteem can influence health.</source>
+        <target>Explicar cómo la autoestima puede influir en la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0015__list-item__L30">
+        <source>Demonstrate how self-esteem can influence decision making.</source>
+        <target>Demostrar cómo la autoestima puede influir en la toma de decisiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0016__h3__L32">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0017__paragraph__L34">
+        <source>Skill-Building Challenge: Decision Making (Responsible Decision Making)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0018__h3__L36">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0019__paragraph__L38">
+        <source>What makes you unique and different from other people?</source>
+        <target>¿Qué te hace único y diferente de otras personas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0020__h3__L40">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0021__paragraph__L42">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0022__h2__L46">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0023__paragraph__L50">
+        <source>**Marianna** didn&apos;t feel like she was good at much, especially math and science. Every time she had a math assignment or had to do a science lab, she didn&apos;t do very well. Marianna started to think about what she was good at — softball and running. She also knew she was comfortable being in front of a group. As Marianna focused on her strengths, she began thinking of herself as an athlete and leader. Knowing who she was and what she was good at boosted her confidence. She stopped worrying about the fact that she wasn&apos;t good at some subjects in school. What makes Marianna a good role model for others?</source>
+        <target>Marianna no sentía que fuera buena en muchas cosas, especialmente en matemáticas y ciencias. Cada vez que tenía una tarea de matemáticas o tenía que hacer un laboratorio de ciencias, no le iba muy bien. Marianna empezó a pensar sobre en qué era buena: el sóftbol y las carreras. También sabía que se sentía cómoda al frente de un grupo. Mientras Marianna se concentraba en sus fortalezas, empezó a pensar en sí misma como una deportista y una líder. Saber quién era y en qué era buena aumentó su seguridad. Dejó de preocuparse por el hecho de que no era buena en algunas materias de la escuela. ¿Qué hace que Marianna sea un buen modelo a seguir para los demás?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0024__h2__L54">
+        <source>Your Identity</source>
+        <target>Tu identidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0025__paragraph__L56">
+        <source>You are unique and have your own identity. No one else has the exact same combination of qualities as you. Figure 7.6 highlights what makes up **identity**, or who you are. Identity includes your physical characteristics (e.g., eye and hair color, height), personality characteristics (e.g., sense of humor, thoughtfulness), and biographical characteristics (abilities, interests). Your biography is the description of your life: where you go to school, where you were born, how many siblings you have, who your parents are, where you live, and so on. All these things come together to make you one of a kind.</source>
+        <target>Eres único y tienes tu propia identidad. Nadie más tiene exactamente la misma combinación de cualidades que tú. La figura 7.6 señala qué constituye la **identidad**, o quien eres. La identidad incluye tus características físicas (p. ej., color de ojos y cabello, altura), características de personalidad (p. ej., sentido del humor, consideración) y características biográficas (capacidades, intereses). Tu biografía es la descripción de tu vida: dónde vas a la escuela, dónde naciste, cuántos hermanos tienes, quiénes son tus padres, dónde vives, etc. Todas estas cosas se unen para hacerte único en tu clase.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0026__image-alt__L60">
+        <source>Radial diagram showing three overlapping categories that make up identity. Physical characteristics — eye color, hair color, features, weight, height, race, gender. Biography — religion, birthplace, experiences, family details, socio-economic status, education. Personality — curiosity, work ethic, sociability, trustworthiness, impulsiveness. Lines radiate outward from the center, with labeled dots marking each attribute.</source>
+        <target>Diagrama radial que muestra tres categorías superpuestas que conforman la identidad. Características físicas: color de ojos, color de cabello, rasgos, peso, altura, raza, género. Biografía: religión, lugar de nacimiento, experiencias, detalles familiares, situación socioeconómica, educación. Personalidad: curiosidad, ética del trabajo, sociabilidad, confiabilidad, impulsividad. Desde el centro parten líneas que irradian hacia afuera, con puntos etiquetados que marcan cada atributo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0027__figure-caption__L62">
+        <source>Figure 7.6 Your identity is what makes you unique.</source>
+        <target>Figura 7.6 Tu identidad es lo que te hace único.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0028__h2__L66">
+        <source>Self-Awareness</source>
+        <target>Conciencia de sí mismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0029__paragraph__L68">
+        <source>Do you know what makes you special and different from other people? Can you identify your strengths and weaknesses? Do you know what things make you uncomfortable? What things motivate and inspire you? All of these questions relate to your **self-awareness** — having a clear sense of your personality, including your strengths, weaknesses, thoughts, beliefs, motivations, and emotions. Having self-awareness allows you to understand how other people see you, and that understanding enables you to respond to others effectively and appropriately.</source>
+        <target>¿Sabes qué te hace especial y diferente de otras personas? ¿Puedes identificar tus fortalezas y debilidades? ¿Sabes qué cosas te incomodan? ¿Qué cosas te motivan e inspiran? Todas estas preguntas están relacionadas con tu **conciencia de sí mismo** que significa tener un sentido claro de tu personalidad, incluidas tus fortalezas, debilidades, pensamientos, creencias, motivaciones y emociones. Tener conciencia de sí mismo te permite comprender cómo te ven otras personas y esa comprensión te habilita a responder a los demás de manera efectiva y apropiada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0030__h2__L70">
+        <source>Self-Image</source>
+        <target>Autoimagen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0031__paragraph__L72">
+        <source>In modern society, we use a lot of different words that start with *self* to describe how people think or feel about who they are and that contribute to self-awareness (see figure 7.7). **Self-image** is what you think about yourself and is influenced by what you think others think of you. You may think you are smart, or nerdy, or funny, in part because you think others think these things.</source>
+        <target>En la sociedad moderna usamos muchas palabras diferentes que comienzan con *auto* para describir cómo piensan o sienten las personas acerca de quiénes son y que contribuyen a la conciencia de sí mismo (figura 7.7). La **autoimagen** es lo que piensas de ti mismo y está influenciada por lo que crees que los demás piensan de ti. Puedes pensar que eres inteligente, o un cerebrito, o gracioso, en parte porque crees que los demás piensan estas cosas sobre ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0032__image-alt__L76">
+        <source>Three-panel illustrated diagram showing three self-related concepts as silhouetted figures against colored backgrounds. Left panel (teal) — Self-image: What you think about yourself. Center panel (gold) — Self-esteem: How much you like, admire, and value yourself. Right panel (purple) — Self-confidence: The trust you have in yourself to manage challenges, opportunities, and difficult situations.</source>
+        <target>Diagrama ilustrado de tres paneles que muestra tres conceptos relacionados con el yo, representados por silueta sobre fondos de distintos colores. Panel izquierdo (color verde azulado): autoimagen: Qué piensas de ti mismo. Panel central (color dorado): autoestima: Cuánto te gustas, te admiras y te valoras. Panel derecho (color púrpura): autoconfianza: La confianza que tienes en ti mismo para manejar desafíos, oportunidades y situaciones difíciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0033__figure-caption__L78">
+        <source>Figure 7.7 Words that start with *self* describe how we feel about ourselves and are a part of our overall self-awareness.</source>
+        <target>Figura 7.7 Las palabras que comienzan con *auto* describen cómo nos sentimos acerca de nosotros mismos y forman parte de nuestra autoconciencia general.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0034__paragraph__L82">
+        <source>Body image is a big part of a teenager&apos;s and young adult&apos;s self-image. Your body image comes from the thoughts, feelings, and behaviors you have about your body weight, shape, size, and appearance. Unfortunately, it is common for people of all ages and appearances to struggle with their own body image. American society places high value on appearance, and we often compare ourselves to unrealistic images in the media. The teenage years are particularly challenging to your body image because of how your body is growing and changing and the pressures you feel to fit in.</source>
+        <target>La imagen corporal es una parte importante de la autoimagen de un adolescente y un adulto joven. Tu imagen corporal proviene de los pensamientos, sentimientos y comportamientos que tienes sobre el peso, la forma, el tamaño y la apariencia de tu cuerpo. Desafortunadamente, es común que personas de todas las edades y apariencias luchen con su propia imagen corporal. La sociedad estadounidense valora mucho la apariencia y a menudo nos comparamos con imágenes poco realistas en los medios de comunicación. Los años de la adolescencia son particularmente difíciles para tu imagen corporal debido a cómo tu cuerpo está creciendo y cambiando y las presiones que sientes para encajar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0035__h3__L86">
+        <source>Who Am I?</source>
+        <target>¿Quién soy?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0036__list-item__L88">
+        <source>What are my strengths?</source>
+        <target>¿Cuáles son mis fortalezas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0037__list-item__L89">
+        <source>What are my weaknesses?</source>
+        <target>¿Cuáles son mis debilidades?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0038__list-item__L90">
+        <source>What gives me energy?</source>
+        <target>¿Qué me da energía?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0039__list-item__L91">
+        <source>What causes me to feel stressed? Angry? Happy? Anxious?</source>
+        <target>¿Qué me hace sentir estresado? ¿Enojado? ¿Feliz? ¿Ansioso?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0040__list-item__L92">
+        <source>What motivates me to do better?</source>
+        <target>¿Qué me motiva a mejorar?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0041__list-item__L93">
+        <source>What do I love doing with my free time?</source>
+        <target>¿Qué me encanta hacer con mi tiempo libre?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0042__list-item__L94">
+        <source>What kind of friend am I?</source>
+        <target>¿Qué tipo de amigo soy?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0043__list-item__L95">
+        <source>How do I respond to feedback or criticism?</source>
+        <target>¿Cómo respondo a los comentarios o críticas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0044__list-item__L96">
+        <source>What do I do when I fail at or fall short of something?</source>
+        <target>¿Qué hago cuando fracaso o no cumplo con lo esperado?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0045__list-item__L97">
+        <source>When do I feel disappointed in myself?</source>
+        <target>¿Cuándo me siento decepcionado de mí mismo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0046__list-item__L98">
+        <source>When do I feel proud of myself?</source>
+        <target>¿Cuándo me siento orgulloso de mí mismo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0047__image-alt__L101">
+        <source>Decorative.</source>
+        <target>Decorativo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0048__h2__L106">
+        <source>Self-Esteem</source>
+        <target>Autoestima</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0049__paragraph__L108">
+        <source>Different from self-image, **self-esteem** is a measure of how much you like, admire, and value yourself without regard of other people&apos;s opinions (see figure 7.8). It is possible to value and like yourself even if you think others don&apos;t like you, but it is hard. Most people want to be liked and respected by others, and changes to our social standing, relationships, and sense of belonging can result in positively or adversely affecting our self-esteem. Some people try so hard to be liked by others that they actually behave in ways that are inauthentic to who they really are. When this happens, the person could have a strong self-image because they think others like who they are pretending to be. At the same time, however, the person has low self-esteem because they no longer like themselves. This is also why well-liked and popular people can still suffer from low self-esteem.</source>
+        <target>A diferencia de la autoimagen, la **autoestima** es la medida en que te agradas, te admiras y te valoras a ti mismo, sin tener en cuenta las opiniones de los demás (figura 7.8). Es posible valorarte y agradarte a ti mismo incluso si crees que no les agradas a los demás, pero es difícil. La mayoría de las personas quieren ser apreciadas y respetadas por los demás, y los cambios en nuestra posición social, relaciones y sentido de pertenencia pueden afectar positiva o negativamente nuestra autoestima. Algunas personas se esfuerzan tanto en agradar a los demás que en realidad se comportan de maneras que no son auténticas con respecto a quienes realmente son. Cuando esto ocurre, la persona tendrá una autoimagen sólida porque considera que a los demás les gusta quien finge ser. Sin embargo, al mismo tiempo la persona tiene baja autoestima porque ya no se gusta a sí misma. Es por ello que incluso las personas muy apreciadas y populares pueden sufrir de baja autoestima.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0050__image-alt__L112">
+        <source>Photograph of a chalkboard with the word &quot;impossible&quot; written on it. A hand holding an eraser is in the process of erasing the letters &quot;im&quot; from the left side, leaving the word &quot;possible&quot; visible.</source>
+        <target>Fotografía de una pizarra con la palabra imposible escrita. Una mano que sostiene un borrador está borrando las letras &quot;im&quot; del lado izquierdo, dejando visible la palabra &quot;posible&quot;.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0051__figure-caption__L114">
+        <source>Figure 7.8 Self-esteem comes from being yourself and believing in yourself.</source>
+        <target>Figura 7.8 La autoestima proviene de ser uno mismo y creer en uno mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0052__paragraph__L118">
+        <source>Self-esteem and physical health have a strong relationship (see figure 7.9). People with high self-esteem tend to take care of themselves by eating well, exercising, and being good to themselves and others. The bottom line is this: When you think you matter and have value, you are more likely to want to stay healthy. On the other hand, low self-esteem can lead to a variety of negative health outcomes.</source>
+        <target>La autoestima y la salud física están fuertemente relacionadas (figura 7.9). Las personas con alta autoestima tienden a cuidarse comiendo bien, haciendo ejercicio y siendo buenas con ellas mismas y con los demás. La conclusión es la siguiente: cuando crees que eres importante y que vales, es más probable que desees mantenerte saludable. Por otro lado, la baja autoestima puede conducir a una variedad de resultados negativos para la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0053__image-alt__L122">
+        <source>Two-sided mountain diagram illustrating the health effects of self-esteem. On the upward slope labeled High self-esteem, figures climb toward the summit with positive health behaviors listed: Exercise, Healthy eating habits, Positive attitude and resilience, Setting and achieving goals, Maintaining healthy relationships. On the downward slope labeled Low self-esteem, figures descend with negative health outcomes listed: High blood pressure, Sleep problems like insomnia, Eating disorders, Self-harm behaviors like cutting, Depression and suicide risk.</source>
+        <target>Diagrama de montaña de dos lados que ilustra los efectos de la autoestima en la salud. En la pendiente ascendente etiquetada como Alta autoestima, las figuras ascienden hacia la cima con comportamientos saludables citados: Ejercicio, hábitos de alimentación saludable, actitud positiva y resiliencia, establecer y alcanzar metas, mantener relaciones saludables. En la pendiente descendente etiquetada como Baja autoestima, las figuras descienden con resultados negativos para la salud citados: Alta presión arterial, problemas para dormir como insomnio, trastornos alimentarios, conductas de autolesión como cortarse, depresión y riesgo de suicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0054__figure-caption__L124">
+        <source>Figure 7.9 High self-esteem is associated with healthy behaviors, and low self-esteem negatively affects health and wellness.</source>
+        <target>Figura 7.9 La autoestima alta se asocia con comportamientos saludables y la autoestima baja afecta negativamente la salud y el bienestar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0055__h2__L128">
+        <source>Self-Confidence</source>
+        <target>Autoconfianza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0056__paragraph__L132">
+        <source>Having **self-confidence** does not mean that you think you are better than anyone else. It means that you trust yourself to manage challenges, seize opportunities, and deal with difficult situations. If you successfully complete a project at school, your confidence around academic work will probably go up. If you overcome a fear of talking in front of others when you give a presentation in class, your confidence in public speaking will be boosted.</source>
+        <target>Tener **autoconfianza** no significa que crees que eres mejor que los demás. Significa que confías en ti mismo para manejar los desafíos, aprovechar las oportunidades y lidiar con situaciones difíciles. Si completas con éxito un proyecto en la escuela, probablemente aumentarás tu confianza en el trabajo académico. Si superas el miedo a hablar frente a otros cuando realizas una presentación en clase, aumentarás tu confianza para hablar en público.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0057__image-alt__L135">
+        <source>Decorative.</source>
+        <target>Decorativo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0058__paragraph__L140">
+        <source>Being successful at tasks helps us improve our confidence. Confidence also helps us tackle more challenging tasks. In this way, we learn to trust our ability to overcome challenges — we become more confident. Confidence is also specific to each task. A person can have a lot of confidence in some area of life, like science class, soccer, and artistic expression, but they also can have low confidence in other areas, like social skills, writing, and swimming.</source>
+        <target>Tener éxito en las tareas nos ayuda a mejorar nuestra confianza. La confianza también nos ayuda a abordar tareas más desafiantes. De esta manera, aprendemos a confiar en nuestra capacidad para superar los desafíos y así nos volvemos más seguros. La confianza también es específica de cada tarea. Una persona puede tener mucha confianza en algunas áreas de la vida, como la clase de ciencias, el fútbol y la expresión artística, pero también puede tener poca confianza en otras áreas, como las habilidades sociales, la escritura y la natación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0059__paragraph__L142">
+        <source>You can improve both your self-esteem and your self-confidence. Many of the same strategies work for both. Use the following strategies to help boost your self-esteem and self-confidence.</source>
+        <target>Puedes mejorar tanto tu autoestima como tu autoconfianza. Muchas de las mismas estrategias funcionan para ambas. Usa las siguientes estrategias para ayudar a aumentar tu autoestima y autoconfianza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0060__h3__L144">
+        <source>Boosting Your Self-Esteem and Your Self-Confidence</source>
+        <target>Aumentar tu autoestima y tu autoconfianza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0061__paragraph__L146">
+        <source>**Learn your strengths and weaknesses.** Keep a list of the things you do well and the things you struggle with. Ask someone you trust to make a list of your strengths and weaknesses too. Compare the list to see how similar they are. Having accurate self-awareness will help you challenge yourself in meaningful ways that help you grow.</source>
+        <target>**Conoce tus fortalezas y debilidades.** Mantén una lista de las cosas que haces bien y las cosas con las que tienes dificultades. Pídele a alguien en quien confíes que también haga una lista de tus fortalezas y debilidades. Compara las listas para ver qué tan similares son. Tener una conciencia de sí mismo precisa te ayudará a desafiarte a ti mismo de maneras significativas que te ayudarán a crecer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0062__paragraph__L148">
+        <source>**Be kind to yourself.** We often treat ourselves much worse than we would ever imagine treating someone else. If you are being critical of yourself, ask yourself how you would talk to a friend in the same situation. Chances are you say more hurtful criticisms to yourself than you do to your friends. Treat yourself like you are your own best friend.</source>
+        <target>**Sé amable contigo mismo.** A menudo nos tratamos mucho peor de lo que nos imaginaríamos tratar a otra persona. Si eres crítico contigo mismo, pregúntate cómo hablarías con un amigo en la misma situación. Lo más probable es que te hagas críticas más hirientes a ti mismo que a tus amigos. Trátate como si fueras tu propio mejor amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0063__paragraph__L150">
+        <source>**Grow from your mistakes.** Mistakes can result from taking risks and challenging ourselves to do something for the first time or to do something better than ever before. You grow from making positive mistakes — they are worth making.</source>
+        <target>**Crece a partir de tus errores.** Los errores pueden ocurrir porque nos arriesgamos y nos desafiamos a hacer algo por primera vez o hacer algo mejor que nunca. Se crece a partir de los errores positivos; vale la pena cometerlos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0064__paragraph__L152">
+        <source>**Know when to ask for help.** Asking for help is not a sign of weakness; instead, it shows you have self-awareness. When we aren&apos;t able to handle something on our own and we don&apos;t get help from others, we are more likely to fail or experience a negative outcome. Self-confident people are quick to get help when they need it.</source>
+        <target>**Debes saber cuándo pedir ayuda.** Pedir ayuda no es una señal de debilidad; por el contrario, demuestra que tienes conciencia de sí mismo. Cuando no somos capaces de manejar algo por nuestra cuenta y no recibimos ayuda de otros, es más probable que fracasemos o experimentemos un resultado negativo. Las personas seguras de sí mismas buscan ayuda rápidamente cuando la necesitan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0065__h3__L156">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0066__paragraph__L158">
+        <source>The next time you feel like you aren&apos;t able to do something, or you failed at something, try adding the word *yet* to your self-talk. For example, say, &quot;I am not a good soccer player *yet*&quot; or &quot;I can&apos;t play this song *yet*.&quot; Doing this provides a sense of hope and future accomplishment that can boost confidence.</source>
+        <target>La próxima vez que sientas que no eres capaz de hacer algo o que fallaste en algo, intenta agregar la palabra *todavía* a tu diálogo interno. Por ejemplo, di &quot;*Todavía* no soy un buen jugador de fútbol&quot; o &quot;*Todavía* no puedo tocar esta canción&quot;. Hacer esto proporciona una sensación de esperanza y logros futuros que pueden aumentar la confianza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0067__h3__L164">
+        <source>Skill-Building Challenge: Decision Making</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0068__paragraph__L166">
+        <source>Pair up or get into groups according to your teacher&apos;s instructions. Read the following story. Ask yourself: How would this story end if Bharat had low self-esteem or high self-esteem? Write two alternate endings, one in which Bharat has low self-esteem and the other high self-esteem. As you write the two endings, consider ways in which self-esteem could influence Bharat&apos;s decisions. Use the Decision Making Skill Cue as a reminder of which decision-making steps should be included in the story.</source>
+        <target>Forma parejas o grupos según las instrucciones de tu profesor. Lee la historia siguiente. Pregúntate: ¿Como terminaría esta historia si Bharat tuviera autoestima baja o autoestima alta? Escribe dos finales alternativos, uno en que Bharat tiene autoestima baja y el otro en el que tiene autoestima alta. Mientras escribes los dos finales, ten en cuenta formas en que la autoestima podría influir en las decisiones de Bharat. Utiliza los Pasos para la habilidad de tomar decisiones para recordarte qué pasos para la toma de decisiones deberían incluirse en la historia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0069__paragraph__L168">
+        <source>**Bharat&apos;s Decision**</source>
+        <target>**La decisión de Bharat**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0070__paragraph__L170">
+        <source>Bharat was hanging out with friends after school. His friend Rachit told everyone he wanted to skip school the next day to play in an esport competition. Dillan responded that he might be able to sneak some food out of his house after his mom left for work. Then Joseph added that he could probably bring his brother&apos;s expensive controllers for the games. Everyone was exuberant about the plan they just hatched except for Bharat, who felt anxious about the whole situation. He had a paper due in history class tomorrow, and he knew his friends sometimes did stupid things.</source>
+        <target>Bharat estaba pasando el rato con amigos después de clase. Su amigo Rachit les dijo a todos que quería faltar a la escuela al día siguiente para participar en una competencia de deportes electrónicos. Dillan respondió que podría sacar a escondidas algo de comida de su casa una vez que su mamá se fuera a trabajar. Luego Joseph agregó que probablemente podría traer los controladores caros de su hermano para los juegos. Todos estaban exultantes acerca del plan que acababan de idear, excepto Bharat que se sentía ansioso por toda la situación. Tenía que entregar un trabajo al día siguiente en clase de historia, y sabía que sus amigos a veces hacían cosas imprudentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0071__h3__L176">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0072__paragraph__L178">
+        <source>In this lesson, you focused on decision making. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>En esta lección, te enfocaste en tomar decisiones. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0073__paragraph__L182">
+        <source>An affinity group shares something in common, usually something that has to do with the identity of the members. Research clubs, organizations, support groups, religious groups, and other affinity groups in your school and community. Make a list of 5 to 10 affinity groups. Write down the name of each group and identify their affinity.</source>
+        <target>Un grupo de afinidad comparte algo en común, generalmente algo que tiene que ver con la identidad de los miembros. Investiga clubes, organizaciones, grupos de apoyo, grupos religiosos y otros grupos de afinidad en tu escuela y tu comunidad. Haz una lista de 5 a 10 grupos de afinidad. Escribe el nombre de cada grupo e identifica su afinidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0074__paragraph__L186">
+        <source>Organize a &quot;brag day&quot; for your class. Using posters, classroom whiteboards, a class website, or a word cloud generator, have everyone in class contribute three words that represent three things they do well or are good at. Fill the board or space with the words you collect. Look over the words and reflect on how many different types of strengths your class has. Think about how it feels to focus on individual and collective strengths.</source>
+        <target>Organiza un “día de alarde” para tu clase. Usa carteles, pizarras del salón de clases, un sitio web de la clase o un generador de nubes de palabras y pide a toda la clase que contribuya con tres palabras que representen tres cosas que hacen bien o en las que se destacan. Llena la pizarra o el espacio con las palabras que recojas. Repasa las palabras y reflexiona sobre cuántos tipos diferentes de fortalezas tiene tu clase. Piensa en cómo se siente centrarse en fortalezas individuales y colectivas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0075__h2__L192">
+        <source>Lesson Review: Building Self-Awareness</source>
+        <target>Revisión de la lección: Desarrollar conciencia de sí mismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0076__h3__L194">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0077__list-item__L196">
+        <source>Your identity is who you are. It includes your physical characteristics, personality traits, abilities and interests, and your biography, or life story.</source>
+        <target>Tu identidad es quien eres. Incluye tus características físicas, los rasgos de tu personalidad, tus capacidades e intereses y tu biografía o historia de vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0078__list-item__L197">
+        <source>Self-image is what you think about yourself, and self-esteem is how much you like, value, and appreciate who you are.</source>
+        <target>La autoimagen es lo que piensas de ti mismo y la autoestima es lo mucho que te gustas, te valoras y aprecias quien eres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0079__list-item__L198">
+        <source>Self-confidence, or the trust you have in yourself to overcome challenges, is important because it allows you to manage challenges, seize opportunities, and deal with difficult situations.</source>
+        <target>La autoconfianza, o la confianza que tienes en ti mismo para superar desafíos, es importante porque te permite manejar los desafíos, aprovechar las oportunidades y enfrentar las situaciones difíciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0080__list-item__L199">
+        <source>Learning your own strengths and weaknesses, being kind to yourself and using positive self-talk, accepting and growing from your mistakes, and knowing when to ask for help are all ways to improve your self-esteem.</source>
+        <target>Conocer tus propias fortalezas y debilidades, ser amable contigo mismo y tener un diálogo interno positivo, aceptar tus errores y crecer a partir de ellos, y saber cuándo pedir ayuda siempre son formas de mejorar tu autoestima.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0081__list-item__L200">
+        <source>People with strong self-esteem are better able to resist pressures from others and can make decisions that are best for them and that align with who they are and what they value.</source>
+        <target>Las personas con autoestima fuerte están más capacitadas para resistir presiones de los demás y pueden tomar las decisiones que más les convienen y que están en consonancia con quienes son y lo que valoran.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0082__h3__L202">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0083__list-item__L204">
+        <source>Self-\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is when you know your own personality, including strengths and weaknesses.</source>
+        <target>\_\_\_\_\_\_\__ es cuando conoces tu propia personalidad, incluidas las fortalezas y debilidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0084__list-item__L205">
+        <source>The color of your eyes, the types of food you like to eat, and your favorite song all make up your \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El color de tus ojos, los tipos de alimentos que te gusta comer y tu canción favorita forman parte de tu \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0085__list-item__L206">
+        <source>The way you think of yourself is your \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La forma en que piensas de ti mismo es tu \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0086__list-item__L207">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is especially challenging during the teen years when our bodies are changing and there is constant societal pressure about appearance.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es especialmente difícil durante los años de la adolescencia cuando nuestros cuerpos están cambiando y hay una presión social constante sobre la apariencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0087__list-item__L208">
+        <source>A person with strong \_\_\_\_\_\_\_\_\_\_\_\_\_\_ values and appreciates who they are.</source>
+        <target>Una persona con gran \_\_\_\_\_\_\__ valora y aprecia quién es.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0088__list-item__L209">
+        <source>If you trust in yourself and your ability to overcome challenges, you have strong self-\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Si confías en ti mismo y en tu capacidad para superar los desafíos, tienes fuerte \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0089__h3__L211">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0090__paragraph__L213">
+        <source>Many positive and negative health behaviors are associated with high and low self-esteem. Choose a health behavior (such as eating healthy, exercising, managing stress, or not vaping or drinking alcohol) and research how self-esteem might influence it. Make a bullet point list of what you learn.</source>
+        <target>Muchas conductas de salud positivas y negativas están asociadas con la autoestima alta y baja. Elige una conducta saludable (como comer sano, hacer ejercicio, controlar el estrés o no vapear ni beber alcohol) e investiga cómo la autoestima podría influir en ella. Haz una lista con viñetas de lo que aprendes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0091__h3__L215">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-7-2__0092__paragraph__L217">
+        <source>Think about your identity and write down as many traits and characteristics as you can about what makes you who you are. Once you are done, identify which characteristics you share in common with your immediate family members and ones that are unique to you alone.</source>
+        <target>Piensa en tu identidad y anota tantos rasgos y características como puedas sobre qué te hace ser quien eres. Cuando hayas terminado, identifica qué características tienes en común con los miembros más cercanos de tu familia y las que son exclusivamente tuyas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-7-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

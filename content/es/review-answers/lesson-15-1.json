@@ -1,0 +1,51 @@
+{
+  "lesson": "15.1",
+  "title": "Contaminación del aire y el agua y contaminación sonora",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "ambiente"
+      ]
+    },
+    {
+      "answers": [
+        "clima"
+      ]
+    },
+    {
+      "answers": [
+        "construido"
+      ]
+    },
+    {
+      "answers": [
+        "esmog"
+      ]
+    },
+    {
+      "answers": [
+        "índice de calidad del aire"
+      ],
+      "accepts": [
+        "ICA",
+        "indice de calidad del aire"
+      ]
+    },
+    {
+      "answers": [
+        "contaminación sonora"
+      ],
+      "accepts": [
+        "contaminacion sonora"
+      ]
+    },
+    {
+      "answers": [
+        "sustancias químicas"
+      ],
+      "accepts": [
+        "sustancias quimicas"
+      ]
+    }
+  ]
+}

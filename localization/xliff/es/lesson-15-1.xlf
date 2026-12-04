@@ -1,0 +1,1060 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-15-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-15-1__0001__h1__L7">
+        <source>LESSON 15.1: Air, Water, and Noise Pollution</source>
+        <target>LECCIÓN 15.1: Contaminación del aire y el agua y contaminación sonora</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0004__list-item__L15">
+        <source>acid rain</source>
+        <target>lluvia ácida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0005__list-item__L16">
+        <source>air pollution</source>
+        <target>contaminación del aire</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0006__list-item__L17">
+        <source>air quality index</source>
+        <target>índice de calidad del aire</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0007__list-item__L18">
+        <source>built environment</source>
+        <target>ambiente construido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0008__list-item__L19">
+        <source>environment</source>
+        <target>ambiente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0009__list-item__L20">
+        <source>natural environment</source>
+        <target>ambiente natural</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0010__list-item__L21">
+        <source>noise pollution</source>
+        <target>contaminación sonora</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0011__list-item__L22">
+        <source>smog</source>
+        <target>esmog</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0012__h3__L24">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0013__paragraph__L26">
+        <source>The environment you live in affects your health and well-being. The pollution of air and water is among the most significant crises this and future generations must face. Becoming knowledgeable about the many ways different factors cause air, water, and noise pollution is critical to making healthy decisions for yourself and finding solutions to the challenges that lie ahead.</source>
+        <target>El ambiente en el que vives afecta tu salud y bienestar. La contaminación del aire y el agua es una de las crisis más importantes que esta y las futuras generaciones deben enfrentar. Estar informado sobre las muchas maneras en que los diferentes factores provocan la contaminación del aire y el agua y la contaminación sonora es fundamental para que tomes decisiones saludables y encuentres soluciones a los desafíos que quedan por delante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0014__h3__L28">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0015__list-item__L30">
+        <source>Explain how air pollution can affect personal and community health.</source>
+        <target>Explicar cómo la contaminación del aire puede afectar la salud personal y comunitaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0016__list-item__L31">
+        <source>Understand influences on health by identifying four common sources of indoor air pollution.</source>
+        <target>Comprender las influencias en la salud identificando cuatro fuentes comunes de contaminación del aire interior.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0017__list-item__L32">
+        <source>Analyze two causes of water pollution and how individual actions influence community health.</source>
+        <target>Analizar dos causas de la contaminación del agua y cómo las acciones individuales influyen en la salud comunitaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0018__list-item__L33">
+        <source>Explain how individual choices can affect health risks associated with noise pollution.</source>
+        <target>Explicar cómo las elecciones individuales pueden afectar los riesgos para la salud asociados con la contaminación sonora.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0019__list-item__L34">
+        <source>Analyze influences on air and water pollution.</source>
+        <target>Analizar las influencias sobre la contaminación del aire y el agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0020__h3__L36">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0021__paragraph__L38">
+        <source>Skill-Building Challenge: Analyzing Influences (Responsible Decision Making)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0022__h3__L40">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0023__paragraph__L42">
+        <source>In what ways do air, water, and noise pollution affect your health? Provide specific examples in your explanation.</source>
+        <target>¿De qué manera la contaminación del aire, el agua y sonora afectan tu salud? Brinda ejemplos específicos en tu explicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0024__h3__L44">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0025__paragraph__L46">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0026__h2__L50">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0027__paragraph__L54">
+        <source>Last year, **Jamal** began experiencing dizziness and headaches and didn&apos;t know why. At first, he assumed the culprit was poor air quality since his city has high levels of smog. Not long after, his symptoms started getting worse—he began feeling fatigued, and his muscles ached. A couple of his friends from school had similar symptoms.</source>
+        <target>**El** año pasado, Jamal comenzó a sufrir mareos y dolores de cabeza y no sabía por qué. Al principio, supuso que la causa era la mala calidad del aire, debido a que su ciudad tiene altos niveles de esmog. Poco tiempo después, sus síntomas comenzaron a empeorar: comenzó a sentirse cansado y le dolían los músculos. Un par de sus amigos de la escuela tenían síntomas similares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0028__paragraph__L56">
+        <source>When Jamal kept complaining, his aunt took him to the local health clinic where a blood test was done. It turned out that Jamal had lead poisoning. Several of his friends were diagnosed with the same thing. The results were alarming, and officials launched an investigation. They determined that the school&apos;s pipes were old and leaking lead into the drinking water. Jamal, like most of the school&apos;s student population, usually carried an empty water bottle to school and filled it at the drinking fountains. He and his family were shocked to learn that the water was contaminated. How would you feel if something in your environment was making you sick? Have you ever considered how your environment at home, work, and school might be influencing your health?</source>
+        <target>Como Jamal continuaba quejándose, su tía lo llevó a la clínica de salud local donde le hicieron un análisis de sangre. Finalmente descubrieron que Jamal tenía intoxicación por plomo. A varios de sus amigos les diagnosticaron lo mismo. Los resultados fueron alarmantes y las autoridades iniciaron una investigación. Determinaron que las tuberías de la escuela eran viejas y tenían fugas de plomo en el agua potable. Jamal, como la mayoría de los alumnos, por lo general llevaba una botella de agua vacía a la escuela y la llenaba en los bebederos. Él y su familia se sorprendieron al enterarse de que el agua estaba contaminada. ¿Cómo te sentirías si algo en tu ambiente hiciera que te enfermaras? ¿Alguna vez consideraste cómo tu ambiente en tu casa, el trabajo y la escuela podría estar influyendo en tu salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0029__h2__L60">
+        <source>The Environment</source>
+        <target>El ambiente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0030__paragraph__L62">
+        <source>The **environment** comprises the surroundings and conditions in which you live. It includes the air you breathe; the water you drink; and the parks and buildings where you work, study, and hang out. The **natural environment** includes all living species, climate, weather, and natural resources, whereas the **built environment** includes all human-made spaces. Each environment affects your health.</source>
+        <target>El **ambiente** comprende el entorno y las condiciones en las que vives. Incluye el aire que respiras, el agua que bebes y los parques y edificios donde trabajas, estudias y pasas el tiempo. El **ambiente natural** incluye todas las especies vivas, el clima, las condiciones meteorológicas y los recursos naturales, mientras que el **ambiente construido** incluye todos los espacios creados por el hombre. Cada ambiente afecta tu salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0031__image-alt__L65">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0032__h2__L68">
+        <source>Air Pollution and Your Health</source>
+        <target>La contaminación del aire y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0033__paragraph__L70">
+        <source>Air is an essential part of human life. We breathe an average of 12 to 20 times per minute, and the oxygen we take in supports all of the vital functions of our bodies. It should come as no surprise that the quality of the air you breathe can affect your health. **Air pollution** occurs when the air contains dangerous particles such as particulates, carbon monoxide, and carbon dioxide. Human activities are a major contributor to air pollution. Pollutants can come from mobile sources (cars, buses, planes, trucks, and trains), stationary sources (power plants, refineries, and factories), area sources (fireplaces, cities, and agricultural areas), and natural sources (dust, wildfires, and volcanos). Mobile sources contribute more than half of all air pollution in the United States.</source>
+        <target>El aire es una parte esencial de la vida humana. Respiramos un promedio de 12 a 20 veces por minuto y el oxígeno que tomamos ayuda a todas las funciones vitales de nuestro organismo. No debería sorprender que la calidad del aire que respiras puede afectar tu salud. La **contaminación del aire** ocurre cuando el aire contiene partículas peligrosas como partículas en suspensión, monóxido de carbono y dióxido de carbono. Las actividades humanas son uno de los principales contribuyentes a la contaminación del aire. Los contaminantes pueden venir de fuentes móviles (autos, autobuses, aviones, camiones y trenes), fuentes estacionarias (centrales eléctricas, refinerías y fábricas), fuentes del área (chimeneas, ciudades y áreas agrícolas) y fuentes naturales (polvo, incendios forestales y volcanes). Las fuentes móviles contribuyen con más de la mitad de toda la contaminación del aire en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0034__paragraph__L72">
+        <source>Air pollution can trigger asthma and allergy attacks; sleepiness; headaches; and irritation of the eyes, nose, throat, and skin. The quality of the air we breathe affects the health of all people at all stages of life (see figure 15.1). Air pollution is particularly dangerous for some groups of people, including children; older adults (over age 65); and people with existing health conditions, including respiratory infections, respiratory diseases including asthma and COPD, heart or circulatory disease, diabetes, and a history of stroke.</source>
+        <target>La contaminación del aire puede desencadenar ataques de asma y alergia, somnolencia, dolores de cabeza e irritación de los ojos, nariz, garganta y piel. La calidad del aire que respiramos afecta la salud de todas las personas en todas las etapas de la vida (figura 15.1). La contaminación del aire es particularmente peligrosa para algunos grupos de personas, incluidos los niños, adultos mayores (de más de 65 años) y personas con problemas de salud existentes, incluidas infecciones respiratorias, enfermedades respiratorias como el asma y el EPOC, enfermedades cardíacas o circulatorias, diabetes y antecedentes de derrame cerebral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0035__image-alt__L76">
+        <source>Illustrated diagram showing the health effects of air pollution at different life stages. Pregnancy — low birth weight. Children — asthma, developmental problems, wheezing and coughing. Adults — asthma, heart disease, stroke, lung cancer, lung disease, diabetes. Elderly — asthma, heart disease, stroke, lung cancer, dementia. The figures are shown against a backdrop of industrial smokestacks and smog.</source>
+        <target>Diagrama ilustrado que muestra los efectos de la contaminación atmosférica en la salud en diferentes etapas de la vida. Embarazo: bajo peso al nacer. Niños: asma, problemas de desarrollo, sibilancia y tos. Adultos: asma, enfermedad cardíaca, derrame cerebral, cáncer de pulmón, enfermedad pulmonar, diabetes. Personas mayores: asma, enfermedad cardíaca, derrame cerebral, cáncer de pulmón, demencia. Las figuras se muestran con un telón de fondo de chimeneas industriales y niebla tóxica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0036__figure-caption__L78">
+        <source>Figure 15.1 Air pollution can contribute to health problems at all stages of life.</source>
+        <target>Figura 15.1 La contaminación del aire puede contribuir a problemas de salud en todas las etapas de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0037__h3__L82">
+        <source>Outdoor Air Quality</source>
+        <target>Calidad del aire exterior</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0038__paragraph__L84">
+        <source>Human activity is not the only factor to influence outdoor air quality; natural forces in the environment have an impact as well. Natural events, such as large wildfires, can release carbon monoxide and smoke (see figure 15.2). Volcanic eruptions release carbon dioxide, sulfur dioxide, and ash. Dust storms, particularly in desert environments, also dramatically affect air quality. Winds can carry these air pollutants for thousands of miles. Naturally occurring pollens from trees and flowers also factor in to outdoor air quality: Many people suffer from seasonal allergies when these pollens are at high levels in the air.</source>
+        <target>La actividad humana no es el único factor que influye en la calidad del aire exterior; las fuerzas naturales en el ambiente también tienen un impacto. Los eventos naturales como grandes incendios forestales pueden liberar monóxido de carbono y humo (figura 15.2). Las erupciones volcánicas liberan dióxido de carbono, dióxido de azufre y cenizas. Las tormentas de polvo, sobre todo en los ambientes desérticos, pueden también afectar drásticamente la calidad del aire. Los vientos pueden llevar estos contaminantes del aire por miles de millas. El polen natural de los árboles y las flores también afecta la calidad del aire exterior: Muchas personas sufren de alergias estacionales cuando este polen se encuentra en niveles elevados en el aire.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0039__image-alt__L88">
+        <source>Four-panel photograph collage showing different sources of air pollution: a vehicle exhaust pipe emitting visible fumes, a large industrial smokestack releasing white smoke, a smog-covered city skyline with hazy brown air, and a wildfire burning through a forested hillside at night.</source>
+        <target>Collage fotográfico de cuatro paneles que muestra diferentes fuentes de contaminación atmosférica: el tubo de escape de un vehículo que emite gases visibles, una gran chimenea industrial que expulsa humo blanco, el perfil urbano de una ciudad cubierta de niebla tóxica con un aire marrón brumoso y un incendio forestal que arde en una ladera boscosa durante la noche.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0040__figure-caption__L90">
+        <source>Figure 15.2 Air pollution comes from a variety of different sources.</source>
+        <target>Figura 15.2 La contaminación del aire viene de una variedad de fuentes diferentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0041__paragraph__L94">
+        <source>Human activities, such as driving motor vehicles and burning coal and oil for fuel, contribute to air pollution. The quality of air in large metropolitan areas can be especially problematic where industrial processes create high levels of pollution. **Smog** is the combination of moisture in the air that has mixed with smoke and chemical fumes. Regular exposure to smog has harmful effects on the lining of the lungs and the respiratory tract; it also causes irritation to the eyes. In addition, smog damages plants, buildings, and other materials. When weather conditions are just right, smog can hang over a city for weeks or months. When the smog is bad enough, cities sometimes place temporary restrictions on driving and burning fuel.</source>
+        <target>Las actividades humanas como conducir vehículos y quemar carbón y petróleo para combustible contribuyen a la contaminación del aire. La calidad del aire en las grandes áreas metropolitanas puede ser especialmente problemática donde los procesos industriales crean niveles altos de contaminación. El **esmog** es la combinación de la humedad en el aire que se mezcló con humo y vapores químicos. La exposición regular al esmog tiene efectos nocivos en el revestimiento de los pulmones y el tracto respiratorio; también causa irritación en los ojos. Asimismo, el smog daña plantas, edificios y otros materiales. Cuando se dan determinadas condiciones meteorológicas, el esmog puede permanecer sobre una ciudad por semanas o meses. Cuando el esmog llega a niveles suficientemente malos, a veces las ciudades imponen restricciones temporales sobre la circulación de vehículos y la quema de combustible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0042__paragraph__L96">
+        <source>Chemicals that are released into the air can mix with water and oxygen to form acids, which fall to the ground in the form of rain, snow, or ice. This **acid rain** eventually enters the ground, waterways, and oceans and damages plant and animal life as well as our food and water supplies (figure 15.3).</source>
+        <target>Las sustancias químicas que se liberan al aire pueden mezclarse con agua y oxígeno para formar ácidos, que caen al suelo en forma de lluvia, nieve o hielo. Esta **lluvia ácida** finalmente ingresa al suelo, las vías fluviales y los océanos y daña la flora y la fauna, además de nuestros suministros de agua y alimentos (figura 15.3).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0043__image-alt__L100">
+        <source>Photograph of a mountainside forest severely damaged by acid rain. The trees are largely dead and leafless, with bare gray trunks and broken branches standing against a backdrop of distant mountains and healthy forest.</source>
+        <target>Fotografía de un bosque de ladera de montaña gravemente dañado por la lluvia ácida. Los árboles están en su mayoría muertos y sin hojas, con troncos grises desnudos y ramas rotas que se alzan contra un telón de fondo de montañas lejanas y un bosque frondoso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0044__figure-caption__L102">
+        <source>Figure 15.3 Forest damaged from acid rain.</source>
+        <target>Figura 15.3 Bosque dañado por lluvia ácida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0045__h3__L106">
+        <source>Indoor Air Quality</source>
+        <target>Calidad del aire interior</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0046__paragraph__L108">
+        <source>Indoor air quality refers to how polluted the air is inside buildings and structures. Ventilation (access to outdoor air), humidity, mold, chemicals, tobacco smoke, dust, and other allergens like pollen and pet dander are major factors in indoor air quality (see figure 15.4). Sometimes it is difficult to know the quality of indoor air. Everyday activities such as cooking can add smoke and other pollutants to the air. Unless people are actively smoking, we usually can&apos;t see air pollution when we are inside the way we might when we are outside.</source>
+        <target>La calidad del aire interior se refiere a qué tan contaminado está el aire en el interior de edificios y estructuras. La ventilación (acceso al aire exterior), humedad, moho, sustancias químicas, humo de tabaco, polvo y otros alérgenos como el polen y la caspa de mascotas son factores importantes en la calidad del aire interior (figura 15.4). A veces es difícil conocer la calidad del aire interior. Las actividades diarias, como cocinar, pueden agregar humo y otros contaminantes al aire. A menos que alguien esté fumando activamente, por lo general no podemos ver la contaminación del aire cuando estamos en el interior de la manera en que podríamos verla cuando estamos al aire libre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0047__image-alt__L112">
+        <source>Illustrated diagram of a house cross-section showing sources of indoor air pollution organized into four categories. Poor ventilation is labeled at the top of the house. Biological contaminants (insects, dust mites, mold, pet dander, pollen) are shown entering from the left and inside the house. Human activities (smoking, cleaning chemicals, room deodorizers, cooking) are labeled in the center. Humidity is shown with a water droplet icon. Building materials (glues, formaldehyde) are labeled on the right wall of the house.</source>
+        <target>Diagrama ilustrado de una sección transversal de una vivienda que muestra las fuentes de contaminación del aire interior organizadas en cuatro categorías. La mala ventilación está indicada en la parte superior de la casa. Se observa cómo los contaminantes biológicos (insectos, ácaros del polvo, moho, caspa de mascotas, polen) entran por la izquierda y se introducen en la casa. Las actividades humanas (fumar, usar productos químicos de limpieza, ambientadores, cocinar) están etiquetadas en el centro. La humedad se muestra con un icono de una gota de agua. Los materiales de construcción (pegamentos, formaldehído) están etiquetados en la pared derecha de la casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0048__figure-caption__L114">
+        <source>Figure 15.4 Sources of indoor air pollution.</source>
+        <target>Figura 15.4 Fuentes de contaminación del aire interior.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0049__paragraph__L118">
+        <source>The best ways to improve indoor air quality are to</source>
+        <target>**Las mejores maneras de mejorar la calidad del aire interior son**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0050__list-item__L120">
+        <source>keep things clean, including bedding, clothing, curtains, and furniture;</source>
+        <target>mantener las cosas limpias, incluida la ropa de cama, la ropa, las cortinas y los muebles,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0051__list-item__L121">
+        <source>keep air filters clean in heating and cooling units;</source>
+        <target>mantener los filtros de aire limpios en las unidades de calefacción y refrigeración,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0052__list-item__L122">
+        <source>use chemical-free cleaning products when possible;</source>
+        <target>utilizar productos de limpieza sin sustancias químicas en la medida de lo posible,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0053__list-item__L123">
+        <source>use air purifiers; and</source>
+        <target>utilizar purificadores de aire y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0054__list-item__L124">
+        <source>let fresh air in when outdoor air quality is good.</source>
+        <target>dejar que ingrese aire fresco cuando la calidad del aire exterior es buena.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0055__h3__L126">
+        <source>Determining Air Quality</source>
+        <target>Determinar la calidad del aire</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0056__paragraph__L128">
+        <source>Air quality is measured and reported as the **air quality index**, or AQI, which measures ozone, particulate matter, carbon monoxide, sulfur dioxide, and nitrogen dioxide levels in the air (see figure 15.5). Many weather apps include an AQI score for your local area. There are also apps that feature maps of air quality across the United States. When the air quality is unhealthy, people are advised to avoid spending long periods of time outside. Those with respiratory conditions like asthma should pay close attention to the air quality when working or playing outdoors.</source>
+        <target>La calidad del aire se mide e informa como el **índice de calidad del aire**, o ICA, que mide los niveles de ozono, material particulado, monóxido de carbono, dióxido de azufre y dióxido de nitrógeno en el aire (figura 15.5). Muchas aplicaciones meteorológicas incluyen un puntaje de ICA para tu área local. También hay aplicaciones que muestran mapas de calidad del aire en todo el territorio de los Estados Unidos. Cuando la calidad del aire no es saludable se recomienda a las personas que eviten pasar largos períodos al aire libre. Aquellas personas con afecciones respiratorias como el asma deben prestar especial atención a la calidad del aire cuando trabajan o juegan al aire libre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0057__image-alt__L132">
+        <source>Table showing the air quality index (AQI) scale. Six rows, each with a color, level of concern, index values, and description. Green — Good — 0 to 50 — Air quality is satisfactory, and air pollution poses little or no risk. Yellow — Moderate — 51 to 100 — Air quality is acceptable; however, there may be a risk for some people, particularly those who are unusually sensitive to air pollution. Orange — Unhealthy for sensitive groups — 101 to 150 — Members of sensitive groups may experience health effects; the general public is less likely to be affected. Red — Unhealthy — 151 to 200 — Some members of the general public may experience health effects; members of sensitive groups may experience more serious health effects. Purple — Very unhealthy — 201 to 300 — Health alert: the risk of health effects is increased for everyone. Maroon — Hazardous — 301 and higher — Health warning of emergency conditions: everyone is more likely to be affected.</source>
+        <target>Tabla que muestra la escala del índice de calidad del aire (ICA). Seis filas, cada una con un color, nivel de preocupación, valores de índice y descripción. Verde; Bueno; 0 a 50; La calidad del aire es satisfactoria y la contaminación del aire plantea poco o ningún riesgo. Amarillo — Moderado — 51 a 100 — La calidad del aire es aceptable; sin embargo, puede existir un riesgo para algunas personas, en particular para aquellas que son inusualmente sensibles a la contaminación del aire. Naranja — Insalubre para grupos sensibles — 101 a 150 — Los miembros de grupos sensibles pueden experimentar efectos en la salud; es menos probable que el público en general se vea afectado. Rojo; Insalubre; 151 a 200; Algunos miembros del público en general pueden sufrir efectos sobre la salud; los miembros de grupos sensibles pueden sufrir efectos sobre la salud más graves. Morado — Muy insalubre — 201 a 300 — Alerta sanitaria: el riesgo de efectos en la salud aumenta para todos. Bermellón; Peligroso; 301 y superior; Advertencia sanitaria sobre condiciones de emergencia: todos tienen mayor probabilidad de verse afectados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0058__figure-caption__L134">
+        <source>Figure 15.5 The air quality index is used to communicate the quality of the air in a region on any given day.</source>
+        <target>Figura 15.5 El índice de calidad del aire se utiliza para comunicar la calidad del aire en una región en un día determinado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0059__h2__L138">
+        <source>Water Pollution and Your Health</source>
+        <target>La contaminación del agua y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0060__paragraph__L140">
+        <source>Water is one of the most important natural resources we have, and it supports all forms of life on planet Earth. It covers nearly two thirds of Earth&apos;s surface. Oceans, alone, comprise 97 percent of Earth&apos;s water. However, it isn&apos;t limited to just the surface; water also exists below the surface in the planet&apos;s interior. How can it be, then, that our access to safe drinking water has reached such a critically low level?</source>
+        <target>El agua es uno de los recursos naturales más importantes que tenemos y sustenta todas las formas de vida en el planeta Tierra. Cubre casi dos tercios de la superficie de la Tierra. Por sí solos los océanos comprenden el 97 por ciento del agua de la Tierra. Sin embargo, no se limita solo a la superficie; el agua también existe debajo de la superficie en el interior del planeta. ¿Cómo puede ser entonces que nuestro acceso al agua potable segura haya alcanzado un nivel tan críticamente bajo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0061__paragraph__L142">
+        <source>Saline, or salt, makes up around 3 percent of ocean water. This may seem like a relatively insignificant portion, but our bodies, as well as other animals&apos; bodies, are not designed to process this much salt. Therefore, drinking salt water continuously would result in dehydration and ultimately death. Fresh water, on the other hand, generally contains much lower concentrations of saline—generally under 1 percent—so it is safe for us to consume. However, only about 3 percent of the water found on Earth is fresh water, much of which is essentially locked away, frozen in glaciers and ice caps. This leaves an even smaller amount of water—just under 1 percent—that is readily accessible to humans and other animals for drinking. This is why our lakes are so vital—a majority of them are fresh-water lakes. The continuously rising human global population only exacerbates (worsens) the accessibility to safe drinking water for all life on Earth, making this one of the world&apos;s most challenging issues.</source>
+        <target>La solución salina, o sal, constituye alrededor del 3 por ciento del agua del océano. Esto puede parecer una parte relativamente insignificante, pero nuestros organismos, al igual que los de otros animales, no están diseñados para procesar tanta sal. Por lo tanto, beber agua salada continuamente provocaría deshidratación y por último la muerte. El agua dulce, por otro lado, generalmente contiene concentraciones de solución salina mucho más bajas, usualmente por debajo del 1 por ciento, de manera que es segura para el consumo. Sin embargo, solo un 3 por ciento del agua que se encuentra en la Tierra es agua dulce, gran parte de la cual está básicamente encerrada, congelada en glaciares y casquetes de hielo. Esto deja una cantidad aún menor de agua, menos de 1 por ciento, fácilmente accesible para que beban los humanos y otros animales. Es por eso que nuestros lagos son tan necesarios, ya que la mayoría son lagos de agua dulce. La población humana mundial en aumento continuo solo exacerba (empeora) la accesibilidad al agua potable segura para toda la vida en la Tierra, haciendo que este sea uno de los problemas más complejos del mundo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0062__h3__L144">
+        <source>The Water Cycle</source>
+        <target>El ciclo del agua</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0063__paragraph__L146">
+        <source>Water moves around earth in a cycle (see figure 15.6). As the sun shines on bodies of water, the water evaporates into the air. The air travels inland and moves upward. Eventually water in the air concentrates into clouds. When the clouds become dense enough with water, precipitation in the form of rain, snow, or ice will occur. The water lands on the earth&apos;s surface and travels downhill in streams and rivers until it eventually finds its way to the oceans and lakes where the process repeats. Water pollution occurs along this process as water picks up chemicals and debris from the atmosphere and the land.</source>
+        <target>El agua se mueve alrededor de la Tierra en un ciclo (figura 15.6). Cuando el sol brilla sobre cuerpos de agua, el agua se evapora al aire. El aire viaja hacia el continente y se mueve hacia arriba. Finalmente, el agua en el aire se concentra en nubes. Cuando las nubes se vuelven lo suficientemente densas con agua, se produce la precipitación en forma de lluvia, nieve o hielo. El agua cae sobre la superficie terrestre y viaja pendiente abajo en arroyos y ríos hasta que finalmente encuentra su camino hacia los océanos y lagos donde el proceso se repite. La contaminación del agua ocurre en todo este proceso, ya que el agua recoge sustancias químicas y restos de la atmósfera y de la tierra.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0064__image-alt__L150">
+        <source>Illustrated diagram of the water cycle shown as an oval cross-section of land and sky. Four labeled stages are shown with arrows indicating the cycle&apos;s direction: Evaporation — water rises from a body of water on the left; Condensation — water vapor forms clouds at the top; Precipitation — rain or snow falls on the right; Accumulation — water collects in a body of water at the bottom left and the cycle repeats.</source>
+        <target>Diagrama ilustrado del ciclo del agua, representado como una sección transversal ovalada de la tierra y el cielo. Se muestran cuatro etapas etiquetadas con flechas que indican la dirección del ciclo: Evaporación: el agua asciende desde una masa de agua a la izquierda; Condensación: el vapor de agua forma nubes en la parte superior; Precipitación: la lluvia o la nieve caen a la derecha; Acumulación: el agua se acumula en una masa de agua en la parte inferior izquierda y el ciclo se repite.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0065__figure-caption__L152">
+        <source>Figure 15.6 The water cycle.</source>
+        <target>Figura 15.6 El ciclo del agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0066__h3__L156">
+        <source>How Humans Contaminate the Water</source>
+        <target>Cómo el ser humano contamina el agua</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0067__paragraph__L158">
+        <source>Human activity is a major cause of water pollution. The agricultural industry, which uses herbicides and pesticides on a large scale, is the top polluter and consumer of water both worldwide and in the United States. Whenever it rains, residual toxins mix with the water and seep into the cracks and pores of rock below the earth&apos;s surface where groundwater is located. Half of the U.S. population uses groundwater in various ways, including for drinking.</source>
+        <target>La actividad humana es una de las causas principales de contaminación del agua. La industria agrícola, que utiliza herbicidas y pesticidas a gran escala, es la mayor contaminadora y consumidora de agua tanto en el mundo como en los Estados Unidos. Cada vez que llueve, las toxinas residuales se mezclan con el agua y se filtran en las grietas y poros de las rocas debajo de la superficie de la tierra donde se encuentra el agua subterránea. La mitad de la población estadounidense utiliza el agua subterránea de varias maneras, incluso para beber.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0068__paragraph__L160">
+        <source>Other industry giants, such as the manufacturing sector, involve processes that combine water with chemicals. Discharge from this wastewater travels via streams and rivers, eventually entering larger bodies of water: for example, lakes, most of which are sources of fresh water, and oceans. As you can imagine, the effects are far reaching. From massive die-offs of marine life to unsafe drinking water supplies, excessive pollution levels can even make water unfit for swimming and other water-based recreational activities.</source>
+        <target>Otros gigantes de la industria, como el sector manufacturero, conllevan procesos que combinan agua con sustancias químicas. La descarga de estas aguas residuales viaja por arroyos y ríos y finalmente ingresa a cuerpos de agua más grandes: por ejemplo, lagos (la mayoría de los cuales son fuentes de agua dulce) y océanos. Como te puedes imaginar, los efectos son de gran alcance. Desde la extinción masiva de vida marina hasta suministros de agua potable inseguros, los niveles excesivos de contaminación pueden incluso hacer que el agua no sea apta para nadar ni para realizar otras actividades recreativas acuáticas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0069__paragraph__L162">
+        <source>At the individual level, there are several ways in which people contaminate water. When we do ordinary, seemingly harmless things like apply chemical treatments to our lawns or wash our cars in the driveway on nice summer days, the chemicals we use enter the water cycle. When we do not properly dispose of household products containing chemicals, such as paint, batteries, and medicines, we contribute to water pollution. When it comes to chemicals, it&apos;s our individual responsibility to give pause and think about what choices we make.</source>
+        <target>A nivel individual, hay varias formas en que las personas contaminan el agua. Cuando hacemos cosas normales y supuestamente inofensivas, como aplicar tratamientos químicos a nuestro césped o lavar nuestro auto en la entrada de casa los días lindos de verano, las sustancias químicas que usamos ingresan en el ciclo del agua. Cuando no desechamos de manera correcta los productos para el hogar que contienen sustancias químicas, como pintura, baterías y medicamentos, contribuimos a la contaminación del agua. Cuando se trata de sustancias químicas, es nuestra responsabilidad individual hacer una pausa y pensar en las elecciones que hacemos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0070__paragraph__L164">
+        <source>In addition to chemicals, other microorganisms from animal and human waste and improper disposal of garbage and food waste can get into the water supply. When this happens, the water may contain potentially dangerous pathogens that infect our water and food supplies, resulting in illnesses. Water-borne illnesses can cause a variety of health problems including gastrointestinal and reproductive problems, nervous system damage, and even death.</source>
+        <target>Además de las sustancias químicas, otros microorganismos de los desechos animales y humanos y el desecho incorrecto de la basura y los desechos alimenticios pueden ingresar en el suministro de agua. Cuando esto sucede, el agua puede contener patógenos potencialmente peligrosos que infectan nuestro suministro de agua y alimentos provocando enfermedades. Las enfermedades transmitidas por el agua pueden provocar una variedad de problemas de salud como problemas gastrointestinales y reproductivos, daños en el sistema nervioso y hasta la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0071__paragraph__L166">
+        <source>Government regulations and oversight over the proper disposal of waste can help to protect the water supply and Earth&apos;s ecosystem. Corporate and company policies and commitments to safe waste disposal practices are also critical to the health and safety of local communities.</source>
+        <target>Las regulaciones gubernamentales y la supervisión sobre la eliminación adecuada de los desechos pueden ayudar a proteger el suministro de agua y el ecosistema de la Tierra. Las políticas empresariales y los compromisos con las prácticas seguras de eliminación de desechos también son fundamentales para la salud y la seguridad de las comunidades locales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0072__h3__L170">
+        <source>How to Keep the Water Supply Safe</source>
+        <target>Cómo mantener seguro el suministro de agua</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0073__list-item__L172">
+        <source>Don&apos;t dump hazardous waste on the ground or into storm drains.</source>
+        <target>No arrojes desechos peligrosos en el suelo o en los desagües pluviales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0074__list-item__L173">
+        <source>Avoid using pesticides and chemical fertilizers whenever possible.</source>
+        <target>Evita el uso de pesticidas y fertilizantes químicos siempre que sea posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0075__list-item__L174">
+        <source>Choose nontoxic household products whenever possible.</source>
+        <target>Elige productos para el hogar que no sean tóxicos siempre que sea posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0076__list-item__L175">
+        <source>Don&apos;t flush unused medicines down the toilet or in a sink drain. Take them to a proper disposal site or secure them in a sealed container (zipper bag or plastic container with a lid) before discarding. Always remove labels and identifying information before disposing.</source>
+        <target>No arrojes los medicamentos que no hayas utilizado en el inodoro o en el desagüe del fregadero. Llévalos a un sitio de eliminación correcta o colócalos en un recipiente sellado (bolsa con cierre o recipiente de plástico con tapa) antes de desecharlos. Siempre quita las etiquetas y la información de identificación antes de desecharlos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0077__h3__L181">
+        <source>STEM in Health: Water Treatment</source>
+        <target>CTIM en salud: Tratamiento del agua</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0078__paragraph__L183">
+        <source>More than 85 percent of drinking water in the United States is sourced from surface water like streams, ponds, rivers, and lakes or groundwater. The remaining population sources groundwater from private wells. The public water supply is treated in large water treatment facilities. The water purification process involves removing all pollutants from the water. The first step is to get rid of solid particles in the water. To do this, chemicals called coagulants are added to the water, which cause the solids to stick together (coagulate) and settle to the bottom so that they can undergo filtration.</source>
+        <target>Más del 85 por ciento del agua potable en los Estados Unidos proviene de aguas superficiales como arroyos, estanques, ríos y lagos o aguas subterráneas. El resto de la población obtiene agua subterránea de pozos privados. El suministro público de agua se trata en grandes instalaciones de tratamiento de agua. El proceso de purificación del agua implica eliminar todos los contaminantes del agua. El primer paso es deshacerse de las partículas sólidas que están en el agua. Para realizar esto, se añaden al agua unas sustancias químicas llamadas coagulantes, que hacen que los sólidos se peguen (coagulen) y se depositen en el fondo para que puedan ser filtrados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0079__paragraph__L185">
+        <source>After solids are removed, other contaminants such as chemicals, bacteria, or viruses may still remain. The second step in the process is to remove these by passing the water through filters made of sand, gravel, and charcoal. The final step is to disinfect the water by adding chlorine to kill all remaining pathogens. Most cities have codes as to what the maximum and minimum chlorine levels must be at service points throughout a water network. The treated water is used for homes, farms, and industries in the United States. The goal of water treatment is to protect people and animals from drinking polluted water and becoming ill as a result.</source>
+        <target>Después de que se eliminan los sólidos, es posible que aún queden otros contaminantes, como sustancias químicas, bacterias o virus. El segundo paso del proceso es eliminarlos pasando el agua a través de filtros hechos de arena, grava y carbón vegetal. El último paso es desinfectar el agua agregando cloro para matar todos los patógenos restantes. La mayoría de las ciudades tienen códigos que determinan cuáles deben ser los niveles máximos y mínimos de cloro en los puntos de servicio a lo largo de una red de agua. En los Estados Unidos el agua tratada se utiliza en hogares, granjas e industrias. El objetivo del tratamiento del agua es evitar que las personas y los animales beban agua contaminada y se enfermen como consecuencia de ello.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0080__image-alt__L188">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0081__h3__L193">
+        <source>Other Causes of Water Pollution</source>
+        <target>Otras causas de la contaminación del agua</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0082__paragraph__L195">
+        <source>Natural disasters can also contaminate the earth&apos;s water. During hurricanes and floods, the chemicals and garbage that are normally properly stored can be swept into the floodwater and eventually into the runoff. Earthquakes can damage pipes in homes or city sewage systems and disrupt water treatment plants. If you live in an area where any natural disaster occurs, it is important to remember that the water supply is potentially contaminated.</source>
+        <target>Los desastres naturales también pueden contaminar el agua de la Tierra. Durante los huracanes y las inundaciones, las sustancias químicas y la basura que normalmente se almacenan de manera correcta pueden ser arrastradas al agua de la inundación y finalmente a la escorrentía. Los terremotos pueden dañar las tuberías en los hogares o los sistemas de alcantarillado de las ciudades y afectar las plantas de tratamiento de agua. Si vives en una zona donde ocurren desastres naturales, es importante que recuerdes que el suministro de agua está potencialmente contaminado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0083__h3__L199">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0084__paragraph__L201">
+        <source>Help keep the environment safe by properly disposing of unused medicines. Participate in National Prescription Drug Take Back Day or check with your local law enforcement officials to find a safe disposal location near you. You can also consult a pharmacist about medicine drop boxes or mail-back programs.</source>
+        <target>Ayuda a mantener el ambiente seguro desechando correctamente los medicamentos que no utilices. Participa en el Día Nacional de Devolución de Medicamentos Recetados o consulta con las autoridades locales para encontrar un lugar de desecho seguro cerca de tu casa. También puedes consultar a un farmacéutico sobre los buzones de devolución de medicamentos o los programas de devolución por correo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0085__h2__L205">
+        <source>Noise Pollution and Your Health</source>
+        <target>La contaminación sonora y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0086__paragraph__L207">
+        <source>Sound is a significant part of our environment as well. You are almost always exposed to some sort of noise from cars, planes, trains, televisions, music, video games, and machinery as well as from natural events like wind and rain. **Noise pollution**, or sound that is unwanted, excessive, or bothersome, can damage hearing and cause high blood pressure, difficulty sleeping, and poorer performance at school and work. People who are exposed to constant noise can also become irritable and suffer from depression or anxiety.</source>
+        <target>El sonido también es una parte importante de nuestro ambiente. Casi siempre estás expuesto a algún tipo de sonido de autos, aviones, trenes, televisores, música, videojuegos y maquinarias así como también de eventos naturales como el viento y la lluvia. La **contaminación sonora**, o sonido no deseado, excesivo o molesto, puede dañar la audición y provocar presión arterial elevada, dificultad para dormir y menor rendimiento en la escuela y el trabajo. Las personas que están expuestas de manera constante al ruido también pueden volverse irritables y sufrir de depresión o ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0087__paragraph__L209">
+        <source>A major source of noise comes from the earbuds and headphones worn with personal devices. The use of earbuds is leading to record rates of hearing loss among teenagers. In fact, it is estimated that one in five teenagers has developed mild hearing loss. This can interfere with the ability to accurately hear conversation. Hearing loss is permanent and is also likely to get worse with age. Most smartphones provide warnings when volume is increased above safe levels. It is important to reduce the volume on your personal device to protect your hearing now and in the future.</source>
+        <target>Una fuente principal de ruido proviene de los auriculares que se utilizan con los dispositivos personales. El uso de auriculares está generando tasas récord de pérdida de la audición en adolescentes. De hecho, se estima que uno de cada cinco adolescentes desarrolló una pérdida de la audición leve. Esto puede interferir con la capacidad de oír conversaciones de manera precisa. La pérdida de la audición es permanente y también suele empeorar con la edad. La mayoría de los teléfonos inteligentes dan advertencias cuando el volumen aumenta por encima de los niveles seguros. Es importante disminuir el volumen en tu dispositivo personal para proteger tu audición ahora y en el futuro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0088__h3__L213">
+        <source>Lamar&apos;s Music Habit</source>
+        <target>El hábito musical de Lamar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0089__paragraph__L215">
+        <source>Lamar loves to dance and loves the music he and his troop dance to. He also plays the drums, so he really enjoys finding new songs that have prevalent beats and fresh drum solos. Most of the time, Lamar uses headphones to listen to music from his phone while he is dancing or creating his choreography. His friends Jackson and Roberto give him a hard time because the music is loud enough to hear it coming from Lamar&apos;s headphones when they are standing next to him. He likes to have the music loud because it helps him pick up the different sounds and rhythms, and it gives him more energy to dance.</source>
+        <target>Lamar ama bailar y le encanta la música que baila con su grupo. También toca la batería, así que realmente disfruta encontrar nuevas canciones que tengan ritmos predominantes y solos de batería nuevos. La mayoría de las veces, Lamar usa auriculares para escuchar música desde su teléfono mientras baila o crea su coreografía. Sus amigos Jackson y Roberto se enojan con él porque la música está tan fuerte que la oyen de los auriculares de Lamar cuando están parados al lado de él. Le gusta tener la música alta porque le ayuda a detectar los diferentes sonidos y ritmos y le da más energía para bailar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0090__list-item__L219">
+        <source>Do you think Lamar is risking his hearing by listening to music? Why or why not?</source>
+        <target>¿Piensas que Lamar está arriesgando su audición al escuchar música? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0091__list-item__L220">
+        <source>What could Jackson and Roberto say to Lamar to help him make a healthier choice when it comes to his listening habits?</source>
+        <target>¿Qué podrían Jackson y Roberto decirle a Lamar para ayudarlo a realizar una elección más saludable cuando se trata de sus hábitos de escucha?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0092__h3__L226">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0093__paragraph__L228">
+        <source>Think about the different ways people might pollute the air and water in your community. Write down as many examples as you can think of. For example, do people contribute to air pollution by driving everywhere they go instead of walking or taking public transportation? Try to focus on what you notice in your school, neighborhood, community, or town or city. Once you have made your list, compare it with another student&apos;s list. Identify where your ideas are the same and where they are different. Combine your lists and then rank-order them. Put the behavior that you think is most common at the top of the list and the behavior that is least common at the bottom. Once you are finished, answer the following questions together:</source>
+        <target>Piensa en las diferentes maneras en que las personas podrían contaminar el aire y el agua en tu comunidad. Escribe todos los ejemplos que se te ocurran. Por ejemplo, ¿las personas contribuyen a la contaminación del aire yendo en auto a todos lados en lugar de caminar o utilizar el transporte público? Intenta concentrarte en cosas que veas en tu escuela, vecindario, comunidad, pueblo o ciudad. Una vez que hayas hecho la lista, compárala con la lista de otro alumno. Identifica en qué punto tus ideas son las mismas y en qué punto son diferentes. Combina las listas y luego organízalas por orden de importancia. Coloca la conducta que creas que es más común al principio de la lista y la menos común al final. Cuando terminen, respondan juntos las siguientes preguntas:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0094__list-item__L230">
+        <source>Why do you think people make choices that pollute the environment? How might the choices people make be influencing the health of other people in your community?</source>
+        <target>¿Por qué crees que las personas toman decisiones que contaminan el ambiente? ¿Cómo podrían las elecciones que hacen las personas influir en la salud de otras personas en tu comunidad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0095__list-item__L231">
+        <source>What might you do to be a positive influence on others to help them change these behaviors? Provide some specific suggestions.</source>
+        <target>¿Qué podrías hacer para ser una influencia positiva para los demás para ayudarlos a cambiar estas conductas? Brinda algunas sugerencias específicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0096__h3__L237">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0097__paragraph__L239">
+        <source>This lesson focused on analyzing influences. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el análisis de influencias. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0098__paragraph__L243">
+        <source>What would you do if you saw a relative pouring leftover cleaning products into a street drain? How would you get that person to understand that they are polluting the water? Practice what you would say to this person to try to get them to stop and to properly dispose of the cleaner. Use I messages in your approach. Be mindful about how both conflict resolution and negotiation may be a necessary part of the conversation.</source>
+        <target>¿Qué harías si vieras a un familiar tirando el sobrante de los productos de limpieza en un desagüe de la calle? ¿Cómo podrías hacerle entender a esa persona que de esa manera está contaminando el agua? Practica qué le dirías a esta persona para intentar que deje de hacerlo y que deseche el producto de limpieza de manera correcta. Utiliza mensajes en primera persona en tu enfoque. Ten en cuenta cómo la resolución de conflictos y la negociación pueden ser una parte necesaria de la conversación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0099__paragraph__L247">
+        <source>Consider the ways in which technology may help or hinder physical activity levels in your community. Use the Advocacy Skill Cue and create a short public service announcement about your findings. Be sure to include ways to use technology to help people become and stay active so that you can have a positive impact on the health of your community.</source>
+        <target>Considera las maneras en que la tecnología puede mejorar o interferir con los niveles de actividad física en tu comunidad. Usa los Pasos para la habilidad de apoyo y promoción y crea un breve anuncio de servicio público sobre lo que descubras. Asegúrate de incluir maneras de usar la tecnología para ayudar a las personas a ser y permanecer activas para que puedas tener un impacto positivo sobre la salud de tu comunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0100__h2__L253">
+        <source>Lesson Review: Air, Water, and Noise Pollution</source>
+        <target>Revisión de la lección: Contaminación del aire y el agua y contaminación sonora</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0101__h3__L255">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0102__list-item__L257">
+        <source>Air pollution can trigger asthma and allergy attacks, sleepiness, headaches, and irritation of the eyes, nose, throat, and skin; it contributes to heart disease, cancers, and dementia. The quality of the air we breathe affects the health of all people at all stages of life.</source>
+        <target>La contaminación del aire puede desencadenar ataques de asma y alergia, somnolencia, dolores de cabeza e irritación de los ojos, nariz, garganta y piel; contribuye a las enfermedades cardíacas, el cáncer y la demencia. La calidad del aire que respiramos afecta la salud de todas las personas en todas las etapas de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0103__list-item__L258">
+        <source>Indoor air quality is affected by ventilation (access to outdoor air), cooking, humidity, mold, chemicals, tobacco smoke, dust, and other allergens, like pollen and pet dander.</source>
+        <target>La calidad del aire interior se ve afectada por la ventilación (acceso al aire exterior), la cocción de alimentos, humedad, moho, sustancias químicas, humo de tabaco, polvo y otros alérgenos como el polen y la caspa de mascotas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0104__list-item__L259">
+        <source>Water pollution occurs when rainwater that mixes with the residual chemicals from agricultural products seeps into groundwater or washes out to bodies of surface water. Natural disasters can also cause water pollution, especially when sewer lines are damaged and sewage escapes.</source>
+        <target>La contaminación del agua se produce cuando el agua de lluvia que se mezcla con las sustancias químicas residuales de los productos agrícolas se filtra en las aguas subterráneas o sale hacia los cuerpos de agua superficiales. Los desastres naturales también pueden provocar contaminación del agua, especialmente cuando las líneas de alcantarillado están dañadas y se producen escapes de aguas residuales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0105__list-item__L260">
+        <source>People exposed to constant noise pollution or who choose to listen to music too loudly in their earbuds can damage their hearing, get high blood pressure, have difficulty sleeping, and suffer from depression or anxiety.</source>
+        <target>Las personas expuestas a la contaminación sonora constante o que eligen escuchar música demasiado fuerte en sus auriculares pueden dañar su audición, tener presión arterial alta, tener dificultad para dormir y sufrir depresión o ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0106__h3__L262">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0107__list-item__L264">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the surroundings and conditions in which you live. It includes the air you breathe, the water you drink, and the places you go.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\__ es el entorno y las condiciones en las que vives. Incluye el aire que respiras, el agua que bebes y los lugares a los que vas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0108__list-item__L265">
+        <source>The natural environment includes all living species, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, weather, and natural resources.</source>
+        <target>El ambiente natural incluye todas las especies vivientes, \_\_\_\_\_\_\_\_\_\_, las condiciones meteorológicas y los recursos naturales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0109__list-item__L266">
+        <source>The \_\_\_\_\_\_\_\_\_\_\_\_\_\_ environment includes all the human-made spaces where you work, live, and go to school.</source>
+        <target>El ambiente \_\_\_\_\_\_\_\_\_\_\_\_\__ incluye todos los espacios hechos por el hombre donde trabajas, vives y estudias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0110__list-item__L267">
+        <source>A form of air pollution that happens in cities is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una forma de contaminación del aire que ocurre en las ciudades se denomina \_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0111__list-item__L268">
+        <source>When the \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is high, people are advised to stay inside.</source>
+        <target>Cuando el/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es alto/a, se aconseja a las personas que permanezcan en el interior.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">268</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0112__list-item__L269">
+        <source>Excessively loud jackhammers at a construction site or blaring car horns are examples of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los martillos neumáticos excesivamente ruidosos en una obra en construcción o las bocinas de los autos a todo volumen son ejemplos de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0113__list-item__L270">
+        <source>Acid rain occurs when \_\_\_\_\_\_\_\_\_\_\_\_\_\_ that are released into the air mix with water and oxygen and fall to the ground.</source>
+        <target>La lluvia ácida se produce cuando los/las \_\_\_\_\_\_\_\_\_\_\_\_\__ que se liberan al aire se mezclan con agua y oxígeno y caen al suelo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0114__h3__L272">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">272</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0115__paragraph__L274">
+        <source>You noticed some discolored water in the river near a manufacturing plant in your neighborhood. When you walked closer to the area, you also noticed a chemical smell. Write a short letter to a local government official explaining your concerns. Be sure to address why you think this may be a problem for your community and for the environment.</source>
+        <target>Notaste un poco de agua descolorida en el río cerca de una planta manufacturera de tu vecindario. Cuando te acercaste al lugar, también notaste un olor a sustancia química. Escribe una breve carta a un funcionario del gobierno local explicando tus preocupaciones. Asegúrate de mencionar por qué crees que esto puede ser un problema para tu comunidad y para el ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0116__h3__L276">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-1__0117__paragraph__L278">
+        <source>Pay attention to the noise in your environment. Keep track of the types of noises you encounter over a typical week. Once you have made your list, come up with ways to reduce your exposure to the noises. For example, if you hear construction noise on your walk to school, could you take a different route?</source>
+        <target>Presta atención al ruido en tu ambiente. Lleva un registro de los tipos de ruidos que encuentras en una semana normal. Cuando hayas hecho tu lista, busca maneras de reducir tu exposición a los ruidos. Por ejemplo, si oyes ruido de construcciones en tu camino a la escuela, ¿podrías tomar una ruta diferente?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-1.md</context>
+          <context context-type="linenumber">278</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

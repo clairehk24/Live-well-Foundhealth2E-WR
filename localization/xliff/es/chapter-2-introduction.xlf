@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-2-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-2-introduction__0001__h1__L8">
+        <source>Chapter 2: Personal and Consumer Health</source>
+        <target>Capítulo 2: Salud personal y del consumidor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0002__paragraph__L10">
+        <source>**LESSON 2.1** Personal Health Habits</source>
+        <target>**LECCIÓN 2.1** Hábitos de salud personal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0003__paragraph__L11">
+        <source>**LESSON 2.2** Healthy Vision and Hearing</source>
+        <target>**LECCIÓN 2.2** Vista y oído saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0004__paragraph__L12">
+        <source>**LESSON 2.3** Healthy Sleep and Rest</source>
+        <target>**LECCIÓN 2.3** Sueño y descanso saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0005__paragraph__L13">
+        <source>**LESSON 2.4** Being a Healthy Consumer</source>
+        <target>**LECCIÓN 2.4** Ser un consumidor saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0006__image-alt__L17">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0007__h2__L21">
+        <source>Understanding My Health: My Self-Care</source>
+        <target>Entender mi salud: Mi autocuidado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0008__paragraph__L23">
+        <source>In this chapter, you will learn about basic personal hygiene and self-care. Take this quiz to help you assess your current hygiene and self-care habits. Put a check in the Yes column if you do the behavior regularly or in the No column if you do not. The more Yes responses you have, the better your understanding of personal hygiene and self-care is.</source>
+        <target>En este capítulo aprenderás sobre higiene personal y autocuidado. Responde este cuestionario para evaluar tus hábitos actuales de higiene y autocuidado. Marca la columna Sí si llevas a cabo la conducta regularmente y la columna No si no lo haces. Cuantas más respuestas afirmativas tienes, mejor es tu conocimiento de la higiene y el autocuidado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0009__table-cell__L27">
+        <source>Hygiene and self-care behavior</source>
+        <target>Conducta de higiene y autocuidado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0010__table-cell__L27">
+        <source>Yes</source>
+        <target>Sí</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0011__table-cell__L27">
+        <source>No</source>
+        <target>No</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0012__table-cell__L29">
+        <source>I wash my face, body, and hair regularly.</source>
+        <target>Me lavo la cara, el cuerpo y el cabello regularmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0013__table-cell__L30">
+        <source>I brush my teeth two times each day.</source>
+        <target>Me cepillo los dientes dos veces por día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0014__table-cell__L31">
+        <source>I floss my teeth once a day.</source>
+        <target>Uso hilo dental una vez por día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0015__table-cell__L32">
+        <source>I am careful not to listen to music or other audio too loud.</source>
+        <target>Me cuido de no escuchar música u otros sonidos demasiado fuerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0016__table-cell__L33">
+        <source>I take regular breaks from looking at a screen (phone, tablet, computer, TV).</source>
+        <target>Tomo pausas regularmente cuando fijo la vista en una pantalla (teléfono, tableta, computadora, TV).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0017__table-cell__L34">
+        <source>I wake up and go to bed at a similar time each day.</source>
+        <target>Me despierto y me voy a dormir a la misma hora todos los días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0018__table-cell__L35">
+        <source>I avoid using social media or playing video games right before bed.</source>
+        <target>Evito las redes sociales o los videojuegos justo antes de ir a dormir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0019__table-cell__L36">
+        <source>I feel rested and ready to go when I wake up in the morning.</source>
+        <target>Cuando me despierto por las mañanas me siento descansado y listo para empezar el día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0020__table-cell__L37">
+        <source>I know my medical history.</source>
+        <target>Conozco mi historial médico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0021__table-cell__L38">
+        <source>I have a doctor or medical professional I see regularly.</source>
+        <target>Tengo un médico o un profesional de la salud al que veo regularmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0022__paragraph__L40">
+        <source>My score for My Self-Care = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of Yes answers)</source>
+        <target>Mi puntaje para Mi autocuidado = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad de respuestas positivas)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0023__h2__L44">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0024__image-alt__L48">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-2-introduction__0025__paragraph__L52">
+        <source>Your body is like most everything else in life—it needs to be taken care of if it is to function at its best. Keeping yourself clean, paying attention to how you treat your eyes and ears, and getting plenty of good quality sleep are key to maintaining your body&apos;s function. It is also important to know when health concerns require medical attention and how to find the medical care you need.</source>
+        <target>Tu cuerpo es como casi todo lo demás en la vida: necesita cuidado para funcionar de manera óptima. Cuidar de tu limpieza, prestar atención a cómo tratas tus ojos y tus oídos y lograr una buena calidad y cantidad de horas de sueño es fundamental para mantener el buen funcionamiento de tu cuerpo. También es importante saber cuándo los problemas de salud requieren atención médica y cómo encontrar la atención que necesitas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-2-introduction.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

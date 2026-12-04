@@ -1,0 +1,1510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-1-5.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-1-5__0001__h1__L7">
+        <source>LESSON 1.5: Noncommunicable Diseases</source>
+        <target>LECCIÓN 1.5: Enfermedades no contagiosas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0004__list-item__L15">
+        <source>Alzheimer&apos;s disease</source>
+        <target>enfermedad de Alzheimer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0005__list-item__L16">
+        <source>arteriosclerosis</source>
+        <target>ateroesclerosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0006__list-item__L17">
+        <source>arthritis</source>
+        <target>artritis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0007__list-item__L18">
+        <source>atherosclerosis</source>
+        <target>arterioesclerosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0008__list-item__L19">
+        <source>cancer</source>
+        <target>cáncer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0009__list-item__L20">
+        <source>cardiovascular disease</source>
+        <target>enfermedad cardiovascular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0010__list-item__L21">
+        <source>chronic disease</source>
+        <target>enfermedad crónica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0011__list-item__L22">
+        <source>coronary heart disease</source>
+        <target>enfermedad coronaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0012__list-item__L23">
+        <source>dementia</source>
+        <target>demencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0013__list-item__L24">
+        <source>diabetes</source>
+        <target>diabetes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0014__list-item__L25">
+        <source>heart attack</source>
+        <target>ataque cardíaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0015__list-item__L26">
+        <source>hypertension</source>
+        <target>hipertensión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0016__list-item__L27">
+        <source>lung disease</source>
+        <target>enfermedad pulmonar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0017__list-item__L28">
+        <source>noncommunicable disease</source>
+        <target>enfermedad no contagiosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0018__list-item__L29">
+        <source>osteoporosis</source>
+        <target>osteoporosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0019__list-item__L30">
+        <source>peripheral artery disease</source>
+        <target>enfermedad arterial periférica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0020__list-item__L31">
+        <source>stroke</source>
+        <target>derrame cerebral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0021__h3__L33">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0022__paragraph__L35">
+        <source>Most people in the United States will become ill or die from diseases that aren&apos;t passed from one person to another. In fact, seven of the 10 leading causes of death in the United States are noncommunicable diseases. Cancer, diabetes, and heart disease are examples of diseases that can be significantly influenced by the choices you make now and throughout your life.</source>
+        <target>En los Estados Unidos, la mayoría de las personas se enferma o muere por enfermedades que no se transmiten de una persona a otra. De hecho, siete de las 10 principales causas de muerte en los Estados Unidos son enfermedades no contagiosas. El cáncer, la diabetes y la enfermedad cardíaca son ejemplos de enfermedades que pueden estar considerablemente influenciadas por las elecciones que hagas ahora y durante el resto de tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0023__h3__L37">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0024__list-item__L39">
+        <source>Define what a noncommunicable disease is and give four examples.</source>
+        <target>Definir qué es una enfermedad no contagiosa y dar cuatro ejemplos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0025__list-item__L40">
+        <source>Explain why most noncommunicable diseases are also chronic diseases.</source>
+        <target>Explicar por qué la mayoría de las enfermedades no contagiosas también son enfermedades crónicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0026__list-item__L41">
+        <source>Identify five behaviors that can contribute to a person&apos;s risk of noncommunicable diseases.</source>
+        <target>Identificar cinco conductas que pueden contribuir al riesgo de una persona de contraer una enfermedad no contagiosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0027__list-item__L42">
+        <source>Identify the signs of a heart attack.</source>
+        <target>Identificar las señales de un ataque cardíaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0028__list-item__L43">
+        <source>Explain what a behavior contract is and how it helps people take responsibility for personal health behaviors.</source>
+        <target>Explicar qué es un contrato de conducta y cómo ayuda a las personas a asumir la responsabilidad por conductas personales de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0029__h3__L45">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0030__paragraph__L47">
+        <source>Case Study: Dola&apos;s Diabetes Discovery (Responsible Decision Making)</source>
+        <target>Estudio de caso: Descubrimiento de la diabetes de Dola (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0031__h3__L49">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0032__paragraph__L51">
+        <source>What do you know about heart disease, cancer, or diabetes? Do you know anyone with any of these diseases? Make a list of things you know about each of these diseases.</source>
+        <target>¿Qué sabes sobre enfermedad cardíaca, cáncer o diabetes? ¿Conoces a alguien que tenga alguna de estas enfermedades? Confecciona una lista de lo que sabes sobre estas enfermedades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0033__h3__L53">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0034__paragraph__L55">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0035__h2__L59">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0036__paragraph__L63">
+        <source>**Kai** is an outgoing guy who is active and enjoys being outside. He especially loves to hang at the skateboard park near his house, and lately, he&apos;s been on a consistent streak with improving his tricks. Unfortunately, Kai has asthma and always has to carry his inhaler with him. Two irritating things about having asthma are that he can&apos;t have any pets at home and his mom is always making him clean up his room.</source>
+        <target>Kai es un muchacho extrovertido, que es activo y disfruta del aire libre. Le gusta especialmente pasar tiempo en el parque de patinaje cerca de su casa y, últimamente, ha estado mejorando muchísimo sus trucos. Lamentablemente, Kai tiene asma y siempre debe llevar su inhalador consigo. Dos cosas irritantes sobre tener asma es que no puede tener ninguna mascota en casa y que su madre siempre lo hace limpiar su habitación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0037__paragraph__L65">
+        <source>Kai can keep his asthma under control most of the time, and he knows how to use his inhaler properly. At the skateboard park, he sometimes feels an attack coming, especially if he doesn&apos;t take enough breaks or if there is a lot of pollution in the air. It&apos;s hard for Kai because he wants to skate as much as his friends do, but he knows that the combination of physical activity and air pollution makes skating riskier for him. His closest friends understand that his asthma is not contagious, and they are supportive of him. A good example is how Jason always makes sure Kai has his inhaler on him when they head out to the park. What precautions does Kai make to take care of his health? In what ways are his friends supportive of his health?</source>
+        <target>Kai puede mantener su asma bajo control la mayor parte del tiempo, y sabe cómo usar su inhalador correctamente. En el parque de patinaje, algunas veces siente que le está por venir un ataque, especialmente si no descansa lo suficiente o si el aire está muy contaminado. Es difícil para Kai porque quiere patinar tanto como sus amigos pero sabe que la combinación de actividad física y contaminación del aire hace que patinar sea más riesgoso para él. Sus amigos más cercanos entienden que su asma no es contagiosa y lo apoyan. Un buen ejemplo es cómo Jason siempre se asegura de que Kai traiga su inhalador cuando van juntos al parque. ¿Qué precauciones toma Kai para cuidar de su salud? ¿De qué manera sus amigos son un apoyo para su salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0038__h2__L69">
+        <source>What Are Noncommunicable Diseases?</source>
+        <target>¿Qué son las enfermedades no contagiosas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0039__paragraph__L71">
+        <source>**Noncommunicable diseases** are diseases that cannot be transmitted from person to person (see figure 1.24) and often result from a combination of genetics and lifestyle factors. Many noncommunicable diseases are chronic. A **chronic disease** lasts three months or longer. Most people in the United States will develop one or more chronic diseases. Cancer, high blood pressure, diabetes, and arthritis are chronic, noncommunicable diseases that also happen to be the most common causes of death in the United States.</source>
+        <target>Las **enfermedades no contagiosas** son enfermedades que no se pueden transmitir de persona a persona (figura 1.24) y a menudo son el resultado de una combinación de factores genéticos y de estilo de vida. Muchas enfermedades no contagiosas son crónicas. Una **enfermedad crónica** dura tres meses o más. La mayoría de las personas en los Estados Unidos desarrollarán una o más enfermedades crónicas. El cáncer, la presión arterial alta, la diabetes y la artritis son enfermedades crónicas no contagiosas que también resultan ser las causas más comunes de muerte en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0040__h3__L75">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0041__paragraph__L77">
+        <source>Whenever you can, take the stairs instead of the elevator or escalator when you are in a building that has more than one story. By always choosing to take the stairs, you will benefit from getting more physical activity into your daily life as well as creating a healthy habit.</source>
+        <target>Siempre que puedas, sube por las escaleras en lugar de usar el ascensor o las escaleras mecánicas en un edificio que tiene más de un piso. Si siempre optas por subir por las escaleras, te beneficiarás con una mayor actividad física en tu vida diaria, además de crear un hábito saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0042__image-alt__L83">
+        <source>Tree diagram showing common noncommunicable diseases — cancer, arthritis, coronary heart disease, stroke, and diabetes — growing from branches, with common risk factors including physical inactivity, alcohol abuse, genetic influences, tobacco use, unhealthy diet, and excessive stress shown as roots.</source>
+        <target>Diagrama en forma de árbol en el que se muestran las enfermedades no transmisibles más comunes —cáncer, artritis, enfermedad coronaria, derrame cerebral y diabetes— como ramas que crecen a partir de las raíces, en las que se representan los factores de riesgo comunes, como la falta de actividad física, el abuso del alcohol, las influencias genéticas, el uso de tabaco, una dieta no saludable y el estrés excesivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0043__figure-caption__L85">
+        <source>Figure 1.24 Noncommunicable diseases and risk factors.</source>
+        <target>Figura 1.24 Enfermedades no contagiosas y factores de riesgo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0044__h2__L89">
+        <source>Cardiovascular Diseases</source>
+        <target>Enfermedades cardiovasculares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0045__paragraph__L91">
+        <source>**Cardiovascular disease** (CVD) is a term used to describe a number of chronic diseases that affect the cardiorespiratory system (heart, lungs, and blood vessels). One in four Americans has one or more cardiovascular disease; in fact, these diseases account for 60 percent of all global deaths.</source>
+        <target>**Enfermedad cardiovascular** (ECV) es un término usado para describir una cantidad de enfermedades crónicas que afectan el sistema cardiorrespiratorio (corazón, pulmones y vasos sanguíneos). Uno de cada cuatro estadounidenses tiene una o más enfermedades cardiovasculares; de hecho, estas enfermedades representan el 60 por ciento de las muertes a nivel mundial.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0046__h3__L93">
+        <source>Coronary Heart Disease</source>
+        <target>Enfermedad coronaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0047__paragraph__L95">
+        <source>**Coronary heart disease**, the most common form of CVD, occurs when the arteries in your heart become clogged or hardened. When this condition arises, your blood is no longer able to deliver oxygen to other areas of your body. Clogged arteries, or **atherosclerosis**, results from eating a diet high in fats, not getting enough exercise, smoking, or being obese. **Arteriosclerosis** occurs when arteries lose their flexibility and become hardened and rigid. Although it is part of the aging process for everyone, maintaining a healthy lifestyle can help prevent it from becoming life threatening. Both types of CVD can lead to **heart attack**. Heart attacks occur when the heart experiences a deficient (not enough) level of blood, which causes a small part of the heart tissue to die from a lack of oxygen (see figure 1.25).</source>
+        <target>La **enfermedad coronaria**, la forma más común de ECV, se produce cuando las arterias de tu corazón se obstruyen o endurecen. Cuando se produce esta afección, tu sangre ya no puede transportar oxígeno a otras áreas del cuerpo. Las arterias obstruidas, o **ateroesclerosis**, son el resultado de seguir una dieta con alto contenido de grasas, no hacer ejercicio suficiente, fumar o ser obeso. La **arterioesclerosis** se da cuando las arterias pierden su flexibilidad, se endurecen y se ponen rígidas. Si bien es parte del proceso de envejecimiento para cualquiera, mantener un estilo de vida saludable puede ayudar a impedir que tu vida se ponga en riesgo. Ambos tipos de ECV pueden provocar un **ataque cardíaco**. Los ataques cardíacos ocurren cuando el corazón experimenta un nivel de sangre deficiente (insuficiente), lo que provoca la muerte de una parte pequeña del tejido cardíaco por falta de oxígeno (figura 1.25).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0048__image-alt__L99">
+        <source>Illustrated diagram comparing signs of stroke (left) and heart attack (right). Stroke signs: sudden severe headache or confusion, sudden vision issues in one or both eyes, face drooping, speech difficulty, tingling or numbness of face, arm, or leg especially on one side, balance issues or dizziness. Heart attack signs: lightheadedness, pain in jaw, neck, or upper back, pain or discomfort in chest, discomfort or pain in the arm or shoulder, shortness of breath, nausea or vomiting. Text reads: Time is critical! When in doubt, get checked out! For stroke, remember the acronym BE FAST.</source>
+        <target>Diagrama ilustrativo en el que se comparan los síntomas del derrame cerebral (izquierda) y del ataque cardíaco (derecha). Síntomas de un derrame cerebral: dolor de cabeza severo y repentino o confusión; problemas repentinos con la visión en uno o ambos ojos; parálisis facial; dificultad para hablar; hormigueo o entumecimiento en la cara, un brazo o una pierna, especialmente en un lado; problemas de equilibrio o mareos. Síntomas de un ataque cardíaco: aturdimiento, dolor en la mandíbula, el cuello o la parte de la espalda superior, dolor o molestias en el pecho, molestias o dolor en el brazo o el hombro, falta de aire, náuseas o vómitos. El texto dice: ¡El tiempo es crítico! Ante la duda, ¡acudir al médico! En caso de derrame cerebral, recuerda el acrónimo BE FAST:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0049__figure-caption__L101">
+        <source>Figure 1.25 Signs of heart attack and stroke.</source>
+        <target>Figura 1.25 Signos de ataque cardíaco y derrame cerebral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0050__h3__L106">
+        <source>Stroke and Peripheral Artery Disease</source>
+        <target>Derrame cerebral y enfermedad arterial periférica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0051__paragraph__L108">
+        <source>The brain requires blood and oxygen to function. Similar to the heart, a small part of your brain will die if it does not get enough blood. When this happens, it is called a **stroke**. Strokes are a serious condition that can cause disability in speech or movement as well as cause death. Figure 1.25 shows signs and symptoms for spotting a stroke.</source>
+        <target>El cerebro necesita sangre y oxígeno para funcionar. Al igual que el corazón, una parte pequeña del cerebro morirá si no recibe suficiente sangre. Cuando esto ocurre, hablamos de un **derrame cerebral**. Los derrames cerebrales son una afección grave que pueden provocar una discapacidad en el habla o el movimiento, y también pueden causar la muerte. La figura 1.25 muestra signos y síntomas para detectar un derrame cerebral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0052__paragraph__L110">
+        <source>The arteries that transport blood to other parts of the body are also at risk of getting clogged. **Peripheral artery disease** is when your arms and legs don&apos;t get enough blood. You may experience leg pain, muscle aches, poor nail or hair growth, a coldness in one leg or arm compared to the other, or sores and wounds on the toes that don&apos;t heal properly.</source>
+        <target>Las arterias que transportan sangre a otras partes del cuerpo también están en riesgo de obstruirse. La **enfermedad arterial periférica** es cuando tus brazos y piernas no reciben suficiente sangre. Puedes sentir dolor en las piernas, dolores en los músculos, debilitamiento de las uñas o el cabello, frío en una pierna o en un brazo comparado con el otro, o llagas y heridas en los dedos de los pies que no se terminan de curar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0053__h3__L112">
+        <source>High Blood Pressure</source>
+        <target>Presión arterial alta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0054__paragraph__L114">
+        <source>High blood pressure, or **hypertension**, is another form of CVD. Each time your heart beats, it moves blood through your arteries. When that blood has too much force, it can damage the blood vessels. Think about a garden hose that is running water; it probably doesn&apos;t spray very far even if it is fully on. If you cover part of that same stream of water with your thumb, it sprays a lot farther. This is because the pressure has gone up. That is analogous with what happens inside your body when arteries become partially clogged. People with high blood pressure have higher than normal amounts of force in their arteries.</source>
+        <target>La presión arterial alta, o **hipertensión**, es otra forma de ECV. Cada vez que tu corazón late, impulsa el movimiento de la sangre a través de tus arterias. Cuando esa sangre tiene demasiada fuerza, puede dañar los vasos sanguíneos. Piensa en la manguera del jardín por donde está corriendo agua; probablemente el chorro no llegue demasiado lejos aunque el grifo esté abierto por completo. Si cubres parte de ese mismo chorro con tu dedo, el agua llegará mucho más lejos. Esto ocurre porque la presión ha aumentado. Esto es análogo a lo que sucede dentro de tu cuerpo cuando las arterias están parcialmente obstruidas. Las personas con presión arterial alta tienen una fuerza superior a la normal en sus arterias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0055__paragraph__L116">
+        <source>The causes of high blood pressure aren&apos;t always known, but certain factors increase your risk: being overweight, smoking, not getting enough exercise, and eating too much salt. Poorly managed stress can also contribute to high blood pressure. People with high blood pressure often experience no symptoms, and the only way to discover it is by taking a blood pressure test. A person with high blood pressure is more likely to get coronary heart disease or have a stroke. While these are the most common forms of cardiovascular diseases, many other forms also exist.</source>
+        <target>Las causas de la presión arterial alta no siempre son conocidas, pero determinados factores aumentan tu riesgo: tener sobrepeso, fumar, no hacer suficiente ejercicio e ingerir demasiada sal. El estrés mal manejado también puede contribuir a la presión arterial alta. Las personas con presión arterial alta suelen no experimentar síntomas y la única manera de descubrirla es mediante una prueba de presión arterial. Una persona con presión arterial alta tiene más probabilidades de contraer una enfermedad cardíaca o sufrir un derrame cerebral. Si bien estas son las formas más comunes de enfermedades cardiovasculares, también existen muchas otras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0056__image-alt__L120">
+        <source>Photograph of a healthcare provider taking a patient&apos;s blood pressure with a stethoscope and blood pressure cuff.</source>
+        <target>Fotografía de un profesional sanitario que toma la presión arterial a un paciente con un estetoscopio y un manguito de tensión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0057__h2__L124">
+        <source>Diabetes</source>
+        <target>Diabetes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0058__paragraph__L126">
+        <source>**Diabetes** is a chronic disease related to having too much sugar (glucose) in the blood. Normally your body can use blood sugar for fuel as long as the sugar can get into your cells. Insulin, which is a type of hormone, acts like a key that allows the sugar to enter the cells. When a person&apos;s pancreas no longer is able to produce enough insulin, or if their body can&apos;t use the insulin correctly, that person develops diabetes.</source>
+        <target>La **diabetes** es una enfermedad crónica relacionada con la presencia de demasiada azúcar (glucosa) en la sangre. Normalmente tu organismo puede usar el azúcar de la sangre como combustible, siempre que el azúcar pueda ingresar a las células. La insulina, que es un tipo de hormona, actúa como la llave que permite que el azúcar ingrese a las células. Cuando el páncreas de una persona ya no puede producir suficiente insulina, o si el organismo no puede usar la insulina de manera correcta, la persona tiene diabetes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0059__paragraph__L128">
+        <source>There are three types of diabetes (see figure 1.26). In type 1 diabetes, the body does not produce insulin. Type 2 diabetes occurs when the body is either unable to use the insulin it makes or incapable of making enough insulin to keep up with the body&apos;s demand. In both cases, the cells aren&apos;t able to get the energy they need from the blood. Some women experience gestational diabetes when they are pregnant. While it is a temporary form of diabetes, it can be dangerous if left untreated. According to the American Diabetes Association, about 8 percent of Americans, including 1 in every 400 children, have a form of diabetes.</source>
+        <target>Hay tres tipos de diabetes (figura 1.26). En la diabetes tipo 1, el organismo no produce insulina. La diabetes tipo 2 se da cuando el organismo no logra usar la insulina que produce o no es capaz de producir suficiente insulina para cumplir con las exigencias del organismo. En ambos casos, las células no pueden obtener la energía que necesitan de la sangre. Algunas mujeres sufren diabetes gestacional cuando están embarazadas. Si bien esta es una forma temporal de diabetes, puede ser peligrosa si no se trata. Según la Asociación Estadounidense de Diabetes, alrededor del 8 por ciento de los estadounidenses, incluido 1 de cada 400 niños, tienen alguna forma de diabetes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0060__image-alt__L132">
+        <source>Table showing symptoms and treatments for three types of diabetes. Type 1: body unable to produce its own insulin; symptoms include excessive thirst, weight loss, and frequent urination; treatment includes monitoring blood sugar, taking insulin, and regular medical checkups. Type 2: body unable to produce enough of its own insulin; symptoms may not appear or may look like Type 1, associated with obesity and unhealthy lifestyle choices; treatment includes exercise, medication, and carefully monitored diet. Gestational: high blood sugar levels during pregnancy; typically no symptoms, usually diagnosed during routine prenatal exams; treatment includes exercise, medication, and carefully monitored diet.</source>
+        <target>Tabla en la que se muestran los síntomas y los tratamientos de tres tipos de diabetes. Tipo 1: el organismo no puede producir su propia insulina; los síntomas incluyen sed excesiva, pérdida de peso y micción frecuente; el tratamiento consiste en monitorear el nivel de azúcar en sangre, tomar insulina y someterse a controles médicos regulares. Tipo 2: el organismo no puede producir suficiente insulina propia; es posible que los síntomas no se manifiesten o que se parezcan a los del tipo 1; se asocia con la obesidad y elecciones de vida no saludables; el tratamiento incluye ejercicio, medicación y una dieta monitoreada cuidadosamente. Gestacional: niveles elevados de azúcar en sangre durante el embarazo; normalmente no presenta síntomas y suele diagnosticarse durante los exámenes prenatales de rutina; el tratamiento incluye ejercicio, medicación y una dieta monitoreada cuidadosamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0061__figure-caption__L134">
+        <source>Figure 1.26 Symptoms and treatments for the different types of diabetes.</source>
+        <target>Figura 1.26 Síntomas y tratamientos para los diferentes tipos de diabetes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0062__h3__L140">
+        <source>Dola&apos;s Diabetes Discovery</source>
+        <target>Descubrimiento de la diabetes de Dola</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0063__paragraph__L142">
+        <source>Dola was having a hard time at school. She had always been a little heavier than most of her friends, and she sometimes heard other kids make fun of her weight behind her back. The women in Dola&apos;s family were all a little curvy, and they celebrated their full figures. She never felt like she had to be on a diet, and no one gave that much thought to exercising. Dola and her mom liked to walk their dog, Kona, and they did take him around the neighborhood a few nights a week. The family liked to eat the traditional foods that her parents grew up on, like fried shrimp and meatloaf, but they also were good about eating salads and vegetables with meals. Dola liked desserts, and her parents spoiled her with cookies, candies, and ice cream.</source>
+        <target>Dola la estaba pasando mal en la escuela. Siempre había tenido un peso algo superior al de sus amigas, y algunas veces escuchaba que otros niños se reían de su peso a sus espaldas. Las mujeres en la familia de Dola todas tenían algunas curvas, y celebraban a pleno sus figuras. Nunca le pareció que necesitara hacer una dieta, y nadie prestaba demasiada atención al ejercicio. A Dola y a su madre les gustaba sacar a pasear a su perro, Kona, y lo llevaban a caminar por el vecindario algunas noches a la semana. A la familia le gustaba comer comidas tradicionales con las que sus padres se habían criado, como camarones fritos y pastel de carne, pero también solían incorporar ensaladas y verduras a sus comidas. A Dola le gustaban los postres y sus padres la consentían con galletas, caramelos y helados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0064__paragraph__L144">
+        <source>Dola never thought she&apos;d get sick. She figured diabetes was for older people. Lately, though, she had been feeling tired and low on energy. She started having more frequent headaches and was feeling thirsty a lot. She was even losing a little bit of weight. One day at school she felt confused and disoriented and threw up in the restroom. Her friend ran to the school nurse&apos;s office to get help. It turned out that Dola had type 2 diabetes.</source>
+        <target>Dola nunca pensó que se enfermaría. Le parecía que la diabetes era para personas mayores. Sin embargo, últimamente se había estado sintiendo cansada y con pocas energías. Empezó a sufrir dolores de cabeza más frecuentes y muchas veces sentía sed. Hasta estaba perdiendo un poco de peso. Un día en la escuela se sintió confundida y desorientada y vomitó en el baño. Su amiga corrió a la enfermería para pedir ayuda. Finalmente se supo que Dola tenía diabetes tipo 2.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0065__image-alt__L148">
+        <source>decorative</source>
+        <target>decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0066__list-item__L154">
+        <source>What do you know about type 2 diabetes? Is it a disease that young people can get?</source>
+        <target>¿Qué sabes acerca de la diabetes tipo 2? ¿Es una enfermedad que pueden contraer los jóvenes?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0067__list-item__L155">
+        <source>Which factor(s) in Dola&apos;s life might have contributed to her diabetes?</source>
+        <target>¿Qué factor(es) de la vida de Dola pueden haber contribuido a que sufra de diabetes?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0068__list-item__L156">
+        <source>Why is it important to get help if a friend is as sick as Dola was at school? Where would you go to get help if someone at school were sick?</source>
+        <target>¿Por qué es importante buscar ayuda si un amigo se descompone como le pasó a Dola en la escuela? ¿Adónde irías a pedir ayuda si alguien se enfermara en la escuela?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0069__h2__L160">
+        <source>Cancers</source>
+        <target>Cáncer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0070__paragraph__L162">
+        <source>**Cancer** is the uncontrolled growth of abnormal cells and can occur anywhere in the body. Prostate, lung, and colon cancers are the most common forms of cancer among men in the United States. Breast, colon, and lung cancers are the most common forms among U.S. women. Children and adolescents can get cancer too. Lymphomas (cancers in the immune system) and leukemias (cancers of the blood) are among the most common forms that children get. Skin cancer is also prevalent in the U.S. population. Your risk of skin cancer increases if you don&apos;t protect your skin from sun damage every day.</source>
+        <target>El **cáncer** es el crecimiento descontrolado de células anormales y puede ocurrir en cualquier parte del cuerpo. Los cánceres de próstata, pulmón y colon son las formas de cáncer más comunes entre los hombres en los Estados Unidos. Los cánceres de mama, de colon y de pulmón son las formas más comunes entre las mujeres en los Estados Unidos. Los niños y adolescentes también pueden contraer cáncer. Los linfomas (cáncer en el sistema inmunológico) y las leucemias (cáncer en la sangre) están entre las formas más comunes que padecen los niños. El cáncer de piel también es prevalente en la población de los Estados Unidos. Tu riesgo de contraer cáncer de piel aumenta si no te proteges del daño provocado por el sol a diario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0071__paragraph__L164">
+        <source>Cancer symptoms vary among the different types of cancer. It is important to pay attention to how your body normally functions and to make note if something changes. Changes to bowel habits, wounds that don&apos;t heal, moles on your skin that change shape, unexplained weight loss, and a persistent cough that won&apos;t go away are some common signs of cancers. See table 1.1 for a list of common types of cancer and their risk factors.</source>
+        <target>Los síntomas del cáncer varían según sus diferentes tipos. Es importante prestar atención a la forma en que funciona normalmente tu organismo y tomar nota si hay algún cambio. Los cambios en los hábitos intestinales, heridas que no sanan, lunares en la piel que cambian de forma, pérdida de peso inexplicable y tos persistente que no desaparece son algunos de los signos comunes de cáncer. La tabla 1.1 te muestra una lista de tipos comunes de cáncer y sus factores de riesgo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0072__paragraph__L166">
+        <source>The treatment and survival rates from cancer depend on the type of cancer. Survival also depends on how advanced the cancer is at the time it is diagnosed. Discovering cancer early through regular physical exams and screenings is critical. Regular self-screening for breast and testicular cancers are an important part of self-care and are described in lesson 2.1. Advances in medicine are resulting in better survival rates for many types of cancers. Lifestyle factors such as smoking, physical inactivity, consuming a diet high in fat, and being overexposed to the sun are known risk factors for developing cancer. Cancers are the second leading cause of death in the United States, accounting for over half a million deaths per year.</source>
+        <target>El tratamiento y la tasa de supervivencia dependen del tipo de cáncer. La supervivencia también depende del grado de avance del cáncer al momento en que se lo diagnostica. El diagnóstico temprano del cáncer a través de exámenes físicos y pruebas de detección regulares es crítico. La autoexploración regular para los cánceres de mama y de testículos es una parte importante del autocuidado y se describe en la lección 2.1. Los avances de la medicina están resultando en mejores tasas de supervivencia para muchos tipos de cáncer. Ciertos componentes del estilo de vida, como el hábito de fumar, la falta de física, una dieta rica en grasas y la sobreexposición al sol son factores de riesgo conocidos para el desarrollo del cáncer. El cáncer es la segunda causa de muerte en los Estados Unidos y representa más de medio millón de fallecidos por año.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0073__paragraph__L168">
+        <source>**TABLE 1.1 Common Types of Cancer in the United States**</source>
+        <target>*Tabla 1.1 Tipos comunes de cáncer en los Estados Unidos*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0074__table-cell__L170">
+        <source>Type of cancer</source>
+        <target>Tipo de cáncer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0075__table-cell__L170">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0076__table-cell__L170">
+        <source>Risk factors</source>
+        <target>Factores de riesgo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0077__table-cell__L172">
+        <source>Breast</source>
+        <target>Mama</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0078__table-cell__L172">
+        <source>Multiple types exist. This is the most commonly diagnosed cancer among women; men may also get it.</source>
+        <target>Existen múltiples tipos. Este es el cáncer más diagnosticado entre las mujeres; los hombres también pueden contraerlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0079__table-cell__L172">
+        <source>Increasing age, early first menstrual period, family history of breast or uterine cancer, being overweight, physical inactivity, high alcohol consumption, genetics</source>
+        <target>Mayor edad, primera menstruación precoz, antecedente familiar de cáncer de mama o de útero, sobrepeso, inactividad física, alto consumo de alcohol, genética</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0080__table-cell__L173">
+        <source>Colon</source>
+        <target>Colon</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0081__table-cell__L173">
+        <source>This cancer attacks the colon or rectum. It is the third most common type of cancer among women and the second most common among men.</source>
+        <target>Este cáncer ataca el colon o el recto. Es el tercer tipo de cáncer más frecuente entre las mujeres y el segundo entre los hombres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0082__table-cell__L173">
+        <source>Family history of colon cancer, history of polyps, being over the age of 50, smoking, high-fat diet</source>
+        <target>Antecedente familiar de cáncer de colon, antecedente de pólipos, tener más de 50 años, hábito de fumar y dieta rica en grasas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0083__table-cell__L174">
+        <source>Leukemia</source>
+        <target>Leucemia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0084__table-cell__L174">
+        <source>This is cancer of the bone marrow and blood cells. Multiple types exist, including some that are most common among children.</source>
+        <target>Este es el cáncer de la médula ósea y los glóbulos sanguíneos. Existen múltiples tipos, incluidos algunos que son más frecuentes en niños.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0085__table-cell__L174">
+        <source>Genetics, exposure to radiation, smoking, certain related disorders and diseases</source>
+        <target>Genética, exposición a radiación, hábito de fumar, ciertos trastornos y enfermedades relacionados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0086__table-cell__L175">
+        <source>Lung</source>
+        <target>Pulmón</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0087__table-cell__L175">
+        <source>This is the leading cause of cancer deaths among both men and women.</source>
+        <target>Esta es la principal causa de muerte por cáncer, tanto en hombres como en mujeres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0088__table-cell__L175">
+        <source>Tobacco smoke, pollution, family history, asbestos and radon exposure, being over age 65</source>
+        <target>Consumo de tabaco, polución, antecedente familiar, exposición al amianto y al radón, tener más de 65 años</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0089__table-cell__L176">
+        <source>Melanoma</source>
+        <target>Melanoma</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0090__table-cell__L176">
+        <source>This is a skin cancer caused by excessive sun exposure.</source>
+        <target>Este es un cáncer de piel causado por excesiva exposición al sol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0091__table-cell__L176">
+        <source>Accumulated sun exposure or tanning bed, severe sunburns that blister (especially before age 18)</source>
+        <target>Exposición al sol acumulada o cama de bronceado, quemaduras de sol graves que producen ampollas (especialmente antes de los 18 años)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0092__table-cell__L177">
+        <source>Prostate</source>
+        <target>Próstata</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0093__table-cell__L177">
+        <source>This cancer attacks the male prostate gland and is the leading cause of cancer among men.</source>
+        <target>Este cáncer ataca la glándula prostática del hombre y es la principal causa de cáncer entre los hombres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0094__table-cell__L177">
+        <source>Being over age 65, family history of prostate cancer, being African American, genetics</source>
+        <target>Tener más de 65 años, antecedente familiar de cáncer de próstata, raza afroamericana, genética</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0095__h2__L179">
+        <source>Osteoporosis</source>
+        <target>Osteoporosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0096__paragraph__L181">
+        <source>**Osteoporosis** is a chronic disease during which the bones weaken. One out of every five women in the United States over the age of 50 develops osteoporosis. Osteoporosis is dangerous because it can lead to broken bones like hip fractures. You can get osteoporosis from not making enough new bone or from breaking down the bone that you have. In both cases, a diet low in calcium and vitamin D puts you at risk. Smoking, eating disorders that result in becoming underweight, and being sedentary also increase your risk of osteoporosis.</source>
+        <target>La **osteoporosis** es una enfermedad crónica en la que los huesos se debilitan. En los Estados Unidos, una de cada cinco mujeres mayores de 50 años desarrolla osteoporosis. El peligro de la osteoporosis es que puede derivar en fracturas de huesos como la cadera. Puedes desarrollar osteoporosis si no produces suficiente masa ósea nueva o si se debilita la que ya tienes. En ambos casos, una dieta pobre en calcio y vitamina D te pone en mayor situación de riesgo. El hábito de fumar, los trastornos alimentarios que provocan un peso bajo y el sedentarismo también incrementan tu riesgo de osteoporosis.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0097__paragraph__L183">
+        <source>Caucasian women are at highest risk for the disease, but people of all genders, races, and ethnicities can get it. Teenagers who suffer from eating disorders like anorexia nervosa may also develop osteoporosis. This is very dangerous because this period of adolescence is a crucial time for proper bone development. You can make choices to help prevent osteoporosis now and in your future. Avoiding nicotine, doing regular vigorous aerobic activity and weight-bearing activity, and eating an adequate and well-balanced diet can help prevent osteoporosis later in life.</source>
+        <target>La mujer caucásica está en mayor riesgo de adquirir la enfermedad, pero también puede afectar a personas de todos los géneros, razas y etnias. Los adolescentes que padecen trastornos alimentarios, como la anorexia nerviosa, también pueden desarrollar osteoporosis. Esto es muy peligroso ya que este período de la adolescencia es un momento crucial para el desarrollo adecuado de los huesos. Puedes hacer elecciones para prevenir la osteoporosis ahora y a futuro. Evitar la nicotina, realizar actividad aeróbica regular y enérgica y ejercicios con pesas, y seguir una dieta adecuada y bien equilibrada, son medidas que pueden ayudar a prevenir la osteoporosis más adelante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0098__h2__L185">
+        <source>Arthritis</source>
+        <target>Artritis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0099__paragraph__L187">
+        <source>**Arthritis** occurs when joints of the body experience swelling and damage. More than 100 different types of arthritis and related joint conditions exist. Lifestyle and genetics contribute to developing arthritis. While arthritis is commonly thought of as a disease affecting older adults, 1 in every 250 U.S. children under the age of 18 has some variation of the disease. Juvenile rheumatoid arthritis (JRA) is the most common among those under 18. Stiffness, swelling, and joint pain are common symptoms of arthritis. Exercise, proper diet, physical therapy, and medications can all help manage the disease. In some cases, joint replacement surgery may be needed. Due to the many types of arthritis, it is important to be diagnosed by a medical professional to know the best treatment options.</source>
+        <target>La **artritis** se produce cuando las articulaciones del cuerpo sufren inflamación y daño. Existen más de 100 tipos diferentes de artritis y afecciones de las articulaciones relacionadas. El estilo de vida y la genética contribuyen al desarrollo de la artritis. Si bien la artritis suele considerarse como una enfermedad que afecta a los adultos mayores, 1 de cada 250 jóvenes menores de 18 años en los Estados Unidos sufre alguna variante de la enfermedad. La artritis reumatoide juvenil (ARJ) es la más común entre los menores de 18. La rigidez, inflamación y dolor de las articulaciones son síntomas frecuentes de la artritis. El ejercicio, la dieta adecuada, la fisioterapia y la medicación pueden ayudar a controlar la enfermedad. En algunos casos puede ser necesaria una cirugía de reemplazo articular. Debido a los numerosos tipos de artritis, es importante ser diagnosticado por un profesional médico para conocer las mejores opciones de tratamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0100__image-alt__L191">
+        <source>Photograph of a young woman playing tennis, mid-swing with a racket.</source>
+        <target>Fotografía de una joven jugando al tenis, en pleno movimiento con la raqueta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0101__h2__L195">
+        <source>Lung Disease</source>
+        <target>Enfermedad pulmonar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0102__paragraph__L197">
+        <source>**Lung disease** includes a variety of conditions that affect the lungs and a person&apos;s ability to breathe in and use oxygen. Lung disease is the third most common cause of death in the United States. Asthma, an inflammation of the lungs, is a common lung disease. Nearly 1 in 10 U.S. children has it. Asthma causes spasms of the lung tissue, which makes a person wheeze and have difficulty breathing. Keeping a clean environment, especially a clean sleeping space, is important for avoiding an asthma attack. Staying healthy and avoiding cold air, dust, mold, and pet dander can also help. Asthma can be managed with proper medications, and people with the condition can lead normal lives. Many other forms of lung disease exist, including the following:</source>
+        <target>La **enfermedad pulmonar** incluye una variedad de trastornos que afectan los pulmones y la capacidad de una persona de respirar y usar el oxígeno. La enfermedad pulmonar es la tercera causa más común de muerte en los Estados Unidos. El asma, una inflamación de los pulmones, es una enfermedad pulmonar común. Casi 1 de cada 10 niños en los Estados Unidos lo padecen. El asma causa espasmos del tejido pulmonar, lo que provoca sibilancias y dificultad para respirar. Mantener un ambiente limpio, especialmente un espacio limpio para dormir, es importante para evitar un ataque de asma. Mantenerte saludable y evitar el aire frío, el polvo, el moho y la caspa de mascotas también puede ayudar. El asma se puede controlar con la medicación adecuada, y las personas que sufren de esta afección pueden llevar una vida normal. Existen muchas otras formas de enfermedad pulmonar, incluidas las siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0103__list-item__L199">
+        <source>Chronic obstructive pulmonary disease (COPD) involves difficulty in exhaling air from the lungs. Air gets trapped, causing coughing or damage to the tissue. Emphysema and bronchitis are both forms of COPD.</source>
+        <target>La enfermedad pulmonar obstructiva crónica (EPOC) implica dificultad para exhalar el aire de los pulmones. El aire queda atrapado y provoca tos o daños al tejido. El enfisema y la bronquitis son formas de EPOC.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0104__list-item__L200">
+        <source>Pneumonia and tuberculosis are bacterial infections in the lungs.</source>
+        <target>La neumonía y la tuberculosis son infecciones bacterianas en los pulmones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0105__list-item__L201">
+        <source>Lung cancer is one of the most common cancers in the United States and is most commonly associated with smoking.</source>
+        <target>El cáncer de pulmón es uno de los tipos de cáncer más frecuentes en los Estados Unidos y habitualmente se lo asocia con el hábito de fumar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0106__h3__L205">
+        <source>How to Help Someone During an Asthma Attack</source>
+        <target>Cómo ayudar a alguien durante un ataque de asma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0107__list-item__L207">
+        <source>[ ] Help the person to sit up straight and remain calm.</source>
+        <target>Ayuda a la persona a sentarse derecha y mantener la calma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0108__list-item__L208">
+        <source>[ ] Have the person take one puff of their inhaler once every 30 to 60 seconds, up to 10 minutes.</source>
+        <target>Haz que la persona aspire su inhalador una vez cada 30 a 60 segundos, hasta 10 minutos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0109__list-item__L209">
+        <source>[ ] If the attack worsens, call 911. If help takes more than 15 minutes to arrive, additional puffs of the inhaler can be used.</source>
+        <target>Si el ataque empeora, llama al 911. Si la ayuda tarda más de 15 minutos en llegar, se pueden hacer aspiraciones adicionales del inhalador.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0110__image-alt__L215">
+        <source>Photograph of a young person using an asthma inhaler.</source>
+        <target>Fotografía de un joven utilizando un inhalador para el asma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0111__h2__L219">
+        <source>Alzheimer&apos;s and Dementia</source>
+        <target>Enfermedad de Alzheimer y demencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0112__paragraph__L223">
+        <source>**Dementia** refers to a loss of brain function over time. It can affect memory, judgment, behavior, thinking, and language. Most forms of dementia are permanent. **Alzheimer&apos;s disease** is the most common form of dementia. Genetics is one influence on Alzheimer&apos;s. It is also more common among women, older people, and those with a history of high blood pressure or head trauma. Alzheimer&apos;s affects over five million people in the United States.</source>
+        <target>**Demencia** es la pérdida de la función cerebral a lo largo del tiempo. Puede afectar la memoria, el juicio, la conducta, el razonamiento y el lenguaje. Casi todas las formas de demencia son permanentes. La **enfermedad de Alzheimer** es la forma más común de demencia. La genética tiene influencia en la enfermedad de Alzheimer. También es más frecuente entre mujeres, personas mayores y personas con antecedentes de presión arterial alta o traumatismo craneal. En los Estados Unidos, la enfermedad de Alzheimer afecta a más de cinco millones de personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0113__paragraph__L225">
+        <source>When a loved one has dementia, they rely on the care of others to do basic daily tasks. This care often comes from close family and friends who aren&apos;t trained to help. Caring for someone who is dependent on others can be difficult. The physical, emotional, and financial strains on caregivers can also put their own overall health at risk.</source>
+        <target>Cuando un ser querido sufre de demencia, depende del cuidado de los demás para llevar a cabo las tareas diarias básicas. Esta atención suele provenir de la familia y amigos cercanos, que no están entrenados para ayudar. Cuidar de una persona que depende de los demás puede ser difícil. El esfuerzo físico, emocional y financiero sobre los cuidadores también puede poner su propia salud general en peligro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0114__image-alt__L229">
+        <source>Medical illustration of a human brain scan shown in cross-section.</source>
+        <target>Ilustración médica de una imagen de un cerebro humano en sección transversal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0115__h2__L235">
+        <source>Genetic Disorders</source>
+        <target>Trastornos genéticos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0116__paragraph__L237">
+        <source>Some chronic diseases are considered genetic disorders. Examples include sickle cell anemia, cystic fibrosis, hemophilia, and Huntington&apos;s disease (see table 1.2). Each of these disorders brings its own challenges. For example, sickle cell anemia can cause severe pain and organ damage, while cystic fibrosis primarily affects the respiratory and digestive systems.</source>
+        <target>Algunas enfermedades crónicas se consideran trastornos genéticos. Algunos ejemplos incluyen la anemia de células falciformes, la fibrosis quística, la hemofilia y la enfermedad de Huntington (véase la tabla 1.2). Cada uno de estos trastornos presenta sus propios desafíos. Por ejemplo, la anemia de células falciformes puede causar dolor intenso y daño a los órganos, mientras que la fibrosis quística afecta principalmente los sistemas respiratorio y digestivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0117__paragraph__L239">
+        <source>**TABLE 1.2 Examples of Genetic Disorders**</source>
+        <target>*Tabla 1.2 Ejemplos de trastornos genéticos*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0118__table-cell__L241">
+        <source>Disorder</source>
+        <target>Trastorno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0119__table-cell__L241">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0120__table-cell__L243">
+        <source>Sickle cell anemia</source>
+        <target>Anemia de células falciformes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0121__table-cell__L243">
+        <source>Red blood cells become misshapen, causing blockages in blood vessels and leading to pain and organ damage.</source>
+        <target>Provoca que los glóbulos rojos adopten una forma anormal, lo que causa obstrucciones en los vasos sanguíneos y provoca dolor y daño a los órganos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0122__table-cell__L244">
+        <source>Cystic fibrosis</source>
+        <target>Fibrosis quística</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0123__table-cell__L244">
+        <source>Affects the lungs and digestive system, causing thick mucus buildup and frequent infections.</source>
+        <target>Afecta los pulmones y el sistema digestivo, causando acumulación de moco espeso e infecciones frecuentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0124__table-cell__L245">
+        <source>Hemophilia</source>
+        <target>Hemofilia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0125__table-cell__L245">
+        <source>Impairs blood clotting, leading to excessive bleeding.</source>
+        <target>Dificulta la coagulación de la sangre, lo que provoca sangrados excesivos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0126__table-cell__L246">
+        <source>Huntington&apos;s disease</source>
+        <target>Enfermedad de Huntington</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0127__table-cell__L246">
+        <source>A neurodegenerative disorder that affects muscle coordination and leads to cognitive decline.</source>
+        <target>Un trastorno neurodegenerativo que afecta la coordinación muscular y provoca un deterioro cognitivo progresivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0128__h2__L248">
+        <source>Behavior Contracts</source>
+        <target>Contratos de conducta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0129__paragraph__L250">
+        <source>As you have read, your lifestyle choices play a large role in your risk for disease. Developing the habits necessary for staying healthy throughout your life requires practicing healthy behaviors now. Behaviors can be very hard to change. It is common for people to try to start a new healthy behavior only to quit. When it comes to making the commitment to change a behavior for the long-term, it helps to create a personalized behavior contract.</source>
+        <target>Como ya has leído, tus elecciones de estilo de vida juegan un papel importante en el riesgo de contraer enfermedades. Para desarrollar los hábitos necesarios para mantenerte saludable durante toda tu vida debes practicar conductas saludables ahora. Puede ser muy difícil cambiar una conducta. Es común que las personas intenten emprender una conducta saludable nueva y luego la abandonen. Cuando se trata de comprometerse a cambiar una conducta para el largo plazo, es útil crear un contrato de conducta personalizado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0130__paragraph__L252">
+        <source>A behavior contract is an agreement you make with yourself or someone else, like a friend, coach, or teacher, to change a specific health behavior. Contracts usually include your goals, a date when you will complete your goals, a plan or strategy to help you meet your goals, and a reward you will give yourself or will be given when you reach your goal. Behavior contracts help you move your long- and short-term goals into action. Research shows that using a contract can help you stick with your plan. A behavior contract is usually signed by yourself and someone else. Having someone else sign your contract helps you to be more accountable to the actions described in the contract. The person who signed it can also provide social support and can help you stick with your plan.</source>
+        <target>Un contrato de conducta es un acuerdo que haces contigo mismo o con otra persona, como un amigo, entrenador o maestro, para cambiar una conducta de salud específica. Los contratos generalmente incluyen tus metas, una fecha en la que deberás alcanzar las metas, un plan o estrategia que te ayude a cumplir con esas metas, y una recompensa que te darás a ti mismo o que recibirás cuando lo logres. Los contratos de conducta te ayudan a poner en acción tus metas de corto y largo plazo. Las investigaciones demuestran que los contratos pueden ayudarte a respetar tu plan. Un contrato de conducta normalmente lleva tu firma y la de otra persona. Hacer que otra persona firme tu contrato te ayuda a ser más responsable de las acciones que se describen allí. La persona que lo firma también puede darte apoyo social y puede ayudarte a cumplir tu plan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0131__image-alt__L256">
+        <source>Photograph of an older man and woman walking together outdoors.</source>
+        <target>Fotografía de un hombre y una mujer mayores paseando juntos al aire libre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0132__h3__L262">
+        <source>Skill-Building Challenge: Goal Setting</source>
+        <target>Estímulo para el desarrollo de la habilidad: Establecer metas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0133__paragraph__L264">
+        <source>Think about the behaviors that help to prevent noncommunicable diseases. Select one that you struggle to do and complete the following contract to help you make a change. Share your thoughts with a classmate and help each other to create SMART goals and the steps you will need to follow to meet your goals.</source>
+        <target>Reflexiona sobre las conductas que ayudan a prevenir enfermedades no contagiosas. Selecciona una que te cueste cumplir y completa el contrato siguiente que te ayudará a hacer un cambio. Comparte tus ideas con un compañero y ayúdense entre ustedes para crear metas SMART y pasos que deberán dar para cumplir con las metas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0134__list-item__L266">
+        <source>I, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, have decided to change the following health behavior: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Yo, \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, he decidido cambiar la siguiente conducta de salud: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0135__list-item__L267">
+        <source>My goal is to \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. (insert SMART goal)</source>
+        <target>Mi meta es \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__. (insertar meta SMART)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0136__list-item__L268">
+        <source>I will achieve my goal by \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. (insert date)</source>
+        <target>Cumpliré con mi meta antes del \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__. (insertar fecha)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">268</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0137__list-item__L269">
+        <source>I want to change this behavior because \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Quiero cambiar esta conducta porque \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0138__list-item__L270">
+        <source>I think it will be hard to change this behavior because \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Estimo que será difícil cambiar esta conducta porque \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0139__list-item__L271">
+        <source>The specific steps or actions I will take to help me meet my goal are \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los pasos o medidas específicas que tomaré para cumplir con mi meta son \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0140__list-item__L272">
+        <source>If I achieve my goal, I will reward myself by \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Si alcanzo mi meta, me recompensaré de la siguiente manera: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">272</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0141__list-item__L273">
+        <source>I will review this contract on \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_. (insert a future date)</source>
+        <target>Revisaré este contrato el \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__. (insertar una fecha futura)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0142__paragraph__L275">
+        <source>Signature \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Firma \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0143__paragraph__L277">
+        <source>Witness \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Testigo \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0144__h3__L283">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0145__paragraph__L285">
+        <source>This lesson focused on goal setting. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la fijación de metas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0146__paragraph__L289">
+        <source>Do you try to protect your skin from sun damage? How do your friends influence your sun protection habits? How could a person&apos;s friends and peers influence them to use or not use sunscreen or skin protection? What can you and your friends agree to do differently in order to prevent skin cancer?</source>
+        <target>¿Tratas de proteger tu piel del daño solar? ¿Cómo influyen tus amigos en tus hábitos de protección del sol? ¿De qué manera pueden influir los amigos y compañeros de una persona para que use o deje de usar pantalla solar o protección para la piel? ¿Qué cosas tú y tus amigos pueden ponerse de acuerdo para hacer diferente a los efectos de prevenir el cáncer de piel?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0147__paragraph__L293">
+        <source>Sunscreen products provide different levels of protection from the sun. Go to the website of the Skin Cancer Foundation or another website that is focused on skin cancer education. Research prevention information, including what makes a sunscreen effective. Find information about how much sunscreen you should wear and how often you should apply it. Keep track of your findings by taking notes.</source>
+        <target>Las pantallas solares ofrecen diferentes niveles de protección del sol. Ingresa al sitio web de The Skin Cancer Foundation o algún otro que esté dedicado a educar sobre el cáncer de piel. Investiga información de prevención, que incluya qué hace que una pantalla solar sea efectiva. Busca información sobre cuánta pantalla solar debes usar y con qué frecuencia debes aplicártela. Toma notas de los resultados de tu búsqueda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0148__h2__L299">
+        <source>Lesson Review: Noncommunicable Diseases</source>
+        <target>Revisión de la lección: Enfermedades no contagiosas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0149__h3__L301">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0150__list-item__L303">
+        <source>Noncommunicable diseases, including cancer, diabetes, cardiovascular disease, osteoporosis, arthritis, dementia, and Alzheimer&apos;s disease, cannot be transmitted from person to person.</source>
+        <target>Las enfermedades no contagiosas, incluido el cáncer, la diabetes, la enfermedad cardiovascular, la osteoporosis, la artritis, la demencia y la enfermedad de Alzheimer, no se pueden transmitir de una persona a otra.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">303</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0151__list-item__L304">
+        <source>A chronic disease lasts three months or longer. Most noncommunicable diseases are chronic because they are related to lifestyle factors, genetics, and aging.</source>
+        <target>Una enfermedad crónica dura tres meses o más. La mayoría de las enfermedades no contagiosas son crónicas porque están relacionadas con los factores de estilo de vida, la genética y el envejecimiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0152__list-item__L305">
+        <source>Your risk for developing a noncommunicable disease increases if you are inactive, eat an unhealthy diet, use tobacco, abuse alcohol, or are under a lot of stress.</source>
+        <target>Tu riesgo de desarrollar una enfermedad no contagiosa aumenta si no eres activo, no sigues una dieta saludable, fumas, bebes mucho alcohol o sufres mucho estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">305</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0153__list-item__L306">
+        <source>The signs of a heart attack include chest discomfort; pain or discomfort in one or both arms, the back, neck, jaw, or stomach; shortness of breath; and cold sweat, nausea, or lightheadedness.</source>
+        <target>Los signos de un ataque cardíaco incluyen molestias en el pecho, dolor o molestas en uno o ambos brazos, la espalda, el cuello, la mandíbula o el estómago, falta de aire, transpiración fría, náuseas o aturdimiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0154__list-item__L307">
+        <source>Signs of a stroke include sudden severe headache; vision issues; drooping face; speech difficulty; tingling or numbness of face, arm, hand, or leg; and balance issues or dizziness.</source>
+        <target>Los signos de un derrame cerebral incluyen dolor de cabeza repentino, problemas con la visión, parálisis facial, dificultad para hablar, hormigueo o entumecimiento del rostro, el brazo, la mano o la pierna, y problemas de equilibrio o mareo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">307</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0155__list-item__L308">
+        <source>A behavior contract is an agreement you make with yourself to change a specific health behavior. Using a contract helps you to stick to your plan and achieve your goals.</source>
+        <target>Un contrato de conducta es un acuerdo que haces contigo mismo para cambiar una conducta de salud específica. Un contrato te ayuda a atenerte a tu plan y alcanzar tus metas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">308</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0156__h3__L310">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">310</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0157__list-item__L312">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ diseases cannot be transmitted from person to person.</source>
+        <target>Las enfermedades \_\_\_\_\_\_\_\_\_\_\_\_\__ no se pueden transmitir de una persona a otra.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">312</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0158__list-item__L313">
+        <source>Behaviors that help you prevent noncommunicable diseases include eating a healthy diet, avoiding alcohol and tobacco, managing stress, and getting regular \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Las conductas que te ayudan a prevenir enfermedades no transmisibles incluyen seguir una dieta saludable, evitar el alcohol y el tabaco, controlar el estrés y \_\_\_\_\_\_\__ regularmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">313</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0159__list-item__L314">
+        <source>Coronary \_\_\_\_\_\_\_\_\_\_\_\_\_\_ disease occurs when your arteries become clogged or hardened.</source>
+        <target>La enfermedad \_\_\_\_\_\_\__ ocurre cuando tus arterias se obstruyen o se hacen más rígidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">314</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0160__list-item__L315">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a condition when the pressure inside your arteries is too high.</source>
+        <target>La/el \_\_\_\_\_\_\_\_\_\_\_\_\__ es una afección en la que la presión dentro de tus arterias es demasiado alta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">315</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0161__list-item__L316">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a disease that weakens the bones over time.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es una enfermedad que debilita los huesos con el tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">316</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0162__list-item__L317">
+        <source>Alzheimer&apos;s is a form of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La enfermedad de Alzheimer es una forma de \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">317</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0163__list-item__L318">
+        <source>When abnormal cells in the body multiply, it is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando se multiplican células anormales dentro de tu organismo, hablamos de \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">318</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0164__h3__L320">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">320</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0165__paragraph__L322">
+        <source>When adults go to the doctor, they often have their blood drawn to test for blood cholesterol levels and other indicators of overall health. Research common blood tests that might be done as part of an adult&apos;s routine exam and match each test to a potential noncommunicable disease that it could help diagnose. Include normal ranges for each blood test you include. Do you think knowing the results of the tests you identified can help people make healthier decisions? Why or why not?</source>
+        <target>Cuando los adultos van al doctor, a menudo se les extrae sangre para estudiar sus niveles de colesterol en sangre y otros indicadores de la salud general. Investiga análisis de sangre comunes que podrían hacerse como parte de un examen de rutina de un adulto y une cada análisis con una potencial enfermedad no contagiosa que podría ayudar a diagnosticar. Incluye los rangos normales para cada análisis de sangre que incluyas. ¿Crees que conocer los resultados de los análisis que identificaste puede ayudar a las personas a tomar decisiones más saludables? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">322</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0166__h3__L324">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">324</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-5__0167__paragraph__L326">
+        <source>Interview a parent or guardian to find out whether anyone in your family has a chronic disease. Learn what you can about that person&apos;s lifestyle and how they manage their disease.</source>
+        <target>Entrevista a uno de tus padres o a tu tutor para averiguar si alguien de tu familia tiene una enfermedad crónica. Averigua lo que puedas sobre el estilo de vida de esa persona y cómo maneja su enfermedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-5.md</context>
+          <context context-type="linenumber">326</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

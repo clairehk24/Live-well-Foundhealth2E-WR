@@ -1,0 +1,862 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-6-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-6-1__0001__h1__L7">
+        <source>LESSON 6.1: Being Physically Active and Physically Fit</source>
+        <target>LECCIÓN 6.1: Estar físicamente activo y físicamente apto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0004__list-item__L15">
+        <source>aerobic</source>
+        <target>aeróbico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0005__list-item__L16">
+        <source>exercise</source>
+        <target>ejercicio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0006__list-item__L17">
+        <source>physical activity</source>
+        <target>actividad física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0007__list-item__L18">
+        <source>physical fitness</source>
+        <target>aptitud física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0008__h3__L20">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0009__paragraph__L22">
+        <source>*Physical activity* is a broad term that covers most types of activities you do in your day. Being physically active has many benefits, including better sleep, reduced anxiety, and improved academic achievement. Being physically active improves your physical fitness, which helps you to be healthy and able to perform all the daily activities you need to.</source>
+        <target>*Actividad física* es un término amplio que cubre la mayoría de los tipos de actividades que realizas durante el día. Estar físicamente activo tiene muchos beneficios, entre ellos dormir mejor, reducir la ansiedad y mejorar el desempeño académico. Estar físicamente activo mejora tu aptitud física, lo que te ayuda a estar saludable y poder realizar todas las actividades diarias que necesitas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0010__h3__L24">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0011__list-item__L26">
+        <source>Compare and contrast physical activity, exercise, and physical fitness.</source>
+        <target>Comparar y contrastar la actividad física, el ejercicio y la aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0012__list-item__L27">
+        <source>Evaluate the physical, mental, and social benefits of physical activity on your health.</source>
+        <target>Evaluar los beneficios físicos, mentales y sociales de la actividad física en tu salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0013__list-item__L28">
+        <source>Predict how physical activity can affect your health status.</source>
+        <target>Predecir de qué manera la actividad física puede afectar tu estado de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0014__list-item__L29">
+        <source>Identify three activities you could do at home when taking an activity break.</source>
+        <target>Identificar tres actividades que podrías hacer en casa cuando te tomes un momento para estar activo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0015__list-item__L30">
+        <source>Design a schedule you could use daily to get your 60 minutes of exercise completed.</source>
+        <target>Diseñar un cronograma que puedas utilizar a diario para completar tus 60 minutos de ejercicio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0016__list-item__L31">
+        <source>Analyze the influence of your personal values and beliefs on inactivity in your life.</source>
+        <target>Analizar la influencia de tus valores y creencias personales sobre la inactividad en tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0017__h3__L33">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0018__paragraph__L35">
+        <source>Healthy Living Skills: Decision Making (Responsible Decision Making)</source>
+        <target>Habilidades para una vida saludable: Tomar decisiones (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0019__h3__L37">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0020__paragraph__L39">
+        <source>We often associate *physical activity*, *exercise*, and *physical fitness* to being active. List two ways you think the three terms are similar and two ways the three terms are different from each other.</source>
+        <target>A menudo asociamos *actividad física*, *ejercicio* y *aptitud física* con ser activo. Enumera dos aspectos en los que crees que los tres términos son similares y dos aspectos en los que los tres términos son diferentes entre sí.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0021__h3__L41">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0022__paragraph__L43">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0023__h2__L47">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0024__paragraph__L51">
+        <source>**Sophia** enjoys being physically active. She plays lacrosse and swims on her school teams and has great cardiorespiratory endurance. While both sports involve training her heart and lungs, she knows she needs to work more on her flexibility and muscular endurance. What are two activities she could do to get stronger arms and legs to help her in both sports? Since she does a lot of running and swimming for her sports, what are two stretches she could do for her legs to help her be more flexible?</source>
+        <target>Sophia disfruta de estar físicamente activa. Juega lacrosse y nada en los equipos de su escuela y tiene mucha resistencia cardiorrespiratoria. Si bien ambos deportes involucran entrenar su corazón y sus pulmones, sabe que debe trabajar más en su flexibilidad y resistencia muscular. ¿Cuáles son dos actividades que podría realizar para tener brazos y piernas más fuertes para ayudarla en los dos deportes? Dado que corre y nada mucho para sus deportes, ¿cuáles son dos estiramientos que podría hacer para sus piernas para ayudarla a ser más flexible?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0025__h2__L55">
+        <source>Understanding Physical Activity, Exercise, and Physical Fitness</source>
+        <target>Comprender la actividad física, el ejercicio y la aptitud física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0026__paragraph__L57">
+        <source>**Physical activity** is movement that uses the large muscles of your body and includes walking, running, dancing, swimming, muscle-strengthening activities, biking, climbing stairs, and sports and games. Anything you can do that involves the large muscles of the body and gets you moving is a physical activity. You may be physically active for a specific purpose or just for fun. If you decide to be physically active for a specific purpose that is used to maintain or increase your physical fitness, you are doing **exercise**, which is the planned, structured, and repetitive physical activity for the purpose of improving or maintaining one or more components of fitness. You may exercise to feel healthier, to get in shape to play a sport, or just because it makes you feel better at the end of the day. **Physical fitness**, or fitness, refers to your body systems&apos; ability to work together efficiently to allow you to be healthy and perform all the daily activities you need to. It means you are able to handle all the things you need to do in a day without getting easily tired. See figure 6.1 for the differences among physical activity, exercise, and physical fitness.</source>
+        <target>La **actividad física** es movimiento que usa los músculos grandes de tu cuerpo e incluye caminar, correr, bailar, nadar, actividades de fortalecimiento muscular, andar en bicicleta, subir escaleras y practicar deportes y juegos. Cualquier cosa que puedas hacer que involucre los músculos grandes del cuerpo y te ponga en movimiento es una actividad física. Puedes ser físicamente activo para un propósito específico o simplemente por diversión. Si decides ser físicamente activo para un fin determinado que se usa para mantener o aumentar tu aptitud física, estás haciendo **ejercicio**, que es la actividad física planificada, estructurada y repetitiva con el fin de mejorar o mantener uno o más componentes de la aptitud física. Puedes ejercitarte para sentirte más saludable, para ponerte en forma para practicar un deporte o simplemente porque a fin de cuentas te hace sentir mejor. La **aptitud física** se refiere a la capacidad de los sistemas de tu cuerpo de trabajar juntos de manera eficiente para permitirte estar saludable y realizar todas las actividades diarias que necesitas. Significa que puedes manejar todas las cosas que necesitas hacer en un día sin cansarte con facilidad. Consulta la figura 6.1 para conocer las diferencias entre actividad física, ejercicio y aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0027__image-alt__L61">
+        <source>Three-panel photo diagram illustrating the differences among physical activity, exercise, and physical fitness. Physical activity panel on the left shows a person walking with a backpack. Exercise panel in the center shows a person performing a barbell squat. Physical fitness panel on the right shows a person jogging outdoors on a trail. Labels identify each panel accordingly.</source>
+        <target>Diagrama fotográfico de tres paneles que ilustra las diferencias entre actividad física, ejercicio y aptitud física. El panel de actividad física a la izquierda muestra a una persona caminando con una mochila. El panel de ejercicio en el centro muestra a una persona realizando una sentadilla con barra. El panel de condición física a la derecha muestra a una persona trotando al aire libre en un sendero. Las etiquetas identifican cada panel en consecuencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0028__figure-caption__L63">
+        <source>Figure 6.1 The differences among physical activity, exercise, and physical fitness.</source>
+        <target>Figura 6.1 Las diferencias entre actividad física, ejercicio y aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0029__h2__L67">
+        <source>Benefits of Physical Activity</source>
+        <target>Beneficios de la actividad física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0030__paragraph__L69">
+        <source>Participating in physical activity on a regular basis produces multiple physical, mental, and social health benefits.</source>
+        <target>La participación en la actividad física de forma regular produce múltiples beneficios para la salud física, mental y social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0031__list-item__L71">
+        <source>Physical health benefits include building healthy bones and muscles, improving sleep, and decreasing the likelihood of obesity. Stronger bones and muscles will help decrease injuries and help prevent osteoporosis. People who are physically active have a more restful sleep, wake up less during the night, and stay asleep longer, which improves their ability to concentrate. Being physically active also helps to maintain or achieve a healthy weight. Physical activity and eating healthy can help people maintain and regulate their weight.</source>
+        <target>Los beneficios para la salud física incluyen desarrollar huesos y músculos saludables, mejorar el sueño y disminuir la probabilidad de ser obeso. Los huesos y músculos más fuertes ayudarán a disminuir lesiones y ayudarán a prevenir la osteoporosis. Las personas que son físicamente activas tienen un sueño más descansado, se despiertan menos durante la noche y duermen más tiempo, lo que mejora su capacidad para concentrarse. Ser físicamente activo también ayuda a mantener o alcanzar un peso saludable. La actividad física y la dieta saludable pueden ayudar a las personas a mantener y regular su peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0032__list-item__L72">
+        <source>Mental health benefits of physical activity include helping to reduce anxiety and depression, increasing concentration, and improving thinking and memory. These benefits will help you be more focused during your school day and other responsibilities you have.</source>
+        <target>Los beneficios de la actividad física para la salud mental incluyen ayudar a reducir la ansiedad y la depresión, aumentar la concentración y mejorar el razonamiento y la memoria. Estos beneficios te ayudarán a estar más enfocado durante la jornada escolar y otras responsabilidades que tengas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0033__list-item__L73">
+        <source>Social benefits include meeting new people, developing new friendships, and learning to work with others. Being part of a physically active team or group, recreationally and competitively alike, builds social connections with people.</source>
+        <target>Los beneficios sociales incluyen conocer nuevas personas, desarrollar nuevas amistades y aprender a trabajar con otros. Formar parte de un equipo o grupo físicamente activo, con fines recreativos y competitivos por igual, desarrolla conexiones sociales con las personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0034__h2__L75">
+        <source>Physical Activity and Disease Prevention</source>
+        <target>Actividad física y prevención de enfermedades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0035__paragraph__L77">
+        <source>Being physically active on a regular basis can help reduce your risk of chronic diseases such as type 2 diabetes, heart disease, cancer, high blood pressure, and dementia. If you are physically active as a teen, you are more likely to be physically active throughout your life. Currently in the United States, about one in two adults have at least one chronic disease, and only half of the adult population get the physical activity they need to help reduce and prevent chronic diseases.</source>
+        <target>Ser físicamente activo con regularidad puede ayudar a reducir tu riesgo de contraer enfermedades crónicas como la diabetes tipo 2, la enfermedad cardíaca, el cáncer, la presión arterial alta y la demencia. Si eres físicamente activo en la adolescencia, es más probable que lo seas el resto de tu vida. Actualmente en los Estados Unidos, alrededor de uno de cada dos adultos tiene al menos una enfermedad crónica, y solo la mitad de la población adulta realiza la actividad física necesaria para reducir y prevenir enfermedades crónicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0036__h2__L79">
+        <source>Physical Activity Guidelines for Teens</source>
+        <target>Pautas de actividad física para adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0037__paragraph__L81">
+        <source>The U.S. Department of Health and Human Services recommends that all teens get 60 minutes or more of moderate-to-vigorous physical activity daily. Moderate physical activity is equal in intensity to brisk walking. It can also include some daily living activities such as walking to school or doing yardwork or housework. Vigorous physical activity increases your heart rate, makes you breathe faster, and is continuous; for example, jogging or aerobic dance. The recommended 60 minutes of activity each day can be a combination of moderate and vigorous physical activity. The Physical Activity Pyramid in figure 6.2 represents the division of these activities:</source>
+        <target>El Departamento de Salud y Servicios Humanos de los EE. UU. recomienda que todos los adolescentes realicen 60 minutos o más de actividad física moderada a vigorosa todos los días. La actividad física moderada equivale en intensidad a caminar a paso ligero. También puede incluir algunas actividades de la vida diaria como ir caminando a la escuela, hacer trabajos de jardinería o tareas domésticas. La actividad física vigorosa aumenta tu frecuencia cardíaca, acelera tu respiración y es continua; por ejemplo, trotar o hacer danza aeróbica. Los 60 minutos recomendados de actividad diaria pueden ser una combinación de actividad física moderada y vigorosa. La Pirámide de actividad física de la figura 6.2 representa la división de estas actividades:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0038__list-item__L83">
+        <source>Aerobic exercises: steps 1, 2, and 3</source>
+        <target>Ejercicios aeróbicos: pasos 1, 2 y 3</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0039__list-item__L84">
+        <source>Muscle-fitness exercises: step 4</source>
+        <target>Ejercicios de acondicionamiento muscular: paso 4</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0040__list-item__L85">
+        <source>Flexibility exercises: step 5</source>
+        <target>Ejercicios de flexibilidad: paso 5</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0041__paragraph__L87">
+        <source>As you can see in figure 6.2, the most time is given to **aerobic** activities (also known as cardiorespiratory endurance activities), which increases your body&apos;s ability to use oxygen over longer periods of time. When you do aerobic exercise or cardiorespiratory endurance activities, you&apos;ll notice that your heart beats faster and you breathe harder than normal.</source>
+        <target>Como puedes ver en la figura 6.2, la mayor parte del tiempo se destina a actividades **aeróbicas** (también conocidas como actividades de resistencia cardiorrespiratoria), que aumentan la capacidad de tu organismo de usar el oxígeno durante más tiempo. Cuando haces ejercicios aeróbicos o actividades de resistencia cardiorrespiratoria, notarás que tu corazón late más rápido y respiras con más intensidad que lo normal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0042__image-alt__L91">
+        <source>The Physical Activity Pyramid, a triangular diagram divided into five horizontal steps from base to apex, with a balanced scale labeled Energy Balance at the top showing Energy in (Diet) and Energy out (Activity). Each step lists FIT criteria (F = frequency, I = intensity, T = time) on the left side and example activities on the right. Step 1 at the base is Moderate physical activity: F = Daily, I = Equal to brisk walking, T = At least 30–60 min/day. Examples include walk, do yard work, go bowling, and do active household chores. Step 2 is Vigorous aerobics: F = 3+ days per week, I = Reach target heart rate, T = At least 20 min/day. Examples include jog, aerobic dance, bike, swim, and stair stepper. Step 3 is Vigorous sports, Vigorous recreation, Anaerobic activities, Mixed fitness activities: F = 3+ days per week, I = Reach target heart rate, T = At least 20 min/day. Examples include tennis, soccer, skating, skiing, interval training, HIIT, and circuit training. Step 4 is Muscle fitness exercises: F = 2–3 days per week, I = Muscle overload, T = 8–12 reps, 2–4 sets of major muscle groups. Examples include resistance training, calisthenics, wall climbing, and plyometrics. Step 5 at the apex is Flexibility exercises: F = 3+ days per week, I = Stretch overload, T = 10–30 sec, 2–4 reps of major muscle groups. Examples include stretching exercises, yoga, and gymnastics. A footnote reads: For teens, at least 60 minutes of moderate to vigorous activity is recommended each day. Activities from the pyramid can be combined to meet this recommendation. At the bottom of the pyramid, icons indicate to avoid excessive sitting and excessive screen time.</source>
+        <target>La Pirámide de Actividad Física, un diagrama triangular dividido en cinco escalones horizontales desde la base hasta el vértice, con una balanza equilibrada en la parte superior etiquetada como Equilibrio energético que muestra Energía incorporada (dieta) y Energía gastada (actividad). Cada escalón enumera los criterios FIT (F = frecuencia, I = intensidad, T = tiempo) en el lado izquierdo y las actividades de ejemplo en el lado derecho. El paso 1 en la base es la actividad física moderada: F = Diariamente, I = Igual a caminata rápida, T = Al menos 30-60 minutos por día. Los ejemplos incluyen caminar, trabajar en el jardín, jugar a los bolos y realizar tareas domésticas activas. El paso 2 es el ejercicio aeróbico vigoroso: F = 3+ días por semana, I = Alcanzar frecuencia cardíaca deseada, T = Al menos 20 minutos por día. Los ejemplos incluyen trote, danza aeróbica, ciclismo, natación y escaleras. El paso 3 incluye deportes vigorosos, recreación vigorosa, actividades anaeróbicas y actividades de aptitud física mixtas: F = 3+ días por semana, I = Alcanzar frecuencia cardíaca deseada, T = Al menos 20 minutos por día. Los ejemplos incluyen tenis, fútbol, patinaje, esquí, entrenamiento interválico, HIIT y entrenamiento en circuito. El paso 4 es el acondicionamiento muscular: F = 2-3 días por semana, I = Sobrecarga muscular, T = 8-12 repeticiones, 2-4 series de principales grupos musculares. Los ejemplos incluyen entrenamiento de resistencia, calistenia, escalada en pared y ejercicios pliométricos. El paso 5 en el ápice es el ejercicio de flexibilidad: F= 3+ días por semana, I = Sobrecarga de estiramiento, T = 10-30 segundos, 2-4 repeticiones de los principales grupos musculares. Los ejemplos incluyen ejercicios de estiramiento, yoga y gimnasia. Una nota al pie dice: \*Para adolescentes, se recomienda al menos 60 minutos de actividad moderada a vigorosa por día. Se pueden combinar actividades de la pirámide para cumplir con esta recomendación. En la base de la pirámide, los íconos indican evitar pasar mucho tiempo sentado y frente a la pantalla.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0043__paragraph__L93">
+        <source>*Figure 6.2 The Physical Activity Pyramid shows you how to include different types of physical activity in your life.</source>
+        <target>*Figura 6.2 La pirámide de actividad física te muestra cómo incluir diferentes tipos de actividad física en tu vida.*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0044__paragraph__L95">
+        <source>© C.B. Corbin, from *Fitness for Life*, 7th ed. (Human Kinetics, 2021).*</source>
+        <target>© C.B. Corbin, from Fitness for Life, 7th ed. (Human Kinetics, 2021).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0045__paragraph__L99">
+        <source>If 60 minutes of activity seems like a lot to do at once, consider dividing your 60 minutes into smaller amounts of time. You could divide your 60 minutes into four 15-minute physical activity breaks, three 20-minute breaks, or even six 10-minute breaks. Doing six 10-minute physical activity breaks might seem much less overwhelming than doing an hour of activity. Make your activity breaks energizing (e.g., go for a short walk or jog) or relaxing (e.g., do yoga or stretches)—whichever you need at that moment. Plan your physical activities around what you enjoy doing so that you can look forward to taking your break. The most important thing is that you are getting up and being active during your day.</source>
+        <target>Si 60 minutos de actividad parecen demasiado para hacer a la vez, considera dividir tus 60 minutos en períodos más cortos. Puedes dividir tus 60 minutos en cuatro tiempos de actividad física de 15 minutos, tres tiempos de 20 minutos o incluso seis tiempos de 10 minutos. Hacer seis tiempos de actividad física de 10 minutos puede parecer mucho menos abrumador que hacer una hora de actividad. Haz que tus tiempos de actividad sean energizantes (por ejemplo, realiza una caminata o un trote corto) o relajantes (por ejemplo, realiza ejercicios de yoga o estiramientos), lo que necesites en ese momento. Planifica tus actividades físicas en función de lo que te guste hacer, así tendrás ganas de tomarte tu tiempo para hacerlas. Lo más importante es que te levantes y estés activo durante el día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0046__paragraph__L101">
+        <source>You can get in a complete workout wherever you are with nothing more than your imagination (and motivation) to create a workout. For instance, you might decide to make this a family activity and play in your backyard, at your school, or in a nearby park. When watching TV, you could be physically active with your family during commercials. Have contests to see who can do the longest wall sit or the longest plank, for example. You don&apos;t need to spend hours at a gym or have special equipment to be physically active. You just need to take the opportunities you have throughout your day and be active. Think about how you could incorporate physical activity into your daily routine. Being physically active gives you more energy and makes you feel better, so remember to find activities you enjoy. Being physically active should be something you want to do, not have to do.</source>
+        <target>Puedes realizar un entrenamiento completo dondequiera que estés con nada más que tu imaginación (y motivación) para crear un entrenamiento. Por ejemplo, puedes decidir hacer de esta una actividad familiar y jugar en tu patio, en tu escuela o en un parque cercano. Al mirar televisión, podrías hacer actividad física con tu familia durante los comerciales. Organiza competencias para ver quién puede hacer una sentadilla contra la pared o la plancha durante más tiempo, por ejemplo. No necesitas pasar horas en un gimnasio o tener un equipo especial para estar físicamente activo. Solo necesitas aprovechar las oportunidades que tengas a lo largo del día y mantenerte activo. Piensa en cómo podrías incorporar la actividad física a tu rutina diaria. Ser físicamente activo te da más energía y te hace sentir mejor, así que recuerda encontrar actividades de las que disfrutes. Ser físicamente activo debe ser algo que deseas hacer, no algo que debes hacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0047__h3__L105">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0048__paragraph__L107">
+        <source>Create a list of activities you can do so that, on your activity break, you can pick three or four activities, do them, and then get back to work if you need to.</source>
+        <target>Crea una lista de actividades que puedas hacer para que en tu tiempo dedicado a la actividad física puedas elegir tres o cuatro actividades, realizarlas y volver al trabajo si es necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0049__h2__L111">
+        <source>Avoiding Inactivity</source>
+        <target>Evitar la inactividad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0050__paragraph__L113">
+        <source>The most important concept for you to remember about physical activity is to be physically active. You have previously read about how physical activity can help prevent diseases and that you can break your physical activity into smaller chunks if 60 minutes all at once is too much. Think of ways to avoid being inactive. Table 6.1 shows common reasons for inactivity and provides suggestions to overcome those reasons.</source>
+        <target>El concepto más importante para recordar sobre la actividad física es ser físicamente activo. Ya has leído sobre cómo la actividad física puede ayudar a prevenir enfermedades y que puedes fraccionar tu actividad física en partes más cortas si 60 minutos a la vez es demasiado. Piensa en formas de evitar ser inactivo. La tabla 6.1 muestra las razones más comunes de la inactividad y ofrece sugerencias para superarlas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0051__figure-caption__L115">
+        <source>Table 6.1 How to Overcome Inactivity</source>
+        <target>Tabla 6.1 Cómo superar la inactividad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0052__table-cell__L117">
+        <source>Reason for inactivity</source>
+        <target>Razón para la inactividad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0053__table-cell__L117">
+        <source>Overcoming your reason</source>
+        <target>Superar tu razón</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0054__table-cell__L119">
+        <source>I don&apos;t have the time.</source>
+        <target>No tengo tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0055__table-cell__L119">
+        <source>Plan 10-minute activity breaks throughout your day. These can include taking the stairs instead of the elevator and stretching while watching television.</source>
+        <target>Planea tiempos de 10 minutos de actividad a lo largo del día. Pueden incluir subir las escaleras en lugar de usar el ascensor y hacer estiramientos mientras miras televisión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0056__table-cell__L120">
+        <source>None of my friends exercise.</source>
+        <target>Ninguno de mis amigos hace ejercicio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0057__table-cell__L120">
+        <source>Talk with your friends and see if you can find something everyone can do together. For example, go for a walk after school, join a team, or participate in an online group fitness activity together.</source>
+        <target>Habla con tus amigos y fíjate si puedes encontrar algo que puedan hacer todos juntos. Por ejemplo, hacer una caminata después de clase, unirse a un equipo o participar juntos en una actividad de aptitud física grupal en línea.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0058__table-cell__L121">
+        <source>I&apos;m not good at sports.</source>
+        <target>No soy bueno para los deportes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0059__table-cell__L121">
+        <source>Being physically active doesn&apos;t have to be about sports at all. You can be physically active by walking, riding your bike, swimming, doing push-ups, dancing, doing yoga, taking the stairs, kickboxing—doing anything that gets you moving. Sports is an option but definitely not the only option.</source>
+        <target>Ser físicamente activo no necesariamente tiene que estar ligado a hacer deportes. Puedes ser físicamente activo caminando, andando en bicicleta, nadando, haciendo flexiones, bailando, practicando yoga, subiendo las escaleras, practicando kickboxing, haciendo cualquier cosa que te ponga en movimiento. Los deportes son una opción, pero decididamente no la única.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0060__table-cell__L122">
+        <source>I&apos;m too tired.</source>
+        <target>Estoy demasiado cansado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0061__table-cell__L122">
+        <source>Many people find that once they get started in their workout, they have more energy. The hardest part about being active some days is being motivated to start. Begin slowly and gradually increase the amount of activity you are doing.</source>
+        <target>Muchas personas descubren que una vez que comienzan a entrenarse, tienen más energía. La parte más difícil sobre ser activo algunos días es estar motivado para empezar. Empieza de a poco y aumenta gradualmente la cantidad de actividad que haces.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0062__table-cell__L123">
+        <source>People will make fun of me.</source>
+        <target>Las personas se burlarán de mí.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0063__table-cell__L123">
+        <source>Find activities you enjoy and that you can do by yourself. Wear clothing you are comfortable in and remember, your workout is for you, not anyone else.</source>
+        <target>Encuentra actividades que te gusten y que puedas hacer por tu cuenta. Usa vestimenta con la que te sientas cómodo y recuerda que tu entrenamiento es para ti, no para nadie más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0064__h3__L127">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0065__paragraph__L129">
+        <source>Think about a past excuse you may have made for not being active and write it down. Now write how you could overcome the excuse.</source>
+        <target>Piensa en una excusa pasada que puedas haber usado para no estar activo y escríbela. Ahora escribe cómo podrías superar la excusa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0066__h3__L135">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0067__paragraph__L137">
+        <source>Being physically active throughout the school day not only is good for your health but also improves your concentration in school. Work with a partner to advocate for brain boosts or activity breaks during the school day for all students. Review the Advocacy Skill Cue to help you think about how to best advocate for this change. If your school already participates in regular brain boosts or activity breaks, advocate for another school that doesn&apos;t already do this. Create a letter for your school administrators, using the following questions as a guide.</source>
+        <target>Ser físicamente activo durante toda la jornada escolar no solo es bueno para tu salud sino que también mejora tu concentración en la escuela. Trabaja con un compañero para promover estímulos mentales o tiempos de actividad durante la jornada escolar para todos los estudiantes. Revisa los Pasos para la habilidad de apoyo y promoción para ayudarte a pensar en la mejor manera de abogar por este cambio. Si tu escuela ya participa en estímulos mentales o tiempos de actividad, promuévelo en otra escuela que aún no lo haga. Redacta una carta para los directivos de tu escuela utilizando las siguientes preguntas como guía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0068__list-item__L139">
+        <source>What do you want to see changed in your school?</source>
+        <target>¿Qué quieres que cambie en tu escuela?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0069__list-item__L140">
+        <source>What information will you use to help get your message across? (Use facts to support your message.)</source>
+        <target>¿Qué información utilizarás para ayudar a transmitir tu mensaje? (Utiliza datos que justifiquen tu mensaje).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0070__list-item__L141">
+        <source>Who is your audience? (Think about the information you gathered and whether it is appropriate for that audience.)</source>
+        <target>¿Quién es tu audiencia? (Piensa en la información que has reunido y si es apropiada para esa audiencia).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0071__list-item__L142">
+        <source>What is your message? (Keep it simple and clear.)</source>
+        <target>¿Cuál es tu mensaje? (Asegúrate de que sea simple y claro).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0072__list-item__L143">
+        <source>If you had the chance to share your letter, did your message work? (Did you get the outcome you wanted?)</source>
+        <target>Si tuviste la oportunidad de compartir tu carta, ¿funcionó tu mensaje? (¿Obtuviste el resultado que deseabas?)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0073__h3__L149">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0074__paragraph__L151">
+        <source>This lesson focused on advocacy. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el apoyo y la promoción. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0075__paragraph__L155">
+        <source>You have decided you want to start working out. You asked three friends what they do for their workouts to get some ideas. One friend is training for a 5K and runs four days a week, another lifts weights three days a week, and the other does yoga five days a week. Using the decision-making steps, decide which of your friends&apos; workouts is best for you.</source>
+        <target>Has decidido que quieres empezar a entrenarte. Les preguntaste a tres amigos qué hacen para entrenarse para obtener algunas ideas. Un amigo se entrena para una carrera de 5 km y corre cuatro días por semana; otro levanta pesas tres días por semana y el otro practica yoga cinco días por semana. Mediante los pasos para la toma de decisiones, decide cuál de los entrenamientos de tus amigos es mejor para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0076__paragraph__L159">
+        <source>Many people use smart watches to help them track their physical activity and to keep them motivated to stay active. You are looking for a new smart watch and want one that can track your heart rate, steps, activity, and calories burned; can play music; and has a stopwatch. Conduct online research for three different smart watch options. Create a chart showing each watch&apos;s features and cost. Compare the choices and choose the watch you would purchase. Consider the most realistic option for you and try not to be influenced by what your friends have or what is a popular or trendy choice.</source>
+        <target>Muchas personas usan relojes inteligentes para ayudarlos a realizar un seguimiento de su actividad física y mantenerlos motivados para mantenerse activos. Estás buscando un nuevo reloj inteligente y quieres uno que pueda rastrear tu frecuencia cardíaca, pasos, actividad y calorías quemadas, que pueda reproducir música y que tenga cronómetro. Realiza una investigación en línea sobre tres opciones diferentes de relojes inteligentes. Crea un gráfico que muestre las funciones y el costo de cada reloj. Compara las opciones y elige el reloj que comprarías. Considera la opción más realista para ti y trata de no dejarte influir por lo que tienen tus amigos o lo que es una opción popular o de moda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0077__h2__L165">
+        <source>Lesson Review: Being Physically Active and Physically Fit</source>
+        <target>Revisión de la lección: Estar físicamente activo y físicamente apto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0078__h3__L167">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0079__list-item__L169">
+        <source>Physical activity is movement that uses the large muscles of the body.</source>
+        <target>La actividad física es el movimiento que utiliza los músculos grandes del cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0080__list-item__L170">
+        <source>Exercise is planned, structured, and repetitive movement.</source>
+        <target>El ejercicio es un movimiento planificado, estructurado y repetitivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0081__list-item__L171">
+        <source>Physical fitness is also about being active and focuses on your body systems working together so you can handle all the things that happen in a day without getting easily tired.</source>
+        <target>La aptitud física también se refiere a estar activo y se centra en que los sistemas de tu cuerpo trabajen juntos para que puedas realizar todas las actividades que transcurren en un día sin cansarte fácilmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0082__list-item__L172">
+        <source>Regular physical activity can improve physical, mental, and social health.</source>
+        <target>La actividad física regular puede mejorar la salud física, mental y social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0083__list-item__L173">
+        <source>Activities you can do at home could include jogging, dancing, planks, wall sits, and stretches.</source>
+        <target>Las actividades que puedes hacer en casa pueden incluir trotar, bailar, hacer la plancha anaeróbica, sentadillas en pared y estiramientos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0084__list-item__L174">
+        <source>Get your daily 60 minutes of activity by being active for 60 minutes or dividing the hour into four 15-minute physical activity breaks, three 20-minute breaks, or even six 10-minute breaks.</source>
+        <target>Alcanza tus 60 minutos diarios de actividad siendo activo durante 60 minutos o dividiendo la hora en cuatro tiempos de 15 minutos de actividad física, tres tiempos de 20 minutos o incluso seis tiempos de 10 minutos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0085__list-item__L175">
+        <source>To avoid inactivity, find activities you enjoy doing. Talk to friends or family members about activities they enjoy or search workout videos to find something you&apos;ve never tried before and see if you like it.</source>
+        <target>Para evitar la inactividad, encuentra actividades que te guste hacer. Habla con amigos o miembros de la familia sobre actividades que les gusten o busca videos de entrenamiento para encontrar algo que nunca hayas probado y fíjate si te gusta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0086__h3__L177">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0087__list-item__L179">
+        <source>Movements such as running, swimming, muscle-strengthening activities, and biking that use the large muscles of your body are known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los movimientos como correr, nadar, actividades de fortalecimiento muscular y andar en bicicleta que usan los músculos grandes de tu cuerpo se llaman \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0088__list-item__L180">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the planned, structured, and repetitive movement for improving or maintaining components of fitness.</source>
+        <target>\_\_\_\_\_\_\__ es el movimiento planificado, estructurado y repetitivo para mejorar o mantener componentes de la aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0089__list-item__L181">
+        <source>When you have \_\_\_\_\_\_\_\_\_\_\_\_\_\_, your body systems work together efficiently so you are able to perform all the daily activities you need to.</source>
+        <target>Cuando tienes \_\_\_\_\_\_\_\_\_\_\_\_\_\_, los sistemas de tu cuerpo trabajan juntos de manera eficiente para que puedas realizar todas las actividades diarias que necesitas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0090__list-item__L182">
+        <source>Aerobic activities help your body use more \_\_\_\_\_\_\_\_\_\_\_\_\_\_ over longer periods of time.</source>
+        <target>Las actividades aeróbicas ayudan a tu cuerpo a usar más \_\_\_\_\_\_\_\_\_\_\_\_\__ durante más tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0091__list-item__L183">
+        <source>People often suggest they&apos;re inactive because they don&apos;t have time, but they could plan short \_\_\_\_\_\_\_\_\_\_\_\_\_\_ breaks throughout the day to overcome this issue.</source>
+        <target>Las personas suelen sugerir que son inactivas porque no tienen tiempo, pero podrían planear tiempos de \_\_\_\_\_\_\_\_\_\_\_\_\__ cortos a lo largo del día para superar este problema.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0092__h3__L185">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0093__paragraph__L187">
+        <source>Talk to an adult—a family member if possible—and ask them about any chronic diseases they or someone else in your family may have. You learned in this lesson that being physically active can help prevent many chronic diseases. Based on the chronic disease(s) the adult you spoke to may have or know about, does it influence you to be more physically active daily? Why or why not?</source>
+        <target>Habla con un adulto, un miembro de la familia si es posible, y pregúntale sobre cualquier enfermedad crónica que él o alguien de tu familia pueda tener. En esta lección aprendiste que la actividad física puede ayudar a prevenir muchas enfermedades crónicas. Según las enfermedades crónicas que el adulto con el que hablaste puede tener o conocer, ¿influye en ti para ser más activo físicamente todos los días? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0094__h3__L189">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-1__0095__paragraph__L191">
+        <source>Take note of how inactive or active you, your friends, and your household members are. Observe for a weekend whether you and the people you surround yourself with are active or inactive. Talk with them about being more active or maintaining their activity level. See if you all can agree on some physical activities you&apos;d be willing to do together. If no one is willing to participate, find others who will and get active!</source>
+        <target>Toma nota de lo activo o inactivo que eres tú, tus amigos y los miembros de tu grupo familiar. Observa durante un fin de semana si tú y las personas que te rodean son activos o inactivos. Habla con ellos acerca de ser más activos o mantener su nivel de actividad. Vean si todos pueden ponerse de acuerdo en algunas actividades físicas que estarían dispuestos a hacer juntos. Si nadie está dispuesto a participar, ¡encuentra otros que lo hagan y pónganse activos!</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-1.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,853 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-3-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-3-1__0001__h1__L7">
+        <source>LESSON 3.1: Understanding Health Equity</source>
+        <target>LECCIÓN 3.1: Entender la equidad en salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0004__list-item__L15">
+        <source>health disparities</source>
+        <target>disparidades de salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0005__list-item__L16">
+        <source>health equity</source>
+        <target>equidad en salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0006__list-item__L17">
+        <source>socioecological model</source>
+        <target>modelo socio-ecológico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0007__h3__L19">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0008__paragraph__L21">
+        <source>Health is a complex idea. Individually we can make decisions that will affect our health every day. We are also influenced by social and economic factors that can make attaining good health relatively harder or easier. Understanding how social and economic factors influence the health outcomes of individuals and communities is essential for being an informed citizen and health advocate.</source>
+        <target>La salud es una idea compleja. Podemos tomar decisiones de manera individual que afectarán nuestra salud todos los días. También estamos influenciados por factores sociales y económicos que pueden hacer que sea relativamente más fácil o más difícil lograr una buena salud. Entender cómo influyen los factores sociales y económicos sobre los resultados de salud de individuos y comunidades es esencial para ser un ciudadano informado y un defensor de la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0009__h3__L23">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0010__list-item__L25">
+        <source>Explain what health equity is.</source>
+        <target>Explicar qué es equidad en salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0011__list-item__L26">
+        <source>Compare and contrast the concepts of equity and equality.</source>
+        <target>Comparar y contrastar los conceptos de equidad e igualdad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0012__list-item__L27">
+        <source>Describe five major social and economic influences on health.</source>
+        <target>Describir cinco grandes influencias sociales y económicas sobre la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0013__list-item__L28">
+        <source>Define health disparities and explain how they relate to health equity.</source>
+        <target>Definir disparidades de salud y explicar cómo se relacionan con la equidad en salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0014__h3__L30">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0015__paragraph__L32">
+        <source>Case Study: Cara and Natalie&apos;s Contrasting Realities (Social Awareness)</source>
+        <target>Estudio de caso: Realidades contrastantes de Cara y Natalie (conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0016__h3__L34">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0017__paragraph__L36">
+        <source>How do you think your community, town, or city does with providing quality health care services to all the people who live there? Do you notice any differences in services based on location, people served, or other factors? Explain your perspective.</source>
+        <target>¿Cómo crees que es la provisión de servicios de atención de la salud de calidad en tu comunidad, pueblo o ciudad a todas las personas que viven allí? ¿Notas alguna diferencia en los servicios según la ubicación, las personas atendidas u otros factores? Explica tu perspectiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0018__h3__L38">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0019__paragraph__L40">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0020__h2__L44">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0021__paragraph__L48">
+        <source>**Damon** plays pickup basketball games at the park near his house just about every day. It&apos;s usually with a mix of kids from school and a few from the neighborhood, but Damon doesn&apos;t know them well enough to hang out together. A while ago, he got some cool high-tops from his uncle, but they&apos;ve started to wear out, and his feet hurt a lot. Damon lives with his mom and is an only child. She works two jobs, so he doesn&apos;t really see her much. It&apos;s easy to feel lonely.</source>
+        <target>Damon juega partidos improvisados de baloncesto en el parque cerca de su casa prácticamente todos los días. En general es con un grupo combinado de muchachos de la escuela y algunos del vecindario, pero Damon no los conoce lo suficiente como para salir juntos. Hace un tiempo su tío le regaló unas zapatillas muy buenas, pero empezaron a desgastarse y le duelen mucho los pies. Damon vive con su madre y es hijo único. Su madre tiene dos trabajos así que no la ve mucho. Es fácil sentirse solo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0022__paragraph__L50">
+        <source>Damon wishes he could stay out longer, but he knows it&apos;s not safe to be on the court much past five o&apos;clock. His neighborhood is pretty run down, and gang activity has become rampant at night. Damon feels alienated from his friends—many have started using drugs because their community doesn&apos;t have anything to offer. There are no boys and girls clubs. What most people take for granted—a nearby grocery store—is not a reality in Damon&apos;s community. Most people here get their food from the convenience store attached to the gas station. A lot of them are overweight because they don&apos;t eat well, and sometimes his neighbors will tease him for being fit.</source>
+        <target>A Damon le gustaría quedarse afuera hasta más tarde, pero sabe que no es seguro estar en la cancha mucho después de las cinco. Su vecindario está bastante decadente y la actividad de las pandillas está descontrolada por la noche. Damon se siente alejado de sus amigos; muchos han empezado a consumir drogas porque su comunidad no tiene nada para ofrecer. No hay clubes de chicos y chicas. Lo que muchas personas dan por sentado, una tienda de comestibles cercana, no es una realidad en la comunidad de Damon. La mayoría de las personas compra su comida en la tienda de conveniencia anexa a la gasolinería. Muchos tienen sobrepeso porque no se alimentan bien y a veces sus vecinos se ríen de él por estar en forma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0023__paragraph__L52">
+        <source>Damon likes to play hard and is competitive, but the possibility of getting injured stresses him out all the time. As far as he can tell, there isn&apos;t a hospital anywhere nearby. Even if there were, his mom doesn&apos;t have medical insurance and can&apos;t afford for him to get sick or injured. Of the few times they did go to the doctor, he could tell that the clinic was old and the equipment outdated. It made him wonder whether the medical care he was getting was any good. In what ways is Damon&apos;s health possibly influenced by things he can&apos;t personally control?</source>
+        <target>A Damon le gusta jugar duro y es competitivo, pero la posibilidad de lesionarse le produce estrés todo el tiempo. Hasta donde él sabe, no hay ningún hospital cerca. Aunque lo hubiera, su madre no tiene seguro médico y no puede darse el lujo de que se enferme o se lesione. De las pocas veces que fueron al médico, se daba cuenta de que la clínica era vieja y los equipos eran anticuados. Lo hacía dudar si la atención que recibía era buena. ¿De qué maneras la salud de Damon está posiblemente influenciada por cosas que no puede controlar personalmente?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0024__image-alt__L56">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0025__h2__L62">
+        <source>Health Equity</source>
+        <target>Equidad en salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0026__paragraph__L64">
+        <source>**Health equity** occurs when everyone has the opportunity to attain full health and wellness, and no one is disadvantaged because of their social position or other socially defined circumstance. Health equity is not the same as equality. *Equity* refers to providing all people equal access and opportunity to achieve good health and quality of life. Equality is not a realistic health goal in most cases because it would mean that all people end up with the same health status or outcome. Since health is complex and influenced by both personal factors and by circumstances, it makes better sense to promote health equity.</source>
+        <target>La **equidad en salud** se produce cuando todo el mundo tiene la oportunidad de lograr salud y bienestar plenos y nadie está en desventaja por su posición social u otra circunstancia definida socialmente. Equidad en salud no es lo mismo que igualdad. *Equidad* se refiere a brindar a todas las personas el mismo acceso y oportunidades para alcanzar la buena salud y calidad de vida. En la mayoría de los casos la igualdad no es una meta de salud realista porque significaría que todas las personas terminen con el mismo estado o resultado de salud. Dado que la salud es compleja y está influenciada tanto por factores personales como por circunstancias, tiene más sentido promover la equidad en salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0027__paragraph__L66">
+        <source>Health equity is essential to building a productive and vibrant community and society. Achieving health equity as a society requires that we pay attention to, and do something about, a wide range of related issues and circumstances, such as the following:</source>
+        <target>La equidad en salud es esencial para construir una comunidad y una sociedad productiva y vibrante. Lograr la equidad en salud como sociedad requiere que prestemos atención y hagamos algo acerca de una amplia variedad de asuntos y circunstancias relacionados, como los siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0028__list-item__L68">
+        <source>*Creating a culture of health.* This means creating a common understanding and shared systems that allow good health and well-being to flourish for all people. There is a shared value and belief that all people have the right to good health.</source>
+        <target>*Crear una cultura de salud.* Esto significa crear un entendimiento común y sistemas compartidos que permitan que la buena salud y el bienestar florezcan para todos. Existe un valor y una creencia compartidos de que todas las personas tienen derecho a la buena salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0029__list-item__L69">
+        <source>*Attending to the source of health inequities.* This means creating access to safe, affordable housing and quality, affordable health care; abolishing systemic racism and discriminatory policies; eliminating poverty-level wages and unsafe working conditions; and providing access to high-quality, free education.</source>
+        <target>*Atender a la fuente de las inequidades en salud.* Esto significa crear acceso a viviendas seguras y asequibles y atención sanitaria de calidad y asequible; abolir el racismo sistémico y las políticas discriminatorias; eliminar salarios de pobreza y condiciones de trabajo inseguras; y brindar acceso a educación gratuita de alta calidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0030__list-item__L70">
+        <source>*Monitoring the health of the community.* This can be done by measuring the impact that race, gender, religion, sexual orientation, age, ethnicity, and other variables have on health outcomes. We can monitor our progress on health equity and develop more effective services and health care for all.</source>
+        <target>*Monitorear la salud de la comunidad.* Esto se puede lograr midiendo el impacto que tienen la raza, el género, la religión, la orientación sexual, la edad, la etnia y otras variables sobre los resultados de la salud. Podemos monitorear nuestro progreso sobre equidad en salud y desarrollar servicios más efectivos y atención sanitaria para todos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0031__paragraph__L72">
+        <source>Social factors that are closely tied to economic factors have enormous impacts on a person&apos;s health and well-being. Figure 3.1 shows the core social and economic determinants of health.</source>
+        <target>Los factores sociales estrechamente vinculados con factores económicos tienen un impacto enorme en la salud y el bienestar de una persona. La figura 3.1 muestra los principales determinantes sociales y económicos de la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0032__image-alt__L76">
+        <source>Illustrated diagram showing five social and economic determinants of health radiating around a central human figure labeled &quot;HEALTH.&quot; Neighborhood Conditions — Factors such as crime rates, availability of safe parks, access to healthy food options, neighborhood appearance, and safe streets and sidewalks can all influence the range of behaviors an individual can participate in within their own community. Housing — Housing access, affordability, and quality all have a considerable impact on health. Exposure to lead, mold, chemicals, pests, air pollutants, and injury are all increased when housing is structurally poor and when upkeep and maintenance needs are not met. Income — Income influences where people live, their access to a wide range of social and health services and resources, and the ability to participate in a wide range of health-enhancing behaviors. Racism and Discrimination — In addition to limiting access to critical health care services, racism and discrimination can also create health-related risk factors such as high levels of stress and anxiety and increased feelings of powerlessness or hopelessness. Education — A person&apos;s education level is the strongest indicator of lifelong health. Education also improves a person&apos;s health literacy, which helps them navigate the health care system in ways that improve their physical and mental health.</source>
+        <target>Diagrama ilustrado que muestra cinco determinantes sociales y económicos de la salud que giran alrededor de una figura humana central etiquetada como &quot;SALUD&quot;. Condiciones del vecindario — Los factores como los índices de delincuencia, la disponibilidad de parques seguros, el acceso a opciones alimentarias saludables, la apariencia del vecindario y las calles y aceras seguras pueden influir en el rango de comportamientos en los que puede participar una persona dentro de su propia comunidad. Vivienda — El acceso a la vivienda, la asequibilidad y la calidad tienen un impacto considerable sobre la salud. La exposición al plomo, al moho, a sustancias químicas, plagas, contaminantes del aire y lesiones aumenta cuando la vivienda es estructuralmente deciente y cuando las necesidades de conservación y mantenimiento no están cubiertas. Ingresos — Los ingresos inuyen en el lugar donde viven las personas, su acceso a una gran variedad de servicios y recursos sociales y sanitarios y la posibilidad de participar en una amplia gama de conductas que mejoran la salud. Racismo y discriminación — Además de limitar el acceso a servicios críticos de atención médica, el racismo y la discriminación también pueden crear factores de riesgo relacionados con la salud, como niveles altos de estrés y ansiedad y sentimientos agravados de impotencia o desesperanza. Educación — El nivel de educación de una persona es el indicador más fuerte de una salud para toda la vida. La educación también mejora los conocimientos sobre la salud de una persona, lo que la ayuda a navegar por el sistema de atención médica de maneras que mejoran su salud física y mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0033__figure-caption__L78">
+        <source>Figure 3.1 Social and economic determinants of health.</source>
+        <target>Figura 3.1 Determinantes sociales y económicos de la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0034__h2__L82">
+        <source>Socioecological Model of Health</source>
+        <target>Modelo socio-ecológico de la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0035__paragraph__L84">
+        <source>While all of us can take responsibility for our individual health choices, not everyone has similar experiences related to the wide range of other factors that have impacts on our health and well-being. The **socioecological model** of health provides a way for us to think about both the individual factors that influence health and also those things we may not personally control that can influence our health (see figure 3.2). For example, when thinking about how health equity issues influence a person&apos;s nutrition and physical activity, we could consider differences people might experience related to</source>
+        <target>Si bien todos podemos asumir la responsabilidad de nuestras elecciones individuales de salud, no todos tienen experiencias similares relacionadas con la amplia gama de otros factores que afectan nuestra salud y bienestar. El **modelo socio-ecológico** de salud ofrece una manera para que pensemos tanto sobre los factores individuales que influyen en la salud como en aquellas cosas que no podemos controlar personalmente que pueden influir en nuestra salud (figura 3.2). Por ejemplo, cuando pensamos en cómo los asuntos de equidad en salud influyen en la nutrición y la actividad física de una persona, podríamos tener en cuenta las diferencias que pueden experimentar las personas en relación con</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0036__list-item__L86">
+        <source>individual behaviors, preferences, and choices regarding diet, gardening and cooking, sports and physical activity, and personal income and socioeconomic status;</source>
+        <target>conductas individuales, preferencias y elecciones relacionadas con la dieta, la jardinería y la cocina, los deportes y la actividad física y los ingresos personales y la condición socioeconómica;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0037__list-item__L87">
+        <source>interpersonal influences such as peer pressures, family dietary habits and practices, gender roles and cultural expectations related to sport and physical activity participation, access to youth sport experiences and the quality of those experiences, and social expectations on weight and eating;</source>
+        <target>influencias interpersonales, como presiones de compañeros, hábitos y prácticas alimentarias familiares, roles de género y expectativas culturales relacionadas con la participación en deportes y actividad física, acceso a experiencias de deportes juveniles y la calidad de esas experiencias, y expectativas sociales sobre el peso y la alimentación;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0038__list-item__L88">
+        <source>community influences, including access to farmer&apos;s markets, accessible trails and parks, availability of healthy convenience food options, community events that support healthy living, and neighborhood crime and safety concerns;</source>
+        <target>influencias de la comunidad, incluido el acceso a mercados agrícolas, senderos y parques accesibles, disponibilidad de opciones de comidas preparadas saludables, eventos comunitarios que apoyan la vida saludable y problemas de delincuencia y seguridad en el vecindario;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0039__list-item__L89">
+        <source>organizational influences such as school meal access and quality, recess and physical education policies, access to free community centers, sports and activities, neighborhood grocery store access and food supply, work and school policies related to eating and having active breaks, travel and uniform requirements for youth sport participation, and ease of access to reliable emergency care services; and</source>
+        <target>influencias organizacionales como el acceso y la calidad de las comidas escolares, las políticas de recreo y educación física, el acceso a centros comunitarios gratuitos, deportes y actividades, acceso y abastecimiento de las tiendas de alimentos del vecindario, las políticas laborales y escolares relacionadas con alimentarse y tener recesos activos, los requisitos de traslado y uniformes para la participación en deportes juveniles y el fácil acceso a servicios fiables de atención de emergencias; e</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0040__list-item__L90">
+        <source>policy influences such as access to government-assisted food programs, taxes on junk foods or soft drinks, food labeling regulations, government agricultural subsidies that influence access and affordability of specific foods, and community planning and tax-based support for developing and maintaining parks and recreation and public lands.</source>
+        <target>influencias de políticas como el acceso a programas alimentarios con asistencia gubernamental, los impuestos sobre comida basura o refrescos, la reglamentación sobre el etiquetado de los alimentos, los subsidios agrícolas del gobierno que influyen sobre el acceso y la asequibilidad de determinados alimentos, y la planificación comunitaria y el apoyo basado en impuestos para el desarrollo y el mantenimiento de parques y actividades recreativas y terrenos públicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0041__image-alt__L94">
+        <source>Concentric oval diagram illustrating the socioecological model of health with five nested layers. From outermost to innermost: Policy (local and state governments, federal government agencies, national nonprofits); Organizational (school, workplace, community organizations, health care system); Community (media and technology exposure, coalitions, health departments, public services); Interpersonal (families, friends, social networks, supporters); Individual (knowledge, attitudes, beliefs, demographics, genetics).</source>
+        <target>Diagrama ovalado concéntrico que ilustra el modelo socioecológico de salud con cinco capas anidadas. Desde el exterior hasta el interior: Política (gobiernos locales y estatales, agencias federales de gobierno, entidades nacionales sin fines de lucro); Organizacional (escuela, lugar de trabajo, organizaciones comunitarias, sistema de atención médica); Comunidad (exposición a los medios y la tecnología, coaliciones, departamentos de salud, servicios públicos); Interpersonal (familias, amigos, redes sociales, simpatizantes); Individual (conocimiento, actitudes, creencias, demografía, genética)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0042__figure-caption__L96">
+        <source>Figure 3.2 Socioecological model of health.</source>
+        <target>Figura 3.2 Modelo socio-ecológico de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0043__h3__L102">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0044__paragraph__L104">
+        <source>Learn about the free and reduced-cost health services that exist at your school or local health department. Take advantage of those services when and if you need them.</source>
+        <target>Infórmate sobre los servicios de salud gratuitos y de costo reducido que existen en tu escuela o en el departamento de salud local. Aprovecha esos servicios siempre que los necesites.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0045__h2__L108">
+        <source>Health Disparities</source>
+        <target>Disparidades de salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0046__paragraph__L110">
+        <source>The goal of health equity is to reduce or eliminate actual **health disparities**. These are preventable differences in health status that are closely linked with social, economic, and environmental disadvantages. Health disparities occur across socioeconomic status, age, geography, language, gender, disability status, citizenship status, and sexual identity and orientation. Differences also occur within groups. For example, Hispanic health disparities differ based on time in the country, primary language spoken, and immigration status. In other groups, differences within subgroups exist, such as among Asian Americans and Native American nations.</source>
+        <target>La meta de la equidad en salud es reducir o eliminar las **disparidades de salud** reales. Estas son diferencias evitables en el estado de salud estrechamente ligadas con desventajas sociales, económicas y ambientales. Las disparidades de salud se dan en todas las condiciones socioeconómicas, edades, geografías, idiomas, géneros, condiciones de discapacidad, condiciones de ciudadanía e identidades y orientaciones sexuales. También se producen diferencias dentro de grupos. Por ejemplo, las disparidades de salud para los hispanos varían según el tiempo que llevan en el país, el idioma principal que hablan y su situación migratoria. En otros grupos existen diferencias dentro de los subgrupos, como entre estadounidenses asiáticos y las naciones nativas de Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0047__paragraph__L114">
+        <source>The following examples are health disparities in the United States:</source>
+        <target>Los siguientes ejemplos son disparidades de salud en los Estados Unidos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0048__list-item__L116">
+        <source>**Infant mortality.** Babies born to Black women in the United States are more than two times as likely to die as babies born to white women.</source>
+        <target>**Mortalidad infantil.** Los bebés nacidos de mujeres negras en los Estados Unidos tienen más del doble de probabilidades de morir que los bebés nacidos de mujeres blancas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0049__list-item__L117">
+        <source>**Disease rates.** Native Alaskan, Native Hawaiian and Pacific Islanders, Native American, and Black people are twice as likely to die from diabetes compared to white people. Asian people have lower heart disease death rates than white people.</source>
+        <target>**Tasas de enfermedad.** Los nativos de Alaska, los nativos hawaianos e isleños del Pacífico, los nativos americanos y las personas negras tienen el doble de probabilidades de morir de diabetes comparado con las personas blancas. Las personas asiáticas tienen tasas menores de enfermedad cardíaca que las personas blancas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0050__list-item__L118">
+        <source>**Dementia.** Black people have the highest risk for dementia and are twice as likely as white people to develop Alzheimer&apos;s disease.</source>
+        <target>**Demencia.** Las personas negras tienen el mayor riesgo de sufrir demencia y el doble de probabilidades de desarrollar enfermedad de Alzheimer comparadas con las personas blancas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0051__list-item__L119">
+        <source>**Binge drinking.** Young white men are more likely than other groups to binge drink (five or more alcoholic drinks in a two-hour period).</source>
+        <target>**Consumo excesivo de alcohol.** Los hombres blancos jóvenes tienen más probabilidades que otros grupos de beber en exceso (cinco o más bebidas alcohólicas en un lapso de dos horas).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0052__paragraph__L123">
+        <source>Health disparities affect people at the individual, family, and community levels and can persist across generations. Families can easily slip into the low-income class if a parent becomes too sick to work. Unemployment and low-paying jobs reduce a person&apos;s likelihood to have access to health insurance. Between the high cost of living and unaffordable health care options in the United States, many people feel no other choice than to give up medical care. They go to work despite injury or illness because their low-paying jobs don&apos;t provide them with paid sick leave. As a result, low-income earners are at higher risk for developing a debilitating health condition that impedes their ability to work. Children from impoverished families are also less likely to persist in school or to go to college and may remain in poverty.</source>
+        <target>Las disparidades de salud afectan a las personas en su nivel individual, familiar y comunitario y pueden persistir a través de las generaciones. Las familias fácilmente pueden caer en la clase de bajos ingresos si uno de los padres se enferma tanto que no puede trabajar. El desempleo y los trabajos mal pagados reducen la probabilidad de que una persona tenga acceso a un seguro de salud. Entre el alto costo de vida y las opciones de atención de la salud inasequibles en los Estados Unidos, muchas personas no tienen más opción que prescindir de la atención médica. Van a trabajar aunque estén lesionados o enfermos ya que sus trabajos mal pagados no les ofrecen licencia remunerada por enfermedad. En consecuencia, los que perciben bajos ingresos tienen más riesgo de desarrollar una afección de salud debilitante que afecte su capacidad de trabajar. Los niños de familias empobrecidas también tienen menos probabilidades de persistir en la escuela o ir a la universidad y pueden permanecer en la pobreza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0053__paragraph__L125">
+        <source>A mother&apos;s health and well-being before and during pregnancy also have a major impact on her baby&apos;s health. Chronic stress, smoking, consumption of alcohol during pregnancy, and poor prenatal nutrition all contribute to the increased chance of having a preterm baby. Babies born too early are at greater risk for developing serious health issues later in life, including having preterm babies themselves. As a result, generations can continue to suffer similar health disparities as those who came before them.</source>
+        <target>La salud y el bienestar de una madre antes y durante el embarazo también tienen un impacto importante en la salud del bebé. El estrés crónico, el tabaquismo, el consumo de alcohol durante el embarazo y la mala nutrición prenatal contribuyen a una mayor posibilidad de tener un bebé prematuro. Los bebés que nacen demasiado prematuros tienen más riesgo de desarrollar problemas graves de salud más adelante, incluido tener ellos mismos bebés prematuros. Como resultado, las generaciones pueden seguir sufriendo disparidades de salud similares a las de quienes los antecedieron.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0054__h3__L129">
+        <source>Cara and Natalie&apos;s Contrasting Realities</source>
+        <target>Realidades contrastantes de Cara y Natalie</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0055__paragraph__L133">
+        <source>My name is Cara. I live in rural Tennessee. My family has lived in the same community for as long as I know. My great-grandma came here from Mississippi, and all of my relatives have stayed nearby. Our township is small. We have one corner store and a post office. There&apos;s a doctor who comes to town and makes house calls once a week, but the nearest hospital is 40 miles (60 km) away, and the closest pharmacy is in the next town over.</source>
+        <target>Mi nombre es Cara. Vivo en la zona rural de Tennessee. Mi familia vive en la misma comunidad desde que tengo uso de razón. Mi bisabuela vino de Mississippi y todos mis parientes permanecieron en la zona. Nuestro pueblo es pequeño. Tenemos una tienda en la esquina y una oficina de correos. Hay un médico que viene al pueblo y hace visitas domiciliarias una vez por semana, pero el hospital más cercano está a 40 millas (60 km) de distancia y la farmacia más cercana está en el pueblo de al lado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0056__paragraph__L135">
+        <source>People in town use a lot of family recipes to help with things like colds, flu, or small injuries, and most folks just don&apos;t bother going to see a doctor unless it is really serious. When I was young, I broke my wrist. We tore up an old pillow case and used a board from the shed to splint it. It healed up, but my wrist is a bit crooked, and I can&apos;t move it as well as the other side. It&apos;s hard to type or write. I tried to get a job to help out, but working the cash register was too painful. I live with my mom and dad, grandparents, and three siblings in our two-bedroom house. My dad works odd jobs to earn money, but mom has a disability from an accident and can&apos;t work anymore. We only have one car, so someone has to drive Dad to and from work each day. I miss a lot of school because I miss the bus if my dad is running late.</source>
+        <target>Las personas del pueblo recurren a muchas recetas familiares que las ayudan con problemas como resfriados, gripe o lesiones menores, y la mayoría de las personas no se molesta en ver a un médico a menos que sea realmente grave. Cuando era chica me quebré la muñeca. Rompimos una funda de almohada vieja y usamos una tabla del cobertizo para entablillarla. Se curó, pero mi muñeca está un tanto torcida y no puedo moverla tan bien como la otra. Me cuesta escribir o teclear. Traté de conseguir un trabajo para ayudar, pero trabajar en la caja registradora era demasiado doloroso. Vivo con mis padres, mis abuelos y tres hermanos en nuestra casa de dos dormitorios. Mi padre hace trabajos esporádicos para ganar dinero, pero mi madre tiene una discapacidad por un accidente y ya no puede trabajar. Tenemos un solo automóvil, así que alguien tiene que llevar y traer a papá del trabajo todos los días. Falto mucho a la escuela porque pierdo el autobús si a mi padre se le hace tarde.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0057__paragraph__L139">
+        <source>My name is Natalie. I live in Anaheim, California, with my parents and younger brother. My dad is a teacher, and my mom runs an insurance company. I&apos;ve had the same family doctor my whole life, and I&apos;ve never really been that sick. We have great health insurance, so no one worries too much. I did break my ankle once when I was playing in a soccer game, but I can&apos;t even remember that really. I wore a cast and had a few weeks of physical therapy.</source>
+        <target>Mi nombre es Natalie. Vivo en Anaheim, California, con mis padres y un hermano menor. Mi papá es maestro y mi mamá administra una compañía de seguros. Toda mi vida he tenido el mismo médico de familia y la verdad es que nunca he estado muy enferma. Tenemos un seguro de salud muy bueno, así que nadie se preocupa demasiado. Una vez me quebré el tobillo jugando un partido de fútbol, pero ni siquiera lo recuerdo. Usé un yeso e hice unas semanas de fisioterapia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0058__paragraph__L141">
+        <source>I love where I live and have lots of friends. We use rideshares and sometimes take the bus to go wherever we want. Between my soccer club, swim team, and trips to the beach, it seems like there is always something to do. My parents gave me a cell phone, so I feel safe and connected all of the time. I have some cousins in town, but the rest of the family lives in other places. We go to visit my grandparents in Arizona every Christmas, and we all took a trip to Hawaii last year. I have a job working at a local fast food chain, but I don&apos;t need to work too many hours. My parents want me to focus on school and sports so that I can get into a private college and join a team.</source>
+        <target>Me encanta el lugar donde vivo y tengo muchos amigos. Hacemos viajes compartidos y a veces tomamos el autobús para ir adonde queremos. Entre mi club de fútbol, el equipo de natación y los viajes a la playa, parece que siempre hay algo para hacer. Mis padres me dieron un teléfono celular, así que todo el tiempo me siento segura y conectada. Tengo algunos primos en la ciudad, pero el resto de la familia vive en otros lugares. Todas las Navidades vamos a Arizona a visitar a mis abuelos, y el año pasado hicimos un viaje todos juntos a Hawái. Tengo un trabajo en una cadena local de comidas rápidas pero no necesito trabajar demasiadas horas. Mis padres quieren que me concentre en la escuela y los deportes para que pueda ingresar a una universidad privada y unirme a un equipo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0059__list-item__L145">
+        <source>How do Cara and Natalie&apos;s circumstances differ, and how do these factors affect health equity?</source>
+        <target>¿En qué difieren las circunstancias de Cara y de Natalie y de qué forma esos factores afectan la equidad en salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0060__list-item__L146">
+        <source>What socioeconomic influences affect Cara and Natalie in their current circumstances?</source>
+        <target>¿Qué influencias socioeconómicas afectan a Cara y a Natalie en sus circunstancias actuales?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0061__list-item__L147">
+        <source>How might these influences continue to affect their health later in life?</source>
+        <target>¿Cómo podrían esas influencias seguir afectando su salud más adelante en la vida?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0062__h2__L151">
+        <source>Eliminating Health Disparities</source>
+        <target>Eliminar disparidades de salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0063__paragraph__L153">
+        <source>Government policies and efforts designed to reduce health disparities focus on designated priority populations and marginalized groups. When an individual or group is marginalized, it means a system or circumstance has overlooked them or left them out, and they may become disadvantaged as a result. Marginalized groups and priority populations relative to public health services often include people of color, sexual minorities, low-income populations, women, children and adolescents, older adults, individuals with specialized health care needs, and individuals living in rural and inner-city areas. These priority designations intersect in meaningful ways. For example, the disparities seen among children of color living in low-income, urban neighborhoods may differ from those of older adults with special health care needs who live in rural areas. For this reason, there is no single approach that will work to eliminate all health inequities and disparities. Addressing disparities in health and health care is important to improving the nation&apos;s overall health, workforce, and economic prosperity.</source>
+        <target>Las políticas y esfuerzos gubernamentales destinados a reducir las disparidades de salud se centran en poblaciones prioritarias y grupos marginados designados. Cuando un individuo o grupo es marginado, significa que un sistema o circunstancia lo ha pasado por alto o dejado de lado y como resultado puede quedar en desventaja. Los grupos marginados y poblaciones prioritarias en relación con los servicios de salud pública suelen incluir personas de color, minorías sexuales, poblaciones de bajos ingresos, mujeres, niños y adolescentes, adultos mayores, personas con necesidades de atención de salud especializada y personas que viven en zonas rurales y en barrios urbanos desfavorecidos. Estas designaciones prioritarias se entrecruzan de manera significativa. Por ejemplo, las disparidades que se ven entre niños de color que viven en vecindarios urbanos de bajos ingresos pueden diferir de las de adultos mayores con necesidades de atención de salud especial que viven en áreas rurales. Es por ello que no existe un enfoque único que funcione para eliminar todas las inequidades y disparidades de salud. Tratar las disparidades de salud y atención sanitaria es importante para mejorar la salud general, la mano de obra y la prosperidad económica del país.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0064__h3__L157">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0065__paragraph__L159">
+        <source>Use the socioecological model to analyze determinants on your health. Explain how individual, interpersonal, community, organizational, and policy influences affect your health status related to each of the following:</source>
+        <target>Usa el modelo socio-ecológico para analizar determinantes en tu salud. Explica cómo afectan tu estado de salud las influencias individuales, interpersonales, comunitarias, organizacionales y políticas en relación con cada uno de los siguientes factores:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0066__list-item__L161">
+        <source>My physical activity</source>
+        <target>Mi actividad física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0067__list-item__L162">
+        <source>My diet</source>
+        <target>Mi dieta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0068__list-item__L163">
+        <source>My mental health</source>
+        <target>Mi salud mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0069__list-item__L164">
+        <source>My social health</source>
+        <target>Mi salud social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0070__paragraph__L166">
+        <source>When you are finished, reflect on the following questions:</source>
+        <target>Cuando hayas terminado, reflexiona sobre las siguientes preguntas:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0071__list-item__L168">
+        <source>Which influence has the greatest impact on your physical activity?</source>
+        <target>¿Qué influencia tiene mayor impacto en tu actividad física?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0072__list-item__L169">
+        <source>Which influence on your diet is the most difficult to change?</source>
+        <target>¿Qué influencia sobre tu dieta es más difícil de cambiar?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0073__list-item__L170">
+        <source>What could you do to improve the interpersonal influences on your mental health?</source>
+        <target>¿Qué podrías hacer para mejorar las influencias interpersonales en tu salud mental?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0074__list-item__L171">
+        <source>How does your community influence your social health?</source>
+        <target>¿Cómo influye tu comunidad en tu salud social?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0075__h3__L177">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0076__paragraph__L179">
+        <source>This lesson focused on analyzing influences. Here are some more healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en analizar influencias. Estas son otras habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0077__paragraph__L183">
+        <source>Consider the geographic area you live in and identify a neighborhood, town, or community nearby that has a very different reality than yours when it comes to socioecological impacts on health. Explain how your community and the community you chose differ in terms of health equity. Determine what public health services exist in the two communities. Consider any other differences you might be aware of as well (for example, housing, parks, and education; access and availability of hospitals and medical services). Write a short letter that could be sent to a local or state government official advocating for more health equity between your community and the one you selected (for example, a city councilperson or a state representative).</source>
+        <target>Toma en cuenta la zona geográfica donde vives e identifica un vecindario, ciudad o comunidad cercana que tenga una realidad muy diferente a la tuya en materia de impactos socio-ecológicos en la salud. Explica cómo difieren tu comunidad y la comunidad que eliges en términos de equidad en salud. Determina qué servicios de salud pública existen en las dos comunidades. Toma en cuenta cualquier otra diferencia que también conozcas (por ejemplo, vivienda, parques y educación; acceso y disponibilidad de hospitales y servicios médicos). Escribe una carta breve que podrías enviar a un funcionario del gobierno local o estatal que abogue por más equidad en salud entre tu comunidad y la que hayas seleccionado (por ejemplo, un concejal o un representante del estado).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0078__paragraph__L187">
+        <source>Use the Internet to explore the range of health disparities in the United States. Make a list of at least five disparities. Identify one disparity of interest to you and find two valid and reliable sources of information about that disparity. Make a list of facts you learned and then think about a possible action or solution that could be taken to help reduce the disparities you examined.</source>
+        <target>Usa la Internet para explorar la gama de disparidades de salud en los Estados Unidos. Confecciona una lista de al menos cinco disparidades. Identifica una disparidad de interés para ti y encuentra dos fuentes de información válidas y confiables sobre esa disparidad. Confecciona una lista de datos que hayas aprendido y luego piensa en una posible acción o solución que podría tomarse para ayudar a reducir las disparidades que examinaste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0079__h2__L193">
+        <source>Lesson Review: Understanding Health Equity</source>
+        <target>Revisión de la lección: Entender la equidad en salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0080__h3__L195">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0081__list-item__L197">
+        <source>Health equity occurs when everyone has the opportunity to attain full health and wellness, and no one is disadvantaged because of their social position or other socially defined circumstance.</source>
+        <target>La equidad en salud se produce cuando todo el mundo tiene la oportunidad de lograr salud y bienestar plenos y nadie está en desventaja por su posición social u otra circunstancia definida socialmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0082__list-item__L198">
+        <source>Several social and economic factors influence health equity including education, racism, discrimination, income, and housing and neighborhood conditions.</source>
+        <target>Hay varios factores sociales y económicos que influyen en la equidad en salud, que incluyen educación, racismo, discriminación, ingresos y condiciones de vivienda y del vecindario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0083__list-item__L199">
+        <source>The socioecological model of health provides a way for us to think about the individual, interpersonal, community, organizational, and policy influences that affect our health and our opportunities for health equity.</source>
+        <target>El modelo socio-ecológico de salud ofrece una manera para que pensemos sobre las influencias individuales, interpersonales, comunitarias, organizacionales y políticas que afectan nuestra salud y nuestras oportunidades de equidad en salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0084__list-item__L200">
+        <source>Health disparities are actual differences in health status or are the outcomes that can occur due to inequities.</source>
+        <target>Las disparidades de salud son diferencias reales en el estado de salud o son los resultados que pueden derivar de inequidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0085__h3__L202">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0086__list-item__L204">
+        <source>Health \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is achieved when no one is disadvantaged due to their social position or circumstances.</source>
+        <target>La/el \_\_\_\_\_\_\_\_\_\_\_\_\__ en salud se logra cuando nadie está en desventaja debido a su posición o circunstancias sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0087__list-item__L205">
+        <source>Creating a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ of health means there is a shared value and belief that all people have the right to good health.</source>
+        <target>Crear un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ de salud significa que hay un valor y una creencia compartidos de que todas las personas tienen derecho a la buena salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0088__list-item__L206">
+        <source>A person&apos;s \_\_\_\_\_\_\_\_\_\_\_\_\_\_ level is the number one predictor of their lifelong health.</source>
+        <target>El nivel de \_\_\_\_\_\_\_\_\_\_\_\_\__ de una persona es el principal factor para predecir su salud a lo largo de su vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0089__list-item__L207">
+        <source>Crime rates, availability of safe parks, access to healthy food options, neighborhood appearance, and safe streets and sidewalks are examples of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ conditions that might influence a person&apos;s health.</source>
+        <target>Los índices de delincuencia, la disponibilidad de parques seguros, el acceso a opciones de alimentos saludables, el aspecto de los vecindarios y las calles y aceras seguras son ejemplos de condiciones \_\_\_\_\_\_\_\_\_\_\_\_\__ que pueden influir en la salud de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0090__list-item__L208">
+        <source>The goal of health equity is to reduce or eliminate actual health \_\_\_\_\_\_\_\_\_\_\_\_\_\_, or differences in health status.</source>
+        <target>La meta de la equidad en salud es reducir o eliminar las/los \_\_\_\_\_\_\_\_\_\_\_\_\__ de salud reales, o diferencias en el estado de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0091__h3__L210">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0092__paragraph__L212">
+        <source>Marginalized groups (e.g., minorities, LGBTQ+ individuals, immigrants) often experience poorer health than others due to bias and discrimination. Why might bias and discrimination affect health outcomes? Explain your response.</source>
+        <target>Los grupos marginados (por ejemplo, minorías, personas LGBTQ+, inmigrantes) suelen tener peor salud que otros debido a prejuicios y discriminación. ¿Por qué podrían los prejuicios y la discriminación afectar los resultados de salud? Explica tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0093__h3__L214">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-1__0094__paragraph__L216">
+        <source>Talk to a parent or guardian about how community and organizations might be influencing their health and the health of the family. Identify the influences as positive or negative.</source>
+        <target>Habla con un padre o tutor sobre cómo la comunidad y las organizaciones pueden estar influyendo en su salud y en la salud de la familia. Identifica las influencias como positivas o negativas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

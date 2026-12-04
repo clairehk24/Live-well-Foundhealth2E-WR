@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-10-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-10-2__0001__h1__L7">
+        <source>LESSON 10.2: Anger, Aggression, and Conflict</source>
+        <target>LECCIÓN 10.2: Enojo, agresión y conflicto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0004__list-item__L15">
+        <source>aggression</source>
+        <target>agresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0005__list-item__L16">
+        <source>assertiveness</source>
+        <target>asertividad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0006__list-item__L17">
+        <source>conflict</source>
+        <target>conflicto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0007__list-item__L18">
+        <source>conflict resolution</source>
+        <target>resolución de conflictos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0008__list-item__L19">
+        <source>escalate</source>
+        <target>escalar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0009__h3__L21">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0010__paragraph__L23">
+        <source>Anger and aggression are not the same as violence, and aggression is not the same as assertiveness. It is important to know how to manage anger and be assertive without being violent.</source>
+        <target>El enojo y la agresión no son lo mismo que la violencia, y la agresión no es lo mismo que la asertividad. Es importante saber cómo manejar el enojo y ser asertivo sin ser violento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0011__h3__L25">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0012__list-item__L27">
+        <source>Compare and contrast aggression and assertiveness.</source>
+        <target>Comparar y contrastar agresión y asertividad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0013__list-item__L28">
+        <source>Illustrate each common cause of conflict using a realistic example.</source>
+        <target>Ilustrar cada causa común de conflicto usando un ejemplo realista.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0014__list-item__L29">
+        <source>Compare and contrast two styles of managing conflict.</source>
+        <target>Comparar y contrastar dos estilos de manejo de conflictos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0015__list-item__L30">
+        <source>Practice the steps of conflict resolution.</source>
+        <target>Practicar los pasos de la resolución de conflictos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0016__h3__L32">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0017__paragraph__L34">
+        <source>Skill-Building Challenge: Decision Making (Responsible Decision Making)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0018__h3__L36">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0019__paragraph__L38">
+        <source>When you experience a conflict, how does it make you feel? How do you usually handle conflict?</source>
+        <target>Cuando tienes un conflicto, ¿cómo te hace sentir? ¿Cómo manejas habitualmente el conflicto?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0020__h3__L40">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0021__paragraph__L42">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0022__h2__L46">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0023__paragraph__L50">
+        <source>**Jordyn** was feeling really angry because his parents told him he couldn&apos;t attend a chaperoned party at a friend&apos;s house over the weekend. They worried that the party might attract an aggressive or a violent crowd and put Jordyn in danger. His best friend Devon tried to encourage him to brush it off. Jordyn kept to himself most of the week so that no one would ask him if he was going to the party. On the night of the party, Jordyn went up to his room and slammed the door. Jordyn&apos;s dad came up and yelled at him for slamming the door and told Jordyn that he was grounded for a week. Jordyn refused to talk to his dad the rest of the night. How could Jordyn have handled this situation differently? If he did handle it differently, how might the outcome change?</source>
+        <target>Jordyn estaba muy enojado porque sus padres le dijeron que no podía ir a una fiesta en la casa de un amigo ese fin de semana. Les preocupaba que la fiesta pudiera atraer gente agresiva o violenta y poner a Jordyn en peligro. Su mejor amigo, Devon, trató de alentarlo a que se olvidara del tema. Jordyn se mantuvo reservado la mayor parte de la semana para que nadie le preguntara si iría a la fiesta. La noche de la fiesta, Jordyn subió a su habitación y cerró la puerta de un portazo. Su papá se acercó y le gritó por haber dado un portazo y le dijo que estaba castigado por una semana. Jordyn se negó a hablar con su papá durante el resto de la noche. ¿Cómo podría Jordyn haber manejado la situación de un modo diferente? De haberla manejado diferente, ¿cómo podría haber cambiado el resultado?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0024__image-alt__L53">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0025__h2__L58">
+        <source>Anger</source>
+        <target>Enojo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0026__paragraph__L60">
+        <source>Anger is a normal emotion all people feel. When we express our anger appropriately, others are able to understand that we are frustrated, fearful, or hurt, and we are better able to control our anger. It is okay to feel angry, but it is not okay to direct anger toward other people in aggressive and violent ways.</source>
+        <target>El enojo es una emoción normal que sienten todas las personas. Cuando expresamos nuestro enojo adecuadamente, los demás pueden entender que estamos frustrados, temerosos o heridos y tenemos un mejor control de nuestro enojo. Enojarse está bien, pero no está bien dirigir el enojo hacia otras personas de maneras agresivas y violentas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0027__h2__L62">
+        <source>Aggression</source>
+        <target>Agresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0028__paragraph__L64">
+        <source>**Aggression** occurs when someone engages in a forceful action with the intent to dominate or control another person or situation. Aggression is a behavior, not an emotion. Sometimes people act aggressively in nonviolent ways. For example, a person may cut in front of another person in a lunch line or change lanes often and quickly while driving. In certain situations, like in competitive sports, we may refer to someone as being aggressive in the way they play the game. Usually this means they are giving a full, hard effort in an attempt to win the competition or dominate their opponent&apos;s play. On the other hand, aggressive behavior can also be violent. Using force to push someone out of line is aggressive behavior that is violent, as is shoving someone out of your way when walking.</source>
+        <target>La **agresión** ocurre cuando alguien lleva a cabo una acción enérgica con la intención de dominar o controlar a otra persona o una situación. La agresión es un comportamiento, no una emoción. A veces las personas actúan agresivamente de modos no violentos. Por ejemplo, alguien puede adelantarse a otras personas en la fila del almuerzo o ir cambiando de carril con frecuencia y muy rápido cuando está conduciendo un automóvil. En determinadas situaciones, como en deportes competitivos, podemos decir que alguien es agresivo en su forma de jugar. En general, esto significa que está esforzándose al máximo por ganar la competencia o dominar el juego de su oponente. Por otro lado, el comportamiento agresivo también puede ser violento. Usar la fuerza para sacar a alguien a empujones de la fila es un comportamiento agresivo que es violento, al igual que empujar a alguien que se cruza en tu camino cuando estás caminando.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0029__h2__L66">
+        <source>Assertiveness Versus Aggression</source>
+        <target>Asertividad versus agresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0030__paragraph__L68">
+        <source>Sometimes people confuse assertiveness with aggression even though they are not the same thing. Aggression is forceful or violent, while **assertiveness** is a nonviolent and confident way of expressing your needs and point of view (see figure 10.5). There are significant differences between the two behaviors. Being assertive is usually viewed as a positive thing, while being aggressive is typically viewed more negatively. Social media can increase the potential for aggression. Many people are less inhibited online when anonymity exists. This reduced accountability for actions can result in more online aggression. Our brains are also wired to attend to negative content, which can make aggressive or violent online behavior seem even more common or acceptable.</source>
+        <target>A veces las personas confunden asertividad con agresión aunque no son lo mismo. La agresión es enérgica o violenta, mientras que la **asertividad** es una forma segura y no violenta de expresar tus necesidades y tu punto de vista (figura 10.5). Hay diferencias significativas entre las dos conductas. Por lo general, ser asertivo se considera algo positivo, mientras que ser agresivo generalmente se considera de forma más negativa. Las redes sociales pueden aumentar el potencial de agresión. Muchas personas están menos inhibidas en línea cuando existe el anonimato. Esta menor rendición de cuentas por las acciones puede derivar en más agresión en línea. Nuestros cerebros también están preparados para prestar atención al contenido negativo, lo que puede hacer que la conducta violenta o agresiva en línea parezca aún más común o aceptable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0031__image-alt__L72">
+        <source>Two-panel illustrated comparison of assertiveness and aggression. The Assertiveness panel shows a figure with thought bubbles containing various colored shapes, suggesting thoughtful consideration. Its bullet points read: Show self-confidence and strength; State opinion in a respectful way; Help others feel comfortable and safe; Make eye contact, remain calm and open; Value yourself as equal to others; Seek to express yourself without hurting others. The Aggression panel shows a figure standing over smaller figures with lightning bolt imagery, suggesting dominance and intimidation. Its bullet points read: Use forcefulness or violence; Attack others and force your opinions on others; Not in tune with others or focused on what they want; Stare and appear irritated with others; Value yourself as more important or better than others; Seek to hurt others.</source>
+        <target>Comparación ilustrada en dos paneles entre asertividad y agresividad. El panel de Asertividad muestra una figura con globos de pensamiento que contienen formas de varios colores, lo que sugiere una reflexión profunda. La lista con viñetas incluye: Demostrar autoconfianza y fortaleza; Expresar tu opinión de manera respetuosa; Ayudar a los demás a sentirse cómodos y seguros; Establecer contacto visual, mantener la calma y la apertura mental; Valorarte como igual a los demás; Intentar expresarte sin herir a los demás. El panel de Agresión muestra una figura de pie sobre otras más pequeñas con imágenes de rayos, lo que sugiere dominio e intimidación. La lista con viñetas incluye: Usar contundencia o violencia; Atacar a los demás e imponer tus opiniones; No estar en sintonía con los demás ni concentrado en lo que ellos desean; Mirar fijamente y parecer irritado con los demás; Considerarte más importante o mejor que los demás; Buscar hacer daño a los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0032__figure-caption__L74">
+        <source>Figure 10.5 Assertiveness versus aggression.</source>
+        <target>Figura 10.5 Asertividad versus agresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0033__h3__L80">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0034__paragraph__L82">
+        <source>If you find yourself feeling angry, take a deep breath and calm yourself down before taking any action. When you are ready to communicate your feelings, remember to focus on using *I* messages to express how you feel. Even if someone did something to make you feel angry, try not to start out with *You* statements. For example, instead of &quot;You messed up, and now I lost my turn,&quot; try &quot;I am frustrated that I didn&apos;t get a chance to play.&quot;</source>
+        <target>Si te sientes enojado, respira profundo y cálmate antes de actuar. Cuando estés listo para comunicar tus sentimientos, recuerda centrarte en usar mensajes* *en primera persona para expresar cómo te sientes. Aunque alguien haya hecho algo para hacerte enojar, trata de no comenzar con mensajes* *en segunda persona. Por ejemplo, en lugar de “arruinaste todo y ahora perdí mi turno”, prueba con “estoy frustrado porque no tuve la oportunidad de jugar”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0035__h2__L86">
+        <source>Understanding Conflict</source>
+        <target>Entender el conflicto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0036__paragraph__L88">
+        <source>Conflict is an unavoidable reality of life. We all experience conflict with others and within groups and organizations. Conflict is not always necessarily bad. In fact, conflict can motivate us to grow and appreciate others, solve problems, and find solutions to challenges.</source>
+        <target>El conflicto es una realidad inevitable de la vida. Todos tenemos conflictos con otras personas y dentro de grupos y organizaciones. El conflicto no es necesariamente siempre malo. De hecho, el conflicto puede motivarnos a crecer y a valorar a los demás, a resolver problemas, y a encontrar soluciones a los desafíos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0037__paragraph__L90">
+        <source>**Conflict** occurs when two or more people disagree on an issue. Conflict itself usually does not lead to aggression or violence. Sometimes conflict can make people feel angry. When a person feels angry and is threatened by a situation, they can have a difficult time managing their emotions. This can lead to difficulties in listening, empathizing, and remaining neutral and open in the situation, often creating further conflict and making the situation worse. Values, relationships, interests, and resources can cause conflict in the following ways:</source>
+        <target>El **conflicto** se produce cuando dos o más personas discrepan sobre un tema. El conflicto en sí mismo suele no conducir a la agresión o a la violencia. A veces el conflicto puede hacer que las personas se enojen. Cuando una persona siente enojo y se ve amenazada por una situación, puede resultarle difícil manejar sus emociones. Esto puede generar dificultades para escuchar, sentir empatía y ser neutral y abierto en la situación, a menudo creando más conflictos y empeorando la situación. Los valores, las relaciones, los intereses y los recursos pueden causar conflictos de las siguientes maneras:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0038__list-item__L92">
+        <source>*Values.* Differing principles and standards of behavior can lead people to disagree on important decisions.</source>
+        <target>*Valores.* Los diferentes principios y estándares de conducta pueden llevar a las personas a estar en desacuerdo en decisiones importantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0039__list-item__L93">
+        <source>*Relationships.* Different personalities, styles, and personal boundaries between people can lead to disagreements about what to do, how to handle a situation, or what is acceptable in the relationship.</source>
+        <target>*Relaciones.* Las diferentes personalidades, estilos y límites personales entre las personas puede provocar discrepancias sobre qué hacer, cómo manejar una situación o qué es aceptable en la relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0040__list-item__L94">
+        <source>*Interests.* People do not always share the same concerns or find the same things appealing, and this can hinder their ability to reach a consensus (i.e., agreement).</source>
+        <target>*Intereses.* Las personas no siempre comparten las mismas preocupaciones ni encuentran las mismas cosas interesantes, y esto puede dificultar su capacidad para lograr un consenso (es decir, un acuerdo).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0041__list-item__L95">
+        <source>*Resources.* If there isn&apos;t enough of something to go around (including time), people may disagree with each other on how to manage the resource.</source>
+        <target>*Recursos.* Si no hay suficiente de algo para todos (incluso el tiempo), las personas pueden estar en desacuerdo con los demás en cómo manejar el recurso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0042__h2__L97">
+        <source>Managing Conflict</source>
+        <target>Manejar los conflictos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0043__paragraph__L99">
+        <source>When we don&apos;t manage conflict effectively, the situation can **escalate**, or intensify. Unresolved conflicts can lead to increased feelings of stress and anxiety, which can harm one&apos;s health and well-being. Without proper management, conflicts can cause relationships to fall apart, which can lead to violent confrontations. It&apos;s important to deal with conflicts, no matter how difficult they may be.</source>
+        <target>Cuando no manejamos el conflicto de manera efectiva, la situación puede **escalar** o intensificarse. Los conflictos no resueltos pueden generar mayores sentimientos de estrés y ansiedad, lo que puede dañar la salud y el bienestar de la persona. Sin un manejo adecuado, los conflictos pueden hacer que las relaciones se desmoronen, lo que puede dar lugar a enfrentamientos violentos. Es importante lidiar con los conflictos, no importa cuán difíciles sean.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0044__paragraph__L101">
+        <source>People have different approaches, or styles, when it comes to managing conflicts in nonviolent ways. As individuals, each of us has characteristics and traits that will affect how we tend to solve conflicts with others. Having self-awareness about how you handle conflict will help you improve your conflict resolution skills. The styles for managing conflict can also be viewed as strategies, or options (see figure 10.6). Each has pros and cons.</source>
+        <target>Las personas tienen distintos enfoques o estilos a la hora de manejar conflictos de maneras no violentas. Como individuos, todos tenemos características y rasgos que afectarán la forma en que tendemos a resolver los conflictos con los demás. Ser consciente de cómo manejas los conflictos te ayudará a mejorar tus habilidades de resolución de conflictos. Los estilos de manejo de conflictos también pueden considerarse como estrategias u opciones (figura 10.6). Cada uno tiene pros y contras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0045__table-cell__L104">
+        <source>Style</source>
+        <target>Estilo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0046__table-cell__L104">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0047__table-cell__L106">
+        <source>**Accommodating approach**</source>
+        <target>**Enfoque complaciente**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0048__table-cell__L106">
+        <source>This is when you cooperate to a high degree, even letting go of your own goals, objectives, and desired outcomes, in order to reach a solution. This approach works best when the other party is the expert or has a better solution. Sometimes we use this approach when the situation is not serious and we want to avoid hurting a friendship or relationship.</source>
+        <target>Consiste en colaborar en gran medida, incluso dejando de lado las propias metas, objetivos y resultados deseados en pos de alcanzar una solución. Este enfoque funciona mejor cuando la otra parte es el experto o tiene una mejor solución. A veces usamos este enfoque cuando la situación no es grave, y queremos evitar dañar una amistad o una relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0049__table-cell__L107">
+        <source>**Avoiding approach**</source>
+        <target>**Enfoque evasivo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0050__table-cell__L107">
+        <source>This is when you simply avoid the cause of the conflict. People choose avoidance when the issue is not important or they have no chance of making things go their way. Sometimes people avoid conflict if the situation is very emotional or if serious consequences, like violence, are likely to occur. Generally speaking, avoidance is not a healthy long-term solution for resolving conflict, but it may be necessary in the short term.</source>
+        <target>Esto es simplemente cuando evitas la causa del conflicto. Las personas eligen la evasión cuando el tema no es importante, o cuando no tienen ninguna posibilidad de que las cosas salgan como ellos quieren. A veces las personas evitan el conflicto si la situación es muy emocional o si es probable que se produzcan consecuencias graves, como la violencia. En general la evasión no es una solución saludable a largo plazo para resolver conflictos, pero puede ser necesaria a corto plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0051__table-cell__L108">
+        <source>**Collaborating approach**</source>
+        <target>**Enfoque colaborador**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0052__table-cell__L108">
+        <source>This is when you work together to try to achieve everyone&apos;s goals. Some people refer to this as trying to find the win-win solution because there is no loser. When a conflict is really complex, this approach is useful. Collaboration does require a lot of trust, time, and effort to make sure everyone is truly satisfied with the outcome.</source>
+        <target>Consiste en trabajar conjuntamente para tratar de lograr los objetivos de todos. Algunas personas se refieren a este enfoque como el intento de encontrar una solución en la que todos ganan porque no hay perdedores. Cuando un conflicto es realmente complejo, este abordaje es útil. La colaboración requiere de mucha confianza, tiempo y esfuerzo para asegurarse de que todos estén realmente satisfechos con el resultado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0053__table-cell__L109">
+        <source>**Competing approach**</source>
+        <target>**Enfoque competitivo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0054__table-cell__L109">
+        <source>This is the win-lose approach in which the goal is to achieve your own goals without concern for the other party. Generally speaking, this approach results in people feeling hurt or left out. However, it may be necessary in an emergency or when a quick decision is called for.</source>
+        <target>Este es el enfoque ganar-perder en el que el objetivo es lograr los objetivos propios sin preocuparse por la otra parte. En general, este enfoque hace que la gente se sienta herida o excluida. Sin embargo, puede ser necesario ante una emergencia o cuando hace falta tomar una decisión rápida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0055__table-cell__L110">
+        <source>**Compromising approach**</source>
+        <target>**Enfoque negociador**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0056__table-cell__L110">
+        <source>In this approach, neither party really achieves all of what they want. Compromising is good for short-term solutions to conflict, but it can leave people feeling dissatisfied. It is often easier to compromise than to collaborate, but collaboration generally has better long-term results.</source>
+        <target>En este enfoque, ninguna de las partes realmente consigue todo lo que quiere. Hacer concesiones es bueno para resolver los conflictos a corto plazo, pero puede hacer que las personas se sientan insatisfechas. Con frecuencia es más fácil hacer concesiones o negociar que colaborar, pero la colaboración tiene en general mejores resultados a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0057__figure-caption__L112">
+        <source>Figure 10.6 There are different styles, or approaches, for avoiding conflict.</source>
+        <target>Figura 10.6 Existen diferentes estilos o métodos para evitar conflictos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0058__h3__L117">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0059__paragraph__L119">
+        <source>One way to appreciate other people is to share in their interests. Do something with a friend or family member that they love to do, even if you think you won&apos;t like it. Being open to new experiences will help you understand and appreciate others.</source>
+        <target>Una forma de apreciar a otras personas es compartir sus intereses. Haz algo con un amigo o miembro de la familia que le encante hacer, incluso si crees que no te gustará. Estar abierto a nuevas experiencias te ayudará a comprender y apreciar a los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0060__h2__L123">
+        <source>Conflict Resolution</source>
+        <target>Resolución de conflictos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0061__paragraph__L125">
+        <source>**Conflict resolution** is the informal or formal process that two or more individuals or groups use to find a peaceful solution to their disagreement. When you are working to resolve a conflict, follow the steps to conflict resolution shown in figure 10.7 to help you find a solution.</source>
+        <target>**Resolución de conflictos** es el proceso formal o informal por el cual dos o más personas o grupos encuentran una solución pacífica a su desacuerdo. Cuando trabajes para resolver un conflicto, sigue los pasos de resolución de conflictos que se muestran en la figura 10.7 para ayudarte a encontrar una solución.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0062__image-alt__L129">
+        <source>A five-step illustrated diagram showing the steps to conflict resolution. Each step is represented by a small icon above its label. Step 1 — Take a deep breath and calm yourself. Conflicts are best resolved when emotions are under control. Step 2 — Listen to the perspective of others. Use active listening skills and work to find what you agree on and have in common. Step 3 — Brainstorm your options. Consider all possibilities and evaluate the potential consequences of each option. Step 4 — Identify your best option or strategy. Look for the win-win solution when possible. Step 5 — Make a decision. Come to a decision and make sure everyone knows what it is.</source>
+        <target>Diagrama ilustrado de cinco pasos que muestra los pasos para la resolución de conflictos. Cada paso está representado por un pequeño icono situado encima de su etiqueta. Paso 1 — Respira profundo y cálmate. Los conflictos se resuelven mejor cuando las emociones están bajo control. Paso 2 — Escucha el punto de vista de los demás. Usa habilidades de escucha activa y trabaja para encontrar en que están de acuerdo y qué tienen en común. Paso 3 — Piensa en tus opciones. Toma en cuenta todas las posibilidades y evalúa las posibles consecuencias de cada opción. Paso 4 — Identifica tu mejor opción o estrategia. Cuando sea posible, busca una solución donde todos ganen. Paso 5 — Toma una decisión. Llega a una decisión y asegúrate de que todos sepan cuál es.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0063__figure-caption__L131">
+        <source>Figure 10.7 Steps to conflict resolution.</source>
+        <target>Figura 10.7 Pasos para la resolución de conflictos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0064__h3__L137">
+        <source>Career Connection: Social Worker</source>
+        <target>Orientación vocacional: Trabajador social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0065__paragraph__L139">
+        <source>Social work is a large field that includes a variety of professionals who serve people in need. Social workers can serve children and families, work in medical and public health, and focus on mental health and substance abuse. Social workers often provide counseling and education, and they connect people in need with appropriate public and private resources. Social workers often deal with victims of violence—especially children and victims of domestic violence. Most states require at least a bachelor&apos;s degree from a university offering an accredited program for someone to practice as a social worker.</source>
+        <target>El trabajo social es un amplio campo que incluye una variedad de profesionales que atienden a personas que lo necesitan. Los trabajadores sociales pueden atender a niños y familias, trabajar en el ámbito médico y en la salud pública, y focalizarse en la salud mental y en el abuso de sustancias. Los trabajadores sociales a menudo ofrecen acompañamiento terapéutico y educación y conectan a las personas necesitadas con los recursos públicos y privados apropiados. Los trabajadores sociales con frecuencia se ocupan de las víctimas de violencia—especialmente los niños y las víctimas de violencia doméstica. La mayoría de los estados requieren como mínimo una licenciatura de una universidad que ofrezca un programa acreditado para que alguien ejerza como trabajador social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0066__image-alt__L142">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0067__h3__L149">
+        <source>Skill-Building Challenge: Decision Making</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0068__paragraph__L151">
+        <source>Read through each of the following scenarios. Discuss which conflict management approach is illustrated in each and describe why the approach is harmful or unsuccessful. Decide how best to resolve the conflict in order to provide a helpful and successful solution. Review the Decision Making Skill Cue and remember to brainstorm your options and identify the best strategy or strategies to use. Once you have made your decision, explain how your choice supports a helpful and successful resolution to the conflict and identify the possible short- and long-term consequences of your choice.</source>
+        <target>Lee cada uno de los siguientes escenarios. Analiza qué método de manejo de conflictos se ilustra en cada uno y describe por qué el método es dañino o no es exitoso. Decide cuál es la mejor manera de resolver el conflicto para brindar una solución útil y exitosa. Repasa los Pasos para la habilidad de tomar decisiones y recuerda pensar en tus opciones e identifica la mejor estrategia o estrategias a utilizar. Una vez que hayas tomado tu decisión, explica cómo tu elección permite una resolución útil y exitosa del conflicto e identifica las posibles consecuencias de tu elección a corto y largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0069__paragraph__L155">
+        <source>Emily and Zoe are both friends with Mateo, and they both have a crush on him. Emily has more classes with him and gets to see him often, but Zoe lives next door to Mateo&apos;s family. Lately Zoe has been hanging out with Mateo between classes and after school, and it&apos;s made Emily jealous. She&apos;s also angry because it feels like Zoe is trying to keep her away from Mateo. Emily and Zoe had a fight yesterday, and now they just don&apos;t seem to be getting along at all anymore.</source>
+        <target>Emily y Zoe son amigas de Mateo y a ambas les gusta su amigo. Emily tiene más clases con él y puede verlo seguido, pero Zoe vive al lado de la casa de Mateo. Últimamente Zoe ha estado compartiendo tiempo con Mateo entre clases y después de la escuela y esto hizo que Emily esté celosa. También está enojada porque siente que Zoe está tratando de alejarla de Mateo. Emily y Zoe se pelearon ayer y parece que ya no se llevan bien en absoluto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0070__paragraph__L159">
+        <source>Thomas and Dylan have been friends a long time. Last week, Dylan was giving Thomas a hard time about a picture he posted of himself on Instagram. Thomas texted Dylan and told him to lay off. Instead, Dylan made a sarcastic comment back to Thomas on Instagram. Thomas is really mad at Dylan, and Dylan thinks Thomas is blowing everything out of proportion.</source>
+        <target>Thomas y Dylan son amigos desde hace mucho tiempo. La semana pasada, Dylan le hizo pasar un mal momento a Thomas por una foto que publicó de él mismo en Instagram. Thomas le envió un mensaje de texto a Dylan y le dijo que lo dejara en paz. En lugar de hacer eso, Dylan le respondió a Thomas con un mensaje sarcástico en Instagram. Thomas está realmente enojado con Dylan y Dylan cree que Thomas está exagerando todo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0071__h3__L165">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0072__paragraph__L167">
+        <source>This lesson focused on decision making. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en tomar decisiones. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0073__paragraph__L171">
+        <source>Many schools offer opportunities to learn about conflict resolution, community building, or peace and justice. Determine if your school offers any related trainings or opportunities for students and create a list of them. If you can&apos;t identify any, make a list of the type of opportunities you think the school should offer and give it to your teacher.</source>
+        <target>Muchas escuelas ofrecen oportunidades para aprender sobre la resolución de conflictos, la construcción de comunidades o la paz y la justicia. Determina si tu escuela ofrece este tipo de capacitaciones u oportunidades para los alumnos y elabora una lista de ellas. Si no puedes identificar ninguna, elabora una lista del tipo de oportunidades que crees que la escuela debería ofrecer y entrégasela a tu maestro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0074__paragraph__L175">
+        <source>Demonstrate the difference between assertive and aggressive communication. Think of a common conflict you or your peers experience. Write a story about the situation and give it two different endings: one that represents what would happen if the characters were aggressive in dealing with their situation, and one that demonstrates how the situation might look if the characters used assertive communication instead. Review the Interpersonal Communication Skill Cue and the steps to conflict resolution in figure 10.7 to help you with your scenarios.</source>
+        <target>Demuestra la diferencia entre la comunicación asertiva y agresiva. Piensa en un conflicto común que tú o tus pares tengan. Escribe una historia sobre la situación y plantea dos finales diferentes: uno que represente lo que sucedería si los personajes fueran agresivos al lidiar con su situación y otro que demuestre cómo sería la situación si los personajes usaran una comunicación asertiva. Repasa los Pasos para la habilidad de comunicación interpersonal y los pasos para la resolución de conflictos en la figura 10.7 para ayudarte con tus escenarios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0075__h2__L181">
+        <source>Lesson Review: Anger, Aggression, and Conflict</source>
+        <target>Revisión de la lección: Enojo, agresión y conflicto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0076__h3__L183">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0077__list-item__L185">
+        <source>Anger, aggression, and assertiveness are all different. Anger is an emotion. Aggression is a forceful behavior with the intent to control another person or situation. Assertiveness is a nonviolent way to express your needs and point of view.</source>
+        <target>El enojo, la agresión y la asertividad son todos diferentes. El enojo es una emoción. La agresión es una conducta enérgica con la intención de controlar a otra persona o una situación. La asertividad es una manera no violenta de expresar tus necesidades y tu punto de vista.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0078__list-item__L186">
+        <source>Conflict occurs when people disagree on an issue. Common sources of conflict include differences in values, relationship expectations, and interests and an insufficiency of resources.</source>
+        <target>El conflicto se produce cuando las personas discrepan sobre un tema. Las fuentes comunes de conflicto incluyen diferencias en valores, expectativas de una relación e intereses y una insuficiencia de recursos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0079__list-item__L187">
+        <source>Approaches to conflict management include accommodation, avoidance, compromise, and competition.</source>
+        <target>Los medios para el manejo de conflictos incluyen acuerdo, evitación, compromiso y competencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0080__list-item__L188">
+        <source>If you are in a conflict, try to take a deep breath or do something safe and appropriate that will calm you down. Then listen to the perspective of the other person. Brainstorm all of your options for a solution and identify your best strategy. Then make the decision.</source>
+        <target>Si estás en un conflicto, trata de respirar hondo o de hacer algo seguro y apropiado que te calme. Luego escucha el punto de vista de la otra persona. Piensa en todas tus opciones para encontrar una solución e identifica tu mejor estrategia. Luego toma la decisión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0081__h3__L190">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0082__list-item__L192">
+        <source>Aggression is a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_, not an emotion.</source>
+        <target>La agresión es un \_\_\_\_\_\_\_\_\_\_\_\_\_\_, no una emoción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0083__list-item__L193">
+        <source>Stating your opinion in a respectful way and valuing others as equal to yourself are important parts of being \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Expresar tu opinión de manera respetuosa y valorando a los demás como iguales son partes importantes de ser \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0084__list-item__L194">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ occurs when two or more people disagree on an issue and feel threatened in some way.</source>
+        <target>El \_\_\_\_\_\_\_\_\_\_\_\_\__ se produce cuando dos o más personas discrepan sobre un tema y se sienten de alguna manera amenazadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0085__list-item__L195">
+        <source>A situation can \_\_\_\_\_\_\_\_\_\_\_\_\_\_ when we don&apos;t manage conflict effectively.</source>
+        <target>La situación puede \_\_\_\_\_\_\_\_\_\_\_\_\__ cuando no manejamos el conflicto de manera efectiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0086__list-item__L196">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ occurs when people are able to find a peaceful solution to their disagreement.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ se produce cuando las personas pueden encontrar una solución pacífica a su desacuerdo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0087__h3__L198">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0088__paragraph__L200">
+        <source>Conflict can lead to positive outcomes. Write a paragraph about a situation in which a conflict, if handled well, might lead to a positive outcome for the people involved. Explain the situation and why the outcome might be positive.</source>
+        <target>El conflicto puede conducir a resultados positivos. Escribe un párrafo sobre una situación en la que un conflicto, si está bien manejado, podría conducir a un resultado positivo para las personas involucradas. Explica la situación y por qué el resultado podría ser positivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0089__h3__L202">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-2__0090__paragraph__L204">
+        <source>Share the conflict management strategies with someone in your family or community and ask them which approach they think they use the most. Ask questions and try to get an example of a time they used the approach and what happened as a result.</source>
+        <target>Comparte las estrategias de manejo de conflictos con alguien de tu familia o tu comunidad y pregúntales qué enfoque creen que usan más. Formula preguntas e intenta obtener un ejemplo de una ocasión en la que hayan utilizado el enfoque y qué ocurrió como resultado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-2.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

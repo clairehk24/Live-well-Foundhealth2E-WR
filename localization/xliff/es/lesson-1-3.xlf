@@ -1,0 +1,1249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-1-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-1-3__0001__h1__L7">
+        <source>LESSON 1.3: My Immune System</source>
+        <target>LECCIÓN 1.3: Mi sistema inmunológico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0004__list-item__L15">
+        <source>allergen</source>
+        <target>alérgeno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0005__list-item__L16">
+        <source>antibodies</source>
+        <target>anticuerpos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0006__list-item__L17">
+        <source>bacteria</source>
+        <target>bacterias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0007__list-item__L18">
+        <source>human immunodeficiency virus (HIV)</source>
+        <target>virus de inmunodeficiencia humana (VIH)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0008__list-item__L19">
+        <source>immune system</source>
+        <target>sistema inmunológico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0009__list-item__L20">
+        <source>immunization</source>
+        <target>inmunización</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0010__list-item__L21">
+        <source>pathogen</source>
+        <target>patógeno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0011__list-item__L22">
+        <source>virus</source>
+        <target>virus</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0012__h3__L24">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0013__paragraph__L26">
+        <source>Have you ever wondered why you get some colds or viruses that go around school but not others? What keeps you from getting sick or ill? The reality is germs are all around us. Although most germs are harmless, some do cause illness, and people are exposed to potential illnesses on a daily basis. Fortunately our bodies are designed to keep us safe from these dangers, and most of the time, our immune systems are able to keep us healthy.</source>
+        <target>¿Alguna vez te has preguntado por qué contraes algunos resfriados o virus que circulan por la escuela pero no otros? ¿Qué impide que te enfermes? La realidad es que estamos rodeados de gérmenes. Si bien la mayoría de los gérmenes son inofensivos, algunos causan enfermedad y las personas están expuestas a diario a posibles enfermedades. Afortunadamente nuestros organismos están diseñados para mantenernos a salvo de estas amenazas y la mayor parte del tiempo nuestro sistema inmunológico puede mantenernos saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0014__h3__L28">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0015__list-item__L30">
+        <source>Identify the major organs and tissues of the immune system and explain their primary functions.</source>
+        <target>Identificar los principales órganos y tejidos del sistema inmunológico y explicar sus principales funciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0016__list-item__L31">
+        <source>Explain what a pathogen is and provide two examples.</source>
+        <target>Explicar qué es un patógeno y dar dos ejemplos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0017__list-item__L32">
+        <source>Explain how the immune system responds to pathogens.</source>
+        <target>Explicar cómo responde el sistema inmunológico a los patógenos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0018__list-item__L33">
+        <source>Describe four different problems the immune system could have.</source>
+        <target>Describir cuatro problemas diferentes que podría tener el sistema inmunológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0019__list-item__L34">
+        <source>Explain how HIV affects your immune system.</source>
+        <target>Explicar cómo el VIH afecta tu sistema inmunológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0020__list-item__L35">
+        <source>Explain how vaccinations work to help your immune system fight off known pathogens.</source>
+        <target>Explicar cómo funcionan las vacunas para ayudar a tu sistema inmunológico a combatir patógenos conocidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0021__list-item__L36">
+        <source>Access and analyze the validity of information about immune disorders.</source>
+        <target>Acceder y analizar la validez de la información sobre trastornos inmunológicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0022__h3__L38">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0023__paragraph__L40">
+        <source>Healthy Living Skills: Analyzing Influences (Self-Awareness)</source>
+        <target>Habilidades para una vida saludable: Analizar influencias (conciencia de sí mismo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0024__h3__L42">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0025__paragraph__L44">
+        <source>When was the last time you were really sick? What type of illness did you have? What factors might have affected your body&apos;s ability to fight off your illness? What did you do to try to feel better and to get healthy again?</source>
+        <target>¿Cuándo fue la última vez que estuviste realmente enfermo? ¿Qué tipo de enfermedad tuviste? ¿Qué factores pueden haber afectado la capacidad de tu organismo de combatir tu enfermedad? ¿Qué hiciste para tratar de sentirte mejor y estar saludable nuevamente?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0026__h3__L46">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0027__paragraph__L48">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0028__h2__L52">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0029__paragraph__L56">
+        <source>**Connor** wasn&apos;t feeling very well. He felt like he had a cold that wasn&apos;t going away. He hated being sick because it meant he couldn&apos;t go to school, practice for the upcoming basketball game, or see friends on the weekend. So he pretended to be fine most of the time, but it was exhausting. His friends started giving him a hard time because he was always sniffling and sneezing. His dad told him he needed to rest up and drink plenty of fluids, even suggesting that Connor take a day off to fight this bug, but Connor just thought his dad was being overprotective. Despite his fatigue, which only seemed to be increasing in intensity, Connor forced himself to go to basketball practice after school. The big game was on Thursday night, and he and his teammates planned to celebrate their current winning streak over pizza later that weekend. His immune system was already overburdened, and Connor&apos;s choices weren&apos;t helping matters.</source>
+        <target>Connor no se sentía muy bien. Sentía que estaba resfriado y que no se mejoraba. Odiaba estar enfermo porque significaba que no podía ir a la escuela, practicar para el próximo partido de baloncesto o ver a sus amigos durante el fin de semana. De modo que simulaba estar bien la mayor parte del tiempo, pero era agotador. Sus amigos comenzaron a ponerlo en apuros porque siempre estaba estornudando y con secreción nasal. Su padre le dijo que necesitaba descansar y tomar mucho líquido e incluso sugirió que Connor se tomara un día para combatir este virus, pero Connor simplemente consideró que su padre lo estaba sobreprotegiendo. A pesar de la fatiga, que solo parecía intensificarse, Connor se forzó a ir a la práctica de baloncesto después de clase. El gran partido era el jueves por la noche, y el fin de semana él y sus compañeros de equipo planeaban celebrar su actual racha de victorias con unas pizzas. Su sistema inmunológico ya estaba sobrecargado, y las elecciones de Connor no ayudaban.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0030__paragraph__L58">
+        <source>Understanding how your immune system works and ways to take care of it will help you make healthy choices. What behaviors might have contributed to Connor&apos;s illness? What might Connor have done differently to help shorten his illness and protect others from getting sick?</source>
+        <target>Entender cómo funciona tu sistema inmunológico y las formas de cuidarlo te ayudará a hacer elecciones saludables. ¿Qué conductas pueden haber contribuido a la enfermedad de Connor? ¿Qué podría haber hecho Connor de manera diferente para acortar su enfermedad y proteger a los demás de enfermarse?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0031__h2__L62">
+        <source>What Is an Immune System?</source>
+        <target>¿Qué es un sistema inmunológico?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0032__paragraph__L64">
+        <source>Your **immune system** is your body&apos;s defense system. Think of it like a complex army of soldiers actively working to protect your body from invaders. The immune system is made up of cells, tissues, and organs that work together to destroy invaders. These include your bone marrow, lymph nodes, respiratory and digestive systems, skin, white blood cells, spleen, and thymus. Figure 1.12 describes primary functions for each component. For example, the spleen is responsible for filtering out bacteria and viruses in your blood.</source>
+        <target>Tu **sistema inmunológico** es el sistema de defensa de tu organismo. Imagínalo como un ejército complejo de soldados que trabajan activamente para proteger a tu organismo de los invasores. El sistema inmunológico está compuesto de células, tejidos y órganos que trabajan juntos para destruir a los invasores. Incluye la médula ósea, los ganglios linfáticos, los sistemas respiratorio y digestivo, la piel, los glóbulos blancos, el bazo y el timo. La figura 1.12 describe las principales funciones de cada componente. Por ejemplo, el bazo se encarga de filtrar bacterias y virus de la sangre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0033__image-alt__L68">
+        <source>Illustrated diagram of the human body showing the components of the immune system with labeled callouts. Thymus — an organ in your throat that helps make a specialized army of cells to attack invaders. Lymph nodes — these small clusters of cells recognize invaders and work to get rid of them. Respiratory system — the mucus and cells inside your throat and lungs work to trap invaders. Stomach and intestines — the acid in your stomach kills some bacteria, and your intestines make substances that can attack invaders. Spleen — an organ near your stomach and lungs that filters out the bacteria and viruses in your blood that the rest of your immune system has attacked. Skin — the skin acts as a barrier against all kinds of invaders. White blood cells — these attack invading cells like viruses and bacteria that don&apos;t belong. Bone marrow — inside your bones you make white blood cells that protect you from invaders.</source>
+        <target>Diagrama ilustrado del cuerpo humano en el que se muestran los componentes del sistema inmunológico con leyendas identificativas. Timo: un órgano en la garganta que ayuda a formar un ejército especializado de células para atacar invasores. Ganglios linfáticos: estos pequeños grupos de células reconocen invasores y trabajan para eliminarlos. Sistema respiratorio: la mucosidad y las células dentro de tu garganta y tus pulmones trabajan para atrapar invasores. Estómago e intestinos: el ácido de tu estómago combate algunas bacterias y tus intestinos fabrican sustancias que pueden atacar a los invasores. Bazo: es un órgano cercano a tu estómago y tus pulmones que filtra las bacterias y virus de tu sangre que el resto de tu sistema inmunológico ha atacado. Piel: la piel actúa como una barrera contra todo tipo de invasores Glóbulos blancos: los glóbulos blancos atacan las células invasoras como virus y bacterias que no corresponde que estén allí. Médula ósea: dentro de tus huesos fabricas glóbulos blancos que te protegen de los invasores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0034__figure-caption__L70">
+        <source>Figure 1.12 The immune system.</source>
+        <target>Figura 1.12 El sistema inmunológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0035__h2__L74">
+        <source>Types of Pathogens</source>
+        <target>Tipos de patógenos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0036__paragraph__L76">
+        <source>Anything foreign that enters your body and can cause a disease is a **pathogen**. Different types of pathogens can make you sick, and you will read more about them in lesson 1.4. Two examples of pathogens are viruses and bacteria. **Viruses** are very small bundles of infectious materials that get inside your cells and then multiply. **Bacteria** are single-celled organisms found in the environment that can carry disease. Viruses and bacteria are the most common causes of disease in people (see figure 1.13).</source>
+        <target>Cualquier agente extraño que ingresa a tu organismo y puede causar una enfermedad es un **patógeno**. Hay diferentes tipos de patógenos que pueden causarte enfermedades, y leerás más acerca de ellos en la lección 1.4. Dos ejemplos de patógenos son los virus y las bacterias. Los **virus** son paquetes muy pequeños de material infeccioso que ingresan a tus células y luego se multiplican. Las **bacterias** son organismos unicelulares que se encuentran en el ambiente y pueden transmitir enfermedades. Los virus y las bacterias son las causas más comunes de enfermedad en las personas (figura 1.13).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0037__image-alt__L80">
+        <source>Two-panel illustrated comparison of viruses and bacteria. Viruses panel shows a microscopic image of virus particles with text: Viruses are small bundles of material that get inside your cells and multiply. Examples: hepatitis A and B, human papillomavirus (HPV), human immunodeficiency virus (HIV), influenza (flu), measles, polio, and rabies. Bacteria panel shows a microscopic image of bacteria with text: Bacteria are single-cell organisms found in the environment that can carry disease. Examples: Lyme disease, tuberculosis, syphilis, strep throat, and salmonella.</source>
+        <target>Comparación ilustrada en dos paneles entre virus y bacterias. El panel Virus muestra una imagen microscópica de partículas víricas con el siguiente texto: Los virus son pequeños manojos de material que ingresan en tus células y se multiplican. Ejemplos: hepatitis A y B, virus del papiloma humano (VPH), virus de la inmunodeficiencia humana (VIH), influenza (gripe), sarampión, polio y rabia El panel Bacterias muestra una imagen microscópica de bacterias con el siguiente texto: Las bacterias son organismos unicelulares que se encuentran en el ambiente y pueden transmitir enfermedades. Ejemplos: enfermedad de Lyme, tuberculosis, sífilis, amigdalitis estreptocócica y salmonella</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0038__figure-caption__L82">
+        <source>Figure 1.13 Comparing viruses and bacteria.</source>
+        <target>Figura 1.13 Comparación de virus y bacterias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0039__h2__L86">
+        <source>Keeping Invaders Out and Launching an Attack</source>
+        <target>Mantener a los invasores alejados y lanzar un ataque</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0040__paragraph__L88">
+        <source>Your body has several methods for keeping pathogens out. For example, you can try to prevent them from getting into your body at all, or you can attack them and try to kill them if they do get in. All of the ways in which you protect yourself from pathogens make up your immune response.</source>
+        <target>Tu organismo tiene varios métodos para mantener a los patógenos alejados. Por ejemplo, puedes tratar de evitar que ingresen a tu organismo o puedes atacarlos e intentar matarlos si logran ingresar. Todas las formas en que te proteges de los patógenos conforman tu respuesta inmunológica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0041__h3__L90">
+        <source>Keeping Pathogens Out: Immune Barriers</source>
+        <target>Mantener alejados a los patógenos: barreras inmunológicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0042__paragraph__L92">
+        <source>Your skin acts as a very effective barrier. Under normal circumstances, viruses and bacteria won&apos;t get into your blood if your skin is healthy. Getting a cut or scrape or having a crack in your skin breaks this barrier. When this happens, invaders can get into the blood.</source>
+        <target>Tu piel actúa como una barrera muy efectiva. En circunstancias normales, los virus y las bacterias no ingresarán a tu sangre si tu piel está sana. Un corte, un rasguño o una grieta en la piel rompen esta barrera. Cuando esto ocurre, los invasores pueden ingresar a la sangre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0043__paragraph__L94">
+        <source>Your throat and digestive system also help keep dangerous pathogens out of your body. Mucus in your nose and throat can capture viruses and bacteria. You get rid of some of these invaders when you cough, blow your nose, or sneeze. Saliva and stomach acid can also kill some pathogens that might be in your food.</source>
+        <target>Tu garganta y tu sistema digestivo también ayudan a mantener los patógenos peligrosos fuera de tu organismo. La mucosidad de la nariz y la garganta puede atrapar virus y bacterias. Cuando toses, te suenas la nariz o estornudas, te deshaces de algunos de estos invasores. La saliva y el ácido estomacal también matan algunos patógenos que pudieran estar en tu comida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0044__h3__L96">
+        <source>Launching an Attack: Immune Response</source>
+        <target>Lanzar un ataque: respuesta inmunológica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0045__paragraph__L98">
+        <source>If an invader gets past one of these barriers, the body activates its immune response (see figure 1.14). Different types of white blood cells begin destroying the pathogen. As this happens, certain white blood cells then travel around your body signaling a warning to other cells of the danger. Your body also remembers past invaders and recognizes them immediately if they enter the body again. The cells that carry this knowledge are called **antibodies**. In other words, once you&apos;ve had a specific illness, your body now has the antibodies needed for destroying the same invader the next time it shows up. When you have a specific set of antibodies in your system, you are said to be immune from whatever invader is threatening you. This process is also why **immunizations**, or preventative shots, work.</source>
+        <target>Si un invasor atraviesa una de estas barreras, el organismo activa su respuesta inmunológica (figura 1.14). Diferentes tipos de glóbulos blancos empiezan a destruir el patógeno. Mientras esto ocurre, ciertos glóbulos blancos luego viajan por tu organismo y advierten a las otras células sobre el peligro. Tu organismo también recuerda invasores del pasado y los reconoce de inmediato si vuelven a ingresar al cuerpo. Las células que transportan este conocimiento se llaman **anticuerpos**. En otras palabras, una vez que has tenido una enfermedad específica, tu organismo ahora tiene los anticuerpos necesarios para destruir al mismo invasor la próxima vez que aparece. Cuando tienes un conjunto específico de anticuerpos en tu sistema, decimos que eres inmune a cualquier invasor que te amenace. Este proceso es el motivo por el que las **inmunizaciones**, o vacunas preventivas, funcionan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0046__image-alt__L102">
+        <source>Four-step illustrated diagram showing the immune response. Step 1 — A break in the skin introduces bacteria. Step 2 — Invader enters the body through broken skin. White blood cells gather around. Step 3 — White blood cells begin to attack. Immune system builds memory of the pathogen. Step 4 — Cells then warn other cells in your body about the invader.</source>
+        <target>Diagrama ilustrado en cuatro pasos que muestra la respuesta inmunológica. Paso 1: una lesión en la piel permite el ingreso de bacterias Paso 2: los invasores entran al organismo a través de la piel lesionada. Los glóbulos blancos los rodean. Paso 3: los glóbulos blancos comienzan a atacar. El sistema inmunológico guarda el recuerdo del patógeno. Paso 4: las células luego advierten a otras células de tu organismo sobre la presencia del invasor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0047__figure-caption__L104">
+        <source>Figure 1.14 Your immune response.</source>
+        <target>Figura 1.14 Tu respuesta inmunológica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0048__h2__L108">
+        <source>Keeping Your Immune System Healthy</source>
+        <target>Mantener saludable tu sistema inmunológico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0049__paragraph__L110">
+        <source>Your immune system is complex, and it functions best when you keep your body healthy and strong. Do the following to keep your immune system healthy:</source>
+        <target>Tu sistema inmunológico es complejo, y funciona mejor cuando tu organismo está sano y fuerte. Haz lo siguiente para mantener saludable tu sistema inmunológico:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0050__list-item__L112">
+        <source>Eat foods rich in vitamins and minerals, like fruits and vegetables and whole grains.</source>
+        <target>Consume alimentos ricos en vitaminas y minerales, como frutas y verduras y cereales integrales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0051__list-item__L113">
+        <source>Get at least 30 minutes of exercise most days of the week.</source>
+        <target>Realiza al menos 30 minutos de ejercicios la mayoría de los días de la semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0052__list-item__L114">
+        <source>Get 8 to 10 hours of sleep every night.</source>
+        <target>Duerme entre 8 y 10 horas todas las noches.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0053__list-item__L115">
+        <source>Wash your hands regularly.</source>
+        <target>Lávate las manos con regularidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0054__list-item__L116">
+        <source>Keep up with your immunizations.</source>
+        <target>Mantén actualizadas tus inmunizaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0055__list-item__L117">
+        <source>Keep your weight healthy.</source>
+        <target>Mantén un peso saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0056__list-item__L118">
+        <source>Don&apos;t drink alcohol.</source>
+        <target>No bebas alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0057__list-item__L119">
+        <source>Don&apos;t smoke or vape.</source>
+        <target>No fumes ni vapees.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0058__list-item__L120">
+        <source>Manage your stress through relaxation, exercise, and social support.</source>
+        <target>Controla tu estrés mediante relajación, ejercicio y apoyo social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0059__h3__L124">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0060__paragraph__L126">
+        <source>Learn about your immunization history. Ask a parent or guardian what immunizations you have had and when you had them. Keep a record as part of your personal health history.</source>
+        <target>Averigua tu historial de inmunizaciones. Pregúntale a uno de tus padres o a tu tutor qué inmunizaciones has recibido y cuándo las recibiste. Lleva un registro como parte de tu historial personal de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0061__h2__L130">
+        <source>What Influences Your Immune System?</source>
+        <target>¿Qué influye en tu sistema inmunológico?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0062__paragraph__L132">
+        <source>Four influences — the environment, stress, genetics, and lifestyle — have a significant impact on your immune system (see figure 1.15). The following section discusses each influence&apos;s effects.</source>
+        <target>Cuatro influencias (el ambiente, el estrés, la genética y el estilo de vida) tienen un impacto significativo sobre tu sistema inmunológico (figura 1.15). La sección siguiente analiza los efectos de cada influencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0063__image-alt__L136">
+        <source>Circular diagram showing four influences on the immune system. The words Immune System appear in the center, surrounded by four labeled arrows pointing inward: Genetics (top), Stress (right), Environment (bottom), and Lifestyle (left).</source>
+        <target>Diagrama circular que muestra cuatro factores que influyen en el sistema inmunológico. En el centro aparecen las palabras Sistema inmunológico, rodeadas de cuatro flechas etiquetadas que apuntan hacia dentro: Genética (arriba), estrés (a la derecha), ambiente (abajo) y estilo de vida (a la izquierda).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0064__figure-caption__L138">
+        <source>Figure 1.15 Influences on your immune system.</source>
+        <target>Figura 1.15 Influencias sobre tu sistema inmunológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0065__h3__L142">
+        <source>Environment</source>
+        <target>Ambiente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0066__paragraph__L144">
+        <source>Your immune system functions by building a memory base. Each time you are exposed to a potential pathogen, your immune system copies and remembers it. Therefore, the environment you live in also affects your immune system. Some researchers have suggested that children who are exposed to more germs in their environment develop healthier immune systems later in life. For example, kids who grow up with pets may build more protection from diseases than kids who don&apos;t. The environment can also have a negative influence. For example, people living in a city with heavy air pollution have a higher likelihood to develop asthma.</source>
+        <target>Tu sistema inmunológico funciona desarrollando una memoria. Cada vez que te expones a un patógeno potencial, tu sistema inmunológico lo copia y lo recuerda. Por lo tanto, el ambiente en el que vives también afecta tu sistema inmunológico. Algunos investigadores sugieren que los niños que están expuestos a más gérmenes en su ambiente desarrollan sistemas inmunológicos más saludables más adelante. Por ejemplo, los niños que se crían con mascotas desarrollan una protección contra enfermedades mayor que los que no. El ambiente también puede tener una influencia negativa. Por ejemplo, las personas que viven en una ciudad con mucha contaminación del aire tienen más probabilidades de desarrollar asma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0067__h3__L146">
+        <source>Stress</source>
+        <target>Estrés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0068__paragraph__L148">
+        <source>People respond differently to stress. When you are under a lot of pressure or are feeling anxious, your immune system may also suffer. Stress can cause your heart to beat fast, and it can raise your blood pressure. The hormones you release when under stress can also weaken your immune response. Stress can also upset digestion, making it less likely that you will eat healthy. All of these things increase your risk for disease (see figure 1.16). When you feel really stressed, you may also be more likely to engage in negative behaviors, like not getting enough sleep, having a poor diet, and not engaging in physical activity.</source>
+        <target>Las personas responden al estrés de maneras diferentes. Cuando estás bajo mucha presión o te sientes ansioso, tu sistema inmunológico también puede verse afectado. El estrés puede hacer que tu corazón se acelere y puede aumentar tu presión arterial. Las hormonas que liberas cuando sufres estrés también debilitan tu respuesta inmunológica. El estrés también puede alterar la digestión y es menos probable que te alimentes de manera saludable. Todos estos elementos aumentan el riesgo de contraer una enfermedad (figura 1.16). Cuando te sientes realmente estresado también es más probable que exhibas conductas negativas, como no dormir lo suficiente, alimentarte mal y no realizar actividad física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0069__image-alt__L152">
+        <source>Diagram showing how stress increases risk of disease. Starting from the word STRESS on the left, four arrows lead to increasing thermometer-like indicators for: Increase heart rate and blood pressure, Stress hormones, Upset digestion, and Poor decisions. A final large arrow on the right indicates Stress increases your risk of disease.</source>
+        <target>Diagrama que muestra cómo el estrés aumenta el riesgo de padecer enfermedades. Partiendo de la palabra ESTRESS, situada a la izquierda, cuatro flechas conducen a indicadores en forma de termómetro que van aumentando para indicar: Aumento del ritmo cardíaco y la presión arterial, hormonas del estrés, malestar digestivo y malas decisiones. Una última flecha grande a la derecha indica que el estrés aumenta el riesgo de padecer enfermedades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0070__figure-caption__L154">
+        <source>Figure 1.16 Increased stress can interfere with a healthy immune response.</source>
+        <target>Figura 1.16 El aumento del estrés puede interferir con una respuesta autoinmune saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0071__h3__L158">
+        <source>Genetics</source>
+        <target>Genética</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0072__paragraph__L160">
+        <source>Genetics influences how strong your immune system is and how well your body responds to different pathogens. Your genetic makeup also affects your likelihood of getting diseases of the immune system like autoimmune disorders.</source>
+        <target>La genética influye en la fortaleza de tu sistema inmunológico y en la forma en que tu organismo responde a diferentes patógenos. Tu composición genética también afecta la probabilidad de que contraigas enfermedades del sistema inmunológico, como los trastornos autoinmunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0073__h3__L162">
+        <source>Lifestyle</source>
+        <target>Estilo de vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0074__paragraph__L164">
+        <source>Your immune system responds to living a healthy lifestyle just like other systems in your body do. Frequent exercise, a healthy diet, and adequate sleep all improve your immune system so it functions at its best. Making poor lifestyle choices like using tobacco or drinking alcohol harms your immune response and makes it harder to fight off diseases.</source>
+        <target>Tu sistema inmunológico responde a un estilo de vida saludable del mismo modo que los otros sistemas de tu organismo. El ejercicio frecuente, la dieta saludable y la cantidad adecuada de sueño mejoran tu sistema inmunológico para que funcione de manera óptima. Hacer malas elecciones de estilo de vida, como consumir tabaco o beber alcohol, daña tu respuesta inmunológica y dificulta la lucha contra las enfermedades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0075__h3__L168">
+        <source>Human Immunodeficiency Virus</source>
+        <target>Virus de inmunodeficiencia humana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0076__paragraph__L170">
+        <source>**Human immunodeficiency virus**, or **HIV**, is an aggressive virus that attacks the immune system. People with HIV spread it through certain body fluids like blood or semen. People contract HIV by having unprotected sex or sharing used needles related to drug use. Mothers with HIV may also pass it to their unborn child. HIV destroys so many healthy immune cells that the body can no longer fight off simple infections or diseases. When a person has HIV, their immune system is weakened and they are prone to other infections or cancers. If left untreated, HIV may lead to acquired immunodeficiency syndrome (AIDS).</source>
+        <target>El **virus de inmunodeficiencia humana**, o **VIH**, es un virus agresivo que ataca el sistema inmunológico. Las personas con VIH lo propagan a través de determinados fluidos corporales, como la sangre o el semen. Las personas contraen VIH al mantener relaciones sexuales sin protección o al compartir jeringas relacionadas con el consumo de drogas. Las madres que tienen VIH también pueden transmitirlo a sus hijos por nacer. El VIH destruye tantas células inmunitarias sanas que el organismo ya no puede luchar contra infecciones o enfermedades simples. Cuando una persona tiene VIH, su sistema inmunológico está debilitado y es propensa a contraer otras infecciones o cánceres. Si no se trata, el VIH puede derivar en el síndrome de inmunodeficiencia adquirida (SIDA).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0077__paragraph__L172">
+        <source>Prior to the mid-1990s, most people with HIV died from AIDS, but advancements in medicine have made it possible for people to live with HIV. While this is a significant achievement, it is still important for people who are sexually active to be tested regularly for HIV even if they use protection. Diagnosing and treating the disease early is critical to health and survival. According to the National Institutes of Health, AIDS is the sixth leading cause of death among young people ages 25 to 44.</source>
+        <target>Antes de mediados de la década del 90 la mayoría de las personas con VIH morían de SIDA, pero los avances de la medicina han hecho posible que las personas vivan con VIH. Si bien este es un logro significativo, sigue siendo importante que las personas que son sexualmente activas se realicen pruebas de detección de VIH con regularidad, aun si usan protección. El diagnóstico y tratamiento temprano de la enfermedad es crucial para la salud y la supervivencia. De acuerdo con los Institutos Nacionales de Salud, el SIDA es la sexta causa de muerte en los jóvenes de 25 a 44 años de edad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0078__list-item__L174">
+        <source>**HIV — Human Immunodeficiency Virus:** a virus that attacks the immune system</source>
+        <target>**El VIH: virus de inmunodeficiencia humana**: es un virus que ataca el sistema inmunológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0079__list-item__L175">
+        <source>**AIDS — Acquired Immunodeficiency Syndrome:** a medical condition that makes the immune system too weak to fight off infections</source>
+        <target>**SIDA: Síndrome de Inmunodeficiencia Adquirida**: es una enfermedad que hace que el sistema inmunológico sea demasiado débil para combatir las infecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0080__image-alt__L179">
+        <source>decorative</source>
+        <target>VIH y SIDA. VIH: virus de inmunodeficiencia humana, un virus que ataca el sistema inmunológico. SIDA: síndrome de inmunodeficiencia adquirida, una enfermedad que debilita demasiado al sistema inmunológico como para combatir infecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0081__h2__L185">
+        <source>Problems With the Immune System</source>
+        <target>Problemas con el sistema inmunológico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0082__paragraph__L187">
+        <source>Sometimes your immune system can experience problems of its own. Common problems with the immune system are explained in the next section.</source>
+        <target>En algunos casos tu sistema inmunológico puede experimentar problemas propios. Los problemas comunes del sistema inmunológico se explican en la sección siguiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0083__h3__L189">
+        <source>Immune Deficiency Disorders</source>
+        <target>Trastornos de inmunodeficiencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0084__paragraph__L191">
+        <source>An immune deficiency disorder happens when your immune system does not make enough white blood cells to attack invading pathogens. Leukopenia is a disorder in which you have a low white blood cell count. When this happens, you are at a higher risk of getting a disease like cancer. You may also become more seriously ill from common diseases like a flu. You can be born with a deficiency or you can get it from a pathogen like a virus. Medical procedures, such as treating cancer with chemotherapy, can also cause immune deficiency.</source>
+        <target>Un trastorno de inmunodeficiencia ocurre cuando tu sistema inmunológico no fabrica suficientes glóbulos blancos para atacar a los patógenos invasores. La leucopenia es un trastorno en el que el recuento de glóbulos blancos es bajo. Cuando esto sucede, estás en mayor riesgo de contraer una enfermedad como el cáncer. También puedes enfermarte gravemente de enfermedades comunes como la gripe. Puedes nacer con una deficiencia o puedes adquirirla de un patógeno como un virus. Los procedimientos médicos, como el tratamiento del cáncer con quimioterapia, también pueden causar deficiencia inmunológica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0085__h3__L193">
+        <source>Autoimmune Disorders</source>
+        <target>Trastornos autoinmunes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0086__paragraph__L195">
+        <source>Autoimmune disorders happen when a person&apos;s immune system attacks part of its own body rather than the invader it should be attacking, as shown in figure 1.17.</source>
+        <target>Los trastornos autoinmunes ocurren cuando el sistema inmunológico de una persona ataca parte de su propio organismo en lugar de atacar al invasor que debería, como se ve en la figura 1.17.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0087__image-alt__L199">
+        <source>Body diagram showing organs and systems affected by autoimmune diseases, with labeled callouts pointing to affected areas. Thyroid — Graves&apos; disease, thyroiditis. Pancreas — Type 1 diabetes. Nervous system — Guillain-Barré syndrome, multiple sclerosis. Intestines — Inflammatory bowel disease. Blood vessels — Vasculitis. Joints — Rheumatoid arthritis. Skin — Psoriasis. Multiple organs and systems — Lupus.</source>
+        <target>Diagrama del cuerpo en el que se muestran los órganos y sistemas afectados por enfermedades autoinmunes, con leyendas que señalan las zonas afectadas. Tiroides: enfermedad de Graves, tiroiditis. Páncreas: diabetes tipo 1. Sistema nervioso: síndrome de Guillain-Barré, esclerosis múltiple. Intestinos: enfermedad inflamatoria intestinal. Vasos sanguíneos: vasculitis. Articulaciones: artritis reumatoidea. Piel: psoriasis. Órganos y sistemas múltiples: lupus.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0088__figure-caption__L201">
+        <source>Figure 1.17 Organs and systems affected by autoimmune diseases.</source>
+        <target>Figura 1.17 Órganos y sistemas afectados por enfermedades autoinmunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0089__h3__L205">
+        <source>Allergies</source>
+        <target>Alergias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0090__paragraph__L207">
+        <source>Allergies occur when the body becomes hypersensitive to something in the environment and there is a damaging immune response by the body as a result. An **allergen** causes people to develop an allergy. Common allergens include dust mites, pet dander (skin and hair), weeds and grasses, mold, and pollen. Allergies are typically treated with over-the-counter pills or nasal sprays. Serious allergies may require a prescription medication or an injection. Some people have allergies that cause more severe reactions and can be deadly, such as swelling of the throat and airway constriction from being stung by a bee. People can also be allergic to foods, such as peanuts, shellfish, wheat, milk, or eggs.</source>
+        <target>Las alergias ocurren cuando el organismo se vuelve hipersensible a algo que está en el ambiente y como resultado produce una respuesta inmunológica perjudicial. Un **alérgeno** hace que las personas desarrollen una alergia. Los alérgenos comunes incluyen ácaros, caspa de las mascotas (piel y pelo), malezas y hierbas, moho y polen. La alergia se trata generalmente con pastillas de venta libre o aerosoles nasales. Las alergias graves pueden requerir un medicamento recetado o una inyección. Algunas personas tienen alergias que provocan reacciones más severas y pueden ser mortales, como la inflamación de la garganta y la constricción de las vías respiratorias por la picadura de una abeja. Las personas también pueden ser alérgicas a alimentos como el maní, los mariscos, el trigo, la leche o los huevos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0091__image-alt__L211">
+        <source>Photograph of a person outdoors blowing their nose with a tissue, surrounded by blurred green foliage.</source>
+        <target>Fotografía de una persona al aire libre sonándose la nariz con un pañuelo de papel, rodeada de follaje verde difuminado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0092__h3__L215">
+        <source>Lymphoma</source>
+        <target>Linfoma</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0093__paragraph__L217">
+        <source>*Lymphoma* is an umbrella term for cancer of the immune system. There are several different kinds of lymphoma, and treatments and survival rates vary by type. Symptoms of lymphoma include</source>
+        <target>*Linfoma* es un término genérico para el cáncer del sistema inmunológico. Existen varias clases diferentes de linfomas y los tratamientos y los índices de supervivencia varían según el tipo. Los síntomas del linfoma incluyen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0094__list-item__L219">
+        <source>painless swelling of lymph nodes in your neck, armpits, or groin,</source>
+        <target>inflamación indolora de ganglios linfáticos en el cuello, las axilas o la ingle,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0095__list-item__L220">
+        <source>persistent fatigue,</source>
+        <target>fatiga persistente,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0096__list-item__L221">
+        <source>fever,</source>
+        <target>fiebre,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0097__list-item__L222">
+        <source>night sweats,</source>
+        <target>sudores nocturnos,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0098__list-item__L223">
+        <source>shortness of breath, and</source>
+        <target>falta de aire y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0099__list-item__L224">
+        <source>unexplained weight loss.</source>
+        <target>pérdida de peso injustificada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0100__h3__L228">
+        <source>STEM in Health: Vaccinations</source>
+        <target>CTIM en salud: Vacunas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0101__paragraph__L230">
+        <source>Hearing the word *vaccine* probably makes you think about the shots you get at the doctor&apos;s office. Some vaccines are administered only once in your lifetime, while others require a dosage once or twice a year. Vaccines come in various forms. Most are administered via injection, but some can be inhaled or ingested. Vaccines have a dead or weakened version of a virus that your body then uses to initiate its own immune response to kill the invader. Getting a vaccine initiates the process of immunization during which your body produces antibodies (memories) that will protect you from future exposure. Another way to think about it is vaccines give your body the opportunity to build up its own defense system in preparation for future attacks. Vaccines are crucial to public health because they help prevent the spread of some diseases. A person who is not immunized against a disease can spread the disease to infants and children who are not yet old enough to safely receive their own vaccinations. That is why most schools have vaccine requirements before students may attend them.</source>
+        <target>Escuchar la palabra *vacuna *probablemente te haga pensar en las inyecciones que te aplican en el consultorio del médico. Algunas vacunas se aplican solo una vez en la vida, mientras que otras requieren una dosis una o dos veces por año. Las vacunas vienen en varias formas. La mayoría se aplican vía inyección, pero algunas se inhalan o se ingieren. Las vacunas tienen una versión muerta o debilitada de un virus que tu organismo usa luego para iniciar su propia respuesta inmunológica para matar al invasor. La aplicación de una vacuna inicia el proceso de inmunización durante el cual tu organismo produce anticuerpos (memorias) que te protegerán de una exposición futura. Otra forma de pensar en ello es que las vacunas le dan a tu cuerpo la oportunidad de construir su propio sistema de defensa en preparación para futuros ataques. Las vacunas son cruciales para la salud pública porque ayudan a prevenir la propagación de algunas enfermedades. Una persona no inmunizada contra una enfermedad puede propagar la enfermedad a bebés y niños que no tienen edad suficiente para recibir una vacuna de manera segura. Ese es el motivo por el que la mayoría de las escuelas exigen que los estudiantes se vacunen antes de concurrir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0102__image-alt__L233">
+        <source>Photograph of a healthcare provider administering an injection to a patient&apos;s upper arm.</source>
+        <target>Fotografía de un profesional sanitario administrando una inyección en la parte superior del brazo de un paciente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0103__h3__L241">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0104__paragraph__L243">
+        <source>In this lesson, you read about different problems you can have with your immune system. Pick a disease identified in this lesson and conduct more research on the topic.</source>
+        <target>En esta lección leerás acerca de diferentes problemas que puedes tener con tu sistema inmunológico. Elige una enfermedad identificada en esta lección e investiga más sobre el tema.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0105__paragraph__L245">
+        <source>There are several reputable websites you can explore to learn more about the immune system. For instance, the National Institutes of Health (NIH) and the Centers for Disease Control and Prevention (CDC) provide basic information on immune disorders and diseases. Part of learning how to find accurate information is identifying the key terms you will use in your search. Stick to single words and specific phrases whenever possible. Once the results come up, don&apos;t limit yourself to just the top result. Focus on .gov and .org sites that you think might provide reliable information.</source>
+        <target>Hay varios sitios web reconocidos que puedes explorar para aprender más sobre el sistema inmunológico. Por ejemplo, los Institutos Nacionales de Salud (NIH, por sus siglas en inglés) y los Centros para el Control y la Prevención de Enfermedades (CDC, por sus siglas en inglés) brindan información básica sobre trastornos y enfermedades inmunológicas. Parte de aprender a encontrar información rigurosa es identificar los términos clave que usarás en tu búsqueda. Limítate a palabras individuales y frases específicas siempre que sea posible. Una vez que aparezcan los resultados no te limites solo al primero que veas. Focalízate en los sitios .gov y .org que creas que pueden darte información confiable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0106__paragraph__L247">
+        <source>For your research, find at least two different websites for sources of information. Remember to consider the domain of the site and use the checklist provided to analyze the validity of your sources. Verify that the sites provide similar facts and information. After conducting your research, create a fact sheet about your disease. Include information that addresses these questions: How common is the disease? Who is most likely to get the disease and why? Which factors might have an impact on the disease? What are the current treatments for the disease?</source>
+        <target>Para tu investigación, busca al menos dos sitios web como fuentes de información diferentes. Recuerda considerar el dominio del sitio y usar la lista de verificación provista para analizar la validez de tus fuentes. Verifica que los sitios brinden datos e información similares. Una vez realizada la investigación, crea una ficha técnica sobre la enfermedad que hayas elegido. Incluye información que trate estos interrogantes: ¿Qué tan común es la enfermedad? ¿Quién es más propenso a contraer la enfermedad y por qué? ¿Qué factores podrían tener un impacto en la enfermedad? ¿Cuáles son los tratamientos actuales para la enfermedad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0107__paragraph__L249">
+        <source>Evaluate your sources:</source>
+        <target>Evalúa tus fuentes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0108__list-item__L250">
+        <source>[ ] Who publishes the site?</source>
+        <target>[ ] ¿Quién publica el sitio?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0109__list-item__L251">
+        <source>[ ] What is the purpose of the site?</source>
+        <target>[ ] ¿Cuál es el propósito del sitio?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0110__list-item__L252">
+        <source>[ ] What types of evidence are there on the site?</source>
+        <target>[ ] ¿Qué tipo de evidencias hay en el sitio?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0111__list-item__L253">
+        <source>[ ] Is the information reviewed by experts?</source>
+        <target>[ ] ¿La información está revisada por expertos?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0112__list-item__L254">
+        <source>[ ] Is the information current (less than five years ago)?</source>
+        <target>[ ] ¿La información está actualizada (hace menos de cinco años)?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0113__h3__L260">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0114__paragraph__L262">
+        <source>In this chapter, you focused on accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>En este capítulo te centraste en acceder a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0115__paragraph__L266">
+        <source>Make a list of influences, both positive and negative, that might be affecting your immune system. Place a star next to the two influences you think you have the most control over. Are they positive or negative influences? Should you do anything to change them? If so, what?</source>
+        <target>Elabora una lista de influencias, tanto positivas como negativas, que podrían estar afectando tu sistema inmunológico. Coloca una estrella al lado de las dos influencias sobre las que consideras que tienes más control. ¿Son influencias positivas o negativas? ¿Deberías hacer algo para cambiarlas? En caso afirmativo, ¿qué?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0116__paragraph__L270">
+        <source>Will suffers from several allergies, and some of his peers at school make fun of him for it. He is always blowing his nose and sneezing. In the spring and summer, he has an especially difficult time being outside because he is allergic to grass and most trees. He most often opts to stay inside during lunch, and most kids think of him as a loner. How could you use active listening and respectful communication to better understand Will&apos;s situation? Write out a script and practice it with a friend.</source>
+        <target>Will sufre muchas alergias y algunos de sus compañeros se burlan de él por ese motivo. Siempre se está sonando la nariz y estornudando. Durante la primavera y el verano le resulta especialmente difícil estar al aire libre porque es alérgico al césped y a la mayoría de los árboles. A menudo opta por quedarse adentro durante el almuerzo y la mayoría de los niños lo consideran un solitario. ¿Cómo podrías usar la escucha activa y la comunicación respetuosa para comprender mejor la situación de Will? Redacta un guión y ensáyalo con un amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0117__paragraph__L274">
+        <source>Select one of the strategies from this lesson for maintaining a healthy immune system. To the best of your ability, practice that behavior consistently for one week while tracking your progress. Write a self-reflection rating how well you did and describe how practicing the behavior made you feel.</source>
+        <target>Selecciona una de las estrategias de esta lección para mantener un sistema inmunológico saludable. En la medida de tus posibilidades, practica esa conducta constantemente durante una semana mientras monitoreas tu progreso. Escribe una autorreflexión que califique cómo te fue y describe cómo te hizo sentir el hecho de practicar la conducta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0118__h2__L280">
+        <source>Lesson Review: My Immune System</source>
+        <target>Revisión de la lección: Mi sistema inmunológico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0119__h3__L282">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0120__list-item__L284">
+        <source>The immune system is made up of bone marrow, lymph nodes, respiratory and digestive systems, skin, white blood cells, the spleen, and the thymus.</source>
+        <target>El sistema inmunológico está formado por la médula ósea, los ganglios linfáticos, el sistema respiratorio y el digestivo, la piel, los glóbulos blancos, el bazo y el timo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">284</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0121__list-item__L285">
+        <source>A pathogen is a foreign invader that enters the body and can cause disease. Examples include bacteria and viruses.</source>
+        <target>Un patógeno es un invasor extraño que ingresa al organismo y puede causar enfermedades. Los ejemplos incluyen bacterias y virus.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0122__list-item__L286">
+        <source>Your immune system attacks foreign invaders and creates antibodies (memories) of that attack in order to help you fight off the same (or similar) invaders in the future.</source>
+        <target>Tu sistema inmunológico ataca invasores extraños y crea anticuerpos (memorias) de ese ataque para ayudarte a combatir los mismos invasores (o similares) en el futuro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0123__list-item__L287">
+        <source>To keep your immune system healthy, eat healthy foods, get regular exercise, sleep at least eight hours each night, wash your hands regularly, get vaccinated, keep a healthy weight, avoid alcohol and tobacco, and manage your stress.</source>
+        <target>Para mantener tu sistema inmunológico saludable, aliméntate de manera saludable, haz ejercicio en forma regular, duerme al menos ocho horas todas las noches, lávate las manos con regularidad, vacúnate, mantén un peso saludable, evita el alcohol y el tabaco y controla tu estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">287</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0124__list-item__L288">
+        <source>Autoimmune disorders, such as HIV, weaken the immune system and occur when the immune system attacks itself instead of a pathogen. Allergies can also develop when the immune system reacts to something normally not dangerous. Cancers also can affect the immune system.</source>
+        <target>Los trastornos autoinmunes, como el VIH, debilitan el sistema inmunológico y se producen cuando el sistema inmunológico se ataca a sí mismo en lugar de atacar a un patógeno. También pueden desarrollarse alergias cuando el sistema inmunológico reacciona a algo que normalmente no es peligroso. Los cánceres también pueden afectar el sistema inmunológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">288</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0125__list-item__L289">
+        <source>Immunizations use weakened or dead versions of diseases to trigger the immune response and help the body create antibodies that provide future protection from the disease.</source>
+        <target>Las vacunas usan versiones muertas o debilitadas de enfermedades para desencadenar la respuesta autoinmune y ayudar al organismo a crear los anticuerpos que proporcionan la protección futura contra la enfermedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0126__h3__L291">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0127__list-item__L293">
+        <source>Anything foreign that enters your body is called a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cualquier elemento extraño que ingresa a tu organismo se llama \_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0128__list-item__L294">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a very small bundle of infectious materials that gets inside your cells and then multiplies.</source>
+        <target>Un/una \_\_\_\_\_\_\__ es un paquete muy pequeño de material infeccioso que ingresa a tus células y luego se multiplica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0129__list-item__L295">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are single-celled organisms found in the environment that can carry disease.</source>
+        <target>Las/los \_\_\_\_\_\_\_\_\_\_\_\_\__ son organismos unicelulares que se encuentran en el ambiente y que pueden transmitir enfermedades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0130__list-item__L296">
+        <source>The organ that filters out pathogens in your blood is called your \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El órgano que filtra los patógenos de la sangre se llama \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">296</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0131__list-item__L297">
+        <source>Your immune response includes having your \_\_\_\_\_\_\_\_\_\_\_\_\_\_ blood cells attack invaders.</source>
+        <target>Tu respuesta inmunológica incluye que tus glóbulos \_\_\_\_\_\_\__ ataquen a los invasores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">297</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0132__list-item__L298">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ initiates the process of immunization.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ inicia el proceso de inmunización.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">298</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0133__list-item__L299">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is something in the environment that causes you to have an immune system response.</source>
+        <target>Un/una \_\_\_\_\_\_\__ es algo que hay en el ambiente que provoca una respuesta de tu sistema inmunológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0134__list-item__L300">
+        <source>Your \_\_\_\_\_\_\_\_\_\_\_\_\_\_ acts as an important barrier that protects you from pathogens.</source>
+        <target>Tu \_\_\_\_\_\_\_\_\_\_\_\_\__ actúa como una barrera importante que te protege de los patógenos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">300</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0135__h3__L302">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">302</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0136__paragraph__L304">
+        <source>The immune system is a complex system that carries out many tasks. Draw a diagram that shows how the immune system works to fight off pathogens. Label your diagram using appropriate terms.</source>
+        <target>El sistema inmunológico es un sistema complejo que realiza muchas tareas. Realiza un diagrama que muestre cómo trabaja tu sistema inmunológico para combatir patógenos. Rotula tu diagrama con los términos adecuados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0137__h3__L306">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-3__0138__paragraph__L308">
+        <source>Share with your family members what you have learned about the immune system. Find out whether members of your family have any autoimmune diseases or allergies. If so, ask questions to better understand what the disease or condition is like and how it affects that person&apos;s life. Document your results and write a short (one-half to one page) summary of your findings. If no one in your family or household has a known autoimmune disorder, research common symptoms associated with an autoimmune disorder of your choosing and write a summary explaining how you think those symptoms would impact a person&apos;s day-to-day life.</source>
+        <target>Comparte con los miembros de tu familia lo que has aprendido acerca del sistema inmunológico. Averigua si hay miembros de tu familia que tengan enfermedades autoinmunes o alergias. En ese caso, formula preguntas para entender mejor cómo es la enfermedad o afección y cómo afecta la vida de esa persona. Documenta tus resultados y escribe un breve resumen de tus conclusiones (entre media página y una página). Si ningún miembro de tu familia u hogar tiene un trastorno autoinmune conocido, investiga síntomas comunes asociados con un trastorno autoinmune de tu elección y escribe un resumen que explique cómo crees que impactarían esos síntomas la vida diaria de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-3.md</context>
+          <context context-type="linenumber">308</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

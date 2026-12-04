@@ -1,0 +1,60 @@
+{
+  "lesson": "12.1",
+  "title": "Productos de tabaco y vapeo",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "tabaco"
+      ]
+    },
+    {
+      "answers": [
+        "nicotina"
+      ]
+    },
+    {
+      "answers": [
+        "cigarrillo electrónico"
+      ],
+      "accepts": [
+        "cigarrillo electronico"
+      ]
+    },
+    {
+      "answers": [
+        "vapear"
+      ]
+    },
+    {
+      "answers": [
+        "e-líquido"
+      ],
+      "accepts": [
+        "e-liquido"
+      ]
+    },
+    {
+      "answers": [
+        "humo indirecto"
+      ],
+      "accepts": [
+        "humo de segunda mano o aerosol de segunda mano",
+        "humo de segunda mano",
+        "aerosol de segunda mano"
+      ]
+    },
+    {
+      "answers": [
+        "carcinógenos"
+      ],
+      "accepts": [
+        "carcinogenos"
+      ]
+    },
+    {
+      "answers": [
+        "residuo"
+      ]
+    }
+  ]
+}

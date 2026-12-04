@@ -1,0 +1,790 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-9-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-9-3__0001__h1__L7">
+        <source>LESSON 9.3: Friendships</source>
+        <target>LECCIÓN 9.3: Amistades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0004__list-item__L15">
+        <source>acquaintance</source>
+        <target>conocido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0005__list-item__L16">
+        <source>drama</source>
+        <target>dramatismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0006__list-item__L17">
+        <source>emotional connection</source>
+        <target>conexión emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0007__list-item__L18">
+        <source>gossip</source>
+        <target>chismes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0008__list-item__L19">
+        <source>jealousy</source>
+        <target>celos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0009__list-item__L20">
+        <source>virtual friend</source>
+        <target>amigo virtual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0010__h3__L22">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0011__paragraph__L24">
+        <source>Your friends play an important part in your life during your high school years. Your close friends are the ones who influence you the most, although you may also be influenced by your acquaintances, casual friends, and even your virtual friends. Friendships are just like your family in that there will be times when you don&apos;t get along. Three causes of problems in friendships are social media, jealousy, and drama.</source>
+        <target>Tus amigos juegan un papel importante en tu vida durante tus años de escuela preparatoria. Tus amigos cercanos son los que más influencia tienen sobre ti, aunque también puedes verte influenciado por conocidos, amigos ocasionales e incluso por amigos virtuales. Las amistades son parecidas a tu familia en el sentido de que a veces no se llevarán bien. Tres cosas que pueden generar problemas en las amistades son las redes sociales, los celos y el dramatismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0012__h3__L26">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0013__list-item__L28">
+        <source>Differentiate your friends into the four types of friends discussed in the lesson.</source>
+        <target>Diferenciar a tus amigos en los cuatro tipos de amigos analizados en esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0014__list-item__L29">
+        <source>Explain the four qualities a close friend needs to have.</source>
+        <target>Explicar las cuatro cualidades que un amigo cercano debe tener.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0015__list-item__L30">
+        <source>Analyze how social media, jealousy, and drama can cause problems in a friendship.</source>
+        <target>Analizar cómo las redes sociales, los celos y el dramatismo pueden generar problemas en una amistad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0016__list-item__L31">
+        <source>Create a plan to work on a quality you need to improve on to be a better friend.</source>
+        <target>Crear un plan para trabajar en una cualidad que necesitas mejorar para ser un mejor amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0017__list-item__L32">
+        <source>Use healthy ways to express love in a friendship.</source>
+        <target>Usar maneras saludables para expresar amor en una amistad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0018__h3__L34">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0019__paragraph__L36">
+        <source>Skill-Building Challenge: Decision Making (Relationship Skills)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0020__h3__L38">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0021__paragraph__L40">
+        <source>High school is a time when your friends may be changing depending on the classes you are in and the activities you are involved in. Think about the qualities you want in a friend and write those down. Do your current friends have the qualities you want them to?</source>
+        <target>La escuela preparatoria es una época en la que tus amigos pueden cambiar según las clases en las que estés y las actividades en las que participes. Piensa en las cualidades que quieres que tenga un amigo y escríbelas. ¿Tus amigos actuales tienen las cualidades que quieres que tengan?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0022__h3__L42">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0023__paragraph__L44">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0024__h2__L48">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0025__paragraph__L52">
+        <source>**Malia** and Jerome are virtual friends and only know each other through Snapchat and TikTok. They snap each other multiple times during the day to share how their day is going and often share TikTok videos with each other. One day, Malia shares a TikTok video Jerome made for her on her social media. Many people are commenting and making fun of Jerome for his video. He&apos;s embarrassed — it was just supposed to be viewed by Malia. What should Jerome do?</source>
+        <target>Malia y Jerome son amigos virtuales y sólo se conocen a través de Snapchat y TikTok. Se envían fotos varias veces para compartir cómo va su día y a menudo se comparten videos de TikTok. Un día, Malia comparte en sus redes sociales un video de TikTok que Jerome hizo para ella. Muchas personas comentan y se burlan de Jerome por su video. Está avergonzado, se suponía que solo Malia lo iba a ver. ¿Qué debe hacer Jerome?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0026__h2__L56">
+        <source>Types of Friendships</source>
+        <target>Tipos de amistades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0027__paragraph__L58">
+        <source>Your relationships with friends become very important during adolescence. Your friends may begin to influence the choices you make. Your friendships can be a support for you and can help you feel like you belong and are part of something special. An important part of any friendship is the **emotional connection** it brings for you to be able to trust and respect the person and share anything with them. The stronger an emotional connection, the closer you and your friend will be.</source>
+        <target>Las relaciones con tus amigos se vuelven muy importantes durante la adolescencia. Tus amigos pueden comenzar a influir en las decisiones que tomes. Tus amistades pueden ser un apoyo para ti y pueden ayudarte a sentir que perteneces y eres parte de algo especial. Una parte importante de cualquier amistad es la **conexión emocional** que te da para que puedas confiar y respetar a la persona y compartir cualquier cosa con ella. Cuanto más fuerte sea la conexión emocional, más cerca estarán tu amigo y tú.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0028__paragraph__L60">
+        <source>Positive friendships can help you learn to cooperate with others, communicate well, and resolve conflicts. With positive friendships, you learn more about being caring and honest with your friends and whom you can talk with about problems. Having friends you can talk to when things are difficult and feeling close to your friends can help you recover more quickly from problems and challenges. By now, you have probably realized you have different types of friends (see figure 9.4).</source>
+        <target>Las amistades positivas pueden ayudarte a aprender a cooperar con los demás, a comunicarte bien y a resolver conflictos. Con las amistades positivas, aprendes más a ser solidario y honesto con tus amigos y a saber con quién puedes hablar de los problemas. Tener amigos con los que puedes hablar cuando las cosas se ponen difíciles y sentirte cerca de ellos puede ayudarte a recuperarte más rápido de los problemas y dificultades. A esta altura probablemente te has dado cuenta de que tienes distintos tipos de amigos (figura 9.4).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0029__image-alt__L64">
+        <source>Circular diagram showing the four types of friendships. The word &quot;Friendships&quot; appears in the center, surrounded by four labeled sections. Close friends — These are the people you spend your time with and share everything with — good and bad. Casual friends — You have activities or friends in common but don&apos;t have an emotional connection. Acquaintances — You don&apos;t know them well and only talk to them in the class you have together. Virtual friends — You only know these people virtually through social media or gaming.</source>
+        <target>Diagrama circular que muestra los cuatro tipos de amistad. La palabra &quot;Amistades&quot; aparece en el centro, rodeada por cuatro secciones etiquetadas. Amigos cercanos — son las personas con quienes pasas tu tiempo y compartes todo, lo bueno y lo malo. Amigos ocasionales — son las personas con quienes tienes actividades o amigos en común pero no tienen una conexión emocional. Conocidos — no los conoces bien y solo hablas con ellos en la clase que comparten. Amigos virtuales — solo conoces a estas personas de manera virtual a través de las redes sociales o los juegos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0030__figure-caption__L66">
+        <source>Figure 9.4 The four types of friendships.</source>
+        <target>Figura 9.4 Los cuatro tipos de amistades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0031__h3__L70">
+        <source>Acquaintances</source>
+        <target>Conocidos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0032__paragraph__L72">
+        <source>Some people in your life are more like acquaintances than true friends. An **acquaintance** is a person you barely know — for example, it may be someone you talk to only in health class. You and your acquaintances don&apos;t usually have the same friends, don&apos;t participate in the same activities, and don&apos;t spend any time outside of class together unless you need to work on a project together.</source>
+        <target>Algunas personas en tu vida se parecen más a conocidos que a verdaderos amigos. Un **conocido** es una persona que apenas conoces; por ejemplo, puede ser alguien con quien solo hablas en la clase de salud. Tú y tus conocidos por lo general no tienen los mismos amigos, no participan en las mismas actividades y no pasan tiempo juntos fuera de la clase que comparten, a menos que tengan que trabajar en un proyecto juntos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0033__h3__L74">
+        <source>Casual Friends</source>
+        <target>Amigos ocasionales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0034__paragraph__L76">
+        <source>A casual friend is someone you have spent time with and with whom you have activities or interests in common. You may hang out together at different times and even have some friends in common, yet you stay casual friends because you don&apos;t have an emotional connection. You don&apos;t mind hanging out with them especially when you are in a group with other friends, but that&apos;s as far as it goes.</source>
+        <target>Un amigo ocasional es alguien con quien has pasado tiempo y con quien tienes actividades o intereses en común. Pueden pasar tiempo juntos en diferentes momentos e incluso tener algunos amigos en común, pero siguen siendo amigos ocasionales porque no tienen una conexión emocional. No te molesta estar con ellos especialmente cuando están en grupo con otros amigos, pero eso es todo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0035__h3__L78">
+        <source>Close Friends</source>
+        <target>Amigos cercanos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0036__paragraph__L80">
+        <source>Close friends are the people with whom you have an emotional connection and will share anything. You spend time with each other, are supportive of each other, have a history of shared experiences together, and see each other on your best and worst days and are there for each other no matter what.</source>
+        <target>Los amigos cercanos son las personas con las que tienes una conexión emocional y con las que compartes cualquier cosa. Pasan tiempo juntos, se apoyan mutuamente, tienen un historial de experiencias compartidas juntos y se han visto en los mejores y peores momentos y están ahí el uno para el otro, pase lo que pase.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0037__h3__L82">
+        <source>Virtual Friends</source>
+        <target>Amigos virtuales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0038__paragraph__L84">
+        <source>A **virtual friend** is someone you know only online because you met them virtually, through social media or gaming. You&apos;ve probably acquired quite a number of virtual friends, so there is always someone to chat with; play games with and against; or like your pictures, videos, comments, and so on.</source>
+        <target>Un **amigo virtual** es alguien que sólo conoces en línea porque lo has conocido virtualmente, a través de las redes sociales o los videojuegos. Probablemente tengas bastantes amigos virtuales, por lo que siempre hay alguien con quien charlar, jugar videojuegos o alguien a quien le gusten tus fotos, videos, comentarios, etc.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0039__h2__L86">
+        <source>Being a Close Friend</source>
+        <target>Ser un amigo cercano</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0040__paragraph__L88">
+        <source>Developing a healthy friendship and being a close friend take a lot of work. To develop a close friendship, you need to make time for each other and spend time together in person. Texting each other is a great way to communicate when you&apos;re not together, but when you *are* together, you should be talking to each other, not texting other people or checking your social media. A close friend is there for you when you need them, in good times and in bad. They are also there for little things such as helping with homework. Don&apos;t take friends for granted — to keep your friendships strong, it takes ongoing effort. Figure 9.5 shows four of the qualities close friends should have.</source>
+        <target>Desarrollar una amistad saludable y ser un amigo cercano lleva mucho trabajo. Para desarrollar una amistad cercana, necesitan dedicarse tiempo y pasar tiempo juntos en persona. Enviarse mensajes de texto es una buena manera de comunicarse cuando no están juntos, pero cuando *están* juntos deberían hablar entre sí, y no estar enviando textos a otras personas ni estar pendientes de lo que pasa en las redes sociales. Un amigo cercano está ahí cuando lo necesitas, en las buenas y en las malas. También están ahí para pequeñas cosas, como ayudarte con la tarea. No des por sentado a los amigos: para mantener tus amistades fuertes, se necesita un esfuerzo constante. La figura 9.5 muestra cuatro de las cualidades que los amigos cercanos deben tener.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0041__image-alt__L92">
+        <source>Diagram showing the four qualities of close friends arranged around a central label reading &quot;Qualities of close friends.&quot; Four labeled callouts surround the center. Loyal — They will be your friend even when you aren&apos;t being a very good friend back. Honest — They will tell you what you need to hear, even if you don&apos;t really want to hear it. Your close friends are the people who can tell you the truth about something you did or how you acted. While you may not like what they have to say, you know they are being honest with you and trying to help you see what you did. Apologetic — While it isn&apos;t always easy to apologize when you have done something wrong, it is very important. You never want to hurt your friend&apos;s feelings, so realizing when you do hurt their feelings and being able to say you are sorry and mean it by making changes to your actions will mean a lot to them. Communicates well — Being able to communicate easily with your close friend is also very important. As you have learned already about relationships, communication is the key. If you can talk to your close friend honestly and be a great listener, that will really help to keep your friendship strong.</source>
+        <target>Diagrama que muestra las cuatro cualidades de los amigos cercanos dispuestas alrededor de una etiqueta central que dice &quot;Cualidades de los amigos cercanos&quot;. Cuatro indicadores etiquetados rodean el centro. Leal — será tu amigo aun cuando no te portes como un muy buen amigo con él. Honesto — te dirá lo que necesitas oír, aunque realmente no quieras escucharlo. Tus amigos cercanos son las personas que pueden decirte la verdad sobre algo que hiciste o la forma en que actuaste. Si bien puede no gustarte lo que tienen para decirte, sabes que son honestos contigo e intentan ayudarte a ver lo que hiciste. Sabe disculparse — si bien no siempre es fácil pedir disculpas cuando has hecho algo mal, es muy importante. Nunca debes herir los sentimientos de tu amigo, así que darte cuenta de que has herido sus sentimientos y poder decir que lo sientes y demostrarlo modificando tus acciones será muy importante para él. Se comunica bien — poder comunicarte fácilmente con tu amigo cercano es muy importante. Como ya has aprendido acerca de las relaciones, la comunicación es la clave. Si puedes hablar con tu amigo cercano con honestidad y sabes escuchar, eso ayudará mucho a fortalecer la amistad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0042__figure-caption__L94">
+        <source>Figure 9.5 The four qualities close friends should have.</source>
+        <target>Figura 9.5 Las cuatro cualidades que los amigos cercanos deben tener.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0043__h2__L98">
+        <source>When Friendships Have Problems</source>
+        <target>Cuando las amistades tienen problemas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0044__paragraph__L100">
+        <source>It is natural for close friends to experience problems with each other from time to time. This doesn&apos;t mean you are no longer close friends, but if you want to stay close friends, you need to be proactive in working through issues that crop up. Friendships change over time as people change. Many factors, such as no longer being involved in the same activities, attending different schools, and moving away, may change or even end friendships.</source>
+        <target>Es natural que los amigos cercanos tengan problemas entre ellos de vez en cuando. Esto no significa que ya no son más amigos cercanos, pero si quieren continuar siendo amigos cercanos, necesitan ser proactivos al solucionar los problemas que surjan. Las amistades cambian con el tiempo a medida que cambia la gente. Muchos factores, como dejar de participar en las mismas actividades, ir a diferentes escuelas y mudarse, pueden cambiar o incluso terminar las amistades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0045__paragraph__L102">
+        <source>Sometimes, it is simply a matter of no longer wanting to be friends with someone from your past due to incompatibility. Perhaps your interests and activities have diverged, or one or both of you have become close friends with other people. There is often no instance that definitively pinpoints when friendships drift apart. However, when specific reasons cause people to stop being friends, the problems often arise from social media, jealousy, and drama.</source>
+        <target>A veces, es simplemente una cuestión de no querer seguir siendo amigo de alguien de tu pasado debido a la incompatibilidad. Tal vez sus intereses y las actividades hayan ido por otros caminos, o uno o ambos se hayan hecho amigos cercanos de otras personas. A menudo, no hay una ocasión que identifique definitivamente cuándo las amistades se separan. Sin embargo, cuando razones específicas hacen que las personas dejen de ser amigos, los problemas a menudo surgen de las redes sociales, los celos y el dramatismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0046__h3__L104">
+        <source>Social Media</source>
+        <target>Redes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0047__paragraph__L106">
+        <source>Social media offers plenty of opportunities for problems to arise in friendships. When your friends post pictures of a party or social gathering you weren&apos;t invited to, it can be hurtful especially if you didn&apos;t know about it prior to the posts. Someone who publicly airs out a disagreement or fight they had with you without getting your consent is not being a good friend. Genuine friends call or have an in-person conversation with you to work out the issue; they don&apos;t post it online for everyone to see and be able to give their opinion of what should happen. Don&apos;t resort to texting your friend as an attempt to fix problems; you never know when your text will be taken the wrong way and make things even worse.</source>
+        <target>Las redes sociales brindan muchas oportunidades para que surjan problemas en las amistades. Cuando tus amigos publican fotos de una fiesta o reunión social a la que no fuiste invitado, puedes sentirte herido, especialmente si no sabías de esa fiesta antes de las publicaciones. Alguien que hace público un desacuerdo o una pelea que tuvo contigo sin obtener tu consentimiento no está siendo un buen amigo. Los auténticos amigos te llaman o tienen una conversación en persona para resolver problemas; no lo publican en las redes para que todo el mundo lo vea y dé su opinión sobre lo que debería pasar. No recurras a los mensajes de texto para tratar de resolver problemas con un amigo; nunca sabrás si el mensaje puede ser malinterpretado y empeorar las cosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0048__h3__L108">
+        <source>Jealousy</source>
+        <target>Celos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0049__paragraph__L112">
+        <source>Jealousy can happen with different types of friends you have, including your best friends. **Jealousy** is a strong negative emotion that usually occurs when a person perceives a threat to a valued relationship from a third person. Jealousy can happen between friends, siblings, coworkers, and dating partners. When people experience jealousy, a common yet unhelpful reaction they have is to compare themselves to the person they feel jealous toward. There is nothing wrong with feeling a little jealousy from time to time — it&apos;s a natural human emotion. Just make sure your behavior isn&apos;t intentionally hurtful to the person you are jealous of, especially if they are a close friend. Think back to what you just read about what it takes to be a close friend: One of the qualities is honesty. Be honest with your friend and let them know you are jealous; it&apos;s important you share your feelings with them.</source>
+        <target>Los celos pueden darse entre distintos tipos de amigos, incluyendo a tus mejores amigos. Los **celos** son una fuerte emoción negativa que habitualmente ocurre cuando una persona percibe una amenaza a una relación valiosa por parte de un tercero. Los celos pueden suceder entre amigos, hermanos, compañeros de trabajo y parejas. Cuando las personas tienen celos, una reacción común que no ayuda es compararse con la persona por la que sienten celos. No tiene nada de malo sentir un poco de celos de vez en cuando, es una emoción humana natural. Solo asegúrate de que tu conducta no hiera de manera intencional a la persona de la que estás celoso, especialmente si es un amigo cercano. Piensa en lo que acabas de leer sobre lo que hace falta para ser un amigo cercano: la honestidad es una de las cualidades. Sé honesto con tu amigo y cuéntale que estás celoso; es importante compartir tus sentimientos con él.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0050__image-alt__L115">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0051__h3__L120">
+        <source>Drama</source>
+        <target>Dramatismo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0052__paragraph__L122">
+        <source>**Drama** involves gossiping about another person, and often the gossip is untruthful. When teens **gossip** or spread rumors, they share deeply personal details of someone&apos;s life without the person&apos;s permission. Gossip usually causes pain and embarrassment for the person being gossiped about. People tend to gossip or spread rumors to make themselves feel superior, feel accepted by their group of friends, get attention, gain power in the group, or to get revenge on someone they may be jealous of.</source>
+        <target>El **dramatismo** implica divulgar chismes sobre otra persona, y con frecuencia los chismes no son ciertos. Cuando los adolescentes difunden **chismes** o rumores, comparten detalles profundamente personales de la vida de alguien sin el permiso de la persona. Los chismes suelen generar dolor y vergüenza en la persona que es objeto del chisme. Los personas tienden a difundir chismes o rumores para sentirse superiores, para sentirse aceptados por su grupo de amigos, para llamar la atención, para ganar poder en el grupo o para vengarse de alguien del que pueden estar celosos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0053__h3__L126">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0054__paragraph__L128">
+        <source>If you hear someone gossiping about another person, stop them and tell them you don&apos;t want to hear it or walk away. Gossip just spreads information that usually isn&apos;t completely true and can end up ruining people&apos;s reputations.</source>
+        <target>Si oyes a alguien divulgando chismes sobre otra persona, frénalo y dile que no quieres oírlo o aléjate. Los chismes difunden información que suele no ser totalmente cierta y puede terminar dañando la reputación de las personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0055__h2__L132">
+        <source>Healthy Ways to Express Love in a Friendship</source>
+        <target>Maneras saludables de expresar amor en una amistad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0056__paragraph__L134">
+        <source>High school friendships tend to have more emotional attachment because you are relying more on your friends for advice and emotional support than in previous years. Your friends are the people you want to spend time with and share experiences with. Having close friends or best friends is a special kind of love. The word *love* can mean many different things, and in a friendship, it means you really care about the person. You can show a friend how much you love them in simple ways.</source>
+        <target>Las amistades en la escuela preparatoria tienden a tener más apego emocional porque confías más en tus amigos para que te den consejos y apoyo emocional que en años anteriores. Tus amigos son las personas con las que deseas pasar tiempo y compartir experiencias. Tener amigos cercanos o mejores amigos es un tipo de amor especial. La palabra *amor* puede significar muchas cosas distintas, y en una amistad, significa que la persona realmente te importa. Puedes mostrarle a un amigo cuánto lo quieres de formas sencillas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0057__list-item__L136">
+        <source>Be there for them when they need you.</source>
+        <target>Estar a su lado cuando te necesite.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0058__list-item__L137">
+        <source>Tell them how much they mean to you.</source>
+        <target>Decirle lo importante que es para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0059__list-item__L138">
+        <source>Show them social media love by posting a picture or a memory the two of you have.</source>
+        <target>Demostrarle tu amor en las redes sociales publicando una foto o un recuerdo que tengas de los dos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0060__list-item__L139">
+        <source>Celebrate their accomplishments by sending a handwritten card or a gift.</source>
+        <target>Festejar sus logros enviándole una tarjeta escrita a mano o un regalo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0061__list-item__L140">
+        <source>Do something you&apos;ve always talked about doing but never have.</source>
+        <target>Hacer algo que siempre quisieron hacer pero nunca hicieron.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0062__list-item__L141">
+        <source>Be a loyal and caring friend every day. Make sure they know they can count on you through good times and bad.</source>
+        <target>Ser un amigo leal y cariñoso todos los días. Asegurar que sepa que puede contar contigo en las buenas y en las malas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0063__h3__L145">
+        <source>Skill-Building Challenge: Decision Making</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0064__paragraph__L147">
+        <source>Aliya and Rahmi have been friends their entire lives. Now that they are in high school, they don&apos;t see each other as much and have both made some new friends. Aliya likes to play sports and hang out with her other friends. Rahmi is more of a risk taker and rule breaker. Last week, Rahmi asked Aliya if she wanted to hang out with her. When Aliya met up with Rahmi after school, there were other people around that Aliya knew were often in trouble at school. Aliya was uncomfortable with their behavior, especially when a couple of them began vaping. Later that night, Aliya realized that she and Rahmi no longer have anything in common and that their values are completely different. Aliya isn&apos;t sure she wants to be friends with Rahmi anymore. Use the Decision Making Skill Cue to help Aliya decide what she should do.</source>
+        <target>Aliya y Rahmi han sido amigas durante toda la vida. Ahora que están en la escuela preparatoria no se ven tan seguido y ambas hicieron amigos nuevos. A Aliya le gusta practicar deportes y pasar el tiempo con sus otros amigos. Rahmi es más arriesgada y le gusta romper las reglas. La semana pasada Rahmi le preguntó a Aliya si quería pasar tiempo con ella. Cuando Aliya se encontró con Rahmi después de la escuela, había otras personas que Aliya sabía que a menudo tenían problemas en la escuela. Aliya se sintió incómoda con su conducta, especialmente cuando un par de ellos comenzaron a vapear. Más tarde esa misma noche, Aliya se dio cuenta de que ya no tiene nada en común con Rahmi y de que sus valores son completamente diferentes. Aliya no está segura de querer seguir siendo amiga de Rahmi. Usa los Pasos para la habilidad de tomar decisiones para ayudar a Aliya a decidir lo que debería hacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0065__h3__L153">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0066__paragraph__L155">
+        <source>This lesson focused on decision making. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en tomar decisiones. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0067__paragraph__L159">
+        <source>To be a close friend, you need to be loyal, honest, able to communicate well, and able to apologize when you are wrong. Choose one of those four qualities you think you need to work on to be a better friend. Use the Demonstrating Practices and Behaviors Skill Cue to write out what you will do to be a better friend and then keep track of it to make sure you are making the change.</source>
+        <target>Para ser un amigo cercano tienes que ser leal, honesto, poder comunicarte bien y ser capaz de pedir disculpas cuando te equivocas. Elige una de esas cuatro cualidades en la que crees que debes trabajar para ser un mejor amigo. Utiliza los Pasos para la habilidad de demostrar prácticas y conductas para escribir qué vas a hacer para ser un mejor amigo y luego realiza un seguimiento para asegurarte de que estás haciendo el cambio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0068__paragraph__L163">
+        <source>What do you think influences the social media posts you make? Make a list of everything that might influence what you and others put out on social media. For each influence, decide if you think it is positive, negative, or both. For each negative influence you list, explain how you might turn it into a positive influence or how you might eliminate that influence altogether.</source>
+        <target>¿Qué crees que influye en las publicaciones que haces en las redes sociales? Elabora una lista de todas las cosas que podrían influir en lo que tú y otras personas publican en las redes. Para cada caso, decide si se trata de una influencia positiva, negativa o ambas. Para cada influencia negativa que enumeres, explica cómo podrías convertirla en una influencia positiva o cómo podrías eliminarla directamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0069__h2__L169">
+        <source>Lesson Review: Friendships</source>
+        <target>Revisión de la lección: Amistades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0070__h3__L171">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0071__list-item__L173">
+        <source>There are four specific types of friends you may have throughout your life: acquaintances, casual friends, close friends, and virtual friends.</source>
+        <target>Hay cuatro tipos específicos de amigos que puedes tener a lo largo de tu vida: conocidos, amigos ocasionales, amigos cercanos y amigos virtuales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0072__list-item__L174">
+        <source>Social media can cause friends to feel left out of fun activities or betrayed if a friend posts something bad about them or something that was meant to be private.</source>
+        <target>Las redes sociales pueden hacer que los amigos se sientan excluidos de actividades divertidas o traicionados si un amigo publica algo malo sobre ellos o algo que debía ser privado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0073__list-item__L175">
+        <source>Jealousy is a strong emotion that can cause friends to say and do hurtful things.</source>
+        <target>Los celos son una emoción fuerte que puede hacer que los amigos digan y hagan cosas hirientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0074__list-item__L176">
+        <source>Gossiping about someone causes drama, which can lead to friends being embarrassed and left out.</source>
+        <target>Divulgar chismes sobre alguien causa dramatismo, lo que puede llevar a que los amigos se sientan avergonzados y excluidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0075__list-item__L177">
+        <source>Qualities of a close friend include being loyal and honest, having great communication skills, and being able to know when they need to apologize and make changes.</source>
+        <target>Las cualidades de un amigo cercano incluyen ser leal y honesto, tener gran capacidad de comunicación y saber reconocer cuándo hay que pedir disculpas e implementar cambios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0076__list-item__L178">
+        <source>Healthy ways to express love in a friendship can include being there for your friend, telling them how much they mean to you, posting fun pictures and special memories on your social media, celebrating their accomplishments, and being a loyal and caring friend every day.</source>
+        <target>Las maneras saludables de expresar amor en una amistad pueden incluir estar ahí para tu amigo, decirle cuánto significa para ti, publicar fotos divertidas y recuerdos especiales en tus redes sociales, celebrar sus logros y ser un amigo leal y cariñoso todos los días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0077__h3__L180">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0078__list-item__L182">
+        <source>Having a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ connection means you trust and respect the person and can share anything with them.</source>
+        <target>Tener un/una conexión \_\_\_\_\_\_\_\_\_\_\_\_\__ significa que confías y respetas a la persona y puedes compartir cualquier cosa con ella.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0079__list-item__L183">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a person you don&apos;t know very well.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es una persona que no conoces muy bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0080__list-item__L184">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ friend is someone you know primarily online.</source>
+        <target>Un/una amigo/a \_\_\_\_\_\_\_\_\_\_\_\_\__ es alguien que conoces principalmente en Internet.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0081__list-item__L185">
+        <source>A strong emotion that people naturally experience when they are unhappy about what someone else has is \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una emoción fuerte que las personas sienten naturalmente cuando no están felices por lo que otra persona tiene se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0082__list-item__L186">
+        <source>When you gossip about another person, you are causing \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando divulgas chismes sobre otra persona estás generando \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0083__list-item__L187">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the act of sharing a personal detail about someone who didn&apos;t want it to be shared.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es el acto de compartir un dato personal sobre alguien que no quería que se compartiera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0084__h3__L189">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0085__paragraph__L191">
+        <source>Think about two or three of your friends. For each friend, write down at least two qualities about them that make them a good friend. Make sure not to mention any quality or characteristic more than once. When you have your list, reflect on which qualities you have. Then write a response to the statement: I am a good friend because \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Piensa en dos o tres de tus amigos. Para cada amigo, escribe al menos dos cualidades que hacen que sea un buen amigo. Asegúrate de no mencionar ninguna cualidad ni característica más de una vez. Una vez que tengas tu lista, reflexiona sobre qué cualidades tienes tú. Luego escribe una respuesta a la afirmación: Soy un buen amigo porque \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0086__h3__L193">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-9-3__0087__paragraph__L195">
+        <source>In this lesson you learned about four types of friends: acquaintances, casual friends, close friends, and virtual friends. Ask a family member who is out of high school if they have friends who fit into these four categories. Ask the family member if their relationships with their friends are different now than when they were in high school and how the relationship has changed. If they are no longer friends with people from high school, ask them why they think that is.</source>
+        <target>En esta lección has aprendido acerca de cuatro tipos de amigos: conocidos, amigos ocasionales, amigos cercanos y amigos virtuales. Pregúntale a un miembro de la familia que ya no esté en la escuela secundaria si tiene amigos que coincidan con estas cuatro categorías. Pregúntale si sus relaciones con sus amigos son diferentes ahora de lo que eran cuando estaban en la escuela y cómo cambió la relación. Si ya no son amigos de personas de la escuela preparatoria, pregúntales por qué creen que es así.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-9-3.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

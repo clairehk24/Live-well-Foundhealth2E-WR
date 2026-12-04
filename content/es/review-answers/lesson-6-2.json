@@ -1,0 +1,40 @@
+{
+  "lesson": "6.2",
+  "title": "Componentes de la aptitud física relacionada con la salud y con la habilidad",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "relacionada con la salud"
+      ]
+    },
+    {
+      "answers": [
+        "resistencia cardiorrespiratoria"
+      ]
+    },
+    {
+      "answers": [
+        "índice de esfuerzo percibido"
+      ],
+      "accepts": [
+        "RPE",
+        "indice de esfuerzo percibido"
+      ]
+    },
+    {
+      "answers": [
+        "muscular"
+      ]
+    },
+    {
+      "answers": [
+        "Flexibilidad"
+      ]
+    },
+    {
+      "answers": [
+        "relacionada con la habilidad"
+      ]
+    }
+  ]
+}

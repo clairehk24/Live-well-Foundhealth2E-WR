@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-8-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-8-introduction__0001__h1__L8">
+        <source>Chapter 8: Mental Health</source>
+        <target>Capítulo 8: Salud mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0002__paragraph__L10">
+        <source>**LESSON 8.1** Understanding Mental Illness</source>
+        <target>**LECCIÓN 8.1** Entender la enfermedad mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0003__paragraph__L11">
+        <source>**LESSON 8.2** Anxiety and Anxiety Disorders</source>
+        <target>**LECCIÓN 8.2** Ansiedad y trastornos de ansiedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0004__paragraph__L12">
+        <source>**LESSON 8.3** Depression and Mood Disorders</source>
+        <target>**LECCIÓN 8.3** Depresión y trastornos del estado de ánimo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0005__paragraph__L13">
+        <source>**LESSON 8.4** Self-Harm and Suicide</source>
+        <target>**LECCIÓN 8.4** Autolesión y suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0006__image-alt__L18">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0007__h2__L22">
+        <source>Understanding My Health: My Anxiety and Emotions</source>
+        <target>Entender mi salud: Mi ansiedad y mis emociones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0008__paragraph__L24">
+        <source>This self-assessment will help you understand how you experience anxiety and sadness. The following statements reflect different ways these emotions can be experienced. Select the answer that is most accurate for you. Be honest in your responses so that you can have a full understanding of how you experience these emotions. When you are done, add up your points. The closer you are to 27 points, the better able you are to recognize and manage your emotions.</source>
+        <target>Esta autoevaluación te ayudará a entender cómo atraviesas la ansiedad y la tristeza. Las siguientes afirmaciones reflejan distintas maneras en que pueden atravesarse estas emociones. Selecciona la respuesta más adecuada para ti. Sé honesto en tus respuestas para poder comprender cabalmente cómo atraviesas estas emociones. Cuando hayas terminado, suma tus puntos. Cuanto más cerca estés de los 27 puntos, mejor podrás reconocer y manejar tus emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0009__table-cell__L28">
+        <source>Always</source>
+        <target>Siempre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0010__table-cell__L28">
+        <source>Sometimes</source>
+        <target>A veces</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0011__table-cell__L28">
+        <source>Never</source>
+        <target>Nunca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0012__table-cell__L30">
+        <source>I recognize when I am feeling anxious.</source>
+        <target>Reconozco cuando me siento ansioso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0013__table-cell__L31">
+        <source>I know what things normally cause me to feel anxious.</source>
+        <target>Sé qué cosas me generan ansiedad habitualmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0014__table-cell__L32">
+        <source>I know what to do if I start to feel anxious.</source>
+        <target>Sé qué hacer si comienzo a sentir ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0015__table-cell__L33">
+        <source>I practice relaxing when I am anxious.</source>
+        <target>Practico relajarme cuando estoy ansioso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0016__table-cell__L34">
+        <source>I feel in control of my fears and anxieties.</source>
+        <target>Siento que controlo mis miedos y ansiedades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0017__table-cell__L35">
+        <source>When I feel anxious or fearful, I can still concentrate and stay focused.</source>
+        <target>Cuando me siento ansioso o con miedo, igual puedo concentrarme y mantenerme enfocado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0018__table-cell__L36">
+        <source>I recognize when I am feeling sad.</source>
+        <target>Reconozco cuando me siento triste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0019__table-cell__L37">
+        <source>I can motivate myself to do daily activities even if I am feeling sad or depressed.</source>
+        <target>Puedo motivarme para hacer las actividades diarias incluso si me siento triste o deprimido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0020__table-cell__L38">
+        <source>I feel hopeful about the future even when I am feeling sad.</source>
+        <target>Me siento optimista sobre el futuro incluso cuando me siento triste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0021__paragraph__L40">
+        <source>My score for My Anxiety and Emotions = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para Mi ansiedad y mis emociones = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0022__h2__L44">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0023__image-alt__L48">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-introduction__0024__paragraph__L52">
+        <source>Many factors can challenge our mental health. Anxiety and depression are two of the most common mental illnesses we face. Learning how to recognize, manage, and seek help for these conditions is important to maintain your overall health and wellness.</source>
+        <target>Muchos factores pueden plantear desafíos para nuestra salud mental. La ansiedad y la depresión son dos de las enfermedades mentales más comunes que enfrentamos. Aprender a reconocer, manejar estas afecciones y pedir ayuda es importante para mantener tu salud y bienestar en general.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-introduction.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

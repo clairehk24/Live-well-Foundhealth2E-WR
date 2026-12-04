@@ -1,0 +1,52 @@
+{
+  "lesson": "1.1",
+  "title": "Explorar la salud y el bienestar",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "saludable"
+      ]
+    },
+    {
+      "answers": [
+        "bienestar"
+      ]
+    },
+    {
+      "answers": [
+        "malestar"
+      ]
+    },
+    {
+      "answers": [
+        "diagnóstico"
+      ],
+      "accepts": [
+        "diagnostico"
+      ]
+    },
+    {
+      "answers": [
+        "preparación"
+      ],
+      "accepts": [
+        "preparacion"
+      ]
+    },
+    {
+      "answers": [
+        "Herencia"
+      ]
+    },
+    {
+      "answers": [
+        "calidad"
+      ]
+    },
+    {
+      "answers": [
+        "enfermedad"
+      ]
+    }
+  ]
+}

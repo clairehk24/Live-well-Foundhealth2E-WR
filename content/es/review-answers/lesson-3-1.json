@@ -1,0 +1,34 @@
+{
+  "lesson": "3.1",
+  "title": "Entender la equidad en salud",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "equidad"
+      ]
+    },
+    {
+      "answers": [
+        "cultura"
+      ]
+    },
+    {
+      "answers": [
+        "educación"
+      ],
+      "accepts": [
+        "educacion"
+      ]
+    },
+    {
+      "answers": [
+        "comunitaria"
+      ]
+    },
+    {
+      "answers": [
+        "disparidades"
+      ]
+    }
+  ]
+}

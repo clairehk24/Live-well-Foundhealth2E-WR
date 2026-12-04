@@ -1,0 +1,997 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-8-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-8-1__0001__h1__L7">
+        <source>LESSON 8.1: Understanding Mental Illness</source>
+        <target>LECCIÓN 8.1: Entender la enfermedad mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0004__list-item__L15">
+        <source>mental illness</source>
+        <target>enfermedad mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0005__list-item__L16">
+        <source>psychotherapy</source>
+        <target>psicoterapia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0006__list-item__L17">
+        <source>stigma</source>
+        <target>estigma</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0007__h3__L19">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0008__paragraph__L21">
+        <source>Mental illness is common and can affect anyone. In fact, it is estimated that 1 in 25 adults in the United States is living with some degree of mental illness at any given point in time. Mental illnesses can be short term or can last a lifetime. Fortunately, people can learn to be productive members of society with proper care and treatment. Learning about the signs of common mental illnesses is an important first step to recognizing a mental illness in yourself or others.</source>
+        <target>La enfermedad mental es común y puede afectar a cualquier persona. De hecho, se estima que 1 de cada 25 adultos en los Estados Unidos vive con algún grado de enfermedad mental en un momento dado. Las enfermedades mentales pueden ser de corto plazo o pueden durar toda una vida. Afortunadamente, las personas pueden aprender a ser miembros productivos de la sociedad con el cuidado y el tratamiento adecuados. Aprender acerca de los signos de las enfermedades mentales comunes es un primer paso importante para reconocer una enfermedad mental en uno mismo o en los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0009__h3__L23">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0010__list-item__L25">
+        <source>Explain what a mental illness is and provide two examples.</source>
+        <target>Explicar qué es una enfermedad mental y dar dos ejemplos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0011__list-item__L26">
+        <source>Describe what a stigma is and explain how it can affect someone with a mental illness.</source>
+        <target>Describir qué es un estigma y explicar cómo puede afectar a alguien con una enfermedad mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0012__list-item__L27">
+        <source>Explain different ways that mental illness may be treated.</source>
+        <target>Explicar las diferentes formas en las que se puede tratar la enfermedad mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0013__h3__L29">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0014__paragraph__L31">
+        <source>Social Stigma and Mental Illness (Social Awareness)</source>
+        <target>Estigma social y enfermedad mental (Conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0015__h3__L33">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0016__paragraph__L35">
+        <source>What do you know about mental illness? What factors do you think influence a person&apos;s risk of developing a mental illness?</source>
+        <target>¿Qué sabes acerca de la enfermedad mental? ¿Qué factores crees que influyen en el riesgo de una persona de desarrollar una enfermedad mental?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0017__h3__L37">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0018__paragraph__L39">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0019__h2__L43">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0020__paragraph__L47">
+        <source>**Riley** is like a lot of kids she knows. She has a cousin who has post-traumatic stress disorder after being in a bad accident, and her dad struggles with depression. It seems like everyone Riley knows has some sort of mental challenge, but most people don&apos;t really talk about it. Lately Riley has noticed that her sister is showing signs of being depressed too, and Riley doesn&apos;t really know the right things to say or do to help. It&apos;s as if everything she tries makes things worse. What types of challenges do you think Riley faces in her daily life? What could she do to help herself and her family?</source>
+        <target>Riley es como muchas niñas que conoce. Tiene un primo que tiene trastorno de estrés postraumático después de haber tenido un accidente grave, y su padre lucha contra la depresión. Pareciera que todas las personas que Riley conoce tienen algún tipo de problema mental, pero la mayoría no habla de eso. Últimamente, Riley ha notado que su hermana también muestra signos de depresión, y Riley realmente no sabe qué decir o hacer para ayudar. Es como si todo lo que intenta empeorara las cosas. ¿Qué tipos de desafíos crees que Riley enfrenta en su vida diaria? ¿Qué podría hacer para ayudarse a sí misma y a su familia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0021__h2__L51">
+        <source>What Is Mental Illness?</source>
+        <target>¿Qué es la enfermedad mental?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0022__paragraph__L53">
+        <source>A **mental illness** refers to a range of health conditions that affect mood, thinking, and behavior. Just as your body can have an illness like diabetes or asthma, your mind and emotions can also have an illness. Mental illness can cause issues in relationships, school or work, or other important activities. Most people use the terms *mental illness* and *mental disorder* interchangeably. There is a wide range of mental illnesses, and only a mental health professional can diagnose them (see figure 8.1).</source>
+        <target>Una **enfermedad mental** se refiere a una variedad de afecciones de salud que afectan el humor, el pensamiento y la conducta. Así como tu cuerpo puede tener una enfermedad como diabetes o asma, tu mente y tus emociones también pueden tener una enfermedad. La enfermedad mental puede causar problemas en las relaciones, la escuela, el trabajo o en otras actividades importantes. La mayoría de las personas usan los términos *enfermedad mental* y *trastorno mental* indistintamente. Hay una amplia gama de enfermedades mentales y solo un profesional de la salud mental puede diagnosticarlas (ver figura 8.1).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0023__image-alt__L57">
+        <source>Illustrated diagram showing seven categories of mental illness arranged as labeled panels. Anxiety Disorders — Ongoing and extreme anxiety or fear. Includes general anxiety disorder, social anxiety disorder, general phobia, panic disorder, separation anxiety, and selective mutism. Schizophrenia — A break with reality that can include delusions, false beliefs, hearing voices that aren&apos;t there, and paranoia. Attention Deficit Hyperactivity Disorder — Inability to pay attention or control behavior. Commonly linked to hyperactivity or excessive energy. Obsessive Compulsive Disorder — Constant and obsessive thoughts and feelings. Often includes rituals like counting or hand washing. Post-Traumatic Stress Disorder — Extreme stress or fear, flashbacks, angry outbursts, and nightmares following a traumatic event that includes physical harm. Mood Disorders — Involves a serious change in how a person feels. Includes depression, bipolar disorder, and self-harm behaviors. Personality Disorders — Involves a consistent pattern of inappropriate behavior. Includes antisocial personality disorder.</source>
+        <target>Diagrama ilustrado en el que se muestran siete categorías de enfermedades mentales, organizadas en paneles etiquetados. Trastornos de ansiedad: ansiedad o temor constante y extremo. Incluye trastorno de ansiedad generalizada, trastorno de ansiedad social, fobia general, trastorno de pánico, ansiedad por separación y mutismo selectivo. Esquizofrenia: un quiebre con la realidad que puede incluir delirios, creencias falsas, escuchar voces que no existen y paranoia. Trastorno por déficit de atención e hiperactividad: incapacidad de prestar atención o controlar la conducta. Normalmente está vinculado con hiperactividad o exceso de energía. Trastorno obsesivo compulsivo: pensamientos y sentimientos constantes y obsesivos. A menudo incluye rituales como contar o lavarse las manos. Trastorno de estrés postraumático: estrés o temor extremo, escenas retrospectivas, ataques de ira y pesadillas luego de un evento traumático que incluye daños físicos. Trastornos del estado de ánimo: implica un cambio drástico en la forma en que se siente una persona. Incluye depresión, trastorno bipolar y conductas de autolesión. Trastornos de la personalidad: implica un patrón constante de conducta inapropiada. Incluye el trastorno de personalidad antisocial.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0024__figure-caption__L59">
+        <source>Figure 8.1 Examples of mental illnesses.</source>
+        <target>Figura 8.1 Ejemplos de enfermedades mentales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0025__h3__L65">
+        <source>Mental Illness and Youth by the Numbers</source>
+        <target>Enfermedad mental y los jóvenes en cifras</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0026__paragraph__L67">
+        <source>In 2023–2024:</source>
+        <target>En 2023-2024:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0027__list-item__L69">
+        <source>Of youth ages 12 to 17, 13 percent experienced serious thoughts of suicide.</source>
+        <target>De los jóvenes de 12 a 17 años, el 13 por ciento tuvo pensamientos serios de suicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0028__list-item__L70">
+        <source>By age 17, 1 in 5 youth experienced at least one major depressive episode and over half received no treatment for their illness.</source>
+        <target>Para los 17 años, 1 de cada 5 jóvenes sufrió al menos un episodio depresivo mayor y más de la mitad no recibió ningún tratamiento para su enfermedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0029__list-item__L71">
+        <source>Girls are twice as likely as boys to experience clinical depression.</source>
+        <target>Las niñas tienen el doble de probabilidades que los varones de sufrir depresión clínica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0030__list-item__L72">
+        <source>A large proportion — 60.5 percent — of U.S. youth is flourishing, which is associated with positive health outcomes and school engagement.</source>
+        <target>Una gran proporción —60.5 por ciento— de los jóvenes en EE. UU. prosperan, lo que está asociado con resultados de salud positivos y compromiso escolar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0031__list-item__L73">
+        <source>However, 36 percent of adolescents have persistent feelings of sadness or hopelessness, which are two symptoms of clinical depression.</source>
+        <target>Sin embargo, el 36 por ciento de los adolescentes tienen sentimientos persistentes de tristeza o desesperanza, que son dos síntomas de la depresión clínica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0032__list-item__L74">
+        <source>A majority of LGBTQ+ students — 70 percent — report persistent feelings of sadness or hopelessness.</source>
+        <target>Una mayoría de los estudiantes LGBTQ+ —70 por ciento— informan sentimientos persistentes de tristeza o desesperanza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0033__h2__L78">
+        <source>Causes of Mental Illness</source>
+        <target>Causas de enfermedad mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0034__paragraph__L80">
+        <source>Most of the time, we don&apos;t know what causes mental illness. A variety of factors come together to affect a person&apos;s likelihood of developing a mental illness.</source>
+        <target>La mayoría de las veces no sabemos qué provoca enfermedad mental. Una serie de factores se combinan para afectar la probabilidad de que una persona desarrolle una enfermedad mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0035__h3__L82">
+        <source>Genetics and Family History</source>
+        <target>Genética y antecedentes familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0036__paragraph__L84">
+        <source>Mental health conditions can be genetic. This doesn&apos;t mean you will develop a mental illness if your parents or grandparents have one. Pay special attention to your emotional and mental health if your family has a history of illness, and seek help from a mental health professional if needed.</source>
+        <target>Las afecciones de salud mental pueden ser genéticas. Esto no significa que tú desarrollarás una enfermedad mental si tus padres o tus abuelos padecen una. Presta especial atención a tu salud mental y emocional si hay antecedentes de enfermedad en tu familia, y busca la ayuda de un profesional de la salud mental si es necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0037__h3__L86">
+        <source>Environment and Experiences</source>
+        <target>Entorno y experiencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0038__paragraph__L88">
+        <source>The type of home life and experiences you have can affect your risk for mental illness. A stable, loving environment might reduce your risk for mental illness. Traumatic events like a death in the family or financial hardships might increase your risk. Alcohol and substance abuse are contributing factors as well.</source>
+        <target>El tipo de vida familiar y las experiencias que tengas pueden afectar tu riesgo a padecer enfermedad mental. Un entorno estable y afectuoso podría reducir tu riesgo de enfermedad mental. Eventos traumáticos como una muerte en la familia o dificultades económicas podrían aumentar tu riesgo. El alcohol y el abuso de sustancias también son factores que contribuyen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0039__h3__L90">
+        <source>Brain Injury</source>
+        <target>Lesión cerebral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0040__paragraph__L92">
+        <source>A traumatic brain injury (TBI) increases your risk for a mental illness. Blows or jolts to the head can cause temporary or permanent damage to brain tissue and function.</source>
+        <target>Una lesión cerebral traumática (LCT) aumenta tu riesgo de enfermedad mental. Los golpes o impactos en la cabeza pueden causar daño permanente o temporal al tejido y las funciones cerebrales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0041__h3__L94">
+        <source>Prenatal History</source>
+        <target>Antecedentes prenatales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0042__paragraph__L96">
+        <source>How your birth mother cared for herself during her pregnancy with you affects your risk. Substance use, poor nutrition, trauma, and exposure to certain chemicals or viruses all have an effect.</source>
+        <target>La forma en que tu madre biológica se cuidó durante el embarazo afecta tu riesgo. El consumo de sustancias, una mala nutrición, eventos traumáticos y la exposición a ciertas sustancias químicas o virus pueden influir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0043__h3__L98">
+        <source>How the Brain Functions</source>
+        <target>Cómo funciona el cerebro</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0044__paragraph__L100">
+        <source>How your brain thinks and processes information and emotions can contribute to mental illness. Anxiety, anger, and low self-esteem or feelings of worthlessness can make you more susceptible to certain types of mental disorders like mood and anxiety disorders.</source>
+        <target>La forma en que el cerebro piensa y procesa información y emociones puede contribuir a la enfermedad mental. La ansiedad, la ira y la baja autoestima o los sentimientos de desvalorización pueden hacerte más susceptible a ciertos tipos de trastornos mentales como trastornos del estado de ánimo o de ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0045__h2__L102">
+        <source>Care and Treatment of Mental Illness</source>
+        <target>Atención y tratamiento de la enfermedad mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0046__paragraph__L104">
+        <source>Many treatment options are available for mental illness. The exact treatment or combination of treatments depends on the illness and the person. Treatment may be provided by a health care team, which can include a physician, a pharmacist, and a mental health professional (e.g., psychologist, psychiatrist, or social worker). Common treatment options include psychotherapy, counseling, medication, and substance abuse counseling. Additional treatments, such as hospitalization, may be used in more severe situations. In some cases, a mental illness is so severe that a doctor, loved one, or guardian oversees the care until the affected person is well enough to participate in decision making.</source>
+        <target>Hay muchas opciones de tratamiento disponibles para las enfermedades mentales. El tratamiento exacto o la combinación de tratamientos depende de la enfermedad y de la persona. El tratamiento lo puede brindar un equipo de atención médica, que puede incluir un médico, un farmacéutico y un profesional de la salud mental (p. ej., psicólogo, psiquiatra o trabajador social). Las opciones de tratamiento comunes incluyen psicoterapia, acompañamiento terapéutico, medicación y terapia por abuso de sustancias. En situaciones más graves, se pueden usar tratamientos adicionales, como la hospitalización. En algunos casos, una enfermedad mental es tan grave que un médico, un ser querido o un tutor supervisa la atención hasta que la persona afectada está lo suficientemente bien como para participar en la toma de decisiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0047__h3__L106">
+        <source>Counseling and Psychotherapy</source>
+        <target>Acompañamiento terapéutico y psicoterapia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0048__paragraph__L108">
+        <source>**Psychotherapy** and counseling are methods of treating mental illnesses that involve talking about the condition and related issues with a mental health care provider. During psychotherapy or counseling sessions, a person learns about their condition and their moods, feelings, thoughts, and behaviors. The person uses insights and knowledge gained from the treatment to learn coping and stress-management skills.</source>
+        <target>La **psicoterapia** y el acompañamiento terapéutico son métodos para tratar las enfermedades mentales que implican hablar sobre la afección y los problemas relacionados con un proveedor de atención de la salud mental. Durante las sesiones de psicoterapia o de acompañamiento terapéutico, una persona aprende sobre su afección y sus estados de ánimo, sentimientos, pensamientos y conductas. La persona utiliza las percepciones y los conocimientos obtenidos del tratamiento para aprender habilidades de afrontamiento y manejo del estrés.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0049__paragraph__L110">
+        <source>There are many types of psychotherapy, each with its own approach to improving a person&apos;s emotional wellness. Psychotherapy often can be successfully completed in a few months, but in some cases, long-term treatment is helpful. It can be done one-on-one, in a group, or with family members.</source>
+        <target>Hay muchos tipos de psicoterapia, cada uno con su propio enfoque para mejorar el bienestar emocional de una persona. La psicoterapia a menudo se puede completar con éxito en unos pocos meses, pero en algunos casos, el tratamiento a largo plazo es útil. Se puede hacer de manera individual, en grupo o con miembros de la familia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0050__image-alt__L113">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0051__figure-caption__L115">
+        <source>Psychotherapy helps to treat mental illness.</source>
+        <target>La psicoterapia ayuda a tratar las enfermedades mentales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0052__h3__L121">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0053__paragraph__L123">
+        <source>Many schools have counseling services, and insurance plans often cover counseling or psychotherapy sessions as well. Find out if you have access to mental health services at school or through your family&apos;s insurance plan. Knowing what mental health services you have access to can make it easier to seek help if and when you need it.</source>
+        <target>Muchas escuelas tienen servicios de acompañamiento terapéutico y los planes de seguro médico a menudo también cubren acompañamiento terapéutico o sesiones de psicoterapia. Averigua si tienes acceso a servicios de salud mental en la escuela o a través del seguro médico de tu familia. Saber a qué servicios de salud mental tienes acceso puede facilitar la búsqueda de ayuda cuando la necesites.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0054__h3__L127">
+        <source>Medication</source>
+        <target>Medicación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0055__paragraph__L129">
+        <source>Medication does not cure a mental illness, but it can provide significant relief from symptoms and help the person function more fully. Psychiatric medication can also help other treatments, such as psychotherapy, to be more effective. The selection of medication depends on the particular situation and how the person&apos;s body responds. Here are some of the most commonly used classes of prescription psychiatric medication.</source>
+        <target>La medicación no cura una enfermedad mental, pero puede brindar un alivio significativo de los síntomas y ayudar a la persona a funcionar más plenamente. La medicación psiquiátrica también puede ayudar a que otros tratamientos, como la psicoterapia, sean más efectivos. La selección de la medicación depende de la situación particular y de cómo responde el organismo de la persona. Estas son algunas de las clases de medicamentos psiquiátricos recetados que se utilizan más comúnmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0056__list-item__L131">
+        <source>*Antidepressant medications.* Antidepressants are used to treat various types of depression and sometimes other conditions. They can help improve such symptoms as sadness, hopelessness, lack of energy, difficulty concentrating, and lack of interest in activities. Antidepressants are grouped into more specific categories determined by how they affect brain chemistry.</source>
+        <target>*Medicamentos antidepresivos.* Los antidepresivos se utilizan para tratar varios tipos de depresión y a veces otras afecciones. Pueden ayudar a mejorar síntomas como la tristeza, la desesperanza, la falta de energía, la dificultad en la concentración y la falta de interés en las actividades. Los antidepresivos se agrupan en categorías más específicas determinadas por cómo afectan la química cerebral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0057__list-item__L132">
+        <source>*Mood-stabilizing medications.* Mood stabilizers are most commonly used to treat bipolar disorder, which is characterized by alternating episodes of mania and depression. Sometimes they are used with antidepressants to treat depression.</source>
+        <target>*Medicamentos estabilizadores del estado de ánimo.* Los estabilizadores del estado de ánimo se utilizan más comúnmente para tratar el trastorno bipolar, que se caracteriza por episodios alternantes de manía y depresión. A veces se utilizan con antidepresivos para tratar la depresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0058__list-item__L133">
+        <source>*Anti-anxiety medications.* These medications are used to treat anxiety disorders, such as generalized anxiety disorder and panic disorder. They may also help reduce agitation and insomnia. They are typically fast acting, helping to relieve symptoms in as little as 30 to 60 minutes. One major drawback, however, is their potential for addiction.</source>
+        <target>*Medicamentos ansiolíticos.* Estos medicamentos se utilizan para tratar los trastornos de ansiedad, como el trastorno de ansiedad generalizada y el trastorno de pánico. También pueden ayudar a reducir la agitación y el insomnio. Por lo general, son de acción rápida y ayudan a aliviar los síntomas en tan solo 30 a 60 minutos. Sin embargo, un gran inconveniente es su potencial de adicción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0059__list-item__L134">
+        <source>*Antipsychotic medications.* Also called neuroleptics, these medications are typically used to treat psychotic disorders such as schizophrenia. Psychotic disorders involve a loss of contact with reality.</source>
+        <target>*Medicamentos antipsicóticos.* También llamados neurolépticos, estos medicamentos generalmente se utilizan para tratar trastornos psicóticos como la esquizofrenia. Los trastornos psicóticos implican una pérdida de contacto con la realidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0060__h3__L138">
+        <source>STEM in Health: Virtual Reality</source>
+        <target>CTIM en salud: Realidad virtual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0061__paragraph__L140">
+        <source>Research shows that virtual reality can be used as a distraction tool to reduce pain and anxiety, and it can help people with emotional control such as with anger management. Virtual reality is also proven to be an effective technology for helping people deal with anxiety-related conditions.</source>
+        <target>Las investigaciones muestran que la realidad virtual puede usarse como herramienta de distracción para reducir el dolor y la ansiedad y puede ayudar a las personas a controlar sus emociones, como con el manejo de la ira. La realidad virtual también ha demostrado ser una tecnología efectiva para ayudar a las personas a lidiar con afecciones relacionadas con la ansiedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0062__paragraph__L142">
+        <source>Virtual reality is a technology interface that allows users to experience a real-life situation in a controlled setting. For example, a person dealing with claustrophobia (a fear of enclosed spaces) can experience a simulated elevator ride without having to physically go and ride an actual elevator. The technology can be used to help the person move from a short ride in a larger elevator to a longer ride in a smaller virtual space. The virtual experience is responsive to the user&apos;s movement, making it fully immersive and realistic. This results in the person having similar physiological reactions as the real experience. By carefully exposing the person to the environmental conditions that cause their anxiety, the person can practice using coping mechanisms like deep breathing during the experience, which can help them gradually overcome their anxiety.</source>
+        <target>La realidad virtual es una interfaz tecnológica que permite a los usuarios atravesar por una situación de la vida real en un entorno controlado. Por ejemplo, una persona con claustrofobia (miedo a los espacios cerrados) puede experimentar un viaje simulado en ascensor sin tener que ir físicamente a tomarse un ascensor de verdad. La tecnología puede usarse para ayudar a una persona a pasar de un viaje corto en un ascensor más grande a un viaje más largo en un espacio virtual más pequeño. La experiencia virtual responde al movimiento del usuario, lo que la hace totalmente inmersiva y realista. Esto hace que la persona tenga reacciones fisiológicas similares a la experiencia real. Al exponer cuidadosamente a la persona a las condiciones ambientales que provocan su ansiedad, ésta puede practicar los mecanismos de afrontamiento como la respiración profunda durante la experiencia, lo que puede ayudarla a superar su ansiedad en forma gradual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0063__image-alt__L145">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0064__h3__L150">
+        <source>Substance Abuse Counseling</source>
+        <target>Terapia por abuso de sustancias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0065__paragraph__L152">
+        <source>Substance abuse commonly occurs along with mental illness; in such cases, it often interferes with treatment and worsens the problem. Specialized treatment is needed if a person is unable to stop using drugs or alcohol on their own. For children and adolescents, treatment for substance abuse and mental health issues should include parental and physician involvement. All types of treatment are proven to be more effective when parents or guardians are informed and are actively involved. Substance abuse treatments are discussed in later chapters and include the following: psychotherapy, medication, hospitalization to address withdrawal (detox), and support groups, such as 12-step programs.</source>
+        <target>El abuso de sustancias comúnmente ocurre junto con la enfermedad mental; en tales casos, a menudo interfiere con el tratamiento y empeora el problema. Se requiere un tratamiento especializado si la persona no puede dejar de consumir drogas o alcohol por sí misma. Para los niños y adolescentes, el tratamiento por abuso de sustancias y problemas de salud mental debe incluir la participación de los padres y los médicos. Se demostró que todos los tipos de tratamiento son más efectivos cuando los padres o tutores están informados y participan de manera activa. Los tratamientos para el abuso de sustancias se analizarán en capítulos siguientes e incluyen lo siguiente: psicoterapia, medicación, hospitalización para tratar la abstinencia (desintoxicación) y grupos de apoyo, como los programas de 12 pasos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0066__h2__L154">
+        <source>Social Stigma and Mental Illness</source>
+        <target>Estigma social y enfermedad mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0067__paragraph__L156">
+        <source>A **stigma** is a distinguishing characteristic or personal trait that is thought to be, or actually is, a disadvantage. Unfortunately, many people stigmatize mental illness, which often leads to prejudice against and negative impact on people with a mental illness.</source>
+        <target>Un **estigma** es una característica distintiva o rasgo personal que se considera, o realmente es, una desventaja. Lamentablemente, muchas personas estigmatizan la enfermedad mental, lo cual a menudo genera prejuicios y un impacto negativo en las personas que la padecen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0068__paragraph__L158">
+        <source>Harmful effects of prejudice on people with mental illness include fear of seeking treatment; lack of understanding by family, friends, coworkers, or others; fewer opportunities for school, work, or social activities or trouble with bullying, physical violence, or harassment; and believing they will never succeed.</source>
+        <target>Los efectos nocivos de los prejuicios en personas con enfermedad mental incluyen: miedo a buscar tratamiento; falta de comprensión por parte de familia, amigos, compañeros de trabajo u otras personas; menos oportunidades para la escuela, el trabajo o las actividades sociales o problemas de hostigamiento, violencia física o acoso; y creer que nunca se tendrá éxito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0069__paragraph__L160">
+        <source>Learning about mental illness and developing empathy for the challenges mental disorders present will help to reduce any prejudice you may have. Use the STOP tool in figure 8.2 to help you recognize your own negative feelings toward people with mental disorders.</source>
+        <target>Aprender sobre la enfermedad mental y desarrollar empatía hacia los desafíos que presenta ayudará a reducir cualquier prejuicio que puedas tener. Utiliza la herramienta STOP en la figura 8.2 para ayudarte a reconocer tus propios sentimientos negativos hacia personas con trastornos mentales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0070__image-alt__L164">
+        <source>Illustrated diagram of the STOP tool showing four labeled sections arranged vertically, each with a bold letter and description. S — Stereotype: You assume a general truth about someone because of their mental illness. T — Trivialize: You downplay a person&apos;s mental illness and treat them like it doesn&apos;t matter. O — Offend: You say mean, cruel, or offensive things to, or about, an individual with mental illness. P — Patronize: You treat someone with mental illness like they aren&apos;t as good as you or other people.</source>
+        <target>Diagrama ilustrado de la herramienta STOP que muestra cuatro secciones etiquetadas dispuestas verticalmente, cada una con una letra en negrita y una descripción. S — Stereotype (estereotipar) Asumes una verdad general sobre alguien a raíz de su enfermedad mental. T — Trivialize (trivializar) Minimizas la enfermedad mental de una persona y la tratas como si no tuviera importancia. O — Offend (ofender) Dices cosas mezquinas, crueles u ofensivas cuando te diriges a una persona con enfermedad mental o cuando te refieres a ella. P — Patronize (tratar con condescendencia) Tratas a alguien con una enfermedad mental como si fuera inferior a ti o a otras personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0071__figure-caption__L166">
+        <source>Figure 8.2 Use STOP to help you recognize stigma and avoid applying it.</source>
+        <target>Figura 8.2 Utiliza la herramienta STOP para ayudarte a reconocer el estigma y evitarlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0072__h2__L170">
+        <source>Communication and Mental Illness</source>
+        <target>Comunicación y enfermedad mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0073__paragraph__L172">
+        <source>Whether you or anyone you know develops a mental illness, you should consider how your responses to situations might be inappropriate and hurtful if someone is dealing with a mental illness. Try an appropriate response that fits one or more of the following guidelines.</source>
+        <target>Independientemente de si tú o alguien que conoces tiene una enfermedad mental, debes tener en cuenta cómo tus respuestas a situaciones pueden ser inadecuadas e hirientes si alguien padece una enfermedad mental. Prueba con una respuesta adecuada que se ajuste a una o más de las siguientes pautas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0074__list-item__L174">
+        <source>Begin with concern for the other person. &quot;I noticed \_\_\_\_\_\_\_\_\_\_\_\_\_\_. Are you okay?&quot;</source>
+        <target>Comienza con la preocupación por la otra persona. “Noté que \_\_\_\_\_\_\_\_\_\_. ¿Estás bien?”</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0075__list-item__L175">
+        <source>Offer assistance. &quot;Is there anything I can do to help you with what you are experiencing right now?&quot;</source>
+        <target>Ofrece ayuda. “¿Hay algo que pueda hacer para ayudarte con lo que estás atravesando en este momento?”</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0076__list-item__L176">
+        <source>Provide an open space for listening. &quot;I can see you are dealing with something. I&apos;m here if you want to talk.&quot;</source>
+        <target>Brinda un espacio abierto para escuchar. “Me doy cuenta de que tienes un problema. Aquí estoy si quieres hablar”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0077__list-item__L177">
+        <source>Share your own concerns with *I* statements. &quot;I am worried about you. Are you okay?&quot;</source>
+        <target>Comparte tus propias preocupaciones con afirmaciones* *en primera persona. “Me preocupo por ti. ¿Estás bien?”</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0078__h3__L181">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0079__paragraph__L183">
+        <source>Work with a partner or a small group based on your teacher&apos;s instruction. Read each of the following scenarios. Each situation includes an inappropriate response from a friend. Discuss appropriate responses that the friend could use. Revisit the Communication and Mental Illness section to help you identify appropriate strategies. Decide which response you think works best for the situation and practice it with your partner or in your group. Revisit the communication skills checklists from chapter 1 to help you identify appropriate strategies.</source>
+        <target>Trabaja con un compañero o en un grupo pequeño según la indicación de tu docente. Lee cada uno de los siguientes escenarios. Cada situación incluye una respuesta inadecuada por parte de un amigo. Piensa en respuestas adecuadas que el amigo podría usar. Revisa la sección de Comunicación y enfermedad mental para ayudarte a identificar las estrategias adecuadas. Decide qué respuesta crees que funciona mejor para la situación y practica con tu compañero o en tu grupo. Repasa las listas de habilidades de comunicación del capítulo 1 para ayudarte a identificar estrategias apropiadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0080__paragraph__L185">
+        <source>Levi is stressing out over school and is overeating to deal with all the anxiety he feels. Tia says, &quot;Ew, you are grossing me out. Aren&apos;t you worried you&apos;ll get fat?&quot;</source>
+        <target>Levi está estresado por la escuela y come en exceso para lidiar con la ansiedad que siente. Tia dice: “Qué asco me das. ¿No te preocupa engordar?”</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0081__paragraph__L187">
+        <source>What would a helpful response from Tia be?</source>
+        <target>¿Cuál sería una respuesta adecuada por parte de Tia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0082__paragraph__L189">
+        <source>Stella has anxiety to the point that she feels like she can&apos;t breathe. When this happens, she stops, sits down, and stares straight ahead. When Violet sees this, she says &quot;You are such a drama queen. Everyone knows you&apos;re just wanting attention.&quot;</source>
+        <target>Stella tiene ansiedad a tal punto que siente que no puede respirar. Cuando esto ocurre, se detiene, se sienta y se queda mirando fijo hacia adelante. Cuando Violet ve ésto, le dice: “Eres tan dramática. Todos saben que solo quieres atención”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0083__paragraph__L191">
+        <source>What would a helpful response from Violet be?</source>
+        <target>¿Cuál sería una respuesta adecuada por parte de Violet?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0084__paragraph__L193">
+        <source>Piper has been sad and depressed the last week for no apparent reason. Her friend Coco says, &quot;You are being way too much of a downer. I don&apos;t want to hang out with you anymore.&quot;</source>
+        <target>Piper ha estado triste y deprimida esta semana sin motivo aparente. Su amiga Coco dice, “Estás muy deprimente últimamente. Ya no tengo ganas de juntarme contigo”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0085__paragraph__L195">
+        <source>What would a helpful response from Coco be?</source>
+        <target>¿Cuál sería una respuesta adecuada por parte de Coco?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0086__paragraph__L197">
+        <source>Reagan has been counting to 10 before walking into any room. Her friend Sawyer says, &quot;Stop being so weird. You&apos;re freaking me out!&quot;</source>
+        <target>Reagan ha estado contando hasta 10 antes de entrar en cualquier habitación. Su amigo Sawyer dice, “Deja de ser tan rara. ¡Me estás asustando!”</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0087__paragraph__L199">
+        <source>What would a helpful response from Sawyer be?</source>
+        <target>¿Cuál sería una respuesta adecuada por parte de Sawyer?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0088__h3__L205">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0089__paragraph__L207">
+        <source>This lesson focused on interpersonal communication. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la comunicación interpersonal. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0090__paragraph__L211">
+        <source>How does social media influence your perception of mental illness? Do you see posts, reactions, or interactions that portray stereotypes or make fun of people who are suffering? Do you see examples of positive support? Write a description of one negative and one positive influence.</source>
+        <target>¿Cómo influyen las redes sociales en tu percepción de la enfermedad mental? ¿Ves publicaciones, reacciones o interacciones que retratan estereotipos o se burlan de las personas que sufren? ¿Ves ejemplos de apoyo positivo? Escribe una descripción de una influencia negativa y una positiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0091__paragraph__L215">
+        <source>Imagine a friend is feeling sad and is starting to feel unmotivated to do basic things like study, socialize, and care for their hygiene, and you want to help but feel unsure about the best thing to do. Use the Decision Making Skill Cue to think through how you might help your friend before things become more serious.</source>
+        <target>Imagina que un amigo se siente triste y está empezando a sentirse desmotivado de hacer cosas básicas como estudiar, socializar y atender su higiene, y quieres ayudar pero no estás seguro de qué es lo mejor. Usa los Pasos para la habilidad de tomar decisiones para pensar cómo podrías ayudar a tu amigo antes de que las cosas se pongan más serias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0092__paragraph__L219">
+        <source>Working in a small group, research one of the mental illnesses discussed in this lesson. Gather information about the disorder’s causes, risk factors, major symptoms, and treatment options. As a class, decide the best way to share the information you gathered with others in your school or community. Consider making flyers, posters, or a website to share your information. Finally, as a class, share your collective work by organizing a mental health awareness advocacy campaign or day on your campus.</source>
+        <target>Trabaja en un grupo pequeño e investiga una de las enfermedades mentales analizadas en esta lección. Reúne información sobre las causas del trastorno, los factores de riesgo, los principales síntomas y las opciones de tratamiento. Con toda la clase, decidan la mejor manera de compartir la información que recopilaron con otros en su escuela o en la comunidad. Consideren hacer folletos, carteles o un sitio web para compartir su información. Finalmente, como clase, compartan su trabajo en conjunto organizando una campaña o un día de apoyo a la concientización sobre la salud mental en su campus.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0093__h2__L225">
+        <source>Lesson Review: Understanding Mental Illness</source>
+        <target>Revisión de la lección: Entender la enfermedad mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0094__h3__L227">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0095__list-item__L229">
+        <source>Mental illnesses, such as anxiety and mood disorders, are serious and ongoing conditions involving how a person thinks and manages their emotions.</source>
+        <target>Las enfermedades mentales, como la ansiedad y los trastornos del estado de ánimo, son afecciones graves y continuas que afectan la forma en que una persona piensa y maneja sus emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0096__list-item__L230">
+        <source>A stigma is a distinguishing characteristic or personal trait that is thought to be, or actually is, a disadvantage.</source>
+        <target>Un estigma es una característica distintiva o rasgo personal que se considera, o realmente es, una desventaja.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0097__list-item__L231">
+        <source>Mental illness can be treated in a variety of ways including medication, counseling and psychotherapy, and hospitalization.</source>
+        <target>La enfermedad mental se puede tratar de diversas maneras, incluyendo medicación, acompañamiento terapéutico y psicoterapia y la hospitalización.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0098__h3__L233">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0099__list-item__L235">
+        <source>A mental illness can affect \_\_\_\_\_\_\_\_\_\_\_\_\_\_, thinking, and behavior.</source>
+        <target>Una enfermedad mental puede afectar \_\_\_\_\_\_\_\_\_\_\_\_\_\_, el pensamiento y la conducta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0100__list-item__L236">
+        <source>Genetics, environment and experiences, brain \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and prenatal history can cause mental illnesses.</source>
+        <target>La genética, el entorno y las experiencias, \_\_\_\_\_\_\_\_\_\_\_\_\__ cerebrales y los antecedentes prenatales pueden causar enfermedades mentales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0101__list-item__L237">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a distinguishing characteristic or personal trait that is thought to be, or actually is, a disadvantage.</source>
+        <target>Un/una \_\_\_\_\_\_\__ es una característica distintiva o rasgo personal que se considera, o realmente es, una desventaja.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0102__list-item__L238">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ and counseling are methods of treating mental illnesses that involve talking about the condition and related issues with a mental health care provider.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ y acompañamiento terapéutico son métodos para tratar las enfermedades mentales que implican hablar sobre la afección y los problemas relacionados con un proveedor de atención de la salud mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0103__list-item__L239">
+        <source>An antidepressant is an example of a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ that can be used to treat mental illnesses.</source>
+        <target>Un antidepresivo es un ejemplo de un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ que puede usarse para tratar enfermedades mentales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0104__list-item__L240">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ commonly occurs alongside mental illness; in such cases, it often interferes with treatment and worsens the problem.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ comúnmente ocurre junto con la enfermedad mental; en tales casos, a menudo interfiere con el tratamiento y empeora el problema.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0105__h3__L242">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0106__paragraph__L244">
+        <source>Research a common mental illness that interests you. Use the information you find to write a short story about what it might be like to have the illness. Write from the point of view of the person with the illness and be sure to demonstrate empathy in your writing.</source>
+        <target>Investiga una enfermedad mental común que te interese. Utiliza la información que encuentres para escribir una historia corta sobre cómo sería tener la enfermedad. Escribe desde el punto de vista de la persona con la enfermedad y asegúrate de demostrar empatía en tu redacción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0107__h3__L246">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0108__paragraph__L248">
+        <source>Create a list of emergency and crisis numbers and hotlines for different mental illnesses or mental health crises. Put the list somewhere you will remember.</source>
+        <target>Arma una lista de números de emergencia y líneas de asistencia telefónica para distintas enfermedades mentales o crisis de salud mental. Coloca la lista en un lugar que recuerdes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0109__h3__L250">
+        <source>Advocacy</source>
+        <target>Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-1__0110__paragraph__L252">
+        <source>Working in a small group, research one of the mental illnesses discussed in this lesson. Gather information about the disorder&apos;s causes, risk factors, major symptoms, and treatment options. As a class, decide the best way to share the information you gathered with others in your school or community. Consider making flyers, posters, or a website to share your information. Finally, as a class, share your collective work by organizing a mental health awareness advocacy campaign or day on your campus.</source>
+        <target>Trabaja en un grupo pequeño e investiga una de las enfermedades mentales analizadas en esta lección. Reúne información sobre las causas del trastorno, los factores de riesgo, los principales síntomas y las opciones de tratamiento. Con toda la clase, decidan la mejor manera de compartir la información que recopilaron con otros en su escuela o en la comunidad. Consideren hacer folletos, carteles o un sitio web para compartir su información. Finalmente, como clase, compartan su trabajo en conjunto organizando una campaña o un día de apoyo a la concientización sobre la salud mental en su campus.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-1.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

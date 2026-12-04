@@ -1,0 +1,77 @@
+{
+  "lesson": "11.1",
+  "title": "Efectos y consecuencias del consumo de alcohol",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "depresor"
+      ]
+    },
+    {
+      "answers": [
+        "moderado"
+      ]
+    },
+    {
+      "answers": [
+        "ebrio"
+      ]
+    },
+    {
+      "answers": [
+        "desenfrenado"
+      ]
+    },
+    {
+      "answers": [
+        "contenido de alcohol en sangre"
+      ],
+      "accepts": [
+        "BAC"
+      ]
+    },
+    {
+      "answers": [
+        "sobredosis de alcohol"
+      ]
+    },
+    {
+      "answers": [
+        "Cirrosis"
+      ]
+    },
+    {
+      "answers": [
+        "fetal",
+        "espectro"
+      ]
+    },
+    {
+      "answers": [
+        "síndrome alcohólico fetal"
+      ],
+      "accepts": [
+        "SAF",
+        "sindrome alcoholico fetal"
+      ]
+    },
+    {
+      "answers": [
+        "menor en posesión"
+      ],
+      "accepts": [
+        "MIP"
+      ]
+    },
+    {
+      "answers": [
+        "conductor designado"
+      ]
+    },
+    {
+      "answers": [
+        "en menores"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "method": "Node VM with a small DOM harness; not browser QA",
+  "chapters": 15,
+  "lessonQuizzes": 61,
+  "chapterQuizzes": 15,
+  "approvedVariants": 153,
+  "modals": 15,
+  "audioSelections": 30,
+  "checks": [
+    "All Foundations fill-in quizzes: empty, reveal, check, case/edge-space normalization, approved alternatives, wrong and reset; reject unapproved punctuation, accent removal and internal spacing",
+    "All Foundations multiple-choice quizzes: unanswered, reveal, full score, wrong choice, reset",
+    "All Foundations vocabulary dialogs: Spanish default, EN/ES switching and matching audio source selection",
+    "Modal keyboard handlers: Enter, Tab boundaries, arrows, Escape, background inert and original-card focus restoration"
+  ]
+}

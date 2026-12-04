@@ -1,0 +1,55 @@
+{
+  "lesson": "6.3",
+  "title": "Prepararse para la actividad física",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "calentamiento"
+      ]
+    },
+    {
+      "answers": [
+        "dinámico"
+      ],
+      "accepts": [
+        "dinamico"
+      ]
+    },
+    {
+      "answers": [
+        "duales"
+      ]
+    },
+    {
+      "answers": [
+        "enfriamiento"
+      ]
+    },
+    {
+      "answers": [
+        "estático"
+      ],
+      "accepts": [
+        "estatico"
+      ]
+    },
+    {
+      "answers": [
+        "individual"
+      ]
+    },
+    {
+      "answers": [
+        "en equipo"
+      ]
+    },
+    {
+      "answers": [
+        "deshidratación"
+      ],
+      "accepts": [
+        "deshidratacion"
+      ]
+    }
+  ]
+}

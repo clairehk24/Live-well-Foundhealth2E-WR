@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-5-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-5-introduction__0001__h1__L8">
+        <source>Chapter 5: Managing Good Nutrition</source>
+        <target>Capítulo 5: Manejo de una buena nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0002__paragraph__L10">
+        <source>**LESSON 5.1** Eating Well Across the Lifespan</source>
+        <target>**LECCIÓN 5.1** Comer bien durante toda la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0003__paragraph__L11">
+        <source>**LESSON 5.2** Food Access and Safety</source>
+        <target>**LECCIÓN 5.2** Acceso e inocuidad de los alimentos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0004__paragraph__L12">
+        <source>**LESSON 5.3** Maintaining a Healthy Weight</source>
+        <target>**LECCIÓN 5.3** Mantener un peso saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0005__paragraph__L13">
+        <source>**LESSON 5.4** Your Body Image</source>
+        <target>**LECCIÓN 5.4** Tu imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0006__paragraph__L14">
+        <source>**LESSON 5.5** Your Nutrition Plan</source>
+        <target>**LECCIÓN 5.5** Tu plan de nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0007__image-alt__L19">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0008__h2__L23">
+        <source>Understanding My Health: What Influences My Eating Behaviors?</source>
+        <target>Entender mi salud: ¿Qué factores influyen en mis conductas alimentarias?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0009__paragraph__L25">
+        <source>Managing good nutrition involves numerous changing factors over your lifespan. Your age, stage in life, access to food, and efforts to manage your weight all have impacts on your diet. This self-assessment asks questions about how these factors influence your current choices. Answer each question in the following chart by selecting the response that is most accurate for you. When you are done, add up your points. The closer you are to 24 points, the healthier your diet is.</source>
+        <target>La gestión de una buena nutrición implica numerosos factores cambiantes a lo largo de la vida. Tu edad, la etapa de tu vida, el acceso a los alimentos y los esfuerzos por controlar tu peso, todo impacta en tu dieta. Esta autoevaluación formula preguntas sobre cómo influyen esos factores en tus elecciones actuales. Responde cada pregunta en la siguiente tabla seleccionando la respuesta que sea más acertada para ti. Cuando hayas terminado, suma tus puntos. Cuanto más cerca estés de 24 puntos, más saludable será tu dieta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0010__table-cell__L29">
+        <source>Always</source>
+        <target>Siempre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0011__table-cell__L29">
+        <source>Sometimes</source>
+        <target>A veces</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0012__table-cell__L29">
+        <source>Never</source>
+        <target>Nunca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0013__table-cell__L31">
+        <source>I eat iron-rich foods like meat, shellfish, and dark green leafy vegetables daily.</source>
+        <target>Consumo a diario alimentos ricos en hierro como carne, mariscos y verduras de hoja verde oscuro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0014__table-cell__L32">
+        <source>I eat calcium-rich foods like milk, yogurt, cheese, and dark leafy vegetables daily.</source>
+        <target>Consumo a diario alimentos ricos en calcio como leche, yogur, queso y verduras de hoja oscura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0015__table-cell__L33">
+        <source>I am able to eat food that is kept clean and cold and has been safely prepared.</source>
+        <target>Puedo comer alimentos que se mantienen limpios y fríos y que se han preparado de manera segura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0016__table-cell__L34">
+        <source>I have access to enough food each day.</source>
+        <target>Tengo acceso a comida suficiente todos los días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0017__table-cell__L35">
+        <source>I haven&apos;t tried to lose or gain weight unless my doctor asked me to.</source>
+        <target>No he tratado de perder o aumentar de peso a menos que mi médico me lo haya pedido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0018__table-cell__L36">
+        <source>I like my body and am proud of what it can do.</source>
+        <target>Me gusta mi cuerpo y estoy orgulloso de lo que puede hacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0019__table-cell__L37">
+        <source>I believe I am at a healthy weight.</source>
+        <target>Creo que tengo un peso saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0020__table-cell__L38">
+        <source>I am willing to ask others to support me in eating healthy.</source>
+        <target>Estoy dispuesto a pedirles a los demás que me ayuden a comer de forma saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0021__paragraph__L40">
+        <source>My score for What Influences My Eating Behaviors? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para ¿Qué factores influyen en mis conductas alimentarias? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0022__h2__L44">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0023__image-alt__L48">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-introduction__0024__paragraph__L52">
+        <source>Good nutrition comes with many challenges. Teenagers experience rapid growth and development that require special attention. They often struggle with issues of weight gain, weight loss, and body image. Many teens lack access to healthy, affordable, and safe food. Proper goal setting and planning help reduce or manage these challenges.</source>
+        <target>La buena nutrición supone muchos desafíos. Los adolescentes experimentan un rápido crecimiento y desarrollo que requieren una atención especial. A menudo luchan con problemas de aumento de peso, pérdida de peso e imagen corporal. Muchos adolescentes carecen de acceso a alimentos saludables, asequibles e inocuos. Establecer metas y planificar adecuadamente ayuda a reducir o manejar estos desafíos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-introduction.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

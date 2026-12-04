@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-15-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-15-2__0001__h1__L7">
+        <source>LESSON 15.2: Chemicals, the Environment, and Your Health</source>
+        <target>LECCIÓN 15.2: Sustancias químicas, el ambiente y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0004__list-item__L15">
+        <source>chemical</source>
+        <target>sustancia química</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0005__list-item__L16">
+        <source>hazardous materials</source>
+        <target>materiales peligrosos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0006__list-item__L17">
+        <source>synthetic chemical</source>
+        <target>producto químico sintético</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0007__list-item__L18">
+        <source>toxic chemical</source>
+        <target>producto químico tóxico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0008__h3__L20">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0009__paragraph__L22">
+        <source>Chemicals cause air and water pollution and are harmful to our environment. Chemicals can also be harmful to human health. Products we use daily contain a range of chemicals, some of which may be dangerous. Becoming familiar with where dangerous chemicals are found and how they may affect your health will allow you to make healthier decisions.</source>
+        <target>Las sustancias químicas provocan contaminación del aire y del agua y son nocivas para nuestro ambiente. Las sustancias químicas también pueden ser nocivas para la salud humana. Los productos que usamos a diario contienen una variedad de sustancias químicas, algunas de las cuales pueden ser peligrosas. Conocer dónde se encuentran las sustancias químicas peligrosas y cómo pueden afectar tu salud te permitirá tomar decisiones más saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0010__h3__L24">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0011__list-item__L26">
+        <source>Explain the dangers of toxic chemicals.</source>
+        <target>Explicar los peligros de los productos químicos tóxicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0012__list-item__L27">
+        <source>Explain how to identify toxic chemicals in personal care products.</source>
+        <target>Explicar cómo identificar productos químicos tóxicos en los productos de cuidado personal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0013__list-item__L28">
+        <source>Explain three ways to reduce your exposure to toxic chemicals found in household items.</source>
+        <target>Explicar tres formas de reducir tu exposición a los productos químicos tóxicos que se encuentran en los artículos para el hogar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0014__list-item__L29">
+        <source>Use a decision-making process to explain what to do if you are exposed to toxic chemicals.</source>
+        <target>Usa un proceso de toma de decisiones para explicar qué hacer si estás expuesto a productos químicos tóxicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0015__h3__L31">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0016__paragraph__L33">
+        <source>Skill-Building Challenge: Decision Making (Responsible Decision Making)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0017__h3__L35">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0018__paragraph__L37">
+        <source>Have you ever considered whether the personal care products you use are safe? How would you feel if you found out that your shampoo, soap, or sunscreen contained dangerous ingredients? Would you try to change the products you use?</source>
+        <target>¿Alguna vez pensaste si los productos de cuidado personal que utilizas son seguros? ¿Cómo te sentirías si te dieras cuenta de que tu champú, jabón o protector solar contuvieran ingredientes peligrosos? ¿Intentarías cambiar los productos que utilizas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0019__h3__L39">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0020__paragraph__L41">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0021__h2__L45">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0022__paragraph__L49">
+        <source>**Darnell** lives in a home that has a lot of chemicals sitting around. His parents are both artists. One works with paints, including spray paints, and has different paint thinners and solvents lying around. The other works with metals and wood and is always using stains and acids. Even though one parent works in the basement and the other works in the garage, Darnell can smell the fumes in the house when they are both finishing projects. He also notices that chemicals are poured down the drains almost every day. Darnell wonders whether his parents&apos; work will negatively influence their health and wishes they would be more aware of the environmental impact of their work. What could Darnell say to his parents to try to improve the health of their household environment?</source>
+        <target>Darnell vive en una casa que tiene muchas sustancias químicas por todos lados. Sus padres son ambos artistas. Uno trabaja con pinturas, incluidas pinturas en aerosol, y tiene diferentes diluyentes y solventes de pintura por toda la casa. El otro trabaja con metales y madera y siempre está utilizando colorantes y ácidos. Aunque uno de sus padres trabaja en el sótano y el otro en el garaje, Darnell puede oler los vapores en la casa cuando ambos están terminando proyectos. También se da cuenta de que las sustancias químicas se vierten en los desagües casi todos los días. Darnell se pregunta si el trabajo de sus padres influirá de manera negativa en su salud y desea que fueran más conscientes del impacto ambiental de su trabajo. ¿Qué podría decirle Darnell a sus padres para intentar mejorar la salud de su ambiente familiar?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0023__h2__L53">
+        <source>What Are Chemicals?</source>
+        <target>¿Qué son las sustancias químicas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0024__paragraph__L55">
+        <source>A **chemical** is a substance that cannot be broken down without changing into something else. Chemicals can occur naturally, like the gold found in rocks or the vitamin C found in citrus fruits. A **synthetic chemical** is human-made for a particular purpose. For example, aspirin is a chemical compound that people make from substances found in tree bark. Aspartame is another synthetic chemical that is used to sweeten beverages like diet sodas. We are all in contact with natural and synthetic chemicals every day. Chemicals are everywhere: in the air you breathe, the food you eat, the paper you write on, and the plastic that holds your lunch.</source>
+        <target>Una **sustancia química** es una sustancia que no se puede descomponer sin transformarse en otra cosa. Las sustancias químicas pueden producirse de manera natural, como el oro que se encuentra en las piedras o la vitamina C que se encuentra en las frutas cítricas. Un **producto químico sintético** es hecho por el hombre para un fin específico. Por ejemplo, la aspirina es un compuesto químico que las personas fabrican con sustancias que se encuentran en las cortezas de los árboles. El aspartamo es otro producto químico sintético que se utiliza para endulzar bebidas como las gaseosas dietéticas. Todos estamos en contacto con productos químicos sintéticos y naturales todos los días. Las sustancias químicas están por todos lados: en al aire que respiras, en la comida que comes, en el papel en el que escribes y en el plástico en el que guardas tu almuerzo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0025__paragraph__L57">
+        <source>Chemicals serve very different purposes. Some are designed to kill microorganisms on surfaces to help keep people safe from infectious diseases. Other chemicals are designed to protect fabric or building supplies from rain and sun. We use chemicals to make building materials like adhesives and plastics and to preserve everything from food to body lotion. Many chemicals are safe when used properly and in appropriate amounts. A **toxic chemical** is dangerous no matter how carefully we use it and can make you pass out for a period of time or worse—permanent harm and even death.</source>
+        <target>Las sustancias químicas tienen fines muy diferentes. Algunas están diseñadas para matar microorganismos que están en las superficies para ayudar a proteger a las personas contra enfermedades infecciosas. Otras sustancias químicas están diseñadas para proteger las telas o los materiales de construcción de la lluvia y el sol. Utilizamos las sustancias químicas para fabricar materiales de construcción como adhesivos y plásticos y para preservar todo, desde alimentos hasta lociones corporales. Muchas sustancias químicas son seguras cuando se utilizan de manera correcta y en cantidades adecuadas. Un **producto químico tóxico** es peligroso sin importar cuán cuidadosamente lo usemos y puede hacer que te desmayes por un período de tiempo o algo peor: daño permanente e incluso la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0026__image-alt__L60">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0027__h2__L63">
+        <source>Why Chemicals Matter</source>
+        <target>Por qué hay que prestar atención a las sustancias químicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0028__paragraph__L65">
+        <source>Chemicals not only create air and water pollution but also are potentially dangerous to your health (see figure 15.7). Let&apos;s consider a can of hair spray as an example. To begin, the process itself of creating and packaging the product produces air pollution. Each use of the product also releases additional chemicals into the air. The final factor, the hair spray itself, puts your health at risk if you inhale it or absorb it through your skin. Chemicals in household products like cleaners also have the same effects. It is important to consider the ways in which you can reduce the dangers chemicals pose to you and the environment.</source>
+        <target>Las sustancias químicas no solo contaminan el aire y el agua, sino que también son potencialmente peligrosas para tu salud (figura 15.7). Tomemos como ejemplo una lata de aerosol para el cabello. Para empezar, el proceso en sí de fabricación y envasado del producto produce contaminación del aire. Cada uso del producto también libera sustancias químicas adicionales al aire. El último factor, la laca para el cabello propiamente dicha, pone en riesgo tu salud si la inhalas o la absorbes a través de la piel. Las sustancias químicas en los productos para el hogar como los limpiadores tienen los mismos efectos. Es importante tener en cuenta las maneras en las cuales puedes reducir los peligros que generan las sustancias químicas para ti y para el ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0029__image-alt__L69">
+        <source>Illustrated diagram showing three ways chemicals pose health and environmental risks, using hair spray as an example. A factory on the left is labeled &quot;Manufacturing and packaging = environmental pollution.&quot; An arrow leads to a delivery truck, then to a person spraying hair spray. Two callouts point to the person: &quot;Using the product releases chemicals into the air = personal health risk&quot; and &quot;Using the product results in absorption of chemicals through skin and breathing = personal health risk.&quot;</source>
+        <target>Diagrama ilustrado que muestra tres maneras en que los productos químicos representan riesgos para la salud y el medio ambiente, utilizando la laca para el cabello como ejemplo. En la fábrica de la izquierda se lee: &quot;Fabricación y envasado = contaminación ambiental&quot;. Una flecha señala un camión de reparto y, a continuación, a una persona que se está rociando laca para el cabello. Dos indicaciones señalan a la persona: &quot;El uso del producto libera sustancias químicas al aire = riesgo para la salud personal&quot; y &quot;El uso del producto provoca la absorción de sustancias químicas a través de la piel y la respiración = riesgo para la salud personal&quot;.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0030__figure-caption__L71">
+        <source>Figure 15.7 Chemicals are linked to both environmental and personal health risks.</source>
+        <target>Figura 15.7 Las sustancias químicas están relacionadas con riesgos para el ambiente y para la salud personal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0031__h2__L75">
+        <source>Chemicals and Your Health</source>
+        <target>Las sustancias químicas y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0032__paragraph__L77">
+        <source>People have different perspectives on the use of synthetic chemicals in common household and personal products. On one side of the spectrum are people who trust that the chemicals found in foods and personal products are safe; they don&apos;t worry much about using them. On the other end are people who have serious concerns about the dangers that chemical exposures can cause; they avoid using products with any unnecessary synthetic chemicals in them as much as possible. Everyone else falls somewhere in between these opposing perspectives.</source>
+        <target>Las personas tienen diferentes posturas sobre el uso de químicos sintéticos en productos comunes para el hogar y de uso personal. Por un lado, están las personas que confían en que las sustancias químicas que se encuentran en los alimentos y los productos de uso personal son seguras; no se preocupan mucho al utilizarlos. Por otro lado, están las personas que tienen serias inquietudes sobre los peligros que puede provocar la exposición a las sustancias químicas; evitan utilizar los productos que contengan cualquier tipo de químico sintético innecesario tanto como sea posible. El resto está entre estas visiones opuestas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0033__h3__L79">
+        <source>Chemicals in Personal Care Products</source>
+        <target>Sustancias químicas en los productos para el cuidado personal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0034__paragraph__L81">
+        <source>Your body absorbs chemicals through your lungs and skin. When you breathe, bathe, eat, drink, and use personal care products like shampoo, toothpaste, deodorant, sunscreen, and makeup, you are exposing yourself to chemicals that could have a negative effect on your health (see figure 15.8). While a single product may have a chemical level that is considered safe, the use of multiple products over many years may be dangerous. For example, a recent study showed that people who used sunscreen as directed for four days absorbed dangerous chemicals through their skin into their blood. More research is needed to fully understand the health risks of using products containing chemicals.</source>
+        <target>Tu cuerpo absorbe sustancias químicas a través de los pulmones y la piel. Cuando respiras, te bañas, comes, bebes y utilizas productos para el cuidado personal como champú, pasta dental, desodorante, protector solar y maquillaje, te estás exponiendo a sustancias químicas que podrían tener un efecto negativo en tu salud (figura 15.8). Si bien un producto puede tener un nivel de sustancias químicas que se considera seguro, el uso de muchos productos durante varios años puede ser peligroso. Por ejemplo, un estudio reciente demostró que las personas que utilizaron protector solar conforme con las indicaciones durante cuatro días absorbieron sustancias químicas peligrosas a través de la piel hacia la sangre. Se necesita más investigación para entender por completo los riesgos para la salud cuando se utilizan productos que contienen sustancias químicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0035__image-alt__L85">
+        <source>Circular collage of five photographs showing people applying personal care products — applying sunscreen to a shoulder, applying makeup with a brush, applying perfume, washing hair with shampoo, and applying deodorant. In the center of the collage, a list of potentially dangerous chemicals found in these products is displayed: Parabens, Fragrance, Formaldehyde, Sodium Lauryl Sulfate, Polyethylene Glycol, Triclosan, Ethanolamines, Oxybenzone.</source>
+        <target>Collage circular de cinco fotografías que muestran a personas aplicándose productos de cuidado personal: aplicándose protector solar en el hombro, maquillándose con una brocha, aplicándose perfume, lavándose el pelo con champú y aplicándose desodorante. En el centro del collage se muestra una lista de sustancias químicas potencialmente peligrosas presentes en estos productos: Parabenos, fragrancias, formaldehído, laurilsulfato de sodio, polietilenglicol, triclosán, etanolaminas, oxibenzona</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0036__figure-caption__L87">
+        <source>Figure 15.8 Personal care products like perfume and shampoo often contain potentially dangerous chemicals.</source>
+        <target>Figura 15.8 Los productos de cuidado personal como el perfume y el champú con frecuencia contienen sustancias químicas potencialmente peligrosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0037__h3__L93">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0038__paragraph__L95">
+        <source>Research the ingredients in the personal care products you use most often. Use the information you gather to help you make informed consumer decisions.</source>
+        <target>Investiga los ingredientes que contienen los productos de cuidado personal que utilizas con más frecuencia. Utiliza la información que recopilaste para ayudarte a tomar decisiones informadas como consumidor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0039__h3__L99">
+        <source>Chemicals in Household Items</source>
+        <target>Sustancias químicas en los productos para el hogar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0040__paragraph__L101">
+        <source>Household products and materials that we use to build our homes and communities also contain toxic chemicals (see figure 15.9). Solvents, paints, batteries, pool cleaners, antifreeze, and bug and weed killers are examples of common products that can be dangerous. People can become sick if they touch, inhale, or accidentally ingest the chemicals in these products. Whether a person gets seriously ill from a chemical depends on their general health and the amount of exposure. Groups with highest risk are babies, young children, and pregnant women. Babies and young children are small and still growing, which makes their risk higher. Contact with dangerous chemicals or other environmental hazards during pregnancy can cause harm to the fetus such as increased risk of birth defects or future health problems.</source>
+        <target>Los productos para el hogar y los materiales que utilizamos para construir nuestros hogares y comunidades también contienen productos químicos tóxicos (figura 15.9). Los solventes, las pinturas, las baterías, los limpiadores de piscinas, anticongelantes e insecticidas y herbicidas son ejemplos de productos comunes que pueden ser peligrosos. Las personas se pueden enfermar si tocan, inhalan o de manera accidental ingieren las sustancias químicas de estos productos. Si una persona se enferma gravemente debido a una sustancia química o no, dependerá de su salud general y de la cantidad de exposición. Los grupos con mayor riesgo son los bebés, los niños pequeños y las mujeres embarazadas. Los bebés y los niños son pequeños y aún están en crecimiento, lo cual hace que su riesgo sea mayor. El contacto con sustancias químicas peligrosas o con otros riesgos ambientales durante el embarazo puede causarle daños al feto, como un mayor riesgo de malformaciones congénitas o problemas futuros de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0041__image-alt__L105">
+        <source>Illustrated diagram of a kitchen interior with three labeled callout boxes identifying hazardous chemicals found in household items. Mercury — found in batteries, fluorescent light bulbs, and thermometers; items containing mercury should be handled with care and properly disposed of; signs of mercury poisoning: nervousness, anxiety, muscle weakness, changes to vision, hearing, and speech. Lead — older houses can have lead pipes, which can cause lead to enter the tap water; houses built before 1986 should have their water tested; any structure built before 1978 may contain lead paint, and if the paint is disturbed or is peeling, fragments may be accidentally ingested; signs of lead poisoning: fatigue, headache, stomach pain, loss of appetite. BPA — found in most plastics; look for plastics stamped as BPA free; avoid storing food or drink in plastic containing BPA; health risks of BPA: cancer, altered hormone levels, disruption of reproductive function, obesity.</source>
+        <target>Diagrama ilustrado del interior de una cocina con tres recuadros etiquetados que identifican los productos químicos peligrosos que se encuentran en los artículos del hogar. Mercurio: presente en baterías, tubos de luz fluorescente y termómetros; los objetos que contienen mercurio deben manipularse con cuidado y desecharse adecuadamente; señales de intoxicación por mercurio: nerviosismo, ansiedad, debilidad muscular, cambios en la visión, la audición y el habla. Plomo: las casas más antiguas pueden tener cañerías de plomo, lo que puede provocar que ingrese plomo al agua corriente; las casas construidas antes de 1986 deben hacer analizar el agua; cualquier estructura construida antes de 1978 puede contener pintura con plomo; si la pintura está deteriorada o se está pelando, los fragmentos pueden ingerirse accidentalmente; señales de intoxicación por plomo: fatiga, dolor de cabeza, dolor de estómago, pérdida de apetito. BPA: presente en la mayoría de los plásticos; busca plásticos con el sello de Libre de BPA; evita almacenar alimentos o bebidas en plástico que contenga BPA; riesgos para la salud por exposición al BPA: cáncer, alteración de niveles hormonales, alteración de la función reproductiva, obesidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0042__figure-caption__L107">
+        <source>Figure 15.9 Examples of hazardous chemicals in household items.</source>
+        <target>Figura 15.9 Ejemplos de sustancias químicas peligrosas en los productos del hogar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0043__h3__L111">
+        <source>How to Get Help When You Might Be Poisoned</source>
+        <target>Cómo obtener ayuda en caso de intoxicación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0044__paragraph__L115">
+        <source>All products containing dangerous chemicals are labeled toxic or health hazard according to the danger they pose. If you inhale or ingest a dangerous chemical, or if your skin is exposed to it, tell your doctor, school nurse, or other trusted adult right away. You can also call the national Poison Control Centers toll-free at 800-222-1222 to ask for advice. Be sure you know the name of the product or chemical so they can best help you.</source>
+        <target>Todos los productos que contienen sustancias químicas peligrosas están etiquetados como tóxicos o peligrosos para la salud según el peligro que representan. Si inhalas o ingieres una sustancia química peligrosa, o si tu piel se expone a ella, informa de inmediato a tu médico, a la enfermera de la escuela o a otro adulto de confianza. También puedes comunicarte con el Centro Nacional de Control de Intoxicaciones al número gratuito 800-222-1222 para pedir consejos. Asegúrate de conocer el nombre del producto o sustancia química para que puedan ayudarte mejor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0045__image-alt__L118">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0046__h3__L123">
+        <source>Proper Disposal of Chemical Waste</source>
+        <target>Eliminación correcta de residuos químicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0047__paragraph__L125">
+        <source>Chemicals harm the environment when they enter our air and water supply system. You can help reduce the impact of chemicals on the environment, and keep yourself and others safer, when you properly dispose of chemical-containing products. All products containing chemicals include specific instructions on the label about proper disposal. Most cities also support the proper disposal of chemicals by providing designated drop-off areas for **hazardous materials**. Hazardous materials include all items that could cause damage to human or animal life or to the environment.</source>
+        <target>Las sustancias químicas dañan el ambiente cuando ingresan al aire y a nuestro sistema de suministro de agua. Puedes ayudar a reducir el impacto de las sustancias químicas en el ambiente, y mantenerte a ti mismo y a los demás más seguros, cuando eliminas de manera correcta los productos que contienen sustancias químicas. Todos los productos que contienen sustancias químicas incluyen instrucciones específicas en la etiqueta sobre la eliminación correcta. La mayoría de las ciudades apoyan la eliminación correcta de las sustancias químicas proporcionando áreas designadas para desechar **materiales peligrosos**. Los materiales peligrosos incluyen todos los elementos que puedan causar daño a la vida humana o animal o al ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0048__h3__L129">
+        <source>Skill-Building Challenge: Decision Making</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0049__paragraph__L131">
+        <source>If you come into contact with a dangerous or toxic chemical, it is important to act quickly in order to lessen the damage the chemical might cause. Develop a short story about what you would do if you accidentally came into contact with a toxic chemical. The story should focus on what you would say and do in the situation. Use the information from this chapter to build the details of your story so that it is accurate and results in a positive outcome. Be sure to include the Poison Control Centers toll-free number as part of your story and use the Decision Making Skill Cue to demonstrate how you would make a healthy decision in this scenario.</source>
+        <target>Si entras en contacto con un producto químico tóxico o peligroso es importante que actúes rápidamente para disminuir el daño que puede producir la sustancia química. Elabora una historia corta sobre lo que harías si de manera accidental entraras en contacto con un producto químico tóxico. La historia se debe centrar en qué dirías y harías en dicha situación. Utiliza la información de este capítulo para armar los detalles de tu historia de manera que sea precisa y tenga un resultado positivo. Asegúrate de incluir el número de teléfono gratuito del Centro de Control de Intoxicaciones como parte de la historia y utiliza los Pasos para la habilidad de tomar decisiones para demostrar cómo tomarías una decisión saludable en esta situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0050__h3__L137">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0051__paragraph__L139">
+        <source>This lesson focused on decision making. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en tomar decisiones. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0052__paragraph__L143">
+        <source>How do the media and the social norms of your peer group influence the types of personal care products you use? Do you think this influence will stay with you even as you graduate from school and become more independent? Why or why not?</source>
+        <target>¿Cómo influyen los medios y las normas sociales de tu grupo de pares en los tipos de productos de cuidado personal que utilizas? ¿Piensas que seguirás teniendo esta influencia incluso cuando te gradúes de la escuela y seas más independiente? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0053__paragraph__L147">
+        <source>Use the Internet to shop for three personal care products that don&apos;t contain any of the toxic ingredients listed in this lesson. Choose a shampoo, a lotion or skin care product, and a deodorant. Write down the name of the products you selected and their price. Compare the price to other products that do contain toxic ingredients. Describe which products you would buy and explain why.</source>
+        <target>Usa Internet para comprar tres productos para el cuidado personal que no contengan ninguno de los ingredientes tóxicos que se mencionan en esta lección. Elige un champú, una loción o un producto para el cuidado de la piel y un desodorante. Escribe el nombre de los productos que elegiste y el precio. Compara el precio con otros productos que sí contienen ingredientes tóxicos. Describe qué productos comprarías y explica por qué.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0054__paragraph__L151">
+        <source>Develop a handout that you can give to your peers. It should explain some of the chemicals found in common household items and potential health risks. Include information on how to handle and dispose of these products safely.</source>
+        <target>Desarrolla un folleto que puedas entregar a tus compañeros. Debes explicar algunas de las sustancias químicas que se encuentran en los productos comunes para el hogar y los riesgos potenciales para la salud. Incluye información sobre cómo manipular y desechar estos productos de manera segura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0055__h2__L157">
+        <source>Lesson Review: Chemicals, the Environment, and Your Health</source>
+        <target>Revisión de la lección: Sustancias químicas, el ambiente y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0056__h3__L159">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0057__list-item__L161">
+        <source>A toxic chemical is any chemical that can cause death, temporary incapacitation, or permanent harm to humans or animals.</source>
+        <target>Un producto químico tóxico es una sustancia química que puede provocar la muerte, incapacidad temporal o daño permanente a humanos o animales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0058__list-item__L162">
+        <source>Toxic chemicals can be found in personal care items and common household items, such as shampoo, hair spray, deodorant, lotion, batteries, and cleaning products.</source>
+        <target>Los productos químicos tóxicos se pueden encontrar en productos de cuidado personal y productos para el hogar comunes, como champú, laca para el cabello, desodorante, loción, baterías y productos de limpieza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0059__list-item__L163">
+        <source>Lead, BPA, and mercury are common toxins found in household items like pipes, paint, fluorescent light bulbs, and plastics.</source>
+        <target>El plomo, el BPA y el mercurio son toxinas comunes que se encuentran en productos del hogar tales como tuberías, pintura, lámparas de luz fluorescentes y plásticos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0060__list-item__L164">
+        <source>If you have come into contact with something that could be toxic, it is important to seek immediate medical attention. You can also call the national Poison Control Centers at 800-222-1222.</source>
+        <target>Si estuviste en contacto con algo que puede ser tóxico, es importante que busques atención médica de inmediato. También puedes comunicarte con el Centro Nacional de Control de Intoxicaciones al 800-222-1222.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0061__h3__L166">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0062__list-item__L168">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a substance that cannot be broken down without changing into something else.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es una sustancia que no se puede descomponer sin transformarse en otra cosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0063__list-item__L169">
+        <source>Aspirin is an example of a human-made chemical or a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ chemical.</source>
+        <target>La aspirina es un ejemplo de una sustancia química fabricada por el hombre o una sustancia química \_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0064__list-item__L170">
+        <source>If a chemical is dangerous enough to cause death or permanently harm a person or animal, that chemical is known as a \_\_\_\_\_\_\_\_\_\_\_\_\_\_ chemical.</source>
+        <target>Si una sustancia química es lo suficientemente peligrosa como para provocar la muerte o dañar de manera permanente a una persona o a un animal, esa sustancia química se conoce como producto químico \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0065__list-item__L171">
+        <source>Chemicals can be found in personal care products and in \_\_\_\_\_\_\_\_\_\_\_\_\_\_ items like paint, batteries, and bug killer.</source>
+        <target>Las sustancias químicas se pueden encontrar en los productos para el cuidado personal y en productos para el/la \_\_\_\_\_\_\_\_\_\_\__ como pintura, baterías e insecticidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0066__list-item__L172">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ include all items that could cause damage to human or animal life or to the environment.</source>
+        <target>Los/las \_\_\_\_\_\_\_\_\_\_\_\_\__ incluyen todos los elementos que puedan causar daño a la vida humana o animal o al ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0067__h3__L174">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0068__paragraph__L176">
+        <source>Why do you think chemicals are used in personal care products like shampoo if they are known to be potentially dangerous? Do you think products containing potentially dangerous chemicals should be sold in the United States? Explain your response, using specific examples when possible.</source>
+        <target>¿Por qué piensas que se utilizan sustancias químicas en productos para el cuidado personal como el champú si se sabe que son potencialmente peligrosas? ¿Piensas que los productos que contienen sustancias químicas potencialmente peligrosas deben venderse en los Estados Unidos? Explica tu respuesta, utilizando ejemplos específicos en la medida de lo posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0069__h3__L178">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-2__0070__paragraph__L180">
+        <source>Pick out three products that contain chemicals in your home. Study the label and its list of ingredients and determine whether they would be harmful to a pregnant woman or her fetus. Identify the potentially harmful effects of each product.</source>
+        <target>Elige tres productos en tu hogar que contengan sustancias químicas. Estudia la etiqueta y su lista de ingredientes y determina si serían peligrosos para una mujer embarazada o para el feto. Identifica los posibles efectos dañinos de cada producto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-2.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

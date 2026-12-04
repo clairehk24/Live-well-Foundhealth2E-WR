@@ -1,0 +1,970 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-12-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-12-3__0001__h1__L7">
+        <source>LESSON 12.3: Avoiding and Quitting Tobacco Product Use</source>
+        <target>LECCIÓN 12.3: Evitar y dejar de consumir productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0004__list-item__L15">
+        <source>epinephrine</source>
+        <target>epinefrina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0005__list-item__L16">
+        <source>nicotine replacement therapy</source>
+        <target>terapia de reemplazo de nicotina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0006__h3__L18">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0007__paragraph__L20">
+        <source>There are multiple ways to stay tobacco-free and to quit using tobacco products if needed. It is difficult to find treatment for teens who use tobacco products because nicotine addiction has primarily been an adult problem. In fact, due to how new vaping is, nobody really knows how to treat people of any age who are addicted to vaping. At this time, the best methods for treating a vaping addiction seem to be the same as those that are used to treat nicotine addictions.</source>
+        <target>Hay muchas formas de no consumir productos de tabaco y de dejar de hacerlo si es necesario. Es difícil encontrar un tratamiento para adolescentes que consumen productos de tabaco porque la adicción a la nicotina ha sido principalmente un problema de adultos. De hecho, debido a que el vapeo es algo nuevo, nadie sabe en realidad cómo tratar a las personas de cualquier edad que son adictas a vapear. En este momento, los mejores métodos para tratar una adicción al vapeo parecen ser los mismos que los que se utilizan para tratar las adicciones a la nicotina.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0008__h3__L22">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0009__list-item__L24">
+        <source>Express three ways to stay tobacco-free.</source>
+        <target>Mencionar tres maneras de evitar consumir tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0010__list-item__L25">
+        <source>Recognize four signs of nicotine addiction.</source>
+        <target>Reconocer cuatro señales de adicción a la nicotina.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0011__list-item__L26">
+        <source>Analyze three benefits to being tobacco-free and quitting tobacco products.</source>
+        <target>Analizar tres beneficios de no consumir tabaco y dejar los productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0012__list-item__L27">
+        <source>Assess different methods for quitting tobacco products and their effectiveness.</source>
+        <target>Evaluar métodos diferentes para dejar de consumir productos de tabaco y su eficacia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0013__h3__L29">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0014__paragraph__L31">
+        <source>Skill-Building Challenge: Interpersonal Communication (Relationship Skills)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0015__h3__L33">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0016__paragraph__L35">
+        <source>Why do you think it is so hard for teens to quit using tobacco products once they start?</source>
+        <target>¿Por qué crees que es tan difícil para los adolescentes dejar de consumir productos de tabaco una vez que empiezan?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0017__h3__L37">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0018__paragraph__L39">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0019__h2__L43">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0020__paragraph__L47">
+        <source>**Maurice** has been using smokeless tobacco for about a year. He used to chew only on the weekends but has found himself really wanting to chew more often. Today at lunch he went into the bathroom and put in a small dip because he was angry and upset for no reason and couldn&apos;t concentrate on anything that was happening in his class. He noticed throughout the afternoon that he was back to feeling normal and could pay attention in class. Maurice has begun to realize that in order to feel normal, he has to be using his chewing tobacco. Maurice knows it isn&apos;t a good idea to chew at school and that if he gets caught, he will be suspended. He also thinks if he only has a small dip he won&apos;t need to spit and he won&apos;t get caught. Do you think Maurice may be addicted to nicotine? What are some potential signs of nicotine addiction?</source>
+        <target>Maurice lleva un año consumiendo tabaco sin humo. Solía mascar sólo los fines de semana, pero cada vez tiene ganas de hacerlo con más frecuencia. Hoy en el almuerzo fue al baño y se metió un poco de tabaco de mascar en la boca porque estaba enojado y molesto sin razón y no podía concentrarse en lo que estaba ocurriendo en su clase. A lo largo de la tarde notó que volvía a sentirse normal y que podía prestar atención en clase. Maurice ha empezado a darse cuenta de que para poder sentirse normal tiene que mascar tabaco. Sabe que no es buena idea mascar en la escuela y que si lo descubren lo suspenderán. También cree que si sólo masca un poco no tendrá que escupir y no lo descubrirán. ¿Crees que Maurice puede ser adicto a la nicotina? ¿Cuáles son algunas señales potenciales de adicción a la nicotina?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0021__image-alt__L50">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0022__h2__L55">
+        <source>Nicotine Addiction</source>
+        <target>Adicción a la nicotina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0023__paragraph__L57">
+        <source>As you have previously read, nicotine is the addictive substance found in all tobacco products. It also is poisonous if used in its pure form. When nicotine is inhaled through smoking or vaping, the nicotine is distributed throughout the brain in about 10 seconds. The resulting happy feelings from **epinephrine** (adrenaline), which increases blood pressure and heart rate, and dopamine occur very quickly and also fade rapidly, leading to a need for more nicotine to maintain the good feelings. This is the cycle of the smoking, chewing, and vaping habit: To continue feeling good, you must continue to use more tobacco products, and more frequently. A person doesn&apos;t get addicted to the tobacco products; they get addicted to the nicotine. Recognizing the signs of nicotine addiction is important because many people think that because they smoke only occasionally with their friends, or believe they can quit at any time, they aren&apos;t really becoming addicted, but often they are only fooling themselves. Figure 12.8 lists physical signs of nicotine addiction that are caused by the withdrawal of nicotine, which can occur in as little as two hours after not using tobacco.</source>
+        <target>Como leíste anteriormente, la nicotina es la sustancia adictiva que se encuentra en todos los productos de tabaco. También es tóxica si se usa en su forma pura. Cuando se inhala nicotina al fumar o vapear, la nicotina se distribuye en todo el cerebro en alrededor de 10 segundos. Las sensaciones de felicidad generadas por la **epinefrina** (adrenalina), que aumenta la presión arterial y la frecuencia cardíaca, y la dopamina ocurren muy rápido y también se desvanecen muy rápidamente, lo que provoca una necesidad de más nicotina para mantener la sensación agradable. Este es el ciclo del hábito de fumar, mascar y vapear: Para seguir teniendo esas sensaciones, hay que seguir consumiendo más productos de tabaco y con mayor frecuencia. Una persona no se vuelve adicta a los productos de tabaco; se vuelve adicta a la nicotina. Reconocer las señales de adicción a la nicotina es importante, ya que muchas personas creen que porque sólo fuman ocasionalmente con amigos, o pueden dejarlo en cualquier momento, no se están convirtiendo realmente en adictos, pero a menudo sólo se están engañando a sí mismas. La figura 12.8 muestra señales físicas de adicción a la nicotina que son causadas por la abstinencia, que pueden aparecer tan solo dos horas después de no consumir tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0024__image-alt__L61">
+        <source>Two-part diagram showing signs of nicotine addiction. The upper portion shows a circular diagram around an illustration of a person surrounded by chain links, with six labeled signs of addiction: Using tobacco in larger amounts than intended; Experiencing cravings and intense urges to use nicotine; Requiring more nicotine to feel relaxed and focused; Experiencing withdrawal symptoms, such as irritability; Having a desire to quit or decrease use but being unable to do so; Continued tobacco product use despite awareness of consequences and health risks. Caption reads: There are also physical signs of nicotine addiction, which are caused by the withdrawal of nicotine. The physical signs can happen in as little as two hours after not using nicotine. The lower portion shows a silhouette of a person with eight labeled nicotine withdrawal symptoms radiating outward: Irritability and frustration; Trouble concentrating; Increase in appetite and weight gain; Anxiety; Depression; Headaches; Trouble sleeping.</source>
+        <target>Diagrama en dos partes que muestra los síntomas de la adicción a la nicotina. En la parte superior aparece un diagrama circular alrededor de la ilustración de una persona rodeada de eslabones de cadena, con seis señales de adicción identificados: Usar tabaco en cantidades mayores a las previstas; Experimentar antojos e intensos deseos de usar nicotina; Requerir más nicotina para sentirse relajado y concentrado; Experimentar síntomas de abstinencia como irritabilidad; Tener el deseo de dejar de fumar o disminuir el uso pero no poder hacerlo; Continuar usando productos de tabaco a pesar de ser consciente de las consecuencias y los riesgos para la salud. El pie de foto dice: También hay señales físicas de adicción a la nicotina, causadas por la abstinencia de la nicotina. Las señales físicas pueden producirse apenas dos horas después de dejar de consumir nicotina. En la parte inferior se muestra la silueta de una persona de la que parten, en forma de rayos, ocho síntomas de abstinencia de nicotina etiquetados: Irritabilidad y frustración; Problemas para concentrarse; Más apetito y aumento de peso; Ansiedad; Depresión; Dolores de cabeza; Dificultades para dormir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0025__figure-caption__L63">
+        <source>Figure 12.8 Signs of nicotine addiction.</source>
+        <target>Figura 12.8 Señales de adicción a la nicotina.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0026__h2__L67">
+        <source>Tips for Staying Tobacco-Free</source>
+        <target>Consejos para evitar el tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0027__paragraph__L69">
+        <source>Ideally, you shouldn&apos;t use any type of tobacco product, yet each teen has different life situations that may lead them toward using tobacco products or away from using. Here are some guidelines to stay tobacco-free:</source>
+        <target>Idealmente, no debes usar ningún tipo de producto de tabaco, sin embargo, cada adolescente tiene distintas situaciones de vida que pueden llevarlo a consumir productos de tabaco o a evitarlos. Estos son algunos consejos para evitar consumir tabaco:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0028__list-item__L71">
+        <source>Stay away from situations where tobacco products may be used.</source>
+        <target>Aléjate de las situaciones en las que puedan consumirse productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0029__list-item__L72">
+        <source>Spend time with friends who don&apos;t use tobacco products.</source>
+        <target>Comparte tiempo con amigos que no consuman productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0030__list-item__L73">
+        <source>Create a plan or even specific things to say to help get you out of the situation; for example, &quot;I have asthma and my doctor says I could become very ill if I try this,&quot; or, &quot;I just don&apos;t think it&apos;s a good idea.&quot;</source>
+        <target>Elabora un plan o incluso cosas específicas que decir para ayudarte a salir de la situación, por ejemplo: “Tengo asma y mi médico dice que me podría hacer muy mal” o “No creo que sea una buena idea”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0031__paragraph__L75">
+        <source>If you have used a tobacco product before and you have quit using, use the aforementioned guidelines, as well as these:</source>
+        <target>Si ya has consumido un producto de tabaco antes y has dejado de hacerlo, lee los consejos anteriores además de estos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0032__list-item__L77">
+        <source>Celebrate those moments you convince yourself not to give into your cravings and celebrate all the days you don&apos;t use.</source>
+        <target>Celebra los momentos en los que te convences de no ceder ante tus anhelos, y celebra todos los días en los que no consumes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0033__list-item__L78">
+        <source>Recognize the situations, people, or places that may trigger you to want to use and try not to put yourself in those situations or places or with those people as much as possible.</source>
+        <target>Reconoce las situaciones, las personas o lugares que pueden desencadenar tu deseo de consumir tabaco y en la medida de lo posible, trata de no ponerte en esas situaciones o lugares con esas personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0034__list-item__L79">
+        <source>Replace using tobacco products with a new hobby or activity so that you have something to do when you want to use.</source>
+        <target>Reemplaza el consumo de productos de tabaco con un hobby o una actividad nueva para que tengas algo para hacer cuando quieras consumir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0035__list-item__L80">
+        <source>Write down your reasons for quitting and look over them when you think about using again.</source>
+        <target>Escribe las razones por las que has dejado de fumar y vuelve a leerlas cuando pienses en fumar otra vez.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0036__h2__L82">
+        <source>Refusal Skills to Avoid Tobacco Use</source>
+        <target>Habilidades de rechazo para evitar el consumo de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0037__paragraph__L84">
+        <source>Being able to communicate effectively is very important when you are communicating your refusal to use tobacco products. You must be able to get your point across in such a way that the person you are communicating with can understand what you are saying. Refusal skills are techniques you use to say &quot;no&quot; to something you don&apos;t want to do. If you are in a situation where you are offered a tobacco product and you want to refuse, use a combination of verbal and nonverbal communication to emphasize your point. Make sure your nonverbal response matches your firm and confident verbal response. For example, if your verbal response is &quot;I don&apos;t smoke,&quot; your nonverbal response could be shaking your head &quot;no&quot; or putting your hand up like you are stopping someone from getting close to you. No matter how difficult it is to say &quot;no&quot; in a situation where someone is pressuring you to smoke, chew, or vape—especially if everyone else seems to be using—the most important thing is that you do what is right for you.</source>
+        <target>Ser capaz de comunicarse de manera efectiva es muy importante al expresar tu rechazo a consumir productos de tabaco. Debes ser capaz de transmitir tu punto de vista de manera tal que la persona con la que te comunicas pueda entender lo que dices. Las habilidades de rechazo son técnicas que se utilizan para decir que no a algo que no quieres hacer. Si estás en una situación en la que te ofrecen un producto de tabaco y quieres rechazarlo, utiliza una combinación de comunicación verbal y no verbal para enfatizar tu punto de vista. Asegúrate de que tu respuesta no verbal acompañe tu respuesta verbal firme y segura. Por ejemplo, si tu respuesta verbal es “no fumo”, tu respuesta “no” verbal podría ser negar con la cabeza o levantar tu mano como si estuvieras impidiendo que alguien se te acerque. No importa lo difícil que sea decir que no en una situación en la que alguien te presiona para fumar, mascar o vapear, especialmente si parece que todos los demás lo hacen, lo más importante es que hagas lo que está bien para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0038__h2__L86">
+        <source>Benefits of Being Tobacco-Free</source>
+        <target>Beneficios de no consumir tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0039__paragraph__L88">
+        <source>Despite the many ways to quit using tobacco products, the actual process of quitting is arduous due to the addictive nature of nicotine. One benefit of quitting is that your body can transform itself (or nearly transform itself, depending on the person) back to what a healthy body should be. Figure 12.9 shows several important benefits of quitting. The relative sizes of the circles represent the rate of improvement. For example, heart attack risk gradually decreases over the next 15 years, while lung function improves during the same time frame.</source>
+        <target>A pesar de las muchas maneras de dejar de consumir productos de tabaco, el proceso real de dejar de fumar es arduo debido a la naturaleza adictiva de la nicotina. Uno de los beneficios de dejar el tabaco es que el cuerpo puede transformarse (o casi transformarse, según la persona) y volver a ser lo que debería ser un cuerpo sano. La figura 12.9 muestra varios beneficios importantes de dejar de fumar. Los tamaños relativos de los círculos representan la tasa de mejora. Por ejemplo, el riesgo de ataque cardíaco disminuye gradualmente en los siguientes 15 años y la función pulmonar mejora durante el mismo período.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0040__image-alt__L92">
+        <source>Bubble chart showing the effects of quitting smoking on the body over time. The horizontal axis shows time intervals: Quitting day, 20 minutes, 12 hours, 2 weeks, 3 months, 9 months, 1 year, 5 years, 10 years, 15 years. Eight health indicators are tracked as rows of circles across these time points, with circle size representing the rate of improvement (larger circles indicate greater risk or slower improvement, smaller circles indicate reduced risk or greater improvement): Heart rate; Heart attack risk; Coronary heart disease risk; Lung cancer risk; Coughing and shortness of breath; Lung function (begins small and grows larger over time, indicating improvement); Carbon monoxide in blood; Risk of cancers of the mouth, throat, esophagus, bladder, kidney, and pancreas.</source>
+        <target>Gráfico de globos que muestra los efectos de dejar de fumar en el organismo a lo largo del tiempo. El eje horizontal muestra los intervalos de tiempo: Día que dejas de fumar, 20 minutos, 12 horas, 2 semanas, 3 meses, 9 meses, 1 año, 5 años, 10 años, 15 años. Se realiza un seguimiento de ocho indicadores de salud mediante filas de círculos a lo largo de estos puntos temporales; el tamaño de los círculos representa el ritmo de mejora (los círculos más grandes indican un mayor riesgo o una mejora más lenta, mientras que los más pequeños indican un riesgo menor o una mejora mayor): Frecuencia cardíaca; riesgo de infarto de miocardio; riesgo de enfermedad coronaria; riesgo de cáncer de pulmón; tos y dificultad para respirar; función pulmonar (comienza siendo pequeña y va aumentando con el tiempo, lo que indica una mejora); monóxido de carbono en sangre; riesgo de cáncer de boca, garganta, esófago, vejiga, riñón y páncreas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0041__figure-caption__L94">
+        <source>Figure 12.9 Quitting smoking and the effects on the body.</source>
+        <target>Figura 12.9 Dejar de fumar y los efectos en el organismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0042__paragraph__L98">
+        <source>Living in a tobacco-free environment and not using tobacco products have no drawbacks, only benefits. The most important benefit is the prevention of diseases and early death. Other benefits include the following:</source>
+        <target>Vivir en un entorno sin tabaco y no consumir productos de tabaco no tiene desventajas, solo tiene beneficios. El beneficio más importante es la prevención de enfermedades y la muerte prematura. Otros beneficios son:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0043__list-item__L100">
+        <source>You no longer will have to find specific places and times to smoke.</source>
+        <target>Ya no tendrás que buscar lugares y momentos específicos para fumar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0044__list-item__L101">
+        <source>You will have more money.</source>
+        <target>Tendrás más dinero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0045__list-item__L102">
+        <source>Your skin and nails will look healthier, your teeth will look whiter, and your breath will be fresher.</source>
+        <target>Tu piel y tus uñas se verán más saludables, tus dientes se verán más blancos y tu aliento será más fresco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0046__list-item__L103">
+        <source>You will have more energy.</source>
+        <target>Tendrás más energía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0047__list-item__L104">
+        <source>You&apos;ll be able to do normal activities without losing your breath.</source>
+        <target>Podrás hacer actividades normales sin perder el aliento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0048__list-item__L105">
+        <source>You won&apos;t have to worry about exposing your family members and friends to your secondhand or thirdhand smoke.</source>
+        <target>No tendrás que preocuparte por exponer a los miembros de tu familia y tus amigos a tu humo indirecto o de tercera mano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0049__h2__L107">
+        <source>Getting Help for a Nicotine Use Disorder</source>
+        <target>Pedir ayuda para un trastorno por consumo de nicotina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0050__paragraph__L109">
+        <source>Once you realize you lack energy and no longer want to do things you previously enjoyed doing, it is time to seek help for your nicotine use disorder. Other signs that indicate you&apos;re in need of help is if you begin having problems in school, at home, with other people, or with law enforcement. At this stage, it&apos;s possible that you will break the promises you&apos;ve made about limiting your nicotine use. For example, you may pledge to vape, smoke, or chew on the weekends only and yet find yourself using during the week.</source>
+        <target>Cuando te des cuenta de que te falta energía y ya no quieres hacer las cosas que antes disfrutabas, es momento de pedir ayuda para tu trastorno por consumo de nicotina. Otras señales que indican que necesitas ayuda son si comienzas a tener problemas en la escuela, en tu casa, con otras personas o con la policía. En esta etapa, es posible que rompas las promesas que hayas hecho sobre restringir tu consumo de nicotina. Por ejemplo, prometiste vapear, fumar o mascar solo los fines de semana y, sin embargo, te encuentras consumiendo durante la semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0051__paragraph__L113">
+        <source>If you are experiencing any of these problems or are seeing them in a friend, it is important you talk with a guardian or trusted adult and get help as soon as possible.</source>
+        <target>**Si tienes alguno de estos problemas o ves que un amigo los tiene, es importante que hables con un tutor o adulto de confianza y pidas ayuda lo antes posible.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0052__list-item__L115">
+        <source>*School:* having problems such as not turning in assignments, doing poorly on tests, skipping classes or school, and not being involved in activities you or your friends used to enjoy doing</source>
+        <target>*Escuela:* tener problemas como no entregar las tareas, obtener malas calificaciones en los exámenes, faltar a clases o a la escuela, y no participar en actividades que tú o tus amigos solían disfrutar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0053__list-item__L116">
+        <source>*Home:* fighting more than normal with guardians or siblings; distancing yourself from family members by staying in your room more than usual</source>
+        <target>*Casa:* pelear más de lo normal con tutores o hermanos o hermanas; distanciarte de los miembros de tu familia quedándote en tu habitación más de lo habitual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0054__list-item__L117">
+        <source>*Other people:* having more disagreements with friends or no longer wanting to hang out with them</source>
+        <target>*Otras personas:* tener más desacuerdos con tus amigos o que ya no quieras salir con ellos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0055__list-item__L118">
+        <source>*Law enforcement:* having new or ongoing problems with law enforcement that could indicate nicotine use disorder as well as a personal crisis</source>
+        <target>*Policía:* tener problemas nuevos o constantes con la policía que podrían indicar un trastorno por consumo de nicotina, así como una crisis personal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0056__image-alt__L121">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0057__h2__L126">
+        <source>Quitting Methods</source>
+        <target>Métodos para dejar de fumar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0058__paragraph__L128">
+        <source>When deciding you are ready to quit using a tobacco product, the most important thing you need to do is prepare yourself to quit. Quitting isn&apos;t easy—there may be times when you aren&apos;t completely successful, but having a plan and the tools to help you stay on track is the most effective thing you can do. Being prepared to quit increases your chances of quitting successfully. In order to be successful, do the following:</source>
+        <target>Cuando decidas que estás listo para dejar de consumir un producto de tabaco, lo más importante que debes hacer es prepararte para hacerlo. Dejar el hábito no es fácil: quizás haya momentos en los que no lo logres totalmente, pero tener un plan y las herramientas que te ayuden a mantener el rumbo es lo más efectivo que puedes hacer. Estar preparado para dejar de fumar aumenta tus posibilidades de hacerlo con éxito. Para tener éxito, haz lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0059__list-item__L132">
+        <source>Set a quit date.</source>
+        <target>Fija una fecha para dejar de fumar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0060__list-item__L133">
+        <source>Make a list of reasons why you want to quit.</source>
+        <target>Elabora una lista de razones por las que quieres dejar de fumar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0061__list-item__L134">
+        <source>List everything that triggers you to use a tobacco product.</source>
+        <target>Enumera todas las cosas que te incitan a fumar o consumir un producto de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0062__list-item__L135">
+        <source>Have a plan to fight the cravings and get rid of all tobacco product reminders.</source>
+        <target>Diseña un plan para combatir el deseo de fumar y deshazte de todo lo que te recuerde a los productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0063__list-item__L136">
+        <source>Work on sticking to your plan and keep trying to quit until you meet your goal.</source>
+        <target>Trabaja para cumplir tu plan y sigue intentándolo hasta que alcances tu objetivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0064__image-alt__L139">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0065__paragraph__L144">
+        <source>Quitting a tobacco product is about your physical, emotional, and mental dependence on the product. Whatever method you choose to help you quit, it&apos;s important that you think about how it will help to support you with the physical, emotional, and mental aspects of quitting.</source>
+        <target>Dejar de consumir un producto de tabaco tiene que ver con tu dependencia física, emocional y mental. Sea cual sea el método que elijas para ayudarte a dejar de fumar, es importante que pienses en cómo te va a ayudar con los aspectos físicos, emocionales y mentales de dejar de fumar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0066__h3__L146">
+        <source>Quitting Methods via Apps and Text Messages</source>
+        <target>Métodos para dejar de fumar mediante aplicaciones y mensajes de texto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0067__paragraph__L148">
+        <source>Several apps have been developed to help people with quitting tobacco product use. Many feature tracking systems for people to input what they are doing or feeling when they want to use a tobacco product. This helps them to identify potential triggers and potential moods they experience when using. Many apps notify users with positive reminders to help provide extra support throughout the day, which may be especially helpful to teens. The following is a partial list of apps that are free to use:</source>
+        <target>Se han desarrollado varias aplicaciones para ayudar a las personas a dejar de consumir productos de tabaco. Muchas cuentan con sistemas de seguimiento para que las personas ingresen lo que están haciendo o sintiendo cuando quieren consumir un producto de tabaco. Esto ayuda a identificar posibles desencadenantes y posibles estados de ánimo que experimentan cuando consumen. Muchas de estas aplicaciones notifican a las personas con recordatorios positivos para ayudar a brindar apoyo adicional a lo largo del día, lo que puede ser particularmente útil para los adolescentes. Este es un listado parcial de aplicaciones que son de uso gratuito:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0068__list-item__L150">
+        <source>SmokefreeTXT for Teens is from the website teen.smokefree.gov. Developed specifically for teens, this text messaging program provides daily texts regarding tips, advice, and encouragement to help teens stay motivated to stop using tobacco products.</source>
+        <target>SmokefreeTXT for Teens es del sitio web teen.smokefree.gov. Este programa de mensajes de texto específicamente desarrollado para adolescentes ofrece mensajes de texto diarios con consejos, sugerencias y aliento para ayudar a los adolescentes a mantener la motivación para dejar de consumir productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0069__list-item__L151">
+        <source>Dipfree TXT is from the website www.smokefree.gov. It is specifically for teens who use smokeless tobacco.</source>
+        <target>Dipfree TXT es del sitio web www.smokefree.gov. Es específico para adolescentes que consumen tabaco sin humo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0070__list-item__L152">
+        <source>The EX Program, from the Truth Initiative website www.truthinitiative.org/thisisquitting, is another text messaging program that will send strategies for quitting and help track your triggers for using.</source>
+        <target>El Programa EX, del sitio web Truth Initiative www.truthinitiative.org/thisisquitting, es otro programa de mensajes de texto que envía estrategias para dejar el hábito y ayuda a hacer un seguimiento de tus disparadores para consumir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0071__list-item__L153">
+        <source>The quitSTART app is from the Smokefree website www.smokefree.gov and helps teens quit smoking with personalized tips, inspiration, and challenges.</source>
+        <target>La aplicación quitSTART es del sitio web Smokefree www.smokefree.gov y ayuda a los adolescentes a dejar de fumar con consejos personalizados, inspiración y desafíos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0072__h3__L155">
+        <source>Other Quitting Methods</source>
+        <target>Otros métodos para dejar el hábito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0073__paragraph__L157">
+        <source>**Nicotine replacement therapy** (NRT) is one of the most common ways to quit smoking, vaping, and chewing. There are many different forms of NRT, including the patch, gum, inhalers, lozenges, and nasal sprays, that help to reduce the withdrawal feelings by giving a small, controlled amount of nicotine. Many can be purchased over the counter or by prescription. This small dosage of nicotine helps satisfy cravings and reduces the urge to use tobacco products. Before using nicotine replacement therapy, people should check with their doctor to see which product might be right for them. NRTs can be used on their own or combined with the following methods as well:</source>
+        <target>La **terapia de reemplazo de nicotina** (TRN) es una de las formas más comunes de dejar de fumar, vapear y mascar. Existen muchas formas distintas de TRN, como parches, goma de mascar, inhaladores, pastillas y aerosoles nasales que ayudan a reducir la sensación de abstinencia al suministrar una pequeña cantidad controlada de nicotina. Muchos son de venta libre o pueden comprarse con receta médica. Esta pequeña dosis de nicotina ayuda a satisfacer las ansias y reduce el deseo de consumir productos de tabaco. Antes de utilizar una terapia de reemplazo de nicotina, las personas deben consultar con su médico para ver qué producto puede ser el adecuado. Las TRN pueden usarse solas o también en combinación con los siguientes métodos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0074__list-item__L159">
+        <source>*Counseling.* Depending on preference, individual, group, and telehealth counseling are available options. Seeking help is not a sign of weakness—it&apos;s a smart choice. If you feel comfortable, you can also talk to your friends and trusted adults.</source>
+        <target>*Acompañamiento terapéutico.* Según la preferencia, hay opciones disponibles de acompañamiento terapéutico individual, grupal y de telemedicina. Pedir ayuda no es una señal de debilidad, es una elección inteligente. Si te sientes cómodo, también puedes hablar con tus amigos y adultos de confianza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0075__list-item__L160">
+        <source>*Exercise.* Even a short walk can increase endorphins and help you feel good.</source>
+        <target>*Ejercicio.* Incluso una breve caminata puede aumentar las endorfinas y ayudarte a sentirte bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0076__list-item__L161">
+        <source>*Decompression.* Find stress solutions, such as deep breathing and meditation, to relieve tension.</source>
+        <target>*Descompresión.* Encuentra soluciones al estrés, como la respiración profunda o la meditación, para aliviar la tensión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0077__image-alt__L164">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0078__h3__L167">
+        <source>Support of Family and Friends</source>
+        <target>Apoyo de la familia y los amigos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0079__paragraph__L169">
+        <source>Having the support of family and friends while trying to quit is important. Inform your friends and family about your plans to quit and then try to surround yourself with people who don&apos;t use tobacco products and who support your efforts to quit. Tell friends and family what is needed from them—for example, you may wish to have phone calls, text messages, or more time together. Having something to look forward to is always helpful and important to staying on track with quitting.</source>
+        <target>Es importante contar con el apoyo de la familia y los amigos cuando estás tratando de dejar de fumar. Cuéntales a tus amigos y tu familia acerca de tus planes para dejar de fumar y luego trata de rodearte de personas que no consuman productos de tabaco y que apoyen tus esfuerzos por dejar el hábito. Cuéntales a tus amigos y tu familia lo que necesitas de ellos; por ejemplo, es posible que quieras tener llamadas telefónicas, mensajes de texto o pasar más tiempo juntos. Tener algo que anheles siempre es útil e importante para mantener el rumbo para dejar de fumar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0080__h3__L171">
+        <source>Using E-Cigarettes to Stop Cigarette Smoking</source>
+        <target>Usar cigarrillos electrónicos para dejar de fumar cigarrillos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0081__paragraph__L173">
+        <source>According to the CDC, there is some limited evidence that using e-cigarettes to quit smoking can be effective. More research is needed as it is too soon to know the long-term effects of e-cigarettes, yet it does appear that vaping is a beneficial alternative when used in conjunction with one of the previously mentioned quitting methods. This is especially true for long-term smokers who have repeatedly, though unsuccessfully, tried quitting.</source>
+        <target>Según los CDC, hay algo de evidencia limitada de la efectividad de los cigarrillos electrónicos para dejar de fumar. Se necesita más investigación ya que es demasiado pronto para conocer los efectos a largo plazo de los cigarrillos electrónicos. Sin embargo, aparentemente vapear es una alternativa beneficiosa cuando se usa junto con uno de los métodos para dejar de fumar mencionados anteriormente. Esto es especialmente verdadero para los fumadores de muchos años que han intentado dejar de fumar de manera reiterada, aunque sin éxito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0082__h3__L177">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0083__paragraph__L179">
+        <source>Choose an app you could use if you need help quitting a tobacco product or share it with a friend who may need help.</source>
+        <target>Elige una aplicación que puedas utilizar si necesitas ayuda para dejar el tabaco o compártela con un amigo que pueda necesitar ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0084__h3__L185">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0085__paragraph__L187">
+        <source>Your friend has just offered you an e-cigarette. You do not want to offend your friend by refusing, but you definitely do not want to vape. Write a script between you and your friend that includes at least three health reasons why you would not want to vape. Include in your script I messages and refusal skills to reinforce your use of the word no.</source>
+        <target>Tu amigo te acaba de ofrecer un cigarrillo electrónico. No quieres ofender a tu amigo al rechazarlo, pero definitivamente no quieres vapear. Escribe un guión entre tú y tu amigo que incluya al menos tres razones de salud por las que no quieres vapear. Incluye en tu guión las habilidades de rechazo y mensajes en primera persona para reforzar el uso de la palabra *no*.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0086__paragraph__L189">
+        <source>Practicing ahead of time what you will say in a situation like this will make it easier for you if the situation actually happens.</source>
+        <target>Practicar con antelación lo que dirías en una situación como esta te facilitará las cosas si la situación llega a ocurrir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0087__h3__L195">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0088__paragraph__L197">
+        <source>This lesson focused on interpersonal communication. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la comunicación interpersonal. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0089__paragraph__L201">
+        <source>Determine which resources for quitting tobacco are available within your school and in your community and how you can access them. Find information on nicotine replacement therapy, individual counseling, group counseling, or telehealth counseling. List the organizations&apos; names and include their corresponding phone numbers and web addresses so they will be easy to contact.</source>
+        <target>Determina qué recursos para dejar de fumar están disponibles en tu escuela y en tu comunidad y cómo puedes acceder a ellos. Busca información sobre terapia de reemplazo de nicotina, asesoramiento terapéutico individual, grupal o de telemedicina. Haz un listado con los nombres de las organizaciones e incluye sus números de teléfono y direcciones web correspondientes para que sea fácil contactarlos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0090__paragraph__L205">
+        <source>Using the quitting tobacco apps located in the lesson, make a decision on which app you would use if you needed to quit vaping. Use the decision-making steps to choose the one that would work best for you.</source>
+        <target>Usando las aplicaciones para dejar de fumar que se mencionan en la lección, decide qué aplicación usarías si necesitaras dejar de vapear. Usa los pasos de toma de decisiones para elegir la que funcione mejor para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0091__h2__L211">
+        <source>Lesson Review: Avoiding and Quitting Tobacco Product Use</source>
+        <target>Revisión de la lección: Evitar y dejar de consumir productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0092__h3__L213">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0093__list-item__L215">
+        <source>Three ways to stay tobacco-free include avoiding situations where tobacco products may be used, having a well-practiced reason for saying &quot;no&quot; when someone pressures you, and hanging out with friends who don&apos;t use tobacco products.</source>
+        <target>Tres formas de mantenerse libres de tabaco incluyen evitar las situaciones en las que se consuman productos de tabaco, tener una razón bien ensayada para decir “no” cuando alguien te presiona para hacerlo y juntarte con amigos que no consuman productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0094__list-item__L216">
+        <source>People with nicotine addiction may become irritable or anxious, have trouble sleeping or concentrating, and require more tobacco to get the same feeling they did when they began using.</source>
+        <target>Las personas adictas a la nicotina pueden volverse irritables o ansiosas, tener problemas para dormir o concentrarse y necesitar más tabaco para tener la misma sensación que tenían cuando comenzaron a consumir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0095__list-item__L217">
+        <source>Teens vape due to curiosity, friends or family members who vape, the availability of flavors, and the appeal of doing vaping tricks.</source>
+        <target>Los adolescentes vapean por curiosidad, amigos o miembros de la familia que vapean, la disponibilidad de sabores y por el atractivo de hacer trucos de vapeo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0096__list-item__L218">
+        <source>Some benefits of being tobacco-free are having more money, healthier-looking skin and nails, cleaner teeth, fresher breath, and more energy.</source>
+        <target>Algunos beneficios de no consumir tabaco son tener más dinero, piel y uñas más saludables, dientes más limpios, aliento más fresco y más energía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0097__list-item__L219">
+        <source>Methods for quitting tobacco products include starting with a plan to quit, using specifically designed phone apps for motivational reminders, seeking nicotine replacement therapy, and getting counseling.</source>
+        <target>Los métodos para dejar los productos de tabaco incluyen iniciar un plan para dejar de fumar, usar aplicaciones de teléfono diseñadas específicamente para tener recordatorios motivacionales, buscar terapia de reemplazo de nicotina y obtener acompañamiento terapéutico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0098__h3__L221">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0099__list-item__L223">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_, or adrenaline, is a hormone released when a person inhales nicotine that causes blood pressure and heart rate to increase.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ o adrenalina es una hormona que se libera cuando una persona inhala nicotina y provoca un aumento de la presión arterial y de la frecuencia cardíaca.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0100__list-item__L224">
+        <source>A common sign of nicotine addiction is requiring more \_\_\_\_\_\_\_\_\_\_\_\_\_\_ to get the same feeling you did when you began using.</source>
+        <target>Una señal común de la adicción a la nicotina es necesitar más \_\_\_\_\_\_\_\_\_\_\_\_\__ para obtener la misma sensación que se obtenía cuando se empezó a consumir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0101__list-item__L225">
+        <source>A benefit of quitting tobacco products is that your \_\_\_\_\_\_\_\_\_\_\_\_\_\_ rate drops within 20 minutes of quitting and your \_\_\_\_\_\_\_\_\_\_\_\_\_\_ function begins to improve within 3 months.</source>
+        <target>Un beneficio de dejar los productos de tabaco es que tu frecuencia \_\_\_\_\_\_\_\_\_\_\_\_\__ disminuye dentro de los 20 minutos de haber dejado de fumar y tu función \_\_\_\_\_\_\_\_\_\_\_\_\__ comienza a mejorar dentro de los 3 meses.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0102__list-item__L226">
+        <source>One of the most common ways to quit smoking is using a \_\_\_\_\_\_\_\_\_\_\_\_\_\_ therapy.</source>
+        <target>Una de las formas más comunes de dejar de fumar es utilizando una terapia de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0103__list-item__L227">
+        <source>Many of the apps used for quitting have people track potential \_\_\_\_\_\_\_\_\_\_\_\_\_\_ that cause them to want to use tobacco products.</source>
+        <target>Muchas de las aplicaciones que se usan para dejar de fumar hacen que las personas realicen un seguimiento de potenciales \_\_\_\_\_\_\_\_\_\_\_\_\__ que hacen que deseen consumir productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0104__h3__L229">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0105__paragraph__L231">
+        <source>Quitting tobacco products, particularly smoking, improves your mental health, not just your physical health. Research the mental health benefits of quitting smoking. Write a paragraph explaining why the mental benefits are just as important as the physical benefits.</source>
+        <target>Dejar de consumir productos de tabaco, en especial dejar de fumar, mejora la salud mental, no solo la salud física. Investiga los beneficios de dejar de fumar sobre la salud mental. Escribe un párrafo explicando por qué los beneficios mentales son tan importantes como los beneficios físicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0106__h3__L233">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-3__0107__paragraph__L235">
+        <source>If you have a friend or family member who smokes or chews or vapes, suggest to them one of the quitting apps or text messaging programs from this lesson. Have them use it for a few days or hopefully longer and have them review it for you. What were the pros and cons of the app or text messaging service? Write that information down and share it with the class.</source>
+        <target>Si tienes un amigo o miembro de la familia que fuma, masca tabaco o vapea, sugiérele una de las aplicaciones o programas de mensajes de texto para dejar de fumar que aparecen en esta lección. Pídele que la use durante unos días o más, de ser posible, y que haga una reseña de la herramienta. ¿Cuáles son las ventajas y desventajas de la aplicación o del servicio de mensajes de texto? Escribe esa información y compártela con la clase.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-3.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

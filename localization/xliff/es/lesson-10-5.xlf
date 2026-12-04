@@ -1,0 +1,1591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-10-5.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-10-5__0001__h1__L7">
+        <source>LESSON 10.5: Relationships and Violence</source>
+        <target>LECCIÓN 10.5: Relaciones y violencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0004__list-item__L15">
+        <source>abuse</source>
+        <target>abuso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0005__list-item__L16">
+        <source>coercion</source>
+        <target>coerción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0006__list-item__L17">
+        <source>domestic violence</source>
+        <target>violencia doméstica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0007__list-item__L18">
+        <source>elder abuse</source>
+        <target>abuso de ancianos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0008__list-item__L19">
+        <source>human trafficking</source>
+        <target>trata de personas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0009__list-item__L20">
+        <source>neglect</source>
+        <target>negligencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0010__list-item__L21">
+        <source>personal boundaries</source>
+        <target>límites personales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0011__list-item__L22">
+        <source>sex trafficking</source>
+        <target>tráfico sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0012__list-item__L23">
+        <source>sexual assault</source>
+        <target>agresión sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0013__list-item__L24">
+        <source>sexual coercion</source>
+        <target>coerción sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0014__list-item__L25">
+        <source>sibling abuse</source>
+        <target>abuso fraternal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0015__h3__L27">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0016__paragraph__L29">
+        <source>Humans are social creatures. We benefit from being in healthy relationships with others. Healthy relationships are free from coercion, violence, and intimidation. If relationships are unhealthy, they can become violent. Understanding the ways in which relationships can be violent can help you make smarter choices and stay safe.</source>
+        <target>Los seres humanos somos seres sociales. Nos beneficiamos de mantener relaciones saludables con los demás. Las relaciones saludables son relaciones sin coerción, violencia ni intimidación. Si las relaciones son tóxicas, pueden volverse violentas. Entender los modos en los que las relaciones pueden ser violentas puede ayudarte a tomar decisiones más inteligentes y a mantenerte a salvo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0017__h3__L31">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0018__list-item__L33">
+        <source>Compare and contrast abuse and neglect.</source>
+        <target>Comparar y contrastar el abuso y la negligencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0019__list-item__L34">
+        <source>Identify signs and symptoms of child abuse.</source>
+        <target>Identificar las señales y los síntomas del abuso infantil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0020__list-item__L35">
+        <source>Explain how domestic violence usually begins and identify the consequences of domestic violence for the victim.</source>
+        <target>Explicar cómo suele comenzar la violencia doméstica e identificar las consecuencias de la violencia doméstica para la víctima.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0021__list-item__L36">
+        <source>Provide examples of how coercion and sexual coercion may be used in a relationship.</source>
+        <target>Dar ejemplos de cómo puede utilizarse la coerción y la coerción sexual en una relación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0022__list-item__L37">
+        <source>Explain how to recognize and protect yourself from human trafficking.</source>
+        <target>Explicar cómo reconocer y protegerte de la trata de personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0023__h3__L39">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0024__paragraph__L41">
+        <source>Breaking the Cycle of Abuse (Relationship Skills)</source>
+        <target>Romper el ciclo del abuso (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0025__h3__L43">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0026__paragraph__L45">
+        <source>How often does the media you use portray violence in romantic relationships? Do you think these portrayals reflect what happens in real life? Why or why not?</source>
+        <target>¿Con qué frecuencia los medios que utilizas retratan la violencia en las relaciones amorosas? ¿Crees que estas descripciones reflejan lo que sucede en la vida real? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0027__h3__L47">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0028__paragraph__L49">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0029__h2__L53">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0030__paragraph__L57">
+        <source>**Sara** really liked dating Noah. They spent time at sporting events and liked going to see movies together in the summer. After a couple of months, Noah started to call Sara almost every hour of the day to see what she was doing. One day at a baseball game, Sara and another guy were talking about a popular movie. When Noah saw them, he came over and abruptly told Sara it was time to go. As soon as she said she didn&apos;t want to leave yet, Noah grabbed her by the arm and pulled her behind him as he walked away. When they were alone, Noah accused Sara of flirting and told her that if she talked to him or anyone else again, she&apos;d be sorry. Do you think Sara and Noah have a healthy relationship? Do you think these events should concern Sara? What would you advise Sara to do in this situation?</source>
+        <target>Sara estaba muy contenta de salir con Noah. Compartían momentos en eventos deportivos y les gustaba ir al cine juntos en el verano. Después de un par de meses, Noah comenzó a llamar a Sara casi a cada hora del día para ver qué estaba haciendo. Un día, en un partido de béisbol, Sara y otro chico estaban hablando de una película conocida. Cuando Noah los vio, se acercó y abruptamente le dijo a Sara que era hora de irse. Ni bien ella dijo que no quería irse todavía, Noah la agarró del brazo y se la llevó a la fuerza. Cuando se quedaron solos, Noah acusó a Sara de coquetear y le dijo que si hablaba de nuevo con ese muchacho o con cualquier otro, lo lamentaría. ¿Crees que Sara y Noah tienen una relación saludable? ¿Crees que estos hechos deberían preocupar a Sara? ¿Qué le aconsejarías a Sara que hiciera en esta situación?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0031__h2__L61">
+        <source>Understanding Abuse</source>
+        <target>Entender el abuso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0032__paragraph__L63">
+        <source>Healthy relationships are not abusive relationships, meaning you should not experience violence or be afraid that violence could happen to you by your partner. **Abuse** is the consistent and violent mistreatment of a person and can occur in all types of relationships. A parent who hits their child, a brother who locks his sister in her room, and someone who shoves their partner into the wall are all being abusive in their relationships.</source>
+        <target>Las relaciones saludables no son relaciones abusivas, lo que significa que no debes experimentar violencia ni tener miedo de que tu pareja sea violenta contigo. El **abuso** es el maltrato constante y violento de una persona y puede ocurrir en todo tipo de relaciones. Un padre que golpea a su hijo, un hermano que encierra a su hermana en su habitación, y alguien que empuja a su pareja contra la pared, todos están siendo abusivos en sus relaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0033__paragraph__L65">
+        <source>Being a form of violence, abuse can be physical, emotional, and sexual in nature. Abuse that occurs in relationships where people love and care for one another can be especially confusing and hard to understand. Oftentimes the abuser tries to blame the victim for the abuse. A spouse might say, &quot;I wouldn&apos;t have to treat you like this if you didn&apos;t dress the way you do,&quot; or a sibling might say, &quot;I&apos;m doing it for your own good.&quot; No matter what the relationship or the situation, abuse is never the victim&apos;s fault. The abuser is always the one responsible for the abuse.</source>
+        <target>El abuso es un tipo de violencia que puede ser de naturaleza física, emocional y sexual. El abuso que se produce en relaciones en las que las personas se quieren y se preocupan por el otro puede resultar especialmente confuso y difícil de entender. Con frecuencia el abusador trata de culpar a la víctima por el abuso. Un cónyuge podría decir: “No tendría que tratarte así si no te vistieras como lo haces”, o un hermano podría decir: “Lo estoy haciendo por tu propio bien”. No importa cuál sea la relación o la situación, el abuso nunca es culpa de la víctima. El abusador es siempre el responsable del abuso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0034__paragraph__L67">
+        <source>There are several reasons abuse may go unreported. Victims may be afraid to speak up or defend themselves because they don&apos;t want things to get worse; they don&apos;t have the financial ability to leave the relationship; or they are afraid of losing the relationship completely. These complexities and challenges can be difficult and frustrating for others to understand. That being said, abuse is never okay, and it should be reported to the police.</source>
+        <target>Hay varias razones por las que el abuso puede pasar inadvertido. Las víctimas pueden tener miedo de hablar o de defenderse porque no quieren empeorar las cosas, no tienen la capacidad económica para terminar la relación o temen perder la relación por completo. Estas complejidades y desafíos pueden ser difíciles y frustrantes de entender para los demás. Dicho esto, el abuso nunca está bien, y debe ser denunciado a la policía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0035__image-alt__L70">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0036__h2__L73">
+        <source>Child Abuse and Neglect</source>
+        <target>Abuso infantil y negligencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0037__paragraph__L75">
+        <source>A report of child abuse is made every 10 seconds in the United States. Child abuse is when a person causes injury, death, emotional harm, or risk of serious harm to a child. Child abuse can occur through a violent action or from **neglect**—a caretaker&apos;s failure to meet the basic physical, emotional, medical, or educational needs of a child. Child abuse and neglect cause multiple short- and long-term consequences for the victim (see figure 10.14).</source>
+        <target>Cada 10 segundos se efectúa una denuncia de abuso infantil en los Estados Unidos. El abuso infantil se produce cuando una persona causa lesiones, muerte, daño emocional o riesgo de daño grave a un niño. El abuso infantil puede ocurrir por medio de una acción violenta o por **negligencia**: la falta de atención por parte de un cuidador a las necesidades físicas, emocionales, médicas o educativas básicas de un niño. El abuso infantil y la negligencia provocan múltiples consecuencias a corto y largo plazo para la víctima (figura 10.14).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0038__image-alt__L79">
+        <source>An illustrated four-panel graphic showing the consequences of child abuse and neglect. Physical harm like broken bones, brain damage, burns, and bruises. Psychological harm like anxiety, depression, PTSD, eating disorders, anger, and emotional outbursts. Relationship harm like inability to trust others, be vulnerable, and make meaningful connections. Links to smoking, alcohol, and drug abuse, criminal activity, and difficulty in school.</source>
+        <target>Un gráfico ilustrado de cuatro paneles que muestra las consecuencias del abuso y la negligencia infantil. Daño físico, como fracturas, daño cerebral, quemaduras y moretones Daño psicológico, como ansiedad, depresión, TEPT, trastornos alimentarios, enojo y arrebatos emocionales Daño para las relaciones, como imposibilidad de confiar en otros, ser vulnerable y establecer conexiones significativas Vínculos con el tabaquismo, el abuso de alcohol y drogas, las actividades delictivas y dificultades en la escuela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0039__figure-caption__L81">
+        <source>Figure 10.14 Consequences of child abuse and neglect.</source>
+        <target>Figura 10.14 Consecuencias del abuso infantil y la negligencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0040__h3__L87">
+        <source>Uncomfortable Truths of Child Abuse</source>
+        <target>Verdades incómodas sobre el abuso infantil</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0041__list-item__L89">
+        <source>In the United States, about 1 in 7 children experience child abuse or neglect in a given year. (Source: Centers for Disease Control and Prevention)</source>
+        <target>En los Estados Unidos, alrededor de 1 de cada 7 niños sufre abuso infantil o negligencia en un año determinado. (Fuente: Centros para el Control y la Prevención de Enfermedades)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0042__list-item__L90">
+        <source>Neglect is the most common form of child abuse, followed by physical abuse, sexual abuse, and emotional abuse. (Source: Childhelp USA)</source>
+        <target>La negligencia es la forma más común de abuso infantil, seguida de abuso físico, abuso sexual y abuso emocional. (Fuente: Childhelp USA)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0043__list-item__L91">
+        <source>An estimated 5 children die every day in the United States as a result of child abuse. (Source: Childhelp USA)</source>
+        <target>Se estima que 5 niños mueren todos los días en los Estados Unidos como resultado de abuso infantil. (Fuente: Childhelp USA)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0044__list-item__L92">
+        <source>It&apos;s estimated that 1 in 3 girls and 1 in 5 boys will be sexually abused before they reach age 18. (Source: Childhelp USA)</source>
+        <target>Se estima que 1 de cada 3 niñas y 1 de cada 5 niños sufrirán abuso sexual antes de los 18 años. (Fuente: Childhelp USA)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0045__list-item__L93">
+        <source>A vast majority—91 percent—of child sexual abuse is committed by someone the child or child&apos;s family knows. (Source: National Sexual Violence Resource Center)</source>
+        <target>Una amplia mayoría —91 por ciento— del abuso sexual infantil es cometido por alguien a quien el niño o su familia conocen. (Fuente: Centro Nacional de Recursos sobre la Violencia Sexual)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0046__list-item__L94">
+        <source>Family members comprise 34 percent of perpetrators of child sexual abuse. (Source: Childhelp USA)</source>
+        <target>Los miembros de la familia representan el 34 por ciento de los perpetradores de abuso sexual infantil. (Fuente: Childhelp USA)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0047__list-item__L95">
+        <source>Acquaintances like neighbors, babysitters, coaches, teachers, or clergy members comprise 59 percent of perpetrators. (Source: Childhelp USA)</source>
+        <target>Los conocidos como vecinos, cuidadores, entrenadores, maestros o miembros del clero representan el 59 por ciento de los perpetradores. (Fuente: Childhelp USA)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0048__list-item__L96">
+        <source>Only 10 percent of perpetrators are strangers to the child. (Source: National Sexual Violence Resource Center)</source>
+        <target>Solo el 10 por ciento de los perpetradores son extraños para el niño. (Fuente: Centro Nacional de Recursos sobre la Violencia Sexual)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0049__h3__L100">
+        <source>Risk Factors for Child Abuse and Neglect</source>
+        <target>Factores de riesgo para el abuso infantil y la negligencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0050__paragraph__L102">
+        <source>Child abuse and neglect are forms of violent behavior, so naturally, they share many of the same risk factors as other forms of violence. Stress, substance abuse, and poverty are just a few examples of such risk factors. In addition, child abuse and neglect are associated with teen pregnancy, marriage difficulties, and lack of parenting knowledge (e.g., difficulties with a child, such as disobedience, frequent crying, or challenging medical conditions).</source>
+        <target>El abuso infantil y la negligencia son formas de conductas violentas de manera que desde luego comparten muchos de los mismos factores de riesgo con otras formas de violencia. El estrés, el abuso de sustancias y la pobreza son solo algunos ejemplos de tales factores de riesgo. Además, el abuso infantil y la negligencia se asocian con el embarazo adolescente, las dificultades matrimoniales y la falta de conocimiento sobre la crianza de los hijos (ej. dificultades con un niño, como desobediencia, llanto frecuente o problemas de salud difíciles).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0051__h3__L104">
+        <source>Recognizing and Reporting Child Abuse and Neglect</source>
+        <target>Reconocer y denunciar el abuso infantil y la negligencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0052__paragraph__L106">
+        <source>A person who suspects that a child is the victim of abuse or neglect should report it to authorities. See table 10.1 for signs and symptoms of child abuse. States often maintain specific hotlines for reporting the abuse of a child, and a national hotline is available at 800-4-a-Child (800-422-4453). The Childhelp website (www.childhelp.org) also maintains a searchable database of local child protective services numbers.</source>
+        <target>Una persona que sospecha que un niño es víctima de abuso o negligencia debe denunciarlo a las autoridades. Consulta la tabla 10.1 para ver las señales y síntomas de abuso infantil. Los estados con frecuencia tienen líneas telefónicas específicas para denunciar el abuso infantil y existe una línea nacional directa disponible en el 800-4-a-Child (800-422-4453). El sitio web de Childhelp (www.childhelp.org) también mantiene una base de datos que permite buscar los números de los servicios locales de protección de la infancia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0053__paragraph__L108">
+        <source>People in certain professions are considered mandatory reporters. A mandatory reporter is a person who, because of their profession, is legally required to report any suspicion of child abuse or neglect to the relevant authorities. Laws about mandatory reporting vary by state. Professions typically included in these laws are social workers, teachers, health care workers, childcare providers, law enforcement, mental health professionals, and other educators and medical professionals. In some states, all citizens are required to report suspected cases of child abuse.</source>
+        <target>Las personas de ciertas profesiones son consideradas denunciantes obligatorios. Un denunciante obligatorio es una persona que, debido a su profesión, está legalmente obligada a denunciar cualquier sospecha de abuso infantil o negligencia a las autoridades competentes. Las leyes sobre la obligatoriedad de denunciar varían según el estado. Las profesiones habitualmente incluidas en estas leyes son los trabajadores sociales, los maestros, los trabajadores de la salud, los cuidadores de niños, los agentes de la ley, los profesionales de salud mental y otros educadores y profesionales médicos. En algunos estados, todos los ciudadanos están obligados a denunciar los casos de sospecha de abuso infantil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0054__figure-caption__L110">
+        <source>Table 10.1 Signs and Symptoms of Child Abuse</source>
+        <target>Tabla 10.1 Señales y síntomas del abuso infantil</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0055__table-cell__L112">
+        <source>Type of abuse</source>
+        <target>Tipo de abuso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0056__table-cell__L112">
+        <source>Examples of abuse</source>
+        <target>Ejemplos de abuso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0057__table-cell__L112">
+        <source>Signs of abuse</source>
+        <target>Señales de abuso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0058__table-cell__L114">
+        <source>**Physical abuse**</source>
+        <target>**Abuso físico**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0059__table-cell__L114">
+        <source>Burns the child; hits, kicks, or bites the child; holds the child under water; shakes or throws the child; throws objects at the child; ties up the child</source>
+        <target>Quema al niño; golpea, patea o muerde al niño; sujeta al niño bajo el agua; sacude o tira al niño; lanza objetos al niño; ata al niño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0060__table-cell__L114">
+        <source>Bruising; severe injuries (e.g., broken bones); several injuries spread over the body; injuries over a period of time</source>
+        <target>Moretones; lesiones graves (ej. fracturas de huesos); varias lesiones en todo el cuerpo; lesiones durante un período de tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0061__table-cell__L115">
+        <source>**Emotional abuse**</source>
+        <target>**Abuso emocional**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0062__table-cell__L115">
+        <source>Abuses others when the child is around; fails to show love and affection; ignores the child and doesn&apos;t give emotional support and guidance; shames, belittles, criticizes, or embarrasses the child; teases, threatens, bullies, or yells at the child</source>
+        <target>Abusa de otros cuando el niño está cerca; no demuestra amor ni afecto; ignora al niño y no le da apoyo emocional ni orientación; humilla, menosprecia, critica o avergüenza al niño; burla, amenaza, hostiga o grita al niño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0063__table-cell__L115">
+        <source>Withdrawn; anxiety; difficulty sleeping; difficulty concentrating; aggressive or inappropriate behavior</source>
+        <target>Retraído; ansiedad; dificultad para dormir; dificultad para concentrarse; conducta agresiva o inadecuada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0064__table-cell__L116">
+        <source>**Sexual abuse**</source>
+        <target>**Abuso sexual**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0065__table-cell__L116">
+        <source>Forces the child to take part in sexual images; has any sexual contact with the child, including kissing; talks to child in sexually inappropriate ways; sends the child sexually explicit emails, texts, or other messages; exposes (abuser&apos;s) genitals to the child; shows pornography to the child; tells dirty jokes or stories</source>
+        <target>Obliga a un niño a participar en imágenes sexuales; tiene cualquier tipo de contacto sexual con el niño, incluidos los besos; habla con el niño de maneras sexualmente inapropiadas; envía correos electrónicos, mensajes de texto u otros mensajes sexualmente explícitos; exhibe los genitales (del abusador) al niño; muestra pornografía al niño; cuenta chistes o historias obscenas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0066__table-cell__L116">
+        <source>Fear of being touched; pain when walking or sitting; torn clothing; bruising around genitals; sexual knowledge not typical for child&apos;s age; inappropriate touching</source>
+        <target>Temor a ser tocado; dolor al caminar o sentarse; ropa desgarrada; moretones alrededor de los genitales; conocimiento sexual no acorde con la edad del niño; tocamientos inapropiados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0067__table-cell__L117">
+        <source>**Neglect**</source>
+        <target>**Negligencia**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0068__table-cell__L117">
+        <source>Fails to provide clothing; fails to provide food; fails to provide heat in cold weather; forces the child to live in unclean or unsanitary conditions; does not provide needed medical care</source>
+        <target>No le proporciona ropa; no le proporciona alimentos; no le proporciona calor en climas fríos; obliga al niño a vivir en condiciones antihigiénicas o insalubres; no provee la atención médica necesaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0069__table-cell__L117">
+        <source>Missing school; poor hygiene; underweight; lack of development</source>
+        <target>Falta a la escuela; higiene deficiente; peso inferior al normal; falta de desarrollo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0070__h2__L119">
+        <source>Sibling Abuse</source>
+        <target>Abuso fraternal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0071__paragraph__L121">
+        <source>**Sibling abuse** is the mistreatment of one sibling by another. It is estimated that about 80 percent of people with siblings experience some degree of sibling abuse at some point in their childhood. Sibling abuse is most common between an older brother and a younger sibling, especially a sister, but it can occur in any sibling relationship. It is common for siblings to verbally fight on occasion, or to have a healthy rivalry, but aggressive or violent interactions should not occur. When injury occurs between siblings, it can be hard for parents to accept, and the victim can feel embarrassed or ashamed to come forward. In a healthy family environment, any act of violence is discussed and appropriate actions are taken to stop the behavior.</source>
+        <target>**Abuso fraternal** es el maltrato de un hermano hacia otro. Se estima que alrededor del 80 por ciento de las personas con hermanos experimentan algún grado de abuso fraternal en algún momento de su infancia. El abuso fraternal es más común entre un hermano mayor y uno menor, especialmente una hermana, pero puede ocurrir en cualquier relación entre hermanos. Es común para los hermanos pelearse verbalmente de vez en cuando, o tener una rivalidad saludable, pero las interacciones violentas o agresivas no deben ocurrir. Cuando se producen lesiones entre hermanos puede ser difícil de aceptar para los padres y la víctima puede sentirse avergonzada o abochornada de contarlo. En un entorno familiar saludable, cualquier acto de violencia se discute y se toman las medidas adecuadas para detener la conducta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0072__h2__L123">
+        <source>Elder Abuse and Neglect</source>
+        <target>Abuso de ancianos y negligencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0073__paragraph__L125">
+        <source>**Elder abuse** is the mistreatment of older adults that occurs in their home, in nursing homes, in hospitals, or in other settings. Caregivers and family members are the most likely people to commit elder abuse. As with child abuse, the abuse of older people can be physical, emotional, and sexual, and it can involve neglect. Older adults, particularly those in nursing homes, who are dependent on the care and kindness of others, are especially vulnerable to elder abuse.</source>
+        <target>**Abuso de ancianos** es el maltrato hacia adultos mayores que ocurre en sus hogares, en residencias de ancianos, en hospitales y en otros lugares. Es más probable que los cuidadores y los miembros de la familia sean las personas que cometan abuso de ancianos. Al igual que con el abuso infantil, el abuso a las personas mayores puede ser físico, emocional y sexual y puede implicar negligencia. Los adultos mayores, particularmente aquellos que se encuentran en residencias de ancianos, que dependen del cuidado y la amabilidad de los demás, son especialmente vulnerables al abuso de ancianos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0074__h2__L127">
+        <source>Domestic Violence</source>
+        <target>Violencia doméstica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0075__paragraph__L129">
+        <source>Violence between people in a romantic relationship, or between a married couple, is called **domestic violence**. In the United States, 20 people are victims of domestic violence every minute. Most often, this type of violence is used by one person in the relationship to try to control the other person. It can also occur between former partners and ex-spouses. Domestic violence among teenagers is called teen dating violence, or TDV. Nearly 1 in 11 female and 1 in 15 male high school students report having experienced TDV in the last year.</source>
+        <target>La violencia entre personas que están en una relación amorosa o entre una pareja casada, se denomina **violencia doméstica**. En los Estados Unidos, 20 personas son víctimas de violencia doméstica por minuto. La mayoría de las veces este tipo de violencia es utilizada por una persona de la relación para intentar controlar a la otra. También puede darse entre ex parejas y ex cónyuges. La violencia doméstica también se puede dar entre adolescentes que tienen una relación amorosa. Aproximadamente 1 de cada 11 mujeres y 1 de cada 15 varones estudiantes de preparatoria afirman haber sufrido violencia con sus parejas durante el último año.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0076__paragraph__L131">
+        <source>Domestic violence can begin at any point in a relationship. Most typically, it begins with verbal insults and controlling behavior. Examples of controlling behavior might include a partner monitoring what the other person is doing all the time (including stalking the other person), a partner who limits whom the other person can talk to or spend time with, or a partner who controls how the other person spends their own money. Over time, these behaviors become more common and can lead to violent confrontations. Assaults, batteries, rapes, and murders occur in domestic violence situations.</source>
+        <target>La violencia doméstica puede comenzar en cualquier momento de una relación. Lo más típico es que empiece con insultos verbales y conductas controladoras. Ejemplos de conductas controladoras pueden ser que un miembro de la pareja controle lo que hace la otra persona todo el tiempo (incluso que la acose), que limite con quién puede hablar o pasar tiempo, o que controle cómo gasta su propio dinero. Con el tiempo estos comportamientos se hacen más comunes y pueden llevar a confrontaciones violentas. En situaciones de violencia doméstica se producen agresiones, golpes, violaciones y asesinatos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0077__paragraph__L133">
+        <source>Domestic violence is never okay, and abuse has no place in a healthy romantic relationship. When someone is the victim of domestic violence, they should leave and seek help right away. Violence in a romantic relationship rarely happens just once, and the longer a person stays in a violent relationship, the harder it often becomes to break free of that relationship. Domestic violence leads to physical and emotional injuries. Anxiety and depression are common among abuse victims. Fear of coming forward, combined with a controlling partner, can also lead to social isolation and hopelessness.</source>
+        <target>La violencia doméstica nunca está bien, y el abuso no tiene cabida en una relación amorosa saludable. Cuando alguien es víctima de violencia doméstica debe salir y buscar ayuda de inmediato. La violencia en una relación amorosa rara vez ocurre solo una vez, y cuanto más tiempo permanece una persona en una relación violenta, más difícil suele ser salir de esa relación. La violencia doméstica deriva en lesiones físicas y emocionales. La ansiedad y la depresión son comunes entre las víctimas de abuso. El miedo a denunciar, combinado con una pareja controladora, también puede llevar al aislamiento social y a la desesperanza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0078__image-alt__L136">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0079__h2__L139">
+        <source>Sexual Assault</source>
+        <target>Agresión sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0080__paragraph__L141">
+        <source>**Sexual assault** is any forced or unwanted sexual contact. All genders and people of all ages can be the victims of sexual assault. It is most common for a sexual assault victim to know their offender, and teenagers are more likely than other age groups to be victims of a sexual assault. It is important to understand the truth about sexual assault in order to protect yourself and others. Table 10.2 features common myths about sexual assault.</source>
+        <target>**Agresión sexual** es todo contacto sexual forzado o no deseado. Todos los géneros y personas de todas las edades pueden ser víctimas de agresión sexual. Es más común que una víctima de agresión sexual conozca al agresor, y los adolescentes tienen más probabilidades que otros grupos etarios de ser víctimas de una agresión sexual. Es importante comprender la verdad sobre la agresión sexual para que te protejas a ti mismo y a los demás. La tabla 10.2 muestra mitos comunes sobre la agresión sexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0081__figure-caption__L143">
+        <source>Table 10.2 Common Myths and Facts About Sexual Assault</source>
+        <target>Tabla 10.2 Mitos comunes y realidades sobre la agresión sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0082__table-cell__L145">
+        <source>Myth</source>
+        <target>Mitos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0083__table-cell__L145">
+        <source>Fact</source>
+        <target>Realidades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0084__table-cell__L147">
+        <source>Sexual assault is often the result of miscommunication or a mistake.</source>
+        <target>La agresión sexual a menudo es el resultado de una falta de comunicación o un error.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0085__table-cell__L147">
+        <source>Sexual assault is any unwanted sexual contact. It is obtained without consent through the use of force, threat of force, intimidation, or coercion. Sexual assault is a crime, not a mistake or result of miscommunication.</source>
+        <target>La agresión sexual es todo contacto sexual no deseado. Se obtiene sin consentimiento mediante el uso de la fuerza, la amenaza de la fuerza, la intimidación o la coerción. La agresión sexual es un delito, no un error ni el resultado de una falta de comunicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0086__table-cell__L148">
+        <source>Victims cause the violence that has happened to them.</source>
+        <target>Las víctimas provocan la violencia que sufrieron.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0087__table-cell__L148">
+        <source>It doesn&apos;t matter what someone is wearing or how they are acting—no one asks to be raped or sexually assaulted. Rape and sexual assault are crimes of violence and control that stem from a person&apos;s determination to exercise power over another. Forcing someone to engage in nonconsensual sexual activity is sexual assault, regardless of the way that person dresses or acts.</source>
+        <target>No importa cómo alguien se vista o cómo actúe: nadie pide ser violado o agredido sexualmente. La violación y la agresión sexual son delitos de violencia y control que surgen de la determinación de una persona de ejercer poder sobre otra. Obligar a alguien a participar en una actividad sexual no consensuada es agresión sexual, independientemente de la forma en que esa persona se vista o actúe.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0088__table-cell__L149">
+        <source>There is no reason for a victim not to report being raped to law enforcement.</source>
+        <target>No hay motivo para que una víctima no denuncie la violación a la policía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0089__table-cell__L149">
+        <source>Rape is the least reported and convicted violent crime in the United States. There are many reasons related to fear, shame, pressure, and distrust that may keep a victim from reporting the crime to law enforcement.</source>
+        <target>La violación es el delito de violencia menos denunciado y condenado en los Estados Unidos. Hay muchos motivos relacionados con el miedo, la vergüenza, la presión y la desconfianza que pueden impedir que una víctima denuncie el delito a la policía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0090__table-cell__L150">
+        <source>If a person goes to someone&apos;s room or house, or if they go to a bar, they should know that sex is expected of them. They know what they are doing.</source>
+        <target>Si una persona va a la habitación o a la casa de alguien, o si van a un bar, debe saber que se espera que haya sexo. Sabe lo que está haciendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0091__table-cell__L150">
+        <source>This myth wrongfully places the responsibility of the offender&apos;s actions on the victim. Even if a person goes voluntarily to someone&apos;s residence or room and consents to engage in some sexual activity, it does not serve as a blanket consent for all sexual activity.</source>
+        <target>Este mito responsabiliza a la víctima de manera errónea por las acciones del agresor. Incluso si una persona va voluntariamente a la casa o a la habitación de alguien y da su consentimiento para participar en alguna actividad sexual, no sirve como un consentimiento general para toda actividad sexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0092__table-cell__L151">
+        <source>It&apos;s not sexual assault if it happens after drinking or taking drugs.</source>
+        <target>No es agresión sexual si ocurre después de haber consumido alcohol o drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0093__table-cell__L151">
+        <source>A person who is under the influence of alcohol or drugs cannot legally give consent. Having sex with someone who is legally unable to give consent is sexual assault.</source>
+        <target>Una persona que está bajo la influencia del alcohol o las drogas no puede legalmente dar su consentimiento. Tener relaciones sexuales con alguien que legalmente no puede dar su consentimiento es agresión sexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0094__table-cell__L152">
+        <source>It&apos;s only rape if the victim puts up a fight and resists.</source>
+        <target>Solo es violación si la víctima lucha y se resiste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0095__table-cell__L152">
+        <source>There are many reasons why a victim of sexual assault would not fight or resist their attacker. They may feel that fighting or resisting will make their attacker angry, resulting in more severe injury or death.</source>
+        <target>Existen muchas razones por las que una víctima de agresión sexual no lucharía ni se resistiría a su atacante. Puede pensar que luchar o resistirse hará que su atacante se enoje, lo que puede resultar en lesiones más graves o la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0096__h2__L154">
+        <source>Impacts of Sexual Assault</source>
+        <target>Impactos de la agresión sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0097__paragraph__L156">
+        <source>People who have been sexually assaulted may show a range of emotional and behavioral reactions that can have wide-reaching and long-lasting impacts. Teenage victims of sexual abuse may be more likely to abuse substances or engage in high-risk behaviors, including risky sexual behaviors (unprotected sex, multiple sexual partners). A teenager who seeks to avoid reminders of their abuse may withdraw socially. Self-harming and suicidal behaviors are also more common among adolescent victims.</source>
+        <target>Las personas que sufrieron agresión sexual pueden mostrar una variedad de reacciones emocionales y conductuales que pueden tener impactos duraderos y de gran alcance. Las víctimas adolescentes de abuso sexual pueden ser más propensas a abusar de sustancias o participar en conductas de alto riesgo, incluidas las conductas sexuales de riesgo (sexo sin protección, múltiples parejas sexuales). Un adolescente que busca evitar los recuerdos de su abuso puede aislarse socialmente. Las conductas de autolesión y suicidas también son más comunes entre las víctimas adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0098__paragraph__L158">
+        <source>Sexual assault is not part of a healthy relationship. Victims of sexual assault often experience emotional trauma, fear, guilt, self-blame, victim-blaming, and shame when they tell others about what happened. It can also be extremely difficult to report a sexual assault for these same reasons. The experience of having evidence collected and moving through the criminal justice system can result in additional emotional trauma as well. If you are the victim of a sexual assault it is critically important to report the assault as soon as possible so that evidence can be collected and you can be provided with the resources and support you need in order to recover. You can also reach out to the National Sexual Assault Hotline at https://www.rainn.org/.</source>
+        <target>La agresión sexual no forma parte de una relación saludable. Las víctimas de agresión sexual a menudo experimentan trauma emocional, miedo, culpa, autoinculpación, culpabilización de la víctima y vergüenza cuando les cuentan a los demás lo que sucedió. También puede ser extremadamente difícil denunciar una agresión sexual por las mismas razones. La experiencia de juntar pruebas y atravesar el sistema de justicia penal también puede causar un trauma emocional adicional. Si eres víctima de una agresión sexual, es sumamente importante que denuncies la agresión lo antes posible para que se puedan recoger las pruebas y te puedan brindar los recursos y el apoyo necesarios para recuperarte. También puedes comunicarte con la Línea Directa Nacional de Agresión Sexual en https://www.rainn.org/.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0099__h2__L160">
+        <source>Coercive Relationships</source>
+        <target>Relaciones coercitivas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0100__paragraph__L162">
+        <source>Relationships can also be abusive when they involve **coercion**—the act or process of persuading someone to do something they don&apos;t want to do. It can exist in any type of relationship, including friendships and family relationships. Coercion is not healthy and can result in risky behaviors, violence, and abuse.</source>
+        <target>Las relaciones también pueden ser abusivas cuando implican **coerción**: el acto o proceso de persuadir a alguien para que haga algo que no quiere hacer. Puede existir en cualquier tipo de relación, incluso en las amistades y en las relaciones familiares. La coerción no es saludable y puede derivar en conductas de riesgo, violencia y abuso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0101__paragraph__L164">
+        <source>In romantic relationships, or in dating situations, **sexual coercion** may occur. This is when someone uses pressure, alcohol, drugs, or coercion to have sexual contact with the other person against their will. You have control over your body and your choices in a relationship, and a person who loves and respects you should never use sexual coercion.</source>
+        <target>En las relaciones amorosas, o en situaciones de noviazgo o citas, puede ocurrir la **coerción sexual**. Esto es cuando alguien utiliza presión, alcohol, drogas o la coerción para tener contacto sexual con la otra persona contra su voluntad. Tú tienes el control sobre tu cuerpo y tus elecciones en una relación, y una persona que te quiere y te respeta nunca debe usar la coerción sexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0102__paragraph__L168">
+        <source>The following are some example tactics of coercion:</source>
+        <target>Los siguientes son algunos ejemplos de tácticas de coerción:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0103__list-item__L170">
+        <source>The person tries to make you feel like you owe them something.</source>
+        <target>La persona intenta hacerte sentir como si le debieras algo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0104__list-item__L171">
+        <source>The person uses extreme compliments to get you to agree to do something.</source>
+        <target>La persona usa halagos extremos para que accedas a hacer algo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0105__list-item__L172">
+        <source>The person uses the fact that you are in a relationship to get you to do something to prove you love them.</source>
+        <target>La persona usa el hecho de que estás en una relación para hacer que hagas algo para demostrar que la quieres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0106__list-item__L173">
+        <source>The person pressures you after you say &quot;no.&quot;</source>
+        <target>La persona te presiona después de que tú dijiste “no”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0107__h2__L177">
+        <source>Human and Sex Trafficking</source>
+        <target>Trata de personas y tráfico sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0108__paragraph__L179">
+        <source>Perpetrators of human trafficking and sex trafficking use coercion. **Human trafficking** happens when people are forced to perform a service or job against their will or in exchange for a basic human right like food or water. When the victim is required to perform sexual acts, it is called **sex trafficking**. It is estimated that about 80 percent of human trafficking cases involve sex trafficking.</source>
+        <target>Los perpetradores de la trata de personas y el tráfico sexual utilizan la coerción. La **trata de personas** se produce cuando las personas son obligadas a realizar un servicio o trabajo contra su voluntad o a cambio de un derecho humano básico, como el agua o los alimentos. Cuando se le exige a la víctima que realice actos sexuales, se denomina **tráfico sexual**. Se estima que alrededor del 80% de los casos de trata de personas involucran tráfico sexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0109__paragraph__L181">
+        <source>Human trafficking and sex trafficking are inhumane. Victims are taken or coerced from their lives and placed in exceptionally painful situations where they are separated from family members, confined to small spaces, and regularly abused and mistreated. Human trafficking and sex trafficking are global issues and are major crimes that should be reported first to a parent or other trusted adult, and then to local authorities. The National Human Trafficking Hotline at 1-888-373-7888 can be used to report human trafficking or suspected human trafficking.</source>
+        <target>La trata de personas y el tráfico sexual son inhumanos. Las víctimas son arrancadas o coaccionadas a abandonar sus vidas y colocadas en situaciones extremadamente dolorosas en las que son separadas de su familia, confinadas a espacios reducidos y sometidas regularmente a abusos y maltratos. La trata de personas y el tráfico sexual son problemas globales y son delitos graves que deben denunciarse, primero a un padre o a otro adulto de confianza y luego a las autoridades locales. Se puede usar la Línea Directa Nacional sobre Trata de Personas en el 1-888-373-7888 para denunciar trata de personas o una sospecha de trata de personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0110__h3__L183">
+        <source>Victims of Sex Trafficking</source>
+        <target>Víctimas de tráfico sexual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0111__paragraph__L187">
+        <source>Young children and young teenagers are especially vulnerable to sex trafficking predators. The average age of a sex trafficking victim is 12, and any gender can be victimized. Predators will use coercion to make a young person feel desired, wanted, appreciated, and loved. Older individuals may use online chat rooms and apps to deceive others into thinking they are innocent, younger peers, who just want to meet up for fun. They may also use flattery and seduction and establish a dating relationship with a younger victim before forcing them into the sex trafficking world. Predators may pose as modeling agents, photographers, or others who promise to help you improve your image or help you become a successful model or online influencer. Be cautious of such promises and always talk to an adult before engaging with others in this way.</source>
+        <target>Los niños y niñas pequeños y los jóvenes adolescentes son especialmente vulnerables a los depredadores de tráfico sexual. La edad promedio de las víctimas de tráfico sexual es 12 años, y los jóvenes de cualquier género pueden convertirse en víctimas. Los depredadores utilizan la coerción para hacer que una persona joven se sienta deseada, querida, apreciada y amada. Individuos de más edad pueden usar salas de chats en línea y aplicaciones para engañar a otros y hacerles creer que son inocentes pares de su edad, que sólo quieren reunirse para divertirse. También pueden utilizar el halago y la seducción y establecer una relación romántica con una víctima más joven antes de forzarla a entrar en el mundo del tráfico sexual. Los depredadores pueden hacerse pasar por agentes de modelos, fotógrafos u otras personas que prometen ayudarte a mejorar tu imagen o ayudarte a convertirte en una modelo exitosa o en un influencer. Ten cuidado con tales promesas y siempre habla con un adulto antes de relacionarte de esta manera con otras personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0112__image-alt__L190">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0113__h3__L195">
+        <source>Protect Yourself From Human Trafficking</source>
+        <target>Protégete de la trata de personas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0114__paragraph__L197">
+        <source>Protecting yourself and others from human trafficking involves paying close attention to your personal safety. Avoid walking alone or going to public places alone. Do not give out personal information online or talk to strangers. Always take an adult or a group of at least three friends with you if you are meeting up with someone you met online. If the person really is someone worth being friends with, they will respect that you are protecting your safety. Finally, no older person should pursue a romantic relationship or friendship with you and tell you not to tell anyone about it. This is a very dangerous sign that the relationship is not healthy and may be coercive. If this occurs, always talk to a trusted adult about the situation. Figure 10.15 provides a list of potential signs that someone may be a victim of human trafficking.</source>
+        <target>Protegerse a uno mismo y a los demás de la trata de personas implica prestar mucha atención a la seguridad personal. Evita caminar solo o ir solo a espacios públicos. No des información personal en línea ni hables con extraños. Siempre lleva a un adulto o a un grupo de al menos tres amigos contigo si te vas a encontrar con alguien que conociste en Internet. Si la persona es realmente alguien de quien vale la pena ser amigo, respetará que estés protegiendo tu seguridad. Por último, ninguna persona mayor debería buscar tener una relación amorosa ni de amistad contigo y decirte que no se lo cuentes a nadie. Esta es una señal muy peligrosa de que la relación no es sana y puede ser coercitiva. Si esto ocurre, siempre habla con un adulto de confianza sobre la situación. La figura 10.15 muestra una lista de posibles señales de que alguien puede ser víctima de la trata de personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0115__h3__L201">
+        <source>Grooming</source>
+        <target>Grooming</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0116__paragraph__L203">
+        <source>Grooming is when someone tries to trick you into trusting them so that they can take advantage of you. They might give you gifts, say nice things, and pretend to be a friend or protector. Grooming can go on for years and can be accompanied by increasing levels of inappropriate behaviors, isolation, or violence.</source>
+        <target>Grooming es cuando alguien trata de ganarse tu confianza para poder aprovecharse de ti. Pueden darte regalos, decirte cosas lindas y hacerse pasar por amigos o protectores. El grooming puede durar años e ir acompañado de niveles cada vez más altos de conductas inapropiadas, aislamiento o violencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0117__image-alt__L209">
+        <source>A list-style graphic titled Signs of Human Trafficking. The signs listed are: appearing underweight; showing signs of physical injuries and abuse; avoiding eye contact; missing school; lying or not answering questions; spending time with older individuals; appearing to be in poor physical or mental health; being anxious or depressed.</source>
+        <target>Un gráfico en formato de lista titulado Señales de trata de personas. Las señales enumeradas son: parece tener bajo peso; muestra señales de lesiones y abuso físico; evita el contacto visual; falta a la escuela; miente o no responde preguntas; pasa tiempo con personas mayores; parece estar en mal estado de salud física o mental; esta ansioso o deprimido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0118__figure-caption__L211">
+        <source>Figure 10.15 Someone who is a victim of human trafficking may show some of these signs.</source>
+        <target>Figura 10.15 Alguien que es víctima de la trata de personas puede mostrar algunas de estas señales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0119__h2__L215">
+        <source>Social and Emotional Consequences of Abuse</source>
+        <target>Consecuencias sociales y emocionales del abuso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0120__paragraph__L217">
+        <source>All forms of abuse can harm the health of the victim—especially their social and emotional well-being. Some of these consequences are common across all types of abuse. For example, victims of harassment, sexual abuse, sexual assault, and sex trafficking are all at a higher risk for anxiety and depression. Oftentimes a victim of abuse may not realize the impact of what has happened to them until sometime after the abuse or assault has stopped. The impact of abuse on someone&apos;s social and emotional well-being can be short- and long-term, lasting days, weeks, or even years. Sometimes future relationships, especially romantic relationships, can cause the victim to realize that they are carrying emotional trauma that they have not yet dealt with. Victims of all sorts of abuse are more likely to engage in high-risk behaviors like drinking, taking drugs, or engaging in illegal or dangerous activities.</source>
+        <target>Todas las formas de abuso pueden dañar la salud de la víctima: especialmente su bienestar social y emocional. Algunas de estas consecuencias son comunes a todos los tipos de abuso. Por ejemplo, las víctimas de acoso, abuso sexual, agresión sexual y tráfico sexual corren un mayor riesgo de tener ansiedad y depresión. A menudo, una víctima de abuso puede no darse cuenta del impacto de lo que le sucedió hasta algún tiempo después de que el abuso o la agresión hayan terminado. El impacto del abuso en el bienestar social y emocional de una persona puede ser a corto y a largo plazo, durando días, semanas o incluso años. A veces, las relaciones futuras, especialmente las relaciones amorosas, pueden hacer que la víctima se dé cuenta de que está atravesando un trauma emocional que aún no ha tratado. Las víctimas de todo tipo de abuso tienen más probabilidades de participar en conductas de alto riesgo como consumir alcohol o drogas o participar en actividades ilegales o peligrosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0121__h2__L219">
+        <source>Breaking the Cycle of Abuse</source>
+        <target>Romper el ciclo de abuso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0122__paragraph__L221">
+        <source>In all cases of abuse, the most important first steps are getting the victim necessary medical help for their injuries and reporting the abuse. Keep in mind that abuse is not a one-time situation—it will repeat. Even when it appears that the abuse has stopped, chances are the change is only temporary.</source>
+        <target>En todos los casos de abuso, los primeros pasos más importantes son conseguir la ayuda médica necesaria para las lesiones de la víctima y denunciar el abuso. Ten en cuenta que el abuso no es una situación aislada: se va a repetir. Aún cuando parezca que el abuso se ha detenido, lo más probable es que el cambio sea sólo temporario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0123__paragraph__L223">
+        <source>For abuse to stop, it is important to do the following:</source>
+        <target>Para que el abuso pare, es importante hacer lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0124__list-item__L225">
+        <source>Acknowledge the abuse. Don&apos;t make excuses for others or for the abuser.</source>
+        <target>Reconocer el abuso. No inventes excusas ante los demás ni ante el abusador.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0125__list-item__L226">
+        <source>Avoid trying to be the hero. Abusive situations need professional help. Victims need support and resources, and abusers need professional help if they are to stop their behavior.</source>
+        <target>Evitar tratar de hacerse el héroe. Las situaciones abusivas requieren de ayuda profesional. Las víctimas necesitan apoyo y recursos, y los abusadores necesitan ayuda profesional si quieren poner fin a su comportamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0126__list-item__L227">
+        <source>Be brave and help an abuse victim leave the situation. Help the victim by identifying crisis shelters and providing them with contact information.</source>
+        <target>Ser valiente y ayudar a una víctima de abuso a salir de la situación. Ayuda a la víctima identificando los refugios para crisis y dándole información de contacto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0127__h2__L229">
+        <source>Setting Personal Boundaries</source>
+        <target>Establecer límites personales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0128__paragraph__L231">
+        <source>**Personal boundaries** are the limits we set with other people (see figure 10.16). Personal boundaries can vary from person to person and be intellectual, emotional, physical, social, or spiritual. Establishing personal boundaries will help you know when a situation isn&apos;t good for you or is potentially dangerous or abusive. Personal boundaries are like other types of boundaries in that they help you know which lines you should not cross or should not let others cross. Honoring your boundaries will help keep you safe and can help prevent sexual coercion and sexual assault. Not everyone will share the same boundaries. Respecting other people&apos;s boundaries shows respect for others and helps build trust. Respecting the boundaries of others is essential for maintaining healthy relationships and connections. The ability to know and honor your boundaries and the boundaries of others generally comes from valuing and respecting yourself.</source>
+        <target>Los **límites personales** son los límites que establecemos con otras personas (figura 10.16). Los límites personales pueden variar de una persona a otra y pueden ser intelectuales, emocionales, físicos, sociales o espirituales. Establecer límites personales te ayudará a saber cuándo una situación no es buena para ti o es potencialmente peligrosa o abusiva. Los límites personales son como otros tipos de límites en el sentido de que te ayudan a saber qué líneas no debes cruzar o no debes dejar que otros crucen. Respetar tus límites te ayudará a mantenerte seguro y puede ayudarte a prevenir la coerción sexual y la agresión sexual. No todos comparten los mismos límites. Respetar los límites de las otras personas muestra respeto por los demás y ayuda a construir confianza. Respetar los límites de los demás es esencial para mantener relaciones y conexiones saludables. La capacidad de conocer y respetar tus límites y los límites de los demás generalmente proviene de valorarte y respetarte a ti mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0129__h3__L235">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0130__paragraph__L237">
+        <source>Other people, especially romantic partners, need to know what your personal boundaries are. Being open and honest with what is and is not acceptable to you will help your partner to understand and respect your wishes.</source>
+        <target>Otras personas, especialmente tu pareja, necesitan saber cuáles son tus límites personales. Ser abierto y honesto con lo que es y no es aceptable para ti ayudará a tu pareja a entender y respetar tus deseos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0131__table-cell__L242">
+        <source>Type</source>
+        <target>Tipo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0132__table-cell__L242">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0133__table-cell__L244">
+        <source>**Intellectual Boundaries**</source>
+        <target>**Límites intelectuales**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0134__table-cell__L244">
+        <source>You are entitled to your own thoughts and opinions. Others should not silence your perspective or disrespect your thoughts.</source>
+        <target>Tienes derecho a tener tus propias ideas y opiniones. Los demás no deben hacer callar tus puntos de vista ni ofender tus pensamientos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0135__table-cell__L245">
+        <source>**Emotional Boundaries**</source>
+        <target>**Límites emocionales**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0136__table-cell__L245">
+        <source>You are entitled to your own feelings. Others should not tell you how you should feel or dismiss how you feel.</source>
+        <target>Tienes derecho a tener tus propios sentimientos. Los demás no deben decirte cómo debes sentirte ni desestimar cómo te sientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0137__table-cell__L246">
+        <source>**Physical Boundaries**</source>
+        <target>**Límites físicos**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0138__table-cell__L246">
+        <source>You are entitled to your own space. Others should never touch you without permission or try to coerce you into sexual acts.</source>
+        <target>Tienes derecho a tener tu propio espacio. Nadie debe tocarte sin tu permiso o intentar obligarte a realizar actos sexuales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0139__table-cell__L247">
+        <source>**Social Boundaries**</source>
+        <target>**Límites sociales**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0140__table-cell__L247">
+        <source>You are entitled to your own friends and your own social activities. When someone tries to isolate you from others, they may be crossing this boundary.</source>
+        <target>Tienes derecho a tener tus propios amigos y tus propias actividades sociales. Cuando alguien intenta aislarte de los demás, puede estar cruzando este límite.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0141__table-cell__L248">
+        <source>**Spiritual Boundaries**</source>
+        <target>**Límites espirituales**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0142__table-cell__L248">
+        <source>You are entitled to your own spiritual beliefs. When someone disrespects your religion or beliefs, they may be crossing this boundary.</source>
+        <target>Tienes derecho a tener tus propias creencias espirituales. Cuando alguien le falta el respeto a tu religión o tus creencias, puede estar cruzando este límite.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0143__figure-caption__L250">
+        <source>Figure 10.16 Types of personal boundaries.</source>
+        <target>Figura 10.16 Tipos de límites personales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0144__h3__L255">
+        <source>Skill-Building Challenge: Decision Making</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0145__paragraph__L257">
+        <source>Read through the following scenarios and use the decision-making process to decide what the person should do. After you have made your decisions, identify one short-term and one long-term consequence of the decision.</source>
+        <target>Lee los siguientes escenarios y utiliza el proceso de toma de decisiones para decidir lo que debe hacer la persona. Después de haber tomado tus decisiones, identifica una consecuencia de la decisión a corto plazo y una a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0146__paragraph__L261">
+        <source>Colby is three years older than his brother Joel. Both are athletes, and Joel is also a musician. He practices guitar with some of his friends in their family&apos;s garage. Colby is at his wit&apos;s end with their so-called garage band that plays what he calls &quot;the bad music.&quot; Colby and his friends just want to play video games without all the background noise. Colby doesn&apos;t want his friends to stop coming over because of his little brother. One night, Colby decided he&apos;d had enough. He forced Joel&apos;s hand in their bedroom&apos;s doorway and then slammed the door shut. Joel couldn&apos;t play guitar for a couple of weeks because of the injury.</source>
+        <target>Colby es tres años mayor que su hermano Joel. Ambos son deportistas y Joel también es músico. Toca la guitarra con algunos de sus amigos en el garaje de su familia. Colby no sabe qué más hacer con su llamada banda de garaje que toca lo que él denomina &quot;la mala música&quot;. Colby y sus amigos solo quieren jugar videojuegos sin todo el ruido de fondo. Colby no quiere que sus amigos dejen de ir a su casa por culpa de su hermano menor. Una noche, Colby decidió que ya había sido suficiente. Colocó la mano de Joel en el umbral de la puerta de su dormitorio y luego cerró la puerta de golpe. Joel no pudo tocar la guitarra durante un par de semanas por culpa de la lesión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0147__paragraph__L263">
+        <source>What should Colby do in this situation? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>¿Qué debe hacer Colby en esta situación? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0148__paragraph__L265">
+        <source>Potential short-term consequence of decision: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Posible consecuencia a corto plazo de la decisión: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0149__paragraph__L267">
+        <source>Potential long-term consequence of decision: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Posible consecuencia a largo plazo de la decisión: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0150__paragraph__L271">
+        <source>Jaden and Morgan are friends, but Jaden&apos;s feelings for Morgan have developed into romantic feelings for some time now. Jaden even bought Morgan an expensive gift last week. Today Jaden said, &quot;Come on Morgan, just give me a kiss. I bought you that expensive gift last week. I think you kind of owe me something.&quot;</source>
+        <target>Jaden y Morgan son amigos, pero los sentimientos de Jaden hacia Morgan se han convertido en sentimientos amorosos desde hace algún tiempo. Jaden incluso le compró a Morgan un regalo caro la semana pasada. Hoy Jaden dijo: “Vamos, Morgan, solo dame un beso. Te compré ese regalo caro la semana pasada. Creo que me debes algo”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0151__paragraph__L273">
+        <source>What should Morgan do in this situation? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>¿Qué debe hacer Morgan en esta situación? \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0152__paragraph__L275">
+        <source>Potential short-term consequence of decision: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Posible consecuencia a corto plazo de la decisión: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0153__paragraph__L277">
+        <source>Potential long-term consequence of decision: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Posible consecuencia a largo plazo de la decisión: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0154__h3__L283">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0155__paragraph__L285">
+        <source>This lesson focused on decision making. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en tomar decisiones. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0156__paragraph__L289">
+        <source>Use valid and reliable Internet sites to conduct research on teen dating violence. Use at least two sources and make sure your information is accurate. Use what you learn to create a webpage or handout on the issue. Include important statistics and facts and be sure to provide a list of resources for teenagers to use if they need help dealing with an abusive partner.</source>
+        <target>Utiliza sitios de Internet válidos y confiables para realizar una investigación sobre la violencia en las relaciones de pareja entre adolescentes. Usa al menos dos fuentes y asegúrate de que tu información sea precisa. Usa lo que aprendiste para elaborar una página web o un folleto sobre el tema. Incluye estadísticas y hechos importantes y asegúrate de mencionar una lista de recursos para que los adolescentes los usen si necesitan ayuda para lidiar con una pareja abusiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0157__paragraph__L293">
+        <source>Think about your personal boundaries and what is and is not acceptable to you in your relationships. Make a list of your boundaries and practice maintaining those boundaries in your relationships with others. For example, &quot;It is not okay for people to call me names because of my race, and I won&apos;t be friends with anyone who does that&quot; or &quot;I don&apos;t like it when people put their arms around me without my permission, and I will ask people not to if they do.&quot; Keep track of how well you do in honoring your personal boundaries.</source>
+        <target>Piensa en tus límites personales y en lo que es y no es aceptable para ti en tus relaciones. Haz una lista con tus límites y practica mantener esos límites en tus relaciones con los demás. Por ejemplo, “No está bien que la gente me insulte debido a mi raza y no voy a ser amigo de nadie que lo haga”, o “No me gusta cuando las personas me abrazan sin mi permiso y les voy a pedir que no lo hagan si lo hacen”. Lleva un registro de cuán bien estás respetando tus límites personales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0158__h2__L299">
+        <source>Lesson Review: Relationships and Violence</source>
+        <target>Revisión de la lección: Relaciones y violencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0159__h3__L301">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0160__list-item__L303">
+        <source>Abuse is a type of violence that can be physical, emotional, or sexual in nature. Neglect is a type of abuse that occurs when a person&apos;s basic human needs like food or medical care are not being met.</source>
+        <target>El abuso es un tipo de violencia que puede ser de naturaleza física, emocional o sexual. La negligencia es un tipo de abuso que ocurre cuando no se satisfacen las necesidades básicas de una persona como el alimento o la atención médica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">303</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0161__list-item__L304">
+        <source>Child abuse can involve physical abuse that results in broken bones, bruises, or burns. Emotional abuse of a child happens if the child is not shown love or affection or is shamed, teased, or bullied. Sexual abuse of a child happens if a child is forced to engage in any sexual contact or activity.</source>
+        <target>El abuso infantil puede involucrar abuso físico que termine en huesos rotos, moretones o quemaduras. El abuso emocional de un niño ocurre si el niño no recibe amor ni afecto o si es humillado, burlado u hostigado. El abuso sexual infantil ocurre si un niño se ve obligado a participar en cualquier contacto o actividad sexual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0162__list-item__L305">
+        <source>Domestic violence occurs in romantic relationships or marriages.</source>
+        <target>La violencia doméstica ocurre en relaciones amorosas o en matrimonios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">305</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0163__list-item__L306">
+        <source>Coercion can be used in any relationship for one person to control another or to get what they want from the other person.</source>
+        <target>La coerción puede utilizarse en cualquier relación para que una persona controle a otra o para conseguir lo que quiere de la otra persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0164__list-item__L307">
+        <source>Human trafficking is a crime that involves the exploitation of individuals through threat or use of force, coercion, abduction, fraud, and deception. Sex trafficking is a specific type of human trafficking where people are forced to perform sexual acts in exchange for basic human needs like food and shelter.</source>
+        <target>La trata de personas es un delito que implica la explotación de personas a través de la amenaza o el uso de la fuerza, la coerción, el secuestro, la estafa y el engaño. El tráfico sexual es un tipo específico de trata de personas en el que las personas son obligadas a realizar actos sexuales a cambio de necesidades básicas humanas como la casa y la comida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">307</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0165__h3__L309">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">309</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0166__list-item__L311">
+        <source>Abuse is a type of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El abuso es un tipo de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">311</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0167__list-item__L312">
+        <source>When a person&apos;s basic needs are not being met by their parent or caregiver, it is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando las necesidades básicas de una persona no son satisfechas por parte de su progenitor o cuidador, se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">312</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0168__list-item__L313">
+        <source>The abuse of an older person in a nursing home or other setting is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El abuso de una persona mayor en una residencia de ancianos o en otro lugar se denomina abuso \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">313</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0169__list-item__L314">
+        <source>Violence between a married couple or people in a romantic relationship is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_ abuse.</source>
+        <target>La violencia en una pareja casada o entre personas que están en una relación amorosa se denomina violencia \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">314</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0170__list-item__L315">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is any forced or unwanted sexual contact.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es cualquier contacto sexual obligado o no deseado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">315</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0171__list-item__L316">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is an inhumane crime.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es un delito inhumano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">316</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0172__list-item__L317">
+        <source>Establishing \_\_\_\_\_\_\_\_\_\_\_\_\_\_ will help you know when a situation isn&apos;t good for you or is potentially dangerous or abusive.</source>
+        <target>Establecer \_\_\_\_\_\_\_\_\_\_\_\_\__ te ayudará a saber cuándo una situación no es buena para ti o es potencialmente peligrosa o abusiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">317</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0173__h3__L319">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">319</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0174__paragraph__L321">
+        <source>Research human trafficking and write a paragraph analyzing strategies to reduce the risk of being a victim of human trafficking. Consider which strategies would be most effective.</source>
+        <target>Investiga la trata de personas y escribe un párrafo que analice estrategias para reducir el riesgo de ser víctima de la trata de personas. Considera qué estrategias serían las más efectivas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">321</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0175__h3__L323">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">323</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-5__0176__paragraph__L325">
+        <source>Research your community&apos;s available resources including hotlines for victims of child abuse and sexual exploitation. Provide a brief explanation of each service and how it can be contacted. Show your list to someone in your family to see if they know of any other resources you should add.</source>
+        <target>Investiga los recursos disponibles en tu comunidad incluyendo las líneas de ayuda para víctimas de abuso infantil y de explotación sexual. Explica brevemente cada servicio y cómo se lo puede contactar. Muéstrale tu lista a alguien de tu familia para ver si conoce algún otro recurso que deberías agregar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-5.md</context>
+          <context context-type="linenumber">325</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

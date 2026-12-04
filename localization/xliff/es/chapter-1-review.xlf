@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-1-review.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-1-review__0001__h1__L8">
+        <source>Chapter 1 Review: Understanding My Health</source>
+        <target>Capítulo 1 Revisión: Entender mi salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0002__h2__L10">
+        <source>Action Plan: Preventing Communicable Diseases</source>
+        <target>Plan de acción: Prevenir enfermedades transmisibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0003__paragraph__L12">
+        <source>Use the My Action Plan worksheet to practice preventing communicable diseases. Here is an example.</source>
+        <target>Utiliza la ficha Mi plan de acción para practicar la prevención de enfermedades transmisibles. Aquí hay un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0004__h3__L16">
+        <source>My Action Plan: Avoiding Communicable Diseases</source>
+        <target>Mi plan de acción: Evitar enfermedades transmisibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0005__paragraph__L18">
+        <source>**STEP 1: Identify the health behavior you are going to work on.**</source>
+        <target>**PASO 1: Identifica la conducta de salud en la que vas a trabajar.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0006__figure-caption__L20">
+        <source>I am going to do a better job at keeping my hands clean.</source>
+        <target>Me esforzaré en mantener las manos limpias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0007__paragraph__L22">
+        <source>**STEP 2: Write SMART goal(s).**</source>
+        <target>**PASO 2: Escribe la(s) meta(s) SMART.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0008__paragraph__L24">
+        <source>Write one or two short-term goals (one day to one month).</source>
+        <target>Escribe una o dos metas a corto plazo (de un día a un mes).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0009__figure-caption__L26">
+        <source>I will scrub my hands for 20 seconds each time I wash them.</source>
+        <target>Me frotaré las manos durante 20 segundos cada vez que me las lave.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0010__paragraph__L28">
+        <source>Write a long-term goal (one to six months or more).</source>
+        <target>Escribe una meta a largo plazo (de uno a seis meses o más).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0011__figure-caption__L30">
+        <source>I will wash my hands properly every time I use the restroom and before all meals or snacks.</source>
+        <target>Me lavaré las manos correctamente cada vez que use el baño y antes de todas las comidas o meriendas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0012__paragraph__L32">
+        <source>**STEP 3: Make a plan.**</source>
+        <target>**PASO 3: Diseña un plan.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0013__paragraph__L34">
+        <source>Identify two to five action steps (strategies) you could do to meet your goal.</source>
+        <target>Identifica de dos a cinco pasos (estrategias) que podrías dar para cumplir tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0014__figure-caption__L36">
+        <source>I will use soap and water every time I wash my hands.</source>
+        <target>Usaré agua y jabón cada vez que me lave las manos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0015__figure-caption__L38">
+        <source>I will find part of a song that lasts 20 seconds and sing it every time I am scrubbing my hands.</source>
+        <target>Buscaré una parte de una canción que dure 20 segundos y la cantaré cada vez que me esté frotando las manos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0016__figure-caption__L40">
+        <source>I will carry hand sanitizer in my backpack in case there is no soap available.</source>
+        <target>Llevaré desinfectante para manos en mi mochila en caso de que no haya jabón disponible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0017__figure-caption__L42">
+        <source>I will put a note in my lunch to remind myself to wash my hands before I eat.</source>
+        <target>Pondré una nota en el envase de mi almuerzo para no olvidar lavarme las manos antes de comer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0018__paragraph__L44">
+        <source>**STEP 4: Do your plan and track your progress.**</source>
+        <target>**PASO 4: Implementa tu plan y lleva un registro de tu progreso.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0019__paragraph__L46">
+        <source>Short-term goal</source>
+        <target>Meta a corto plazo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0020__list-item__L47">
+        <source>[x] Met  [ ] Not met  — Date: December 9</source>
+        <target>[x] Cumplida [ ] No cumplida Fecha: 9 de diciembre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0021__paragraph__L49">
+        <source>Long-term goal</source>
+        <target>Meta a largo plazo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0022__list-item__L50">
+        <source>[x] Met  [ ] Not met  — Date: January 7</source>
+        <target>[x] Cumplida [ ] No cumplida Fecha: 7 de enero</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0023__paragraph__L52">
+        <source>If you met your goal, what supports and actions helped you to be successful?</source>
+        <target>Si cumpliste tu meta, ¿qué apoyos y acciones te ayudaron a lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0024__figure-caption__L54">
+        <source>Using a song when I scrub my hands instead of just counting to 20 was helpful.</source>
+        <target>Cantar una canción cuando me froto las manos en lugar de contar hasta 20 me resultó útil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0025__paragraph__L56">
+        <source>If you did not meet your goal, what barriers made it harder for you to be successful?</source>
+        <target>Si no cumpliste tu meta, ¿qué barreras hicieron que fuera más difícil lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0026__figure-caption__L58">
+        <source>I met my goal. It was hard sometimes because my friends teased me about always washing my hands. Telling them why it was important to me to wash my hands helped.</source>
+        <target>Logré mi meta. Algunas veces fue difícil porque mis amigos me hacían bromas por lavarme tanto las manos. Decirles por qué era importante lavarme las manos me ayudó.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0027__h2__L62">
+        <source>Test Your Knowledge</source>
+        <target>Evalúa tus conocimientos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0028__paragraph__L64">
+        <source>Select the best answer for each question.</source>
+        <target>Selecciona la mejor respuesta para cada pregunta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0029__list-item__L66">
+        <source>One of the five components of wellness is</source>
+        <target>Uno de los cinco componentes del bienestar es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0030__list-item__L67">
+        <source>a. intellectual health</source>
+        <target>a. la salud intelectual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0031__list-item__L68">
+        <source>b. popularity</source>
+        <target>b. la popularidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0032__list-item__L69">
+        <source>c. genetics</source>
+        <target>c. la genética</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0033__list-item__L70">
+        <source>d. disability</source>
+        <target>d. discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0034__list-item__L72">
+        <source>Which of the following is one of the five stages of change?</source>
+        <target>¿Cuál de las siguientes es una de las cinco etapas del cambio?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0035__list-item__L73">
+        <source>a. consideration</source>
+        <target>a. consideración</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0036__list-item__L74">
+        <source>b. anticipation</source>
+        <target>b. anticipación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0037__list-item__L75">
+        <source>c. action</source>
+        <target>c. acción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0038__list-item__L76">
+        <source>d. evaluation</source>
+        <target>d. evaluación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0039__list-item__L78">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_ is the passing of characteristics from parent to child.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\__ es el traspaso de características de padres a hijos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0040__list-item__L79">
+        <source>a. Heredity</source>
+        <target>a. Herencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0041__list-item__L80">
+        <source>b. Ancestry</source>
+        <target>b. Ascendencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0042__list-item__L81">
+        <source>c. Disability</source>
+        <target>c. Discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0043__list-item__L82">
+        <source>d. Wellness</source>
+        <target>d. Bienestar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0044__list-item__L84">
+        <source>Which type of website is most likely to be a good source of health information?</source>
+        <target>¿Qué tipo de sitio web es más probable que sea una buena fuente de información de salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0045__list-item__L85">
+        <source>a. .net</source>
+        <target>a. .net</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0046__list-item__L86">
+        <source>b. .biz</source>
+        <target>b. .biz</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0047__list-item__L87">
+        <source>c. .com</source>
+        <target>c. .com</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0048__list-item__L88">
+        <source>d. .gov</source>
+        <target>d. .gov</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0049__list-item__L90">
+        <source>A pathogen is a(n)</source>
+        <target>Un patógeno es un</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0050__list-item__L91">
+        <source>a. white blood cell</source>
+        <target>a. glóbulo blanco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0051__list-item__L92">
+        <source>b. red blood cell</source>
+        <target>b. glóbulos rojos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0052__list-item__L93">
+        <source>c. antibody</source>
+        <target>c. anticuerpo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0053__list-item__L94">
+        <source>d. foreign invader</source>
+        <target>d. invasor extraño</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0054__list-item__L96">
+        <source>Dust mites, pet dander (skin and hair), weeds, and grasses are examples of common</source>
+        <target>Los ácaros, la caspa de las mascotas (piel y pelo), las malezas y las hierbas son ejemplos comunes de</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0055__list-item__L97">
+        <source>a. viruses</source>
+        <target>a. virus</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0056__list-item__L98">
+        <source>b. bacteria</source>
+        <target>b. bacterias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0057__list-item__L99">
+        <source>c. allergens</source>
+        <target>c. alérgenos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0058__list-item__L100">
+        <source>d. diseases</source>
+        <target>d. enfermedades</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0059__list-item__L102">
+        <source>Which is an example of a communicable disease?</source>
+        <target>¿Cuál de estas afecciones es un ejemplo de enfermedad transmisible?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0060__list-item__L103">
+        <source>a. flu</source>
+        <target>a. gripe</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0061__list-item__L104">
+        <source>b. diabetes</source>
+        <target>b. diabetes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0062__list-item__L105">
+        <source>c. cancer</source>
+        <target>c. cáncer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0063__list-item__L106">
+        <source>d. arthritis</source>
+        <target>d. artritis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0064__list-item__L108">
+        <source>Which is an example of a common communicable disease among kids and teens?</source>
+        <target>¿Cuál de estas afecciones es un ejemplo de enfermedad transmisible común entre niños y adolescentes?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0065__list-item__L109">
+        <source>a. coronary heart disease</source>
+        <target>a. enfermedad coronaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0066__list-item__L110">
+        <source>b. stroke</source>
+        <target>b. derrame cerebral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0067__list-item__L111">
+        <source>c. arthritis</source>
+        <target>c. artritis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0068__list-item__L112">
+        <source>d. mononucleosis</source>
+        <target>d. mononucleosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0069__list-item__L114">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_ disease lasts three months or longer.</source>
+        <target>Una enfermedad \_\_\_\_\_\_\_\_\__ dura tres meses o más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0070__list-item__L115">
+        <source>a. acute</source>
+        <target>a. aguda</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0071__list-item__L116">
+        <source>b. infectious</source>
+        <target>b. infecciosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0072__list-item__L117">
+        <source>c. contagious</source>
+        <target>c. contagiosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0073__list-item__L118">
+        <source>d. chronic</source>
+        <target>d. crónica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0074__list-item__L120">
+        <source>A chronic disease that makes the bones weak and brittle is</source>
+        <target>Una enfermedad crónica que debilita y hace frágiles los huesos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0075__list-item__L121">
+        <source>a. arthritis</source>
+        <target>a. artritis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0076__list-item__L122">
+        <source>b. lymphoma</source>
+        <target>b. linfoma</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0077__list-item__L123">
+        <source>c. osteoporosis</source>
+        <target>c. osteoporosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0078__list-item__L124">
+        <source>d. atherosclerosis</source>
+        <target>d. ateroesclerosis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0079__h2__L126">
+        <source>Project-Based Learning: School Wellness Test and Promotion Campaign</source>
+        <target>Aprendizaje basado en proyectos: Prueba de bienestar escolar y campaña de promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0080__h3__L128">
+        <source>What to Remember</source>
+        <target>Qué recordar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0081__paragraph__L130">
+        <source>Wellness has five dimensions. The five dimensions are intellectual, social, mental and emotional, spiritual, and physical. A person who has good wellness tries to be as healthy as they can be in all five areas. To help promote good wellness at your school, remember to follow the five steps to community advocacy.</source>
+        <target>El bienestar tiene cinco dimensiones. Las cinco dimensiones son la intelectual, la social, la mental y emocional, la espiritual y la física. Una persona que tiene bienestar intenta ser lo más saludable posible en las cinco áreas. Para ayudar a fomentar el bienestar en la escuela, recuerda seguir los cinco pasos hacia el activismo comunitario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0082__list-item__L132">
+        <source>Step 1: Identify the healthy behavior or outcome you want to address.</source>
+        <target>Paso 1: Identifica la conducta o resultado saludable que deseas abordar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0083__list-item__L133">
+        <source>Step 2: Support your message with facts.</source>
+        <target>Paso 2: Apoya tu mensaje con hechos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0084__list-item__L134">
+        <source>Step 3: Find a healthy, positive, or good reason to do the behavior or work toward the outcome.</source>
+        <target>Paso 3: Encuentra una razón sana, positiva o válida para llevar a cabo la conducta o trabajar en función del resultado deseado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0085__list-item__L135">
+        <source>Step 4: Identify the people or groups of people that might most benefit from your message.</source>
+        <target>Paso 4: Identifica a las personas o grupos de personas que podrían beneficiarse más con tu mensaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0086__list-item__L136">
+        <source>Step 5: Create your message using the format that works best for the group you want to help.</source>
+        <target>Paso 5: Crea tu mensaje bajo el formato que mejor se adapte al grupo al que deseas ayudar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0087__h3__L138">
+        <source>Who It Is For</source>
+        <target>Para quién es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0088__paragraph__L140">
+        <source>The students in your school.</source>
+        <target>Los estudiantes de tu escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0089__h3__L142">
+        <source>Why It Is Important</source>
+        <target>Por qué es importante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0090__paragraph__L144">
+        <source>This will help you learn about the areas of wellness and to help your peers understand what parts of wellness they should try to improve.</source>
+        <target>Esto te ayudará a aprender sobre las áreas del bienestar y a ayudar a tus compañeros a entender qué partes del bienestar deben tratar de mejorar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0091__h3__L146">
+        <source>What to Do</source>
+        <target>Qué hacer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0092__paragraph__L148">
+        <source>Find out what areas of wellness your peers score better on, and which ones they score lower on. Then create an educational brochure, website, or blog to help them improve a lower-scoring area of wellness.</source>
+        <target>Averigua en qué áreas del bienestar tus compañeros obtienen mejores calificaciones y en qué áreas obtienen peores calificaciones. Luego crea un folleto, sitio web o blog educativo para ayudarlos a mejorar un área del bienestar en la que tengan bajas calificaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0093__h3__L150">
+        <source>How to Do It</source>
+        <target>Cómo hacerlo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0094__paragraph__L152">
+        <source>Step 1: Find out how well your school is. Give the My Well-Being questionnaire from the beginning of this chapter to students in your school. Break up into teams and decide which students each team will focus on in order to avoid duplicate results. Tell people not to put their name on the questionnaire, and don&apos;t look at responses until you have collected all the questionnaires. This will help protect people&apos;s privacy.</source>
+        <target>Paso 1: Averigua el nivel de bienestar en tu escuela. Entrega el cuestionario de Mi bienestar que está al principio de este capítulo a estudiantes de tu escuela. Divídanse en equipos y decidan en qué estudiantes se concentrará cada equipo para evitar duplicar resultados. Indica a las personas que no pongan su nombre en el cuestionario y no mires las respuestas hasta que no hayas recolectado todos los cuestionarios. Esto ayudará a proteger la privacidad de las personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0095__paragraph__L154">
+        <source>Step 2: As a group, compile all your results by finding an average score for each area of wellness on the questionnaire.</source>
+        <target>Paso 2: Como grupo, compilen todos sus resultados determinando una puntuación promedio para cada área de bienestar del cuestionario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0096__paragraph__L156">
+        <source>Step 3: Make a bar graph showing the average response for each area of wellness. A visual example is provided here.</source>
+        <target>Paso 3: Dibuja un gráfico de barras que muestre la respuesta promedio en cada área del bienestar. Aquí se incluye un ejemplo visual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0097__paragraph__L158">
+        <source>Step 4: Based on the results of your graph, put together an informational brochure, a website, or a blog that educates your classmates about that area of wellness. If your bar chart is like the example shown, you would probably choose social wellness to focus on because it had the lowest scores. Use the Steps to Community Advocacy to help you build your project.</source>
+        <target>Paso 4: Con base en los resultados del gráfico, arma un folleto, sitio web o blog educativo que ilustre a tus compañeros acerca de esa área del bienestar. Si tu gráfico de barras es similar al del ejemplo, probablemente elegirías concentrarte en el bienestar social porque tiene las calificaciones más bajas. Usa los Pasos hacia el activismo comunitario para ayudarte a desarrollar tu proyecto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0098__image-alt__L162">
+        <source>Bar graph titled Wellness Score showing example average scores for five wellness dimensions: Physical = 7, Social = 4, Emotional = 5, Spiritual = 6, Intellectual = 6. The Social dimension has the lowest score.</source>
+        <target>Gráfico de barras titulado Puntaje de bienestar que muestra ejemplos de puntajes promedio para cinco dimensiones de bienestar: Físico = 7; Social = 4; Emocional = 5; Espiritual = 6; Intelectual = 6. La dimensión social tiene el puntaje más bajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0099__h2__L166">
+        <source>Cross-Curricular Connections: Language Arts</source>
+        <target>Conexiones intercurriculares: Lengua y Literatura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-review__0100__paragraph__L168">
+        <source>Conduct some research on the value and importance of goal setting. Write a position paper that defends the importance of goal setting when it comes to promoting or maintaining good health. Include facts from your research in your writing. When doing your research and writing, think about the following questions: Why is goal setting important? What does goal setting help with? What makes goal setting effective? How is goal setting used when it comes to changing health behaviors?</source>
+        <target>Realiza una investigación sobre el valor y la importancia de establecer metas. Redacta un documento de posición que defienda la importancia de establecer metas a la hora de promover o mantener la buena salud. Incluye datos de tu investigación. Cuando hagas tu investigación y redacción, piensa en las siguientes preguntas: ¿Por qué es importante establecer metas? ¿En qué te ayuda establecer metas? ¿Qué hace que el establecimiento de metas sea efectivo? ¿Cómo se usa el establecimiento de metas a la hora de cambiar conductas de salud?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-review.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

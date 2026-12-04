@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-8-review.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-8-review__0001__h1__L8">
+        <source>Chapter 8 Review: Mental Health</source>
+        <target>Capítulo 8 Revisión: Salud mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0002__h2__L10">
+        <source>Action Plan: Coping Skills</source>
+        <target>Plan de acción: Habilidades de afrontamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0003__paragraph__L12">
+        <source>Use the My Action Plan worksheet to set goals to learn and improve coping skills. Here is an example.</source>
+        <target>Utiliza la ficha Mi plan de acción para establecer metas para aprender y mejorar las habilidades de afrontamiento. Aquí hay un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0004__h3__L16">
+        <source>My Action Plan: My Coping Skills</source>
+        <target>Mi plan de acción: Mis habilidades de afrontamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0005__paragraph__L18">
+        <source>**Step 1: Identify the health behavior you are going to work on.**</source>
+        <target>**Paso 1: Identifica la conducta de salud en la que vas a trabajar.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0006__figure-caption__L20">
+        <source>I am going to work on learning to cope with difficult emotions.</source>
+        <target>Voy a trabajar en aprender a afrontar las emociones difíciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0007__paragraph__L22">
+        <source>**Step 2: Write SMART goal(s).**</source>
+        <target>**Paso 2: Escribe la(s) meta(s) SMART.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0008__paragraph__L24">
+        <source>Write one or two short-term goals (one day to one month long).</source>
+        <target>Escribe una o dos metas a corto plazo (de un día a un mes).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0009__figure-caption__L26">
+        <source>I will identify specific causes that make me feel anxious or sad every day and understand why they make me feel that way.</source>
+        <target>Identificaré las causas específicas que me hacen sentir ansioso o triste todos los días y entenderé por qué me hacen sentir así.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0010__figure-caption__L28">
+        <source>I will identify and practice one coping skill that might work for me.</source>
+        <target>Identificaré y practicaré una habilidad de afrontamiento que podría funcionar para mí.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0011__paragraph__L30">
+        <source>Write a long-term goal (one to six months or more).</source>
+        <target>Escribe una meta a largo plazo (de uno a seis meses o más).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0012__figure-caption__L32">
+        <source>I will be able to identify when I feel anxious or sad and will use my coping strategy.</source>
+        <target>Seré capaz de identificar cuándo me siento ansioso o triste y usaré mi estrategia de afrontamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0013__paragraph__L34">
+        <source>**Step 3: Make a plan.**</source>
+        <target>**Paso 3: Diseña un plan.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0014__paragraph__L36">
+        <source>Identify two to five action steps (strategies) you could do to meet your goal.</source>
+        <target>Identifica de dos a cinco pasos (estrategias) que podrías dar para cumplir tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0015__figure-caption__L38">
+        <source>I will monitor my emotions to better understand what causes me to feel anxious or sad.</source>
+        <target>Observaré mis emociones para comprender mejor qué me hace sentir ansioso o triste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0016__figure-caption__L40">
+        <source>I will engage in vigorous physical activity when I am feeling anxious.</source>
+        <target>Realizaré actividad física intensa cuando me sienta ansioso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0017__figure-caption__L42">
+        <source>I will reach out to my best friend whenever I feel sad.</source>
+        <target>Contactaré a mi mejor amigo cada vez que me sienta triste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0018__paragraph__L44">
+        <source>**Step 4: Execute your plan and track your progress.**</source>
+        <target>**Paso 4: Implementa tu plan y lleva un registro de tu progreso.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0019__paragraph__L46">
+        <source>**Short-term goal 1**</source>
+        <target>**Meta a corto plazo 1**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0020__list-item__L47">
+        <source>[x] Met  [ ] Not met  Date: *March 1*</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: *1 de marzo*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0021__paragraph__L49">
+        <source>**Short-term goal 2**</source>
+        <target>**Meta a corto plazo 2**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0022__list-item__L50">
+        <source>[x] Met  [ ] Not met  Date: *March 20*</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: *20 de marzo*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0023__paragraph__L52">
+        <source>**Long-term goal**</source>
+        <target>**Meta a largo plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0024__list-item__L53">
+        <source>[x] Met  [ ] Not met  Date: *May 21*</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: *21 de mayo*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0025__paragraph__L55">
+        <source>If you met your goal, what supports and actions helped you to be successful?</source>
+        <target>Si cumpliste tu meta, ¿qué apoyos y acciones te ayudaron a lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0026__figure-caption__L57">
+        <source>I kept a journal about how I felt each day. I made stars on the pages whenever I felt either anxious or sad. I usually felt most anxious in social situations with my peers, and I felt sad when I didn’t do well in school or when my family was not getting along.</source>
+        <target>Llevé un diario sobre cómo me sentía cada día. Marqué con estrellas las páginas cada vez que sentía ansiedad o tristeza. Por lo general, sentía más ansiedad en situaciones sociales con mis compañeros, y tristeza cuando no me iba bien en la escuela o cuando mi familia no se llevaba bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0027__paragraph__L59">
+        <source>If you did not meet your goal, what barriers made it harder for you to be successful?</source>
+        <target>Si no cumpliste tu meta, ¿qué barreras hicieron que fuera más difícil lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0028__figure-caption__L61">
+        <source>I did better doing physical activity than I did reaching out to my friend. I learned that I didn’t always feel confident telling my friend how I was feeling.</source>
+        <target>Me fue mejor realizando actividad física que comunicándome con mi amigo. Aprendí que no siempre tenía la confianza para decirle cómo me sentía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0029__h2__L65">
+        <source>Test Your Knowledge</source>
+        <target>Evalúa tus conocimientos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0030__paragraph__L67">
+        <source>Select the best answer for each question.</source>
+        <target>Selecciona la mejor respuesta para cada pregunta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0031__list-item__L69">
+        <source>A mental \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is an ongoing condition involving how a person thinks and manages their emotions.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ mental es un problema continuo que afecta la forma en que una persona piensa y maneja sus emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0032__list-item__L70">
+        <source>a. situation</source>
+        <target>a. situación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0033__list-item__L71">
+        <source>b. health</source>
+        <target>b. salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0034__list-item__L72">
+        <source>c. disease</source>
+        <target>c. trastorno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0035__list-item__L73">
+        <source>d. illness</source>
+        <target>d. enfermedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0036__list-item__L75">
+        <source>A person&apos;s mental health might be influenced by</source>
+        <target>La salud mental de una persona puede estar influenciada por</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0037__list-item__L76">
+        <source>a. a traumatic brain injury</source>
+        <target>a. una lesión cerebral traumática</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0038__list-item__L77">
+        <source>b. family history or genetics</source>
+        <target>b. la genética o antecedentes familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0039__list-item__L78">
+        <source>c. environment and experiences</source>
+        <target>c. el entorno y las experiencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0040__list-item__L79">
+        <source>d. all of the above</source>
+        <target>d. todas las anteriores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0041__list-item__L81">
+        <source>A negative view of someone because of a characteristic or trait they have is called a</source>
+        <target>Una visión negativa de alguien debido a una característica o rasgo se denomina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0042__list-item__L82">
+        <source>a. stigma</source>
+        <target>a. estigma</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0043__list-item__L83">
+        <source>b. trauma</source>
+        <target>b. trauma</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0044__list-item__L84">
+        <source>c. crime</source>
+        <target>c. delito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0045__list-item__L85">
+        <source>d. none of the above</source>
+        <target>d. ninguna de las anteriores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0046__list-item__L87">
+        <source>Examples of anxiety disorders include</source>
+        <target>Los ejemplos de trastornos de ansiedad incluyen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0047__list-item__L88">
+        <source>a. panic attack</source>
+        <target>a. ataque de pánico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0048__list-item__L89">
+        <source>b. depression</source>
+        <target>b. depresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0049__list-item__L90">
+        <source>c. schizophrenia</source>
+        <target>c. esquizofrenia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0050__list-item__L91">
+        <source>d. personality disorders</source>
+        <target>d. trastornos de la personalidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0051__list-item__L93">
+        <source>Anxiety is an emotion that commonly includes</source>
+        <target>La ansiedad es una emoción que comúnmente incluye</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0052__list-item__L94">
+        <source>a. sadness and hopelessness</source>
+        <target>a. tristeza y desesperanza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0053__list-item__L95">
+        <source>b. tension and worried thoughts</source>
+        <target>b. tensión y pensamientos preocupados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0054__list-item__L96">
+        <source>c. confusion and loss of memory</source>
+        <target>c. confusión y pérdida de la memoria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0055__list-item__L97">
+        <source>d. debilitating fear that interferes with daily life</source>
+        <target>d. miedo debilitante que interfiere con la vida diaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0056__list-item__L98">
+        <source>e. all of the above</source>
+        <target>e. todas las anteriores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0057__list-item__L100">
+        <source>Having feelings of embarrassment, self-consciousness, and concern about being judged or viewed negatively by others is a common sign of</source>
+        <target>Tener sentimientos de vergüenza, timidez y preocupación por ser juzgado o visto por los demás de manera negativa es una señal común de</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0058__list-item__L101">
+        <source>a. phobias</source>
+        <target>a. fobias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0059__list-item__L102">
+        <source>b. manic depressive disorder</source>
+        <target>b. trastorno maníaco depresivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0060__list-item__L103">
+        <source>c. social anxiety disorder</source>
+        <target>c. trastorno de ansiedad social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0061__list-item__L104">
+        <source>d. panic disorder</source>
+        <target>d. trastorno de pánico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0062__list-item__L106">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the sadness we feel when we lose someone we love.</source>
+        <target>\_\_\_\_\_\_\__ es la tristeza que sentimos cuando perdemos a un ser querido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0063__list-item__L107">
+        <source>a. Depression</source>
+        <target>a. Depresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0064__list-item__L108">
+        <source>b. Anxiety</source>
+        <target>b. Ansiedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0065__list-item__L109">
+        <source>c. Grief</source>
+        <target>c. Duelo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0066__list-item__L110">
+        <source>d. Suicide</source>
+        <target>d. Suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0067__list-item__L112">
+        <source>Being appreciative for large and small things in life is known as</source>
+        <target>Apreciar las cosas grandes y pequeñas de la vida se conoce como</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0068__list-item__L113">
+        <source>a. self-harm</source>
+        <target>a. autolesión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0069__list-item__L114">
+        <source>b. self-esteem</source>
+        <target>b. autoestima</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0070__list-item__L115">
+        <source>c. gratitude</source>
+        <target>c. gratitud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0071__list-item__L116">
+        <source>d. empathy</source>
+        <target>d. empatía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0072__list-item__L118">
+        <source>Causes of mood disorders include all but which of the following?</source>
+        <target>¿Cuál de las siguientes afirmaciones no es una causa de los trastornos del estado de ánimo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0073__list-item__L119">
+        <source>a. major life events like divorce or relocation</source>
+        <target>a. situaciones importantes de la vida como el divorcio o la mudanza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0074__list-item__L120">
+        <source>b. genetics and family history</source>
+        <target>b. genética y antecedentes familiares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0075__list-item__L121">
+        <source>c. high blood pressure</source>
+        <target>c. presión arterial alta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0076__list-item__L122">
+        <source>d. imbalances in brain chemicals</source>
+        <target>d. desequilibrios en las sustancias químicas del cerebro</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0077__list-item__L124">
+        <source>Self-harm is</source>
+        <target>La autolesión es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0078__list-item__L125">
+        <source>a. a call for attention and fame</source>
+        <target>a. un llamado de atención y popularidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0079__list-item__L126">
+        <source>b. a sign of being abused by others</source>
+        <target>b. una señal de ser abusado por otros</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0080__list-item__L127">
+        <source>c. a way of distracting oneself and trying to cope</source>
+        <target>c. una forma de distraerse y tratar de afrontar los problemas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0081__list-item__L128">
+        <source>d. none of the above</source>
+        <target>d. ninguna de las anteriores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0082__h2__L130">
+        <source>Project-Based Learning: Building Support Systems</source>
+        <target>Aprendizaje basado en proyectos: Construir sistemas de apoyo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0083__h3__L132">
+        <source>What to Remember</source>
+        <target>Qué recordar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0084__paragraph__L134">
+        <source>Everyone needs help at some point in their life, especially when dealing with mental illness like depression.</source>
+        <target>Todo el mundo necesita ayuda en algún momento de su vida, especialmente cuando tienen que lidiar con enfermedades mentales como la depresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0085__h3__L136">
+        <source>Who It Is For</source>
+        <target>Para quién es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0086__paragraph__L138">
+        <source>The students in your school</source>
+        <target>Los estudiantes de tu escuela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0087__h3__L140">
+        <source>Why It Is Important</source>
+        <target>Por qué es importante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0088__paragraph__L142">
+        <source>Mental health is a serious issue that affects many people. Helping people recognize the signs of mental illness and giving them the information and confidence they need to seek help could save lives. Ensuring that resources exist in a community and that people within that community are aware of them is critical to this process.</source>
+        <target>La salud mental es un problema grave que afecta a muchas personas. Ayudar a las personas a reconocer las señales de enfermedad mentales y darles la información y la confianza que necesitan para pedir ayuda podría salvar vidas. Garantizar que los recursos existan en una comunidad y que las personas dentro de esa comunidad estén al tanto de los mismos es fundamental para este proceso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0089__h3__L144">
+        <source>What to Do</source>
+        <target>Qué hacer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0090__paragraph__L146">
+        <source>Create an advocacy campaign to raise awareness of mental health resources at your school and propose additional resources as needed.</source>
+        <target>Crea una campaña de apoyo para concientizar sobre los recursos de salud mental en tu escuela y propone recursos adicionales según sea necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0091__h3__L148">
+        <source>How to Do It</source>
+        <target>Cómo hacerlo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0092__paragraph__L150">
+        <source>**Step 1:** Get into small groups according to your teacher&apos;s instructions. Research either a mental illness featured in this chapter or another illness that has been approved by your teacher. Your research should include a description of the illness, the risk factors, the signs and symptoms, who is most likely to suffer from it, and how it is treated. Create a brochure about your assigned mental illness. Make sure to include all of your research in the brochure as well as a contact (phone, text, or other) for where to get help.</source>
+        <target>**Paso 1:** Forma pequeños grupos según las indicaciones de tu docente. Investiga ya sea una enfermedad mental analizada en este capítulo u otra enfermedad que haya sido aprobada por tu docente. Tu investigación debe incluir una descripción de la enfermedad, los factores de riesgo, las señales y los síntomas, quiénes son más proclives a padecerla y cómo se la trata. Crea un folleto para la enfermedad mental que te asignaron. Asegúrate de incluir toda tu investigación en el folleto, así como también un contacto (teléfono, texto u otro) donde obtener ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0093__paragraph__L152">
+        <source>**Step 2:** Interview teachers, counselors, and administrators at your school to find out what they know about the mental health illness you researched. Find out what resources exist at your school that provide help and support to people with the condition. Focus on identifying gaps in services and strategizing ways those gaps might be closed.</source>
+        <target>**Paso 2:** Entrevista a docentes, consejeros y administradores de tu escuela para averiguar qué saben sobre la enfermedad de salud mental que investigaste. Averigua qué recursos existen en tu escuela que brindan ayuda y apoyo a las personas con la afección. Concéntrate en identificar las brechas en los servicios y crear estrategias sobre cómo se podrían cerrar esas brechas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0094__paragraph__L154">
+        <source>**Step 3:** Hold an event during Mental Health Awareness Month (May) to share your research and resources. As part of your efforts, schedule a meeting with school personnel to share your vision for how both mental health awareness and services could be improved at your school.</source>
+        <target>**Paso 3:** Realiza un evento durante el Mes de Concientización sobre la Salud Mental (mayo) para compartir tu investigación y recursos. Como parte de tu trabajo, programa una reunión con el personal de la escuela para compartir tu visión sobre cómo se podrían mejorar tanto la concientización como los servicios de salud mental en tu escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0095__h2__L156">
+        <source>Cross-Curricular Connections: Social Studies</source>
+        <target>Conexiones intercurriculares: Estudios sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-8-review__0096__paragraph__L158">
+        <source>Research the history of either depression or anxiety in the United States. Write a report that indicates important dates and describes changes in how we understand and treat the disorder you selected.</source>
+        <target>Investiga la historia de la depresión o de la ansiedad en los Estados Unidos. Redacta un informe en el que se indiquen las fechas importantes y se describan los cambios en el modo de entender y tratar el trastorno mental que elegiste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-8-review.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

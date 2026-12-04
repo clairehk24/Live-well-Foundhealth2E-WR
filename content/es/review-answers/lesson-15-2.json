@@ -1,0 +1,40 @@
+{
+  "lesson": "15.2",
+  "title": "Sustancias químicas, el ambiente y tu salud",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "sustancia química"
+      ],
+      "accepts": [
+        "sustancia quimica"
+      ]
+    },
+    {
+      "answers": [
+        "sintética"
+      ],
+      "accepts": [
+        "sintetica"
+      ]
+    },
+    {
+      "answers": [
+        "tóxico"
+      ],
+      "accepts": [
+        "toxico"
+      ]
+    },
+    {
+      "answers": [
+        "hogar"
+      ]
+    },
+    {
+      "answers": [
+        "materiales peligrosos"
+      ]
+    }
+  ]
+}

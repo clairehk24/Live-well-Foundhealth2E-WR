@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-2-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-2-2__0001__h1__L7">
+        <source>LESSON 2.2: Healthy Vision and Hearing</source>
+        <target>LECCIÓN 2.2: Vista y oído saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0004__list-item__L15">
+        <source>conductive hearing loss</source>
+        <target>pérdida auditiva conductiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0005__list-item__L16">
+        <source>empathy</source>
+        <target>empatía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0006__list-item__L17">
+        <source>equilibrium</source>
+        <target>equilibrio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0007__list-item__L18">
+        <source>farsightedness</source>
+        <target>hipermetropía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0008__list-item__L19">
+        <source>nearsightedness</source>
+        <target>hipometropía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0009__list-item__L20">
+        <source>sensorineural hearing loss</source>
+        <target>pérdida de audición neurosensorial</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0010__list-item__L21">
+        <source>social norm</source>
+        <target>norma social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0011__list-item__L22">
+        <source>tinnitus</source>
+        <target>tinnitus</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0012__h3__L24">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0013__paragraph__L26">
+        <source>The world is full of beautiful images and sounds. Have you ever wondered how your eyes work or how it is you are able to hear the sounds around you? Vision and hearing are two of our most important senses. When we lose the ability to see or hear properly, we miss out on some of the most amazing parts of life. Believe it or not, the habits you develop now might affect how well you can see and hear later in life.</source>
+        <target>El mundo está lleno de bellas imágenes y sonidos. ¿Alguna vez te has preguntado cómo funcionan tus ojos y cómo es que puedes oír los sonidos que te rodean? La vista y el oído son dos de nuestros sentidos más importantes. Cuando perdemos la capacidad de ver o escuchar correctamente, nos perdemos parte de las cosas más fantásticas de la vida. Créase o no, los hábitos que desarrollas ahora pueden afectar la calidad futura de tu vista y oído.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0014__h3__L28">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0015__list-item__L30">
+        <source>Explain how vision works.</source>
+        <target>Explicar cómo funciona la visión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0016__list-item__L31">
+        <source>Compare nearsightedness and farsightedness.</source>
+        <target>Comparar la hipometropía con la hipermetropía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0017__list-item__L32">
+        <source>Describe what eye strain is and explain how to help reduce it.</source>
+        <target>Describir qué es la fatiga ocular y explicar cómo ayudar a reducirla.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0018__list-item__L33">
+        <source>Analyze how earbuds and headphones might contribute to hearing loss.</source>
+        <target>Analizar cómo los auriculares y los audífonos pueden contribuir a la pérdida de la audición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0019__list-item__L34">
+        <source>Analyze how perception of norms influence vision and hearing behaviors.</source>
+        <target>Analizar cómo influye la percepción de las normas en las conductas de la visión y el oído.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0020__h3__L36">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0021__paragraph__L38">
+        <source>Social Norms and Hearing and Visual Behaviors (Social Awareness)</source>
+        <target>Normas sociales y conductas visuales y auditivas (conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0022__h3__L40">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0023__paragraph__L42">
+        <source>How many hours did you spend wearing earbuds or headphones this week? How many hours did you spend looking at a screen (your phone, television, tablet, computer)? How do you think these behaviors affect the long-term health of your eyes and ears?</source>
+        <target>¿Cuántas horas estuviste con los auriculares puestos esta semana? ¿Cuántas horas pasaste mirando una pantalla (teléfono, televisor, tableta o computadora)? ¿Cómo consideras que estas conductas afectan la salud de tus ojos y oídos en el largo plazo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0024__h3__L44">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0025__paragraph__L46">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0026__h2__L50">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0027__paragraph__L54">
+        <source>**Callista** had severe allergies. They were so bad that she wouldn&apos;t be surprised if she ended up with a sinus infection again. She really hoped to avoid that at all costs. Her sneezing was at a near constant, and, despite her best effort of blowing her nose, it was not alleviating her worsening congestion. Callista was also beginning to feel exhausted, and she spent more time resting and sleeping.</source>
+        <target>Callista sufría alergias graves. Eran tan graves que no le sorprendería terminar otra vez con una sinusitis. Realmente esperaba evitar eso a toda costa. Sus estornudos eran casi constantes, y a pesar de su esfuerzo por sonarse la nariz, su creciente congestión no se aliviaba. Callista también empezaba a sentirse agotada y pasaba más tiempo descansando y durmiendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0028__paragraph__L56">
+        <source>After a few days, her ears began feeling stuffy and full. Whenever she moved her head, they ached. Each time she stood up and tried to walk she suffered a bout of dizziness. It was hard to concentrate, and she no longer was able to hear everything her friends said. What do you think Callista should do to help improve her situation? If you were Callista&apos;s friend, what concerns would you have about her long-term health?</source>
+        <target>Después de unos días, sus oídos empezaron a sentirse tapados y cargados. Cada vez que movía la cabeza, le dolían. Cada vez que se ponía de pie e intentaba caminar, sufría ataques de mareos. Le costaba concentrarse y ya no podía oír todo lo que decían sus amigos. ¿Qué crees que debería hacer Callista para mejorar su situación? Si fueras amigo de Callista, ¿qué inquietudes tendrías acerca de su salud a largo plazo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0029__h2__L60">
+        <source>Your Eyes and How You See</source>
+        <target>Tus ojos y cómo ves</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0030__paragraph__L62">
+        <source>Your eyes function similarly to how the camera on your cell phone works. They take in light from whatever you are looking at and pass the light to the back of your eye. Here, the retina captures a copy of the upside-down image and sends electrical signals on the optic nerve to your brain. The brain then reorientates the image to be right side up (see figure 2.8). There are a number of structures in the eye that help with this process.</source>
+        <target>El funcionamiento de tus ojos es similar al de la cámara de tu teléfono celular. Reciben luz de lo que estás mirando y transmiten esa luz hacia el fondo del ojo. Aquí, la retina captura una copia de la imagen invertida y envía señales eléctricas por el nervio óptico a tu cerebro. El cerebro reorienta la imagen a la posición correcta (figura 2.8). Existen una cantidad de estructuras dentro del ojo que contribuyen a este proceso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0031__image-alt__L66">
+        <source>Illustrated diagram showing the anatomy of the eye and how vision works. A four-step sequence shows: (1) Light enters the eye through the cornea and the lens. (2) The pupil changes shape to let in the appropriate amount of light. (3) The retina in the back of the eye receives an upside-down copy of the image. (4) The retina sends electrical signals through the optic nerve to the brain and the brain produces a right-side-up image. The eye anatomy labels include Lens, Cornea, Pupil, Retina, Optic nerve, and Visual cortex of brain.</source>
+        <target>Diagrama ilustrado que muestra la anatomía del ojo y cómo funciona la visión. Una secuencia de cuatro pasos muestra: (1) La luz ingresa al ojo a través de la córnea y el cristalino. (2) La pupila cambia de forma para que ingrese la cantidad adecuada de luz. (3) La retina en la parte posterior del ojo recibe una copia invertida de la imagen. (4) La retina envía señales eléctricas a través del nervio óptico al cerebro y el cerebro produce una imagen con la orientación correcta. Las etiquetas de anatomía del ojo incluyen el cristalino, la córnea, la pupila, la retina, el nervio óptico y la corteza visual del cerebro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0032__figure-caption__L68">
+        <source>Figure 2.8 Anatomy of the eye and how the eye works.</source>
+        <target>Figura 2.8 Anatomía del ojo y cómo funciona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0033__h2__L72">
+        <source>Protecting Your Vision</source>
+        <target>Proteger tu visión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0034__paragraph__L74">
+        <source>There are a few things you can do to protect your eye health. First, whenever you are outside in the sun, it is important to wear sunglasses. Good sunglasses will protect your eyes from any flying debris in the air (like bugs, dirt, and gravel) and will also protect your eyes from harmful ultraviolet (UV) rays that can damage the shape of the cornea. UV rays from the sun can burn the cornea like they can burn the skin. Over time, this can lead to vision problems. If you are an outdoor athlete, it is very important to protect your eyes with sunglasses or goggles for these same reasons. Everyone should have their eyes checked regularly by an eye doctor.</source>
+        <target>Hay algunas cosas que puedes hacer para proteger tu salud ocular. Primero, siempre que estés afuera al sol, es importante usar gafas de sol. Las gafas de sol de buena calidad protegerán tus ojos de cualquier partícula que flote en el aire (como insectos, tierra y arenilla) y también protegerán tus ojos de los rayos ultravioleta (UV) perjudiciales que pueden dañar la forma de la córnea. Los rayos UV del sol pueden quemar la córnea tal como queman la piel. Con el tiempo, esto puede provocar problemas en la vista. Si practicas deportes al aire libre, es muy importante proteger tus ojos con lentes o gafas de sol, por estos mismos motivos. Es necesario hacerse examinar la vista por un oculista regularmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0035__image-alt__L78">
+        <source>Photograph of a young child lying in the dark, face illuminated by a tablet screen.</source>
+        <target>Fotografía de un niño pequeño tumbado en la oscuridad, con el rostro iluminado por la pantalla de una tableta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0036__h2__L82">
+        <source>Eye Strain</source>
+        <target>Fatiga ocular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0037__paragraph__L84">
+        <source>It is common for people to spend as many as nine or more hours each day looking at a screen. This can cause eye strain. Eye strain is a form of fatigue that happens to your eyes when they have to focus on a close-up object for long periods of time. The best treatment for eye strain is to cut back on the hours of screen time you have each day and to avoid long periods of screen time without a rest.</source>
+        <target>Es común que las personas pasen hasta nueve horas diarias o más frente a una pantalla. Esto puede provocar fatiga ocular. La fatiga ocular es una forma de fatiga que sufren tus ojos cuando necesitan enfocarse en objetos cercanos durante mucho tiempo. El mejor tratamiento para la fatiga ocular es reducir la cantidad de horas diarias frente a la pantalla y evitar pasar largo rato frente a la pantalla sin descansar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0038__paragraph__L86">
+        <source>Symptoms of eye strain:</source>
+        <target>Síntomas de fatiga ocular:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0039__list-item__L87">
+        <source>[ ] Blurred vision</source>
+        <target>[ ] Visión borrosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0040__list-item__L88">
+        <source>[ ] Double vision</source>
+        <target>[ ] Visión doble</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0041__list-item__L89">
+        <source>[ ] Dry, red eyes</source>
+        <target>[ ] Ojos rojos y secos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0042__list-item__L90">
+        <source>[ ] Eye irritation</source>
+        <target>[ ] Irritación ocular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0043__list-item__L91">
+        <source>[ ] Headaches</source>
+        <target>[ ] Dolores de cabeza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0044__list-item__L92">
+        <source>[ ] Neck or back pain</source>
+        <target>[ ] Dolor de cuello o espalda</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0045__h2__L94">
+        <source>Common Problems With Vision</source>
+        <target>Problemas comunes de la vista</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0046__paragraph__L96">
+        <source>As a younger person, you are less likely to experience common eye problems that affect your vision. As you age, however, it is more likely that you will experience at least one of them. Vision problems can also be genetic: You are more likely to experience a problem if one or both parents have vision issues. Figure 2.9 describes common vision problems, including **nearsightedness** and **farsightedness**.</source>
+        <target>Como persona más joven, estás menos expuesto a sufrir problemas comunes de los ojos que afectan tu visión. Sin embargo, a medida que envejeces es más probable que experimentes al menos uno de ellos. Los problemas de la visión también pueden ser genéticos: es más probable que los sufras si uno de tus padres o los dos tienen inconvenientes con la vista. La figura 2.9 describe los problemas comunes de la vista, incluidos la **hipometropía** y la **hipermetropía**.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0047__h3__L100">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0048__paragraph__L102">
+        <source>If you use a tablet, phone, or computer often, follow the 20-20-20 rule to help reduce eye strain: Look away from the screen every 20 minutes and focus on something about 20 feet (6 m) away for about 20 seconds.</source>
+        <target>Si usas una tableta, teléfono o computadora con frecuencia, sigue la regla 20-20-20 para ayudar a reducir la fatiga ocular: Cada 20 minutos retira la mirada de la pantalla y enfócala en algo que esté a 20 pies (6 m) de distancia durante unos 20 segundos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0049__image-alt__L108">
+        <source>Table describing seven common vision problems. Nearsightedness (myopia) — nearsighted people can see objects that are up close clearly but have a harder time seeing objects at a distance; this happens when light entering the eye is focused in front of the retina instead of directly on it. Farsightedness (hyperopia) — light focuses behind the retina, making objects up close difficult to see clearly. Astigmatism — light is focused unevenly on the retina, making objects appear blurry or distorted. Presbyopia — the lens of the eye stiffens; light isn&apos;t focused as well and it becomes harder to see objects up close; many older adults experience this. Color blindness — a color vision deficiency that keeps a person from seeing colors in the way most people do; most common forms are red-green and blue-yellow. Red or bloodshot eyes — occur because blood vessels on the eye surface expand when irritated or infected; treated with eye drops and rest. Night blindness — difficulty seeing in the dark; can be caused by lack of vitamin A, nearsightedness, or other eye conditions.</source>
+        <target>Tabla en la que se describen siete problemas de visión habituales. La hipometropía (miopía) — las personas miopes pueden ver con claridad objetos que están cerca pero tienen dificultad para ver objetos a distancia. Esto ocurre cuando la luz que ingresa al ojo se enfoca delante de la retina en lugar de directamente sobre ella. La hipermetropía (hiperopía) — la luz se enfoca detrás de la retina lo que hace que los objetos que están cerca sean difíciles de ver con claridad. El astigmatismo — la luz no se enfoca sobre la retina de manera uniforme, lo que hace que los objetos se vean borrosos o distorsionados. Presbicia: el cristalino del ojo se endurece; la luz no se enfoca tan bien y resulta más difícil ver los objetos de cerca; muchas personas mayores la padecen. Daltonismo: una deficiencia en la visión del color que impide a una persona ver los colores como los ven los demás; las formas más comunes son el daltonismo rojo-verde y el azul-amarillo. Ojos rojos o inyectados en sangre: se producen porque los vasos sanguíneos de la superficie ocular se dilatan cuando hay irritación o infección; se tratan con gotas oculares y reposo. Ceguera nocturna: dificultad para ver en la oscuridad; puede deberse a la falta de vitamina A, a la miopía o a otras afecciones oculares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0050__figure-caption__L110">
+        <source>Figure 2.9 Common vision problems.</source>
+        <target>Figura 2.9 Problemas comunes de la vista.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0051__h2__L114">
+        <source>Your Ears and How You Hear</source>
+        <target>Tus oídos y cómo oyes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0052__paragraph__L116">
+        <source>Your hearing allows you to listen to your favorite music, dance, talk to your friends, and listen to natural sounds like ocean waves and rainfall. It also helps you maintain your **equilibrium**, or balance. Unfortunately, our ears are often exposed to very loud or uncomfortable sounds like construction noise, airplanes overhead, and traffic. We even subject ourselves to loud and dangerous sounds on purpose when we wear headphones for playing games, listening to music, or talking with friends.</source>
+        <target>Tu audición te permite escuchar tu música favorita, bailar, hablar con tus amigos y escuchar los sonidos naturales, como las olas del mar y la lluvia. También te ayuda a mantener tu **equilibrio** o balance. Lamentablemente nuestros oídos suelen estar expuestos a sonidos muy fuertes o molestos, como los de una obra en construcción, aviones que sobrevuelan y el tráfico. También nos sometemos voluntariamente a sonidos fuertes y nocivos cuando usamos auriculares para jugar juegos, escuchar música o hablar con amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0053__paragraph__L118">
+        <source>Your ears are very complex organs (see figure 2.10) that help you take in sound waves from the environment and convert them into things you recognize. The outer ear, or pinna, is the large part of your ear that other people see. It helps to gather sound waves that then pass through the ear canal. The ear canal produces earwax; it also makes the sound waves 60 times louder so that you can hear them.</source>
+        <target>El oído es un órgano muy complejo (figura 2.10) que te ayuda a incorporar ondas sonoras del ambiente y convertirlas en algo reconocible. El oído externo, o pabellón auricular, es la parte grande del oído que es visible. Te ayuda a recoger ondas sonoras que luego pasan por el canal auditivo. El canal auditivo produce cera; también aumenta el volumen de las ondas sonoras 60 veces, para que puedas oírlas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0054__paragraph__L120">
+        <source>Your eardrum vibrates the sound waves into the middle ear, where three small bones further vibrate the sound waves into the cochlea in the inner ear. The cochlea is a spiral tube that resembles a very small seashell. It is covered in nerve cells that convert the vibrations into nervous impulses. These impulses travel down the auditory nerve to the brain, where you interpret the impulses as sounds. You also have small, semicircular canals in the inner ear that contain fluid. These canals use the fluid to help you maintain your balance.</source>
+        <target>El tímpano hace vibrar las ondas sonoras hacia el oído medio, donde luego tres huesos pequeños hacen vibrar las ondas sonoras hacia la cóclea en el oído interno. La cóclea es un tubo en espiral que se asemeja a una concha marina muy pequeña. Está cubierta por neuronas que convierten las vibraciones en impulsos nerviosos. Estos impulsos viajan por el nervio auditivo hacia el cerebro, donde tú interpretas los impulsos como sonidos. También tienes canales semicirculares pequeños en el oído interno que contienen fluido. Estos canales usan el fluido para ayudarte a mantener el equilibrio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0055__image-alt__L124">
+        <source>Detailed anatomical illustration of the ear in cross-section, with labeled parts including: Pinna (outer ear), Auditory canal, Eardrum, Ear bones, Semicircular canals, Auditory nerve (vestibulocochlear nerve).</source>
+        <target>Ilustración anatómica detallada del oído en sección transversal, con las partes identificadas, entre las que se incluyen: Pabellón auricular (oído externo), canal auditivo, tímpano, huesos del oído, canales semicirculares, nervio auditivo (nervio vestibulococlear).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0056__figure-caption__L126">
+        <source>Figure 2.10 Anatomy of the ear.</source>
+        <target>Figura 2.10 Anatomía del oído.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0057__h2__L130">
+        <source>Protecting Your Hearing</source>
+        <target>Proteger tu audición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0058__paragraph__L132">
+        <source>If you lose all or part of your hearing, it is unlikely that you will ever get it back. Most hearing loss is permanent. Hearing aids can help restore some hearing in many situations. Protecting your hearing is important for limiting the chances of experiencing hearing loss. For example, to avoid very high levels of noise at places like concert venues, construction sites, and tarmacs, you can wear small earplugs that lower the decibels of certain frequency sounds while still allowing you to hear normal human conversation. Noise-canceling earphones work in a similar way while allowing you to listen to sound through them. When using any earphone or earbud, it is critical not to listen at a high volume (more than 85 decibels). Even a one-time exposure to loud noise can damage the ear and result in some hearing loss.</source>
+        <target>Si pierdes parte o toda tu audición, es poco probable que la recuperes. En la mayoría de los casos, la pérdida auditiva es permanente. Los audífonos pueden ayudar a restablecer parte de la audición en muchas situaciones. Proteger tu audición es importante para limitar las probabilidades de sufrir pérdida auditiva. Por ejemplo, para evitar niveles muy altos de sonido en lugares como salas de conciertos, obras en construcción y de asfaltado, puedes usar pequeños tapones para los oídos que reducen los decibeles de ciertas frecuencias sonoras y a la vez te permiten oír una conversación normal. Los auriculares de cancelación de ruido cumplen una función similar y a la vez te permiten escuchar los sonidos a través de ellos. Cuando usas cualquier auricular o audífono, es fundamental no poner un volumen alto (más de 85 decibeles). Incluso una única exposición a un ruido fuerte puede dañar el oído y provocar cierta pérdida de audición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0059__paragraph__L134">
+        <source>It is also important not to stick objects into the ears, because you might puncture or damage the eardrum. This includes cotton-tipped swabs. You should only try to clean the outside of your ears yourself. Your regular medical exams will include inspection of your ears for earwax or signs of infection. If either is present, there are safe medicines that can be used to clean and heal the ear.</source>
+        <target>También es importante no introducir objetos en el oído, ya que podrías perforar o dañar el tímpano. Esto incluye los hisopos de algodón. Debes intentar limpiar solo la parte externa de tus oídos por tu cuenta. Tu examen médico regular incluirá una inspección de tus oídos para detectar presencia de cera o señales de infección. Si hay evidencia de cualquiera de ellas, existen medicamentos seguros que pueden limpiar y curar el oído.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0060__h2__L136">
+        <source>Common Problems With Hearing</source>
+        <target>Problemas comunes del oído</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0061__paragraph__L138">
+        <source>There are a few common ear problems that affect hearing.</source>
+        <target>Existen algunos problemas comunes del oído que afectan la audición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0062__h3__L140">
+        <source>*Hearing Loss*</source>
+        <target>*Pérdida auditiva*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0063__paragraph__L142">
+        <source>The most serious ear-related health issue is permanent hearing loss. Damage to the eardrum (a rupture or tear) that prevents sound from being transmitted into the inner ear is called **conductive hearing loss**. **Sensorineural hearing loss** is another example of permanent hearing loss that occurs when the auditory nerve itself is damaged. This blocks sound information from the inner ear from being passed to the brain properly. Either type of hearing loss can be mild, moderate, severe, or profound (see figure 2.11). Hearing loss can come on suddenly or develop over time.</source>
+        <target>El problema más grave relacionado con el oído es la pérdida auditiva permanente. El daño al tímpano (rotura o desgarro) que impide la transmisión del sonido al oído interior se llama **pérdida auditiva conductiva**. La **pérdida de audición neurosensorial** es otro ejemplo de pérdida de audición permanente que ocurre cuando se daña el propio nervio auditivo. Esto bloquea la información sonora del oído interno para que no se transmita correctamente al cerebro. Cualquier tipo de pérdida auditiva puede ser leve, moderada, severa o profunda (figura 2.11). La pérdida auditiva puede ocurrir repentinamente o desarrollarse con el tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0064__image-alt__L146">
+        <source>Four illustrated gauges showing degrees of hearing loss. Mild Hearing Loss — a person with mild hearing loss may hear some speech sounds, but soft sounds are harder to hear. Moderate Hearing Loss — a person with moderate hearing loss may hear very little or no speech when another person is talking at a normal level. Severe Hearing Loss — a person with severe hearing loss will hear no speech when a person is talking at a normal level and only some loud sounds. Profound Hearing Loss — a person with profound hearing loss will not hear any speech and only very loud sounds.</source>
+        <target>Cuatro gráficos ilustrados que muestran los grados de pérdida auditiva. Pérdida auditiva leve — una persona con pérdida auditiva leve puede oír algunos sonidos del habla, pero los sonidos suaves son más difíciles de oír. Pérdida auditiva moderada — una persona con pérdida auditiva moderada puede oír muy poco o nada de lo que otra persona dice a un volumen normal. Pérdida auditiva severa — una persona con pérdida auditiva severa no oye nada cuando una persona habla a un volumen normal y solo oye algunos sonidos fuertes. Pérdida auditiva profunda — Una persona con pérdida auditiva profunda no oye nada de lo que se dice y solo sonidos muy fuertes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0065__figure-caption__L148">
+        <source>Figure 2.11 Degrees of hearing loss.</source>
+        <target>Figura 2.11 Grados de pérdida auditiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0066__paragraph__L152">
+        <source>People who experience hearing loss can use hearing aids to help amplify sounds in their ears. Due to technological advances, today&apos;s hearing aids are sleek and hardly noticeable — some are so small that they can fit inside the ear. Hearing aids are also equipped with smart technology that can be controlled through a cell phone. In severe hearing loss or deafness, a person may be fitted with a cochlear implant. These devices are placed inside the ear and head to directly stimulate the auditory nerve. Hearing through a cochlear implant is different from normal hearing and takes time for a person to learn. However, implants allow people to recognize warning signals, understand other sounds in the environment, and understand speech in person or over the phone.</source>
+        <target>Las personas que sufren pérdida auditiva pueden usar audífonos para amplificar sonidos en sus oídos. Gracias a los avances tecnológicos, los audífonos actuales son elegantes y apenas se notan. Algunos son tan pequeños que caben adentro del oído. Los audífonos también están equipados con tecnología inteligente que se puede controlar con un teléfono celular. En una pérdida auditiva severa o sordera, una persona puede recibir un implante coclear. Estos dispositivos se colocan dentro del oído y la cabeza para estimular directamente el nervio auditivo. Oír a través de un implante coclear es diferente a oír normalmente y lleva tiempo aprender. Sin embargo, los implantes les permiten a las personas reconocer señales de advertencia, entender otros sonidos del ambiente y comprender el habla en persona o por teléfono.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0067__h3__L154">
+        <source>*Tinnitus*</source>
+        <target>*Tinnitus*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0068__paragraph__L156">
+        <source>**Tinnitus** is another common hearing problem described as a ringing, buzzing, or other sound present in the ear(s). Most people experience some ringing in the ears at some point in their lives. Tinnitus can be caused by damage to some part of the middle or inner ear or by hearing loss itself. Chronic, ongoing tinnitus occurs in about 1 in every 22 people, or 4.5 percent of the U.S. population. Unfortunately, most tinnitus cannot be cured. Treatments include learning coping strategies and using noise suppression techniques such as white noise devices to reduce the discomfort and frustration tinnitus can cause.</source>
+        <target>El **tinnitus** es otro problema auditivo común, descrito como timbre, zumbido u otro sonido presente en el o los oídos. La mayoría de las personas experimentan un sonido de timbre en los oídos en algún momento de sus vidas. El tinnitus puede estar causado por el daño de alguna parte del oído medio o interno o por una pérdida auditiva en sí misma. El tinnitus crónico y permanente ocurre en 1 de cada 22 personas, o 4.5 por ciento de la población de los EE. UU. Lamentablemente la mayoría de los casos de tinnitus no tienen cura. Los tratamientos incluyen estrategias de superación y el uso de técnicas de supresión de ruidos, como dispositivos de ruido blanco para reducir la molestia y la frustración que causa el tinnitus.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0069__h2__L158">
+        <source>Social Norms and Hearing and Visual Behaviors</source>
+        <target>Normas sociales y conductas visuales y auditivas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0070__paragraph__L160">
+        <source>Most people don&apos;t seem to go anywhere without their cell phone. It is very common for people to have earbuds in one or both ears most of the day. It is also common for people to use their phone to listen to music, watch videos, and play games. When a behavior is so common in a society that it is considered standard or expected, we call it a **social norm**. Social norms act like unofficial rules or laws. Social norms influence our behaviors so we can fit into or identify with a particular social group.</source>
+        <target>La mayoría de las personas parecen no ir a ningún lado sin sus teléfonos celulares. Es muy frecuente ver personas con auriculares en uno o ambos oídos la mayor parte del día. También es común que las personas usen su teléfono para escuchar música, mirar videos y jugar juegos. Cuando una conducta es tan común en una sociedad que se considera estándar o esperada, la llamamos una **norma social**. Las normas sociales actúan como reglas o leyes no oficiales. Las normas sociales influyen sobre nuestras conductas para que podamos adaptarnos o identificarnos con determinado grupo social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0071__paragraph__L162">
+        <source>When it comes to our eye and ear health, we might not always make the healthiest choice if we don&apos;t think it fits in with social norms. For example, it may not be acceptable to wear glasses or protective earplugs in some social groups. These social norms may keep people from wanting to talk about, protect themselves against, or seek help for vision or hearing problems.</source>
+        <target>Cuando se trata de la salud de los ojos y los oídos, no siempre tomamos las decisiones más saludables si creemos que no se adaptan a las normas sociales. Por ejemplo, en ciertos grupos sociales puede no ser aceptable usar lentes o tapones auditivos. Estas normas sociales pueden impedir que las personas quieran hablar sobre problemas de la vista o el oído, protegerse o buscar ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0072__paragraph__L164">
+        <source>We can help limit social norms that are harmful by developing empathy for others. **Empathy** is the ability to understand and appreciate the feelings and emotions of others. If your social norms dictate that glasses aren&apos;t stylish, you are less likely to empathize with someone who wears glasses. No one likes being excluded or ridiculed. Considering what an experience is like for someone else can help you improve your empathy skills.</source>
+        <target>Podemos ayudar a limitar las normas sociales perjudiciales si desarrollamos empatía por los demás. La **empatía** es la capacidad de comprender y apreciar los sentimientos y emociones de los demás. Si tus normas sociales dictan que las gafas no son elegantes, es menos probable que sientas empatía por alguien que usa gafas. A nadie le gusta que lo excluyan o ridiculicen. Considerar cómo es una experiencia para otro puede ayudarte a mejorar tus habilidades de empatía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0073__h3__L168">
+        <source>STEM in Health: Laser Eye Surgery</source>
+        <target>CTIM en salud: Cirugía ocular con láser</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0074__paragraph__L170">
+        <source>LASER stands for **l**ight **a**mplification by **s**timulated **e**mission of **r**adiation. Lasers are a common part of your everyday life. They are used for cutting, engraving, and marking a wide range of surfaces and products. They are also used in medical surgeries such as laser eye surgery. Essentially, a laser is a very concentrated energy source in the form of photons, or light. A laser is quite different from a traditional light source like a flashlight. The light in a laser is all one specific wavelength (or color) and highly organized (meaning that energy is all produced at one time), and it releases all of its energy in one direction.</source>
+        <target>LASER es el acrónimo en inglés de **l**ight **a**mplification by **s**timulated **e**mission of **r**adiation (luz amplificada por emisión de radiación estimulada). El láser es una parte común de tu vida diaria. Se usa para cortar, grabar y marcar una amplia gama de superficies y productos. También se usa en las cirugías médicas, como la cirugía ocular con láser. Básicamente, el láser es una fuente de energía muy concentrada en forma de fotones, o luz. El láser es muy diferente a una fuente de luz tradicional, como una linterna. La luz del láser es toda una longitud de onda específica (o color), está altamente organizada (es decir que la energía se produce toda al mismo tiempo) y libera toda su energía en una única dirección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0075__paragraph__L172">
+        <source>Advances in laser technology have led to the use of lasers for a variety of health issues including surgeries, hair removal, and corrective eye surgeries. For correcting vision, doctors use the laser energy to reshape the curvature of the eye. By changing the shape of the cornea, the laser alters the way light rays enter the eye. This type of surgery is very quick, and most people have improved vision within one week. The eye itself can take up to six months to recover fully from the surgery.</source>
+        <target>Los avances en la tecnología láser han llevado a su uso en una variedad de temas de salud, incluidas cirugías, eliminación de vello y cirugías correctivas de los ojos. Para corregir la visión, los médicos usan la energía láser para remodelar la curvatura del ojo. Al cambiar la forma de la córnea, el láser altera la forma en que los rayos de luz entran al ojo. Este tipo de cirugía es muy rápida y la mayoría de las personas han mejorado su visión en una semana. El ojo propiamente dicho puede demorar hasta seis meses en recuperarse plenamente de la cirugía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0076__h3__L178">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0077__paragraph__L180">
+        <source>Use the handout your teacher provides to analyze how technology, media, and social norms might influence your vision and hearing behaviors. Often we want to fit in, so we make choices based on a desire to be liked or to be popular, even when those choices might negatively affect our health. On the handout, fill in the outer area of the rectangle with as many influences or social norms as you can think of. In the inside of the rectangle, write a short paragraph about how these influences affect your behaviors.</source>
+        <target>Usa el folleto que te da tu profesor para analizar cómo podrían influir la tecnología, los medios y las normas sociales sobre tus conductas de visión y audición. Habitualmente queremos pertenecer, de modo que hacemos elecciones basadas en un deseo de gustar o ser popular, aun cuando esas elecciones puedan afectar negativamente nuestra salud. En el folleto, completa el área exterior del rectángulo con tantas influencias o normas sociales como se te ocurran. En el interior del rectángulo, escribe un párrafo breve acerca de cómo estas influencias afectan tus conductas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0078__h3__L186">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0079__paragraph__L188">
+        <source>This lesson focused on analyzing influences. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en analizar influencias. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0080__paragraph__L192">
+        <source>Work with a team to develop a series of five short messages designed to get others to reduce listening volume when wearing earbuds or headphones. Gather facts about the dangers of listening at a high volume when using a device and develop five short (30 seconds each), catchy video clips to spread your message. End each clip with the phrase &quot;Take the Pledge.&quot; Each team member then shows at least one of the clips to 10 other people. Ask viewers to sign off on a sheet of paper (a pledge) if they are willing to try reducing their listening volume. Regroup with your team members and determine the percentage of viewers who added their signature. If the percentage is less than half the viewers, discuss with your team what you could have done differently to make your messaging more effective.</source>
+        <target>Trabaja con un equipo para desarrollar una serie de cinco mensajes breves diseñados para lograr que los demás bajen el volumen cuando usan auriculares. Reúne datos sobre los peligros de escuchar a alto volumen cuando se usa un dispositivo y desarrolla cinco videoclips cortos y pegadizos (30 segundos cada uno) para difundir tu mensaje. Finaliza cada videoclip con la frase “Asume el compromiso”. Cada miembro del equipo luego muestra al menos uno de los videoclips a otras 10 personas. Pídeles a los espectadores que firmen una hoja de papel (un compromiso) si están dispuestos a reducir su volumen de escucha. Vuelve a reunirte con los miembros de tu equipo y determina el porcentaje de espectadores que agregaron su firma. Si el porcentaje es inferior a la mitad de los espectadores, analiza con tu equipo qué podrían haber hecho diferente para que el mensaje sea más efectivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0081__paragraph__L196">
+        <source>Imagine a situation where you are having difficulty hearing a conversation that is happening between two of your friends who are sitting at a table with you. Your friends aren&apos;t trying to be mean or exclude you, but they aren&apos;t speaking loudly enough or in your direction and you are feeling left out of the conversation. How might you use I messages to help you express what you are experiencing? Write out a realistic conversation you might have with your friends in this situation to help them understand how you are feeling.</source>
+        <target>Imagina una situación en la que estás teniendo dificultades para oír una conversación que se está produciendo entre dos de tus amigos que están sentados a una mesa contigo. Tus amigos no están tratando de ser crueles o excluirte, pero no están hablando lo suficientemente fuerte o en tu dirección y te estás sintiendo fuera de la conversación. ¿Cómo podrías usar mensajes en primera persona para ayudarte a expresar lo que estás sintiendo? Escribe una conversación realista que podrías tener con tus amigos en esta situación para ayudarlos a comprender cómo te sientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0082__h2__L202">
+        <source>Lesson Review: Healthy Vision and Hearing</source>
+        <target>Revisión de la lección: Vista y oído saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0083__h3__L204">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0084__list-item__L206">
+        <source>The eyes take in light from whatever you are looking at and pass the light to the back of your eye. The retina in the back of your eye captures a copy of the upside-down image and then sends electrical signals to your brain. The brain turns the image right side up.</source>
+        <target>Los ojos reciben luz de lo que estás mirando y transmiten esa luz hacia el fondo del ojo. La retina del fondo de tu ojo captura una copia de la imagen invertida y luego envía señales eléctricas a tu cerebro. El cerebro da vuelta la imagen a la posición correcta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0085__list-item__L207">
+        <source>Nearsighted people can see objects that are up close clearly but have a harder time seeing objects in the distance. In farsighted people, light focuses behind the retina, and objects that are up close are hard to see clearly.</source>
+        <target>Las personas miopes pueden ver claramente objetos que están cerca pero tienen más dificultad para ver objetos a una cierta distancia. En las personas hipermétropes, la luz se enfoca detrás de la retina y los objetos que están cerca son difíciles de ver con claridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0086__list-item__L208">
+        <source>Eye strain is a form of fatigue that happens when your eyes have to focus on a close-up object for long periods of time. The best treatment for eye strain is to cut back on the hours of screen time you have each day and to avoid long periods of screen time without a rest.</source>
+        <target>La fatiga ocular es una forma de fatiga que sufren tus ojos cuando necesitan enfocarse en objetos cercanos durante mucho tiempo. El mejor tratamiento para la fatiga ocular es reducir la cantidad de horas diarias frente a la pantalla y evitar pasar largo rato frente a la pantalla sin descansar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0087__list-item__L209">
+        <source>Your ears gather sound waves from the environment. The eardrum vibrates the sound into the cochlea, which converts the vibrations to electric impulses that are sent to your brain. The brain makes sense of the information in the form of sounds.</source>
+        <target>Tus oídos recogen ondas sonoras del ambiente. El tímpano hace vibrar el sonido hacia la cóclea, que convierte las vibraciones en impulsos eléctricos que se envían a tu cerebro. El cerebro interpreta la información en forma de sonidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0088__list-item__L210">
+        <source>Mild hearing loss can make some speech sounds hard to hear; with moderate hearing loss, a person may hear very little or no speech when another person is talking at a normal level; with severe hearing loss, no speech will be heard when a person is talking at a normal level; and with profound hearing loss, a person will not hear any speech and will only hear very loud sounds.</source>
+        <target>La pérdida auditiva leve puede hacer difícil oír ciertos sonidos del habla; con una pérdida auditiva moderada, una persona puede oír muy poco o nada de lo que otra persona dice a un volumen normal; con una pérdida auditiva severa, no se escucha nada cuando una persona habla a un volumen normal, y con una pérdida auditiva profunda, la persona no escucha lo que se habla y solo oye sonidos muy fuertes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0089__list-item__L211">
+        <source>Common societal behaviors that are considered standard, or expected, are social norms, which may influence our decisions about whether or not to wear glasses, or how often to wear earbuds and listen to loud music.</source>
+        <target>Las conductas comunes de la sociedad consideradas estándar, o esperadas, son normas sociales que pueden influir en nuestras decisiones sobre si usar gafas o no o con qué frecuencia usar auriculares y escuchar música fuerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0090__h3__L213">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0091__list-item__L215">
+        <source>When objects look blurry up close, it is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando los objetos cercanos se ven borrosos, lo llamamos \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0092__list-item__L216">
+        <source>A person with \_\_\_\_\_\_\_\_\_\_\_\_\_\_ can&apos;t see objects that are far away.</source>
+        <target>Una persona con \_\_\_\_\_\_\_\_\_\_\_\_\__ no puede ver objetos distantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0093__list-item__L217">
+        <source>Another name for \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is balance.</source>
+        <target>Otra palabra para decir \_\_\_\_\_\_\_\_\_\_\_\_\__ es balance.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0094__list-item__L218">
+        <source>A standard, or expected, behavior in a group of people is called a social \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una conducta estándar o esperada en un grupo de personas se llama \_\_\_\_\_\_\_\_\_\_\_\_\__ social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0095__list-item__L219">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ hearing loss is due to damage to the auditory nerve.</source>
+        <target>La pérdida auditiva \_\_\_\_\_\_\_\_\_\_\_\_\__ se debe al daño del nervio auditivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0096__list-item__L220">
+        <source>A ringing, buzzing, or other sound present in the ear(s) is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Un timbre, zumbido u otro sonido presente en el o los oídos se conoce como \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0097__h3__L222">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0098__paragraph__L224">
+        <source>Many teenagers listen to music and other media through headphones, and often listen at dangerous levels. Imagine you could look into the future and saw that you would go deaf later in life. What would you say to yourself? Write a letter to yourself from the perspective of your older self. Give your current self the best advice you can to help prevent hearing loss later.</source>
+        <target>Muchos adolescentes escuchan música y otros medios con auriculares, y generalmente lo hacen a un volumen peligroso. Imagina si pudieras ver el futuro y supieras que más adelante te vas a quedar sordo. ¿Qué te dirías a ti mismo? Escríbete una carta desde la perspectiva de cuando seas mayor. Bríndale a tu yo actual el mejor consejo posible para ayudar a prevenir la futura pérdida de la audición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0099__h3__L226">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-2__0100__paragraph__L228">
+        <source>Talk to someone in your life who spends a lot of time in front of a screen, like a sibling who watches too much TV, a cousin who plays video games for hours every day, or a parent or guardian who works in front of a computer all day. Write down five important points that may help them change their behavior. Then practice your advocacy skills with them by sharing what you know.</source>
+        <target>Habla con alguien que conozcas que pasa mucho tiempo frente a una pantalla, como un hermano que mira mucha televisión, un primo que juega videojuegos durante horas todos los días, o un padre o tutor que trabaja frente a una computadora todo el día. Escribe cinco puntos importantes que podrían ayudarlo a cambiar su conducta. Luego practica habilidades de apoyo y promoción con ellos compartiendo lo que sabes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-2.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

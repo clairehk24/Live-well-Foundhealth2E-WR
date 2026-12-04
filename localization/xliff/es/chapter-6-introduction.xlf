@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-6-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-6-introduction__0001__h1__L8">
+        <source>Chapter 6: Staying Active and Healthy</source>
+        <target>Capítulo 6: Mantenerse activo y saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0002__paragraph__L10">
+        <source>**LESSON 6.1** Being Physically Active and Physically Fit</source>
+        <target>**LECCIÓN 6.1** Estar físicamente activo y físicamente apto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0003__paragraph__L11">
+        <source>**LESSON 6.2** Health-Related and Skill-Related Fitness Components</source>
+        <target>**LECCIÓN 6.2** Componentes de la aptitud física relacionada con la salud y con la habilidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0004__paragraph__L12">
+        <source>**LESSON 6.3** Preparing for Physical Activity</source>
+        <target>**LECCIÓN 6.3** Prepararse para la actividad física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0005__paragraph__L13">
+        <source>**LESSON 6.4** Fitness Planning</source>
+        <target>**LECCIÓN 6.4** Plan de aptitud física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0006__image-alt__L18">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0007__h2__L22">
+        <source>Understanding My Health: How Physically Active Am I?</source>
+        <target>Entender mi salud: ¿Qué tan físicamente activo soy?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0008__paragraph__L24">
+        <source>Being physically active is an important habit for overall good health and wellness. Answer each question in the following chart by selecting the response that is most accurate for you. When you are done, add up your points. The closer you are to 15 points, the healthier your physical activity habits are.</source>
+        <target>La actividad física es un hábito importante para la buena salud y el bienestar en general. Responde cada pregunta en la siguiente tabla seleccionando la respuesta que sea más acertada para ti. Cuando hayas terminado, suma tus puntos. Cuanto más cerca estés de 15 puntos, más saludables serán tus hábitos de actividad física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0009__table-cell__L28">
+        <source>Always</source>
+        <target>Siempre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0010__table-cell__L28">
+        <source>Sometimes</source>
+        <target>A veces</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0011__table-cell__L28">
+        <source>Never</source>
+        <target>Nunca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0012__table-cell__L30">
+        <source>Are you physically active for at least 60 minutes every day? (The 60 minutes can be broken up throughout the day.) Being physically active may include playing sports or games, exercising, riding a bike, walking, or lifting weights.</source>
+        <target>¿Estás físicamente activo durante al menos 60 minutos todos los días? (Los 60 minutos se pueden dividir a lo largo del día). Estar físicamente activo puede incluir practicar deportes o juegos, hacer ejercicio, andar en bicicleta, caminar o levantar pesas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0013__table-cell__L31">
+        <source>Are you able to perform your daily activities without feeling exhausted?</source>
+        <target>¿Puedes realizar tus actividades diarias sin sentirte agotado?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0014__table-cell__L32">
+        <source>Do you participate in a physical activity that you could see yourself doing when you are 60 years old or older?</source>
+        <target>¿Participas de una actividad física que podrías verte realizando cuando tengas 60 años o más?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0015__table-cell__L33">
+        <source>When you are being physically active, do you participate at a level that makes it a little hard to breathe? (For example, you have difficulty talking to someone at the same time as you are being physically active.)</source>
+        <target>Cuando estás físicamente activo, ¿participas a un nivel que te dificulta un poco la respiración? (Por ejemplo, tienes dificultad para hablar con alguien al mismo tiempo que haces actividad física).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0016__table-cell__L34">
+        <source>Do you participate in physical activities that increase cardiorespiratory endurance, muscular strength, muscular endurance, and flexibility?</source>
+        <target>¿Participas en actividades físicas que aumenten la resistencia cardiorrespiratoria, la fuerza muscular, la resistencia muscular y la flexibilidad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0017__paragraph__L36">
+        <source>My score for How Physically Active Am I? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para ¿Qué tan físicamente activo soy? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0018__h2__L40">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0019__image-alt__L44">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-6-introduction__0020__paragraph__L48">
+        <source>*Physical activity* is a general term that covers all types of activities such as playing sports, dancing, muscle-strengthening activities, walking, and biking. Just about anything you do that involves the large muscles of the body is classified as physical activity. The U.S. Department of Health and Human Services recommends that teens do 60 minutes or more of moderate-to-vigorous physical activity daily. A great guide to making sure you are getting the types of physical activity you need is to participate in health-related fitness activities on a regular basis with skill-related fitness components added in for specific sports and function.</source>
+        <target>La *actividad física* es un término general que cubre todo tipo de actividades como practicar deportes, bailar, actividades de fortalecimiento muscular, caminar y andar en bicicleta. Casi cualquier actividad que realices que involucre los músculos grandes del cuerpo se clasifica como actividad física. El Departamento de Salud y Servicios Humanos de los EE. UU. recomienda que los adolescentes realicen 60 minutos o más de actividad física de moderada a vigorosa todos los días. Una excelente guía para asegurarte de que estás realizando los tipos de actividad física que necesitas es participar de manera regular en actividades de aptitud física relacionada con la salud con componentes agregados de aptitud relacionada con la habilidad para deportes y funciones específicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-6-introduction.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

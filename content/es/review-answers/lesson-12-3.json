@@ -1,0 +1,38 @@
+{
+  "lesson": "12.3",
+  "title": "Evitar y dejar de consumir productos de tabaco",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "Epinefrina"
+      ]
+    },
+    {
+      "answers": [
+        "nicotina"
+      ]
+    },
+    {
+      "answers": [
+        "cardíaca",
+        "pulmonar"
+      ],
+      "accepts": [
+        [
+          "cardiaca"
+        ],
+        []
+      ]
+    },
+    {
+      "answers": [
+        "reemplazo de nicotina"
+      ]
+    },
+    {
+      "answers": [
+        "desencadenantes"
+      ]
+    }
+  ]
+}

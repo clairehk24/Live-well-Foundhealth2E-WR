@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-14-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-14-3__0001__h1__L7">
+        <source>LESSON 14.3: Safety Online</source>
+        <target>LECCIÓN 14.3: Seguridad en Internet</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0004__list-item__L15">
+        <source>antivirus software</source>
+        <target>software antivirus</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0005__list-item__L16">
+        <source>digital footprint</source>
+        <target>huella digital</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0006__list-item__L17">
+        <source>hacker</source>
+        <target>pirata informático</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0007__list-item__L18">
+        <source>identity theft</source>
+        <target>robo de identidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0008__list-item__L19">
+        <source>malware</source>
+        <target>software malicioso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0009__list-item__L20">
+        <source>phishing attacks</source>
+        <target>ataques de phishing</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0010__h3__L22">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0011__paragraph__L24">
+        <source>While the Internet and smartphones have enriched our lives with conveniences like being able to quickly get in touch with people and find information more easily, they have also led to widespread privacy issues. It is critical that teens understand the need to exercise great caution about sharing personal information on social media. Keeping your personal information secure online is very important not only to your safety but also to the safety of others.</source>
+        <target>Si bien Internet y los teléfonos inteligentes han enriquecido nuestras vidas con ventajas como poder ponerse en contacto rápidamente con cualquier persona y encontrar información de manera más fácil, también se han incrementado los problemas de privacidad. Es fundamental que los adolescentes comprendan la necesidad de tener mucha precaución al compartir información personal en las redes sociales. Mantener tu información personal protegida en Internet es muy importante no solo para tu seguridad sino también para la seguridad de los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0012__h3__L26">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0013__list-item__L28">
+        <source>Evaluate how small or large your digital footprint is based on your online activity.</source>
+        <target>Evaluar cuán pequeña o grande es tu huella digital en base a tu actividad en Internet.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0014__list-item__L29">
+        <source>Explain why it is important to know your social media privacy settings.</source>
+        <target>Explicar por qué es importante conocer la configuración de privacidad de tus redes sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0015__list-item__L30">
+        <source>Describe what identity theft is and how it can affect you.</source>
+        <target>Describir qué es el robo de identidad y de qué manera te puede afectar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0016__list-item__L31">
+        <source>Examine the effectiveness of your passwords and change them if needed.</source>
+        <target>Revisar la efectividad de tus contraseñas y cambiarlas si es necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0017__h3__L33">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0018__paragraph__L35">
+        <source>Healthy Living Skills: Advocacy (Self-Awareness)</source>
+        <target>Habilidades para una vida saludable: Apoyo y promoción (conciencia de sí mismo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0019__h3__L37">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0020__paragraph__L39">
+        <source>List at least three ways you could be safer online in general or on specific social media sites.</source>
+        <target>Enumera al menos tres formas en las que podrías estar más seguro en Internet en general o en sitios de redes sociales específicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0021__h3__L41">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0022__paragraph__L43">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0023__h2__L47">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0024__paragraph__L51">
+        <source>**Kier** often posts selfies of himself with friends drinking and partying as well as memes using inappropriate language and gestures on his social media platforms. Kier thinks all of his posts are hilarious and doesn&apos;t care what others think. Kier&apos;s ultimate goal is to play sports in college and get a degree in business. Do you think Kier&apos;s current social media use will affect his future opportunities and goals? Why or why not?</source>
+        <target>Kier a menudo publica selfies de sí mismo con amigos bebiendo y divirtiéndose, así como memes con lenguaje y gestos inapropiados en sus plataformas de redes sociales. Kier piensa que todas sus publicaciones son muy graciosas y no le importa lo que piensen los demás. El objetivo final de Kier es practicar deportes en la universidad y obtener un título en administración. ¿Crees que el uso actual de las redes sociales de Kier afectará sus oportunidades y objetivos en el futuro? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0025__h2__L55">
+        <source>Internet Safety</source>
+        <target>Seguridad en Internet</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0026__paragraph__L57">
+        <source>It would seem the Internet has something for everyone. You can search for information, get help with homework, listen to music, stream shows and movies, play games, email, interact on different types of social media with friends and people who are new to you, listen to podcasts, go to school online, video conference, and so much more.</source>
+        <target>Parecería que Internet tiene algo para todos. Puedes buscar información, obtener ayuda para las tareas escolares, escuchar música, mirar programas y películas, jugar juegos, enviar correos electrónicos, interactuar con amigos y personas desconocidas en diferentes tipos de redes sociales, escuchar podcasts, asistir a la escuela de manera virtual, hacer videoconferencias y mucho más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0027__paragraph__L59">
+        <source>The average teen spends approximately seven to nine hours online each day, and, to be clear, this does not include time spent on school or homework. Posting, chatting, purchasing, searching—all the active time you spend online creates your **digital footprint**, or the information you leave behind on the Internet. Each and every time you are online, your digital footprint accumulates. Websites you visit, emails you send, social media you post, online shopping you do, and any personal information (name, address, credit card information) you provide for subscriptions or purchases all comprise your digital footprint. If one other person screenshots something you posted or shares it, even if you delete it, it still exists and is discoverable on the Internet. The Internet can be an amazing source of information, yet it also entails enough risks, such as social media sharing, identity theft, and phishing attacks, that you need to be vigilant about what you share.</source>
+        <target>El adolescente promedio pasa aproximadamente de siete a nueve horas en Internet todos los días y, claramente, esto no incluye el tiempo dedicado a la escuela o la tarea. Publicar, chatear, comprar, buscar: todo el tiempo activo que pasas en Internet crea tu **huella digital**, o la información que dejas en Internet. Cada vez que estás en Internet, tu huella digital se incrementa. Los sitios web que visitas, los correos electrónicos que envías, lo que publicas en las redes sociales, tus compras en Internet y cualquier información personal (nombre, dirección, información de la tarjeta de crédito) que brindas para suscripciones o compras, todo constituye tu huella digital. Si otra persona toma una captura de pantalla de algo que publicaste o lo comparte, incluso si lo eliminas, aún existe y se puede encontrar en Internet. Internet puede ser una fuente increíble de información, pero también conlleva muchos riesgos, como el uso compartido de redes sociales, robo de identidad y ataques de phishing, por lo que debes estar atento a lo que compartes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0028__h3__L63">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0029__paragraph__L65">
+        <source>Use a search engine to check your digital footprint. Enter your first and last names within quotation marks to see what information is publicly available about you. This gives you an idea of the information other people can find about you.</source>
+        <target>Utiliza un motor de búsqueda para verificar tu huella digital. Escribe tu nombre y apellido entre comillas para ver qué información está disponible públicamente sobre ti. Esto te da una idea de la información que otras personas pueden encontrar sobre ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0030__h3__L69">
+        <source>Social Media Sharing</source>
+        <target>Compartir contenido en redes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0031__paragraph__L71">
+        <source>Social media are websites and apps that enable users to electronically share information, ideas, personal messages, and other content and, in a sense, form online communities. Examples of social media sharing are tagging your current location when posting photographs and other content and checking in to a specific building or event. All of this makes it easy for criminals to see and track where you are, the people you are with, and what you are doing. Random strangers can contact, find, and even stalk you because you&apos;ve led them directly to your location. Social media sharing also allows strangers to know when you&apos;re not at home, which could lead to break-ins. Avoid tagging yourself at locations or indicating you will be attending certain events. Check your phone, tablet, laptops, and the different social media platforms and apps you use to make sure location tracking settings are turned off. Often when you are looking for a location of something you will get a pop-up asking if your current location can be used. You should always make sure after you have found what you are looking for and have gotten the address or directions you need that you turn off the location tracking to keep your location private.</source>
+        <target>Las redes sociales son sitios web y aplicaciones que permiten a los usuarios compartir electrónicamente información, ideas, mensajes personales y otro contenido y, de alguna manera, crear comunidades en línea. Ejemplos de compartir contenido en redes sociales son cuando etiquetas tu ubicación actual al publicar fotografías y otro contenido y cuando te registras en un edificio o evento específico. Todo esto facilita que los delincuentes vean y rastreen dónde te encuentras, las personas con las que estás y qué estás haciendo. Extraños pueden contactarte, encontrarte e incluso acecharte porque los llevaste directo a tu ubicación. El contenido compartido en redes sociales también permite que los extraños sepan cuando no te encuentras en tu casa, lo que puede facilitar los robos en tu domicilio. Evita etiquetarte en lugares o indicar que asistirás a determinados eventos. Verifica tu teléfono, tableta, computadoras portátiles y las diferentes plataformas de redes sociales y aplicaciones que utilizas para asegurarte de que la configuración de seguimiento de ubicación esté desactivada. A menudo, cuando buscas la ubicación de algo, aparecerá una ventana emergente que te preguntará si se puede usar tu ubicación actual. Siempre debes asegurarte de que, una vez que hayas encontrado lo que estabas buscando y hayas obtenido la dirección o las indicaciones que necesitas, desactives el seguimiento de ubicación para mantener tu ubicación privada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0032__paragraph__L73">
+        <source>Check your privacy settings on your phone and the different social media platforms you use. Privacy settings allow you to control who can and cannot view information you are posting. While privacy settings still don&apos;t make it safe to share personal information online, they do provide another layer of security as to who can see what you are posting.</source>
+        <target>Verifica las configuraciones de privacidad en tu teléfono y las diferentes plataformas de redes sociales que utilizas. Las configuraciones de privacidad te permiten controlar quién puede y quién no puede ver la información que publicas. Si bien las configuraciones de privacidad no hacen que sea seguro compartir información personal en Internet, brindan otro nivel de seguridad en cuanto a quién puede ver lo que publicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0033__image-alt__L76">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0034__h3__L79">
+        <source>Identity Theft</source>
+        <target>Robo de identidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0035__paragraph__L81">
+        <source>**Identity theft** occurs when someone uses your identity or personal information without your permission to commit a crime. Your identity as a teen can be stolen just like that of an adult. The difference is that you won&apos;t necessarily know about it until you are applying for student loans or a credit card and are denied because you have maxed-out credit cards or unpaid bills. Make sure your computer and cell phone are protected with a password, fingerprint scan, or facial recognition. Use only websites and apps you know are trustworthy and make sure you always have the most recent versions of apps and operating system software, which include the latest security updates.</source>
+        <target>El **robo de identidad** sucede cuando alguien utiliza tu identidad o información personal sin tu permiso para cometer un delito. Tu identidad como adolescente se puede robar igual que la de un adulto. La diferencia es que no necesariamente te darás cuenta hasta que solicites un préstamo estudiantil o una tarjeta de crédito y te los rechacen porque tienes las tarjetas de crédito al límite o facturas impagas. Asegúrate de tener tu computadora y teléfono celular protegidos con una contraseña, o bloqueados con tu huella dactilar o reconocimiento facial. Utiliza solo sitios web y aplicaciones que sepas que son confiables y asegúrate de tener siempre las versiones más recientes de las aplicaciones y del software del sistema operativo, que incluyen las últimas actualizaciones de seguridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0036__h3__L83">
+        <source>Phishing Attacks</source>
+        <target>Ataques de phishing</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0037__paragraph__L85">
+        <source>**Phishing attacks** are fraudulent websites, apps, or emails that appear legitimate. Phishing schemes in the form of an email might ask you to sign into your gaming account because there&apos;s a problem that needs to be fixed right away. You click on the link in the email, which takes you to a website that looks just like your game; but, when you log in, all your personal information, including your username and password, has just been given to the attacker. The attacker now has access to your account, and if there is a credit card attached to it, they now have access to the credit card as well.</source>
+        <target>Los **ataques de phishing** son sitios, aplicaciones o correos electrónicos fraudulentos que parecen legítimos. Las tretas de phishing en forma de correo electrónico pueden pedirte que inicies sesión en tu cuenta de un juego porque hay un problema que necesita resolverse de inmediato. Haces clic en el enlace del correo electrónico, el cual te lleva a un sitio web que es igual a tu juego; pero cuando inicias sesión, toda tu información personal, incluidos tu usuario y contraseña, se acaba de enviar al atacante. El atacante ahora tiene acceso a tu cuenta, y si hay una tarjeta de crédito vinculada, ahora también tiene acceso a la tarjeta de crédito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0038__paragraph__L87">
+        <source>A phishing attack may also involve you clicking on a link that corrupts your files and causes you to lose all the information on your computer. To protect yourself, do not open emails or text messages from individuals you do not know and do not click on links within messages from anyone you do not know. Just delete the email or message.</source>
+        <target>Un ataque de phishing también puede suceder si haces clic en un enlace que daña tus archivos y hace que pierdas toda la información de tu computadora. Para protegerte, no abras correos electrónicos o mensajes de texto de personas que no conozcas y no hagas clic en enlaces dentro de mensajes enviados por personas que no conozcas. Simplemente elimina el correo electrónico o el mensaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0039__h2__L89">
+        <source>Importance of Passwords</source>
+        <target>La importancia de las contraseñas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0040__paragraph__L91">
+        <source>Begin your protection by having a strong password (see figure 14.7). Many of the hacks to your social media, email, and other online sites result from weak or stolen passwords. Your password should be complex and have multiple types of characters including numbers, letters, and symbols. Having a different password for each website or app also helps to defend against hacking.</source>
+        <target>Comienza tu protección teniendo una contraseña fuerte (figura 14.7). Muchos de los ataques de piratería informática a tus redes sociales, correo electrónico y otros sitios de Internet surgen por contraseñas débiles o robadas. Tu contraseña debe ser compleja y tener múltiples tipos de caracteres incluidos números, letras y símbolos. Tener una contraseña diferente para cada sitio web o aplicación también ayuda a defenderse de la piratería informática.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0041__image-alt__L95">
+        <source>Diagram showing five tips for creating a strong password, displayed as five circular callouts arranged below a password input field showing twelve asterisks. Callout 1 — Use a unique password for every account you have. If you use the same password for multiple accounts, as soon as one is hacked many more can be accessed very quickly. Callout 2 — Don&apos;t use personal information in your passwords such as name, birthday, street address, phone number. Callout 3 — Make sure your passwords are at least 12 characters long and contain letters, numbers, and special characters, for example: 49517w5$oYm&amp;. Callout 4 — Avoid using personal information for your security questions because that information, such as the name of the street you grew up on, is easy for hackers to find. Callout 5 — Don&apos;t share your passwords, even with your friends.</source>
+        <target>Diagrama que muestra cinco consejos para crear una contraseña fuerte, mostrados como cinco indicaciones circulares dispuestas bajo un campo de introducción de contraseña con doce asteriscos. Indicador 1: usa una contraseña única para cada cuenta que tengas. Si usas la misma contraseña para varias cuentas, en cuanto te hayan pirateado una podrán acceder a muchas otras rápidamente. Indicador 2: no uses datos personales en tus contraseñas, como nombre, fecha de cumpleaños, calle donde vives, número de teléfono. Indicador 3: Asegúrate de que tus contraseñas tengan al menos 12 caracteres y que contengan letras, números y caracteres especiales, por ejemplo: 49517w5$oYm&amp;. Indicador 4: Evita usar datos personales en tus preguntas de seguridad ya que esa información, como el nombre de la calle donde creciste, es fácil de encontrar para los piratas informáticos. Indicador 5: No compartas tus contraseñas, ni siquiera con tus amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0042__figure-caption__L97">
+        <source>Figure 14.7 Tips for creating a strong password.</source>
+        <target>Figura 14.7 Consejos para crear una contraseña fuerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0043__h3__L103">
+        <source>Technology Safety Tips</source>
+        <target>Consejos de seguridad tecnológica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0044__list-item__L105">
+        <source>Think before clicking on any links or apps on social media. If a link seems fake, don&apos;t click on it. Suspicious links, when clicked on, are intended to spread **malware**, a virus designed to invade your computer system and perform damaging actions to change the way it works. As soon as you click on a fake app or link, it can collect all your personal information including cell numbers, email IDs, passwords, home address, and other personal details. This is how your identity is stolen.</source>
+        <target>Piensa antes de hacer clic en algún enlace o aplicación en las redes sociales. Si un enlace parece falso, no le hagas clic. Al hacer clic en enlaces sospechosos, se propaga **software malicioso (malware)**, que es un virus diseñado para invadir tu sistema informático y realizar acciones dañinas para modificar la forma en la que funciona. No bien haces clic en una aplicación o enlace falso, puede recolectar toda tu información personal incluidos números de teléfonos celulares, usuarios de correos electrónicos, contraseñas, domicilio y otros datos personales. De esta forma te roban tu identidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0045__list-item__L106">
+        <source>Think before you share your location; this includes double-checking with the people you are with if you can tag them in your post. Sharing inappropriate selfies and photos of you or friends or sharing personal details may not be a good idea because that information is out there for everyone to see.</source>
+        <target>Piensa antes de compartir tu ubicación; esto incluye verificar con las personas con las que estás si puedes etiquetarlas en tu publicación. Compartir selfies y fotografías inapropiadas tuyas o de tus amigos o compartir datos personales puede no ser una buena idea porque esa información está disponible para que todos la vean.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0046__list-item__L107">
+        <source>Know your social media friends and don&apos;t accept friend requests from people you don&apos;t know in real life. Most **hackers** try to create a rapport with you by acting as if they know you. A hacker is a skilled computer programmer who hacks your password or gains remote access to your computer system to alter or steal information.</source>
+        <target>Conoce a tus amigos de las redes sociales y no aceptes solicitudes de amistad de personas que no conoces en la vida real. La mayoría de los **piratas informáticos** intentan generar una buena relación contigo actuando como si te conocieran Un pirata informático es un programador informático especializado que piratea tu contraseña u obtiene el acceso remoto a tu sistema informático para alterar o robar información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0047__list-item__L108">
+        <source>Adjust your privacy controls to limit the people who see your information, including your location. Don&apos;t always post where you are by sending pictures or tagging images with your live location displayed for all to see. Customize your setting or uncheck the box while installing a new app that asks your permission to access location details.</source>
+        <target>Ajusta tus controles de privacidad para limitar las personas que ven tu información, incluida tu ubicación. No publiques siempre el lugar en donde estás enviando fotos o etiquetando imágenes con tu ubicación en directo para que todos la vean. Personaliza tu configuración o desmarca el casillero cuando instales una nueva aplicación que te pida permiso para acceder a los detalles de ubicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0048__list-item__L109">
+        <source>Use **antivirus software**, which is designed to detect, prevent, and remove malware. Make sure you also update it regularly to remain protected from the most current threats.</source>
+        <target>Utiliza **software antivirus**, el cual está diseñado para detectar, prevenir y eliminar el software malicioso. Asegúrate también de actualizarlo de manera regular para permanecer protegido de las amenazas más actuales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0049__list-item__L110">
+        <source>If you receive a message that makes you uncomfortable, do not delete the message and do not respond; instead, tell your guardian or another trusted adult.</source>
+        <target>Si recibes un mensaje que te hace sentir incómodo, no lo borres y no respondas; en su lugar, avísale a tu tutor o a otro adulto de confianza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0050__list-item__L111">
+        <source>Don&apos;t meet people in person you only know from being online.</source>
+        <target>No te encuentres en persona con la gente que solo conoces a través de Internet.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0051__list-item__L112">
+        <source>Anything you upload, email, post, or message has the potential to remain online indefinitely. Even if you delete it, someone else may have saved a copy of it. Don&apos;t share anything you wouldn&apos;t want your guardians, teachers, future employers, potential colleges, or military branches to see.</source>
+        <target>Todo lo que subas, envíes por correo, publiques, o envíes por mensaje tiene el potencial de permanecer en Internet de manera indefinida. Aún si lo borras, alguien más pudo haber guardado una copia. No compartas nada que no quieras que vean tus tutores, docentes, futuros empleadores, universidades potenciales o las fuerzas armadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0052__list-item__L113">
+        <source>Be careful about whom you give your cell number to and how you use your GPS or other apps that can pinpoint your physical location.</source>
+        <target>Ten cuidado a quién le brindas tu número de teléfono celular y cómo utilizas tu GPS u otras aplicaciones que pueden precisar tu ubicación física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0053__list-item__L114">
+        <source>Secure your phone with a PIN, fingerprint swipe, or facial recognition.</source>
+        <target>Asegura tu teléfono con un PIN, desbloqueo con huella dactilar o reconocimiento facial.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0054__h3__L120">
+        <source>Skill-Building Challenge: Demonstrating Practices and Behaviors</source>
+        <target>Estímulo para el desarrollo de la habilidad: Demostrar prácticas y conductas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0055__paragraph__L122">
+        <source>Reflect on your own social media habits. If you are not allowed to use social media, partner up with someone who does and help them. Answer the following questions and then complete the final task.</source>
+        <target>Reflexiona sobre tus propios hábitos en las redes sociales. Si no estás autorizado a utilizar las redes sociales, busca un compañero que pueda hacerlo y ayúdalo. Responde las siguientes preguntas y luego completa la tarea final.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0056__list-item__L124">
+        <source>How often do you use social media?</source>
+        <target>¿Con cuánta frecuencia utilizas las redes sociales?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0057__list-item__L125">
+        <source>What social media do you use?</source>
+        <target>¿Qué red social utilizas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0058__list-item__L126">
+        <source>Why do you use social media?</source>
+        <target>¿Por qué utilizas las redes sociales?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0059__list-item__L127">
+        <source>What actions do you take to help you stay safe on social media? What things do you do that might not be safe?</source>
+        <target>¿Qué medidas tomas para ayudarte a estar seguro en las redes sociales? ¿Qué cosas haces que podrían no ser seguras?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0060__list-item__L128">
+        <source>What steps could you take to change your behavior so that it is safer? Identify as many specific actions as you can.</source>
+        <target>¿Qué medidas podrías tomar para cambiar tu conducta para que sea más segura? Identifica tantas acciones específicas como puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0061__list-item__L129">
+        <source>Create a way to track your social media behaviors (e.g., a daily checklist you can fill out). Include everything you already do that keeps you safe as well what you should be doing differently.</source>
+        <target>Elabora una forma de hacer un seguimiento de tus conductas en las redes sociales (ej. una lista de verificación diaria que puedas completar). Incluye todo lo que ya haces que te mantiene seguro, así como lo que deberías estar haciendo de otra manera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0062__paragraph__L131">
+        <source>Final task: Log your social media behaviors for one or two weeks and reflect on how, or if, your behaviors improved and became healthier. If you are working with a partner, check in with them each day to see how they are doing with their behaviors.</source>
+        <target>Tarea final: Registra tus conductas en las redes sociales por una o dos semanas y reflexiona sobre cómo tus conductas mejoraron y se volvieron más saludables, en su caso. Si estás trabajando con un compañero, comunícate con él cada día para ver cómo le está yendo con sus conductas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0063__h3__L137">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0064__paragraph__L139">
+        <source>This lesson focused on demonstrating practices and behaviors. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en demostrar prácticas y conductas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0065__paragraph__L143">
+        <source>If you find yourself in a situation where you are feeling unsafe online, it is important to be able to tell a trusted adult what is happening so they can help you. Practice asking for help by using an I message. If you don&apos;t go online, practice asking for help based on feeling unsafe at school or at home.</source>
+        <target>Si te encuentras en una situación en la cual te sientes inseguro en Internet, es importante que puedas contarle a un adulto de confianza lo que está sucediendo para que te puedan ayudar. Practica pedir ayuda utilizando un mensaje en primera persona. Si no usas Internet, practica pedir ayuda porque te sientes inseguro en la escuela o en casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0066__paragraph__L147">
+        <source>You know that you and many of your friends spend too much time online, and you want to have more face-to-face interactions with them. You&apos;re advocating for teens in your school to leave their phones in their lockers at lunch and spend quality time with their friends rather than looking at social media posts. Identify three to five reasons why face-to-face interactions are important. Put together a short presentation for your health class advocating for less time on social media and more time in person, face to face.</source>
+        <target>Sabes que tú y muchos de tus amigos pasan demasiado tiempo en Internet y quieres pasar más tiempo interactuando personalmente con ellos. Estás abogando para que los adolescentes en tu escuela dejen sus teléfonos celulares en sus casilleros a la hora del almuerzo y pasen tiempo de calidad con sus amigos en lugar de mirar las publicaciones en las redes sociales. Identifica de tres a cinco razones por las que es importante interactuar personalmente. Prepara una breve presentación para tu clase de salud abogando por menos tiempo en las redes sociales y más tiempo en persona, cara a cara.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0067__h2__L153">
+        <source>Lesson Review: Safety Online</source>
+        <target>Revisión de la lección: Seguridad en Internet</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0068__h3__L155">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0069__list-item__L157">
+        <source>Your digital footprint is all the information you share online about what you are doing, who you are with, where you are, and the history of your online purchases and websites you&apos;ve visited.</source>
+        <target>Tu huella digital es toda la información que compartes en Internet sobre lo que estás haciendo, con quién estás, dónde estás y el historial de tus compras en línea y los sitios web que visitaste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0070__list-item__L158">
+        <source>The privacy settings on your social media accounts allow you to control who can and cannot see the information you are posting. Making sure your privacy settings allow only your known friends to see what you are doing can make your online presence safer. Make sure to also turn off location tracking information to keep your location private as well.</source>
+        <target>Las configuraciones de privacidad en las cuentas de tus redes sociales te permiten controlar quién puede y quién no puede ver la información que publicas. Asegurarte de que tus configuraciones de privacidad permitan que solo tus amigos conocidos vean lo que estás haciendo puede hacer que tu presencia en Internet sea más segura. Asegúrate de desactivar además la información de seguimiento de ubicación para mantener tu ubicación privada también.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0071__list-item__L159">
+        <source>Identity theft occurs when someone uses your identity or personal information without your permission to commit a crime. Use only websites and apps you know are trustworthy and make sure you always have the most recent versions of apps and operating system software so that you have the latest security updates.</source>
+        <target>El robo de identidad sucede cuando alguien utiliza tu identidad o información personal sin tu permiso para cometer un delito. Utiliza solo sitios web y aplicaciones que sepas que son confiables y asegúrate de tener siempre las versiones más recientes de las aplicaciones y del software del sistema operativo, para tener las últimas actualizaciones de seguridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0072__list-item__L160">
+        <source>Passwords should be complex and unique, and you should have a different password for each website and app you use. Passwords should be at least 12 characters long and include letters, numbers, and special characters.</source>
+        <target>Las contraseñas deben ser complejas y únicas, y debes tener una contraseña diferente para cada sitio web y aplicación que utilices. Las contraseñas deben contener al menos 12 caracteres e incluir letras, números y caracteres especiales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0073__h3__L162">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0074__list-item__L164">
+        <source>Your \_\_\_\_\_\_\_\_\_\_\_\_\_\_ accumulates every time you are active online.</source>
+        <target>Tu \_\_\_\_\_\_\_\_\_\_\_\_\__ se incrementa cada vez que estás activo en Internet.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0075__list-item__L165">
+        <source>Having strong passwords and the latest security updates can prevent the crime known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Tener contraseñas fuertes y las últimas actualizaciones de seguridad pueden prevenir el delito conocido como \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0076__list-item__L166">
+        <source>Fraudulent websites, apps, texts, or emails that appear legitimate are known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los sitios, aplicaciones, mensajes de texto, o correos electrónicos fraudulentos que parecen legítimos se denominan \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0077__list-item__L167">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is another word for a virus designed to invade your computer system and perform damaging actions on it to change the way it operates.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es otro término para referirse al virus diseñado para invadir tu sistema informático y ejecutar acciones dañinas para cambiar la forma en que funciona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0078__list-item__L168">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a skilled computer programmer who gains remote access to a computer system to alter or steal information.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es un programador informático especializado que obtiene el acceso remoto a un sistema informático para alterar o robar información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0079__list-item__L169">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is software designed to detect, prevent, and remove malware.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es un software diseñado para detectar, prevenir y eliminar el software malicioso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0080__list-item__L170">
+        <source>People should have strong passwords for their social media, email, and online resources, which include \_\_\_\_\_\_\_\_\_\_\_\_\_\_, letters, and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Las personas deben tener contraseñas seguras para sus redes sociales, correo electrónico y recursos en internet, que incluyan \_\_\_\_\_\_\_\_\_\_\_\_\_\_, letras y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0081__h3__L172">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0082__paragraph__L174">
+        <source>Take time to check to make sure your identity hasn&apos;t been used by someone else. You could use a consumer credit report company to see if someone else has used your identity to open a credit card or get a car loan. Make sure to check with your guardian before doing this because they may already have the ability to check for you.</source>
+        <target>Tómate el tiempo para verificar que tu identidad no haya sido utilizada por otra persona. Podrías usar una compañía de informes de créditos del consumidor para ver si otra persona utilizó tu identidad para obtener una tarjeta de crédito o un préstamo para la compra de un auto. Asegúrate de consultar con tu tutor antes de hacer esto porque es posible que puedan verificar por ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0083__h3__L176">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-3__0084__paragraph__L178">
+        <source>Talk to your family members about the importance of strong passwords and review the password tips from this lesson to strengthen their passwords, if needed.</source>
+        <target>Habla con los miembros de tu familia sobre la importancia de las contraseñas fuertes y revisa los consejos sobre contraseñas de esta lección para que puedan crear contraseñas más fuertes, si es necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-3.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

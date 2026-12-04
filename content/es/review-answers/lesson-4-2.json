@@ -1,0 +1,47 @@
+{
+  "lesson": "4.2",
+  "title": "Equilibrio energético, hambre y apetito",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "positivo"
+      ]
+    },
+    {
+      "answers": [
+        "negativo"
+      ]
+    },
+    {
+      "answers": [
+        "índice metabólico"
+      ],
+      "accepts": [
+        "indice metabolico"
+      ]
+    },
+    {
+      "answers": [
+        "deficiencia"
+      ]
+    },
+    {
+      "answers": [
+        "hambre"
+      ]
+    },
+    {
+      "answers": [
+        "apetito"
+      ]
+    },
+    {
+      "answers": [
+        "necesidad energética diaria"
+      ],
+      "accepts": [
+        "necesidad energetica diaria"
+      ]
+    }
+  ]
+}

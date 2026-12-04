@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-3-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-3-2__0001__h1__L7">
+        <source>LESSON 3.2: Disability and Inclusion</source>
+        <target>LECCIÓN 3.2: Discapacidad e inclusión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0004__list-item__L15">
+        <source>disability</source>
+        <target>discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0005__list-item__L16">
+        <source>disability inclusion</source>
+        <target>inclusión de la discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0006__list-item__L17">
+        <source>impairment</source>
+        <target>impedimento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0007__list-item__L18">
+        <source>reasonable accommodation</source>
+        <target>adaptación razonable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0008__list-item__L19">
+        <source>universal design</source>
+        <target>diseño universal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0009__h3__L21">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0010__paragraph__L23">
+        <source>One in four adults, or 61 million Americans, lives with some form of disability. Disabilities are even more common as we age. They influence the health and quality of life for individuals and the larger society, and attending to the rights and needs of individuals with disabilities is a public health issue. The health of a community benefits when all individuals in that community are able to reach their full potential. Learning important concepts such as reasonable accommodations and universal design can help you to be inclusive of those with disabilities.</source>
+        <target>Uno de cada cuatro adultos, o 61 millones de estadounidenses, viven con alguna forma de discapacidad. Las discapacidades son aún más comunes cuando envejecemos. Influyen en la salud y la calidad de vida de los individuos y de la sociedad en general, y la atención de los derechos y necesidades de las personas con discapacidades es un tema de salud pública. La salud de una comunidad se beneficia cuando todos los individuos de esa comunidad pueden alcanzar su pleno potencial. Aprender conceptos importantes como adaptaciones razonables y diseño universal puede ayudarte a ser inclusivo con las personas con discapacidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0011__h3__L25">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0012__list-item__L27">
+        <source>Compare and contrast disabilities and impairments.</source>
+        <target>Comparar y contratar discapacidades e impedimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0013__list-item__L28">
+        <source>Describe what reasonable accommodations are and explain why they are important.</source>
+        <target>Describir qué son adaptaciones razonables y explicar por qué son importantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0014__list-item__L29">
+        <source>Analyze how universal design improves environments, products, and services.</source>
+        <target>Analizar cómo el diseño universal mejora ambientes, productos y servicios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0015__h3__L31">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0016__paragraph__L33">
+        <source>Diversity Matters: Living With a Disability (Social Awareness)</source>
+        <target>La diversidad importa: Vivir con una discapacidad (conciencia social)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0017__h3__L35">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0018__paragraph__L37">
+        <source>When was the last time you interacted with a person who had a visible disability? Did you feel confident and comfortable in your ability to communicate effectively? Describe the situation.</source>
+        <target>¿Cuándo fue la última vez que interactuaste con una persona que tenía una discapacidad visible? ¿Te sentiste seguro y cómodo con tu capacidad de comunicarte de manera efectiva? Describe la situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0019__h3__L39">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0020__paragraph__L41">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0021__h2__L45">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0022__paragraph__L49">
+        <source>**Manaia** is visually impaired. He loves to listen to music and go to the local pool with his family. He is outgoing, happy, and friendly. His sister Maddie plays on a youth soccer team. Manaia always liked trying to pass the ball with her in their yard growing up, but he never had the opportunity to play.</source>
+        <target>Manaia tiene un impedimento visual. Le encanta escuchar música e ir a la piscina local con su familia. Es extrovertido, alegre y amigable. Su hermana Maddie juega en un equipo de fútbol juvenil. A Manaia siempre le gustaba tratar de pasarse la pelota con ella en el patio cuando eran chicos, pero nunca tuvo la oportunidad de jugar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0023__paragraph__L51">
+        <source>When he got to high school, he found out that there was a Unified soccer team at the school, and he was excited to join. He was a little nervous because he never learned the rules of the game, and he was not sure if he would be able to see the ball well enough to kick it accurately. When he got to the first practice, he learned that the game was played with a bright yellow ball and that the goals were a little larger than usual. His teammates would also call his name if the ball was coming his way. Manaia realized that he loved playing and even scored a couple of goals. He loves playing soccer because he feels included and no one on his team makes him feel like he is different. He hates it when people assume he isn&apos;t capable of being smart or athletic or when they feel sorry for him. He wishes the whole world were as welcoming and supportive as his soccer team is. What do you think it would be like to live with a disability? What parts of Manaia&apos;s story can you relate to? Why?</source>
+        <target>Cuando llegó a la escuela preparatoria, descubrió que había un equipo unificado de fútbol en la escuela y estaba emocionado por participar. Estaba un poco nervioso porque nunca aprendió las reglas del juego y no estaba seguro de si podría ver la pelota lo suficientemente bien para patear con precisión. Cuando llegó a la primera práctica, se enteró de que el juego se jugaba con una pelota amarilla brillante y que los arcos eran un poco más grandes que lo habitual. Además sus compañeros de equipo gritaban su nombre si la pelota iba en dirección a él. Manaia se dio cuenta de que le encantaba jugar e incluso hizo un par de goles. Le encanta jugar al fútbol porque se siente incluido y nadie de su equipo lo hace sentir diferente. Detesta cuando las personas asumen que no puede ser inteligente o atlético o cuando sienten pena por él. Desearía que todo el mundo fuera tan cálido y solidario como su equipo de fútbol. ¿Cómo crees que sería vivir con una discapacidad? ¿Con qué partes de la historia de Manaia te identificas? ¿Por qué?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0024__image-alt__L57">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0025__h2__L61">
+        <source>Disability</source>
+        <target>Discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0026__paragraph__L63">
+        <source>Unlike disease or illness, a **disability** is a physical or mental condition that limits a person&apos;s movements, senses, or activities. There are a wide range of disabilities, and two people with the same disability can be affected in very different ways. Some disabilities are visible to others, while some are hidden or not as visibly apparent. Disabilities can be intellectual, emotional, or physical. Some disabilities are present at birth, like Down syndrome. Others are related to development, like autism spectrum disorder and attention deficit hyperactivity disorder. Finally, disabilities caused by trauma or illness can occur at any time in life.</source>
+        <target>A diferencia de una enfermedad o una dolencia, una **discapacidad** es una deficiencia física o mental que limita los movimientos, los sentidos o las actividades de una persona. Existe una amplia gama de discapacidades, y dos personas con la misma discapacidad pueden verse afectadas de maneras muy diferentes. Algunas discapacidades son visibles a los demás mientras que otras están ocultas o no son tan visiblemente notorias. Las discapacidades pueden ser intelectuales, emocionales o físicas. Algunas discapacidades están presentes al nacer, como el síndrome de Down. Otras están relacionadas con el desarrollo, como el trastorno del espectro autista y el trastorno por déficit de atención e hiperactividad. Por último, las discapacidades provocadas por traumas o enfermedades pueden ocurrir en cualquier momento de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0027__paragraph__L65">
+        <source>An **impairment** is the loss of function that occurs with a disability. Impairments affect a wide variety of functions (see figure 3.3).</source>
+        <target>Un **impedimento** es la pérdida de función que ocurre a raíz de una discapacidad. Los impedimentos afectan una amplia variedad de funciones (figura 3.3).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0028__image-alt__L69">
+        <source>Two-column illustrated table showing common types of impairments and how to help when interacting with an impaired person. Visual impairments — include complete blindness and other problems seeing; caused by disease, trauma, or genetics. How to help: avoid startling the person; speak clearly and use clear descriptions; remember the person cannot see where you are pointing or looking; do not touch the person without permission. Emotional impairments — can include a wide range of conditions; some are serious and can result in dangerous behaviors. How to help: use a calm, steady approach to interactions. Hearing impairments — are somewhat common, especially as people get older. How to help: stand where the person can see you in case they are able to read your lips; speak slowly and clearly and do not shout. Mobility impairments — make it hard or impossible to move some part or parts of the body; caused by diseases, birth defects, and trauma. How to help: when an individual with a physical impairment is in a wheelchair, squat down when speaking to them; be patient and move only as quickly as the individual with the mobility impairment can. Cognitive impairments — impact how a person processes information; individuals with dementia, brain injury, or Down syndrome have cognitive impairments. How to help: be patient and be willing to repeat yourself.</source>
+        <target>Tabla ilustrada de dos columnas que muestra los tipos comunes de impedimentos y cómo ayudar al interactuar con una persona con un impedimento. Impedimentos visuales — incluyen ceguera total y otros problemas de la vista. Una enfermedad, un traumatismo o la genética pueden provocar impedimentos visuales. Cómo ayudar: evita sobresaltar a la persona; habla con claridad y usa descripciones claras cuando hables; recuerda que la persona no puede ver adónde apuntas o miras; no toques a la persona sin permiso. Impedimentos emocionales — pueden incluir una amplia gama de enfermedades; algunos impedimentos emocionales son graves y pueden derivar en conductas peligrosas. Cómo ayudar: manéjate en forma calma y estable en las interacciones. Los impedimentos auditivos son algo frecuentes, especialmente a medida que las personas envejecen. Cómo ayudar: párate donde la persona pueda verte en caso de que pueda leer tus labios; habla despacio y con claridad y no grites. Impedimentos de movilidad — dificultan o impiden mover alguna parte o partes del cuerpo; las enfermedades, defectos de nacimiento y traumas pueden provocar impedimentos de movilidad. Cómo ayudar: cuando una persona con un impedimento físico está en una silla de ruedas, agáchate al hablarle; ten paciencia y muévete solo a la velocidad que pueda hacerlo la persona con el impedimento de movilidad. Impedimentos cognitivos — afectan la manera en que una persona procesa información; las personas con demencia, lesiones cerebrales o síndrome de Down tienen impedimentos cognitivos. Cómo ayudar: debes tener paciencia y estar dispuesto a repetir lo que dices cuando interactúas con personas que tienen impedimentos cognitivos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0029__figure-caption__L71">
+        <source>Figure 3.3 Common types of impairments.</source>
+        <target>Figura 3.3 Tipos comunes de impedimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0030__h2__L75">
+        <source>Disability and Health</source>
+        <target>Discapacidad y salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0031__paragraph__L77">
+        <source>People with disabilities can lead long, healthy, and productive lives. Yet, disabilities can result in significant disadvantages when it comes to health. For example, adults with disabilities are three times more likely to have heart disease, stroke, type 2 diabetes, or cancer than adults without disabilities. Several factors can influence the health and well-being of a person who has a disability:</source>
+        <target>Las personas con discapacidades pueden llevar vidas largas, saludables y productivas. No obstante, las discapacidades pueden provocar desventajas significativas en materia de salud. Por ejemplo, los adultos con discapacidades tiene tres veces más probabilidades de sufrir enfermedad cardíaca, derrame cerebral, diabetes tipo 2 o cáncer que los adultos sin discapacidades. Varios factores pueden influir en la salud y el bienestar de una persona que sufre una discapacidad:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0032__list-item__L79">
+        <source>Severity of the underlying impairment</source>
+        <target>Gravedad del impedimento subyacente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0033__list-item__L80">
+        <source>Level of independence with activities of daily living</source>
+        <target>Nivel de independencia con actividades de la vida diaria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0034__list-item__L81">
+        <source>Social, political, and cultural influences and expectations</source>
+        <target>Influencias y expectativas sociales, políticas y culturales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0035__list-item__L82">
+        <source>Accessibility of the built and natural environment</source>
+        <target>Accesibilidad al ambiente natural y construido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0036__list-item__L83">
+        <source>Access to assistive technology, devices, and services</source>
+        <target>Acceso a tecnología, dispositivos y servicios de asistencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0037__list-item__L84">
+        <source>Degree of family and community support and engagement</source>
+        <target>Grado de apoyo y compromiso familiar y comunitario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0038__image-alt__L88">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0039__h2__L92">
+        <source>Disability Inclusion</source>
+        <target>Inclusión de la discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0040__paragraph__L94">
+        <source>People with disabilities are entitled to the same rights and opportunities as everyone else in the population. **Disability inclusion** involves understanding the relationship between the way people function and how they are able to participate in society and then making appropriate adjustments as a result. The key to inclusion is ensuring that everybody is afforded equal opportunities to participate in all aspects of life to the best of their abilities and desires. From a legal perspective, the Americans With Disabilities Act (ADA) ensures the civil rights of all Americans with a mental or physical disability—including disabilities that emerge from a chronic disease such as cancer or diabetes. The ADA guarantees equal opportunity in employment, public services, public transportation, public accommodations, and communication. A similar law, the Individuals With Disabilities Education Act, ensures equal opportunity in education.</source>
+        <target>Las personas con discapacidades deben poder gozar de los mismos derechos y oportunidades que todo el resto de la población. La **inclusión de la discapacidad** implica entender la relación entre la forma en que funcionan las personas y cómo pueden participar en la sociedad y entonces hacer las adaptaciones correspondientes. La clave de la inclusión es garantizar que todo el mundo tenga las mismas oportunidades de participar en todos los aspectos de la vida en la medida de sus capacidades y deseos. Desde un punto de vista legal, la Ley de Estadounidenses con Discapacidades (ADA, por sus siglas en inglés) garantiza los derechos civiles de todos los ciudadanos con una discapacidad mental o física, incluidas las discapacidades que surgen de una enfermedad crónica como el cáncer o la diabetes. La ADA garantiza igualdad de oportunidades en el empleo, los servicios públicos, el transporte público, las adaptaciones públicas y la comunicación. Una ley similar, la Ley para la Educación de Individuos con Discapacidades, garantiza la igualdad de oportunidades en la educación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0041__h3__L96">
+        <source>Accommodations</source>
+        <target>Adaptaciones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0042__paragraph__L98">
+        <source>We can provide opportunities for people with disabilities by guaranteeing reasonable accommodations that help people overcome the limitations they may face. **Reasonable accommodations** are changes, exceptions, or adjustments made to a rule, policy, practice, or service that provide equal access and opportunity for people who have a disability. The need can vary even among people with the same type of impairment. The following lists examples of accommodations:</source>
+        <target>Podemos brindar oportunidades a las personas con discapacidades al garantizar adaptaciones razonables que las ayuden a superar las limitaciones que enfrentan. Las **adaptaciones razonables** son cambios, excepciones o ajustes a una norma, política, práctica o servicio que brindan igualdad de acceso y oportunidades a personas que tienen una discapacidad. La necesidad puede variar incluso entre personas con el mismo tipo de impedimento. A continuación se citan ejemplos de adaptaciones:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0043__list-item__L100">
+        <source>Installing a ramp or modifying a restroom or public facility</source>
+        <target>Instalar una rampa o modificar un baño o una instalación pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0044__list-item__L101">
+        <source>Providing screen reader software for workers or students</source>
+        <target>Ofrecer software de lector de pantallas para trabajadores o estudiantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0045__list-item__L102">
+        <source>Using videophones to facilitate communications with deaf individuals</source>
+        <target>Usar videoteléfonos para facilitar la comunicación con personas sordas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0046__list-item__L103">
+        <source>Providing sign language interpreters or closed captioning in class, at meetings, or at events</source>
+        <target>Ofrecer intérpretes de lenguaje de señas o subtítulos en clases, reuniones o eventos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0047__list-item__L104">
+        <source>Modifying a policy to allow a service animal in a business or school setting</source>
+        <target>Modificar una política para permitir un animal de servicio en un negocio o escuela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0048__list-item__L105">
+        <source>Adjusting work schedules to allow employees with chronic medical conditions to go to medical appointments and complete their work at alternate times or locations</source>
+        <target>Adaptar horarios de trabajo para permitir que empleados con trastornos crónicos de salud puedan concurrir a citas médicas y completar su trabajo en horarios o lugares alternativos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0049__paragraph__L107">
+        <source>Accommodations can be physical, mental or emotional, academic, religious, or related to employment and are often mandated by law. They provide opportunities for all people to learn and apply knowledge, engage in daily tasks like self-care and domestic chores, and develop meaningful social relationships. Accommodations also provide opportunities for everyone to participate fully in employment as well as in recreation, community, and civic activities.</source>
+        <target>Las adaptaciones pueden ser físicas, mentales o emocionales, académicas, religiosas o relacionadas con lo laboral y suelen obedecer a un mandato legal. Les dan a todas las personas la oportunidad de aprender y aplicar los conocimientos, de realizar tareas diarias como el autocuidado y las tareas domésticas, y de desarrollar relaciones sociales significativas. Las adaptaciones también les dan a todos la oportunidad de participar plenamente en el mercado laboral, en el ámbito recreativo, en la comunidad y en actividades cívicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0050__h3__L111">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0051__paragraph__L113">
+        <source>Volunteer with Special Olympics or another local organization that offers adapted sports and activities for people with disabilities.</source>
+        <target>Participa como voluntario en Olimpíadas Especiales u otra organización local que ofrezca deportes y actividades adaptados para personas con discapacidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0052__h3__L117">
+        <source>Universal Design for Inclusion</source>
+        <target>Diseño universal para la inclusión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0053__paragraph__L121">
+        <source>Another approach to inclusion is implementing **universal design** (UD). This means creating and designing maximally accessible, understandable, and useful environments—or any buildings, products, or services within an environment—for all people regardless of their age, size, ability, or disability. An example of UD that we encounter every day is a curb cut or ramp at intersections and sidewalk corners. This simple design not only allows people with a range of physical abilities to navigate moving through a city or neighborhood safely and easily but also assists those who might be biking, pushing a stroller, or running.</source>
+        <target>Otro enfoque hacia la inclusión es implementar el **diseño universal** (DU). Esto significa crear y diseñar ambientes, o cualquier edificio, producto o servicio dentro de un ambiente, lo más accesibles, comprensibles y útiles para todas las personas, cualquiera sea su edad, tamaño, capacidad o discapacidad. Un ejemplo de DU que encontramos a diario es un rebaje en las aceras o una rampa en las esquinas. Este diseño simple no solo les permite a las personas con un rango de capacidades físicas trasladarse por una ciudad o vecindario de manera fácil y segura sino que además asiste a los que circulan en bicicleta, empujan un cochecito o corren.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0054__image-alt__L125">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0055__paragraph__L131">
+        <source>Having its roots in the field of architecture, universal design now extends across an array of social sectors, including information technology and education. By applying UD principles to our designs, we are able to provide a greater quality of life for all people (see figure 3.4).</source>
+        <target>El diseño universal, que tiene sus raíces en el campo de la arquitectura, ahora se extiende a una variedad de sectores sociales, incluida la tecnología informática y la educación. Al aplicar principios de DU a nuestros diseños, podemos brindar una mejor calidad de vida a todas las personas (figura 3.4).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0056__image-alt__L135">
+        <source>Numbered list graphic showing the seven principles of universal design. 1. Equitable use — The design is useful and marketable to people with diverse abilities. 2. Flexibility in use — The design accommodates a wide range of individual preferences and abilities. 3. Simple and intuitive use — Use of the design is easy to understand, regardless of the user&apos;s experience, knowledge, language skills, or current concentration level. 4. Perceptible information — The design communicates necessary information effectively to the user, regardless of ambient conditions or the user&apos;s sensory abilities. 5. Tolerance for error — The design minimizes hazards and the adverse consequences of accidental or unintended actions. 6. Low physical effort — The design can be used efficiently and comfortably and with minimal fatigue. 7. Size and space for approach and use — Appropriate size and space are provided for approach, reach, manipulation, and use regardless of the user&apos;s body size, posture, or mobility.</source>
+        <target>Gráfico con una lista numerada que muestra los siete principios del diseño universal. 1\. Uso equitativo — El diseño es útil y comercializable para personas con diversas capacidades. 2\. Flexibilidad en el uso — El diseño admite una amplia gama de preferencias y capacidades individuales. 3\. Uso simple e intuitivo — El uso del diseño es fácil de entender, sin importar la experiencia, conocimiento y habilidad lingüística o el nivel actual de concentración del usuario. 4\. Información perceptible — El diseño comunica al usuario información necesaria de manera efectiva, independientemente de sus capacidades sensoriales o las condiciones ambientales. 5\. Tolerancia al error — El diseño minimiza los peligros y las consecuencias adversas de acciones accidentales o involuntarias. 6\. Poco esfuerzo físico — El diseño se puede usar de manera eficiente y cómoda con fatiga mínima. 7\. Tamaño y espacio de aproximación y uso — Ofrece tamaño y espacio adecuado para la aproximación, alcance, manipulación y uso, independientemente del tamaño del cuerpo, la postura o la movilidad del usuario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0057__figure-caption__L137">
+        <source>Figure 3.4 Seven principles of universal design.</source>
+        <target>Figura 3.4 Siete principios del diseño universal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0058__h3__L143">
+        <source>Diversity Matters: Living With a Disability</source>
+        <target>La diversidad importa: Vivir con una discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0059__paragraph__L145">
+        <source>Jess was born with spina bifida and uses leg braces and a walker. If the path is clear, she can get around just fine; even outside, she moves with ease as long as there are ramps and sidewalk cutouts. As a young child, she didn&apos;t face many difficulties related to her disability because her parents homeschooled her and she was able to play and interact with her older siblings. Now that her siblings have gone off to college, though, Jess&apos;s parents have decided to end the homeschooling and send her to public high school.</source>
+        <target>Jess nació con espina bífida y usa aparatos ortopédicos en las piernas y un andador. Si el camino está despejado, puede desplazarse sin problemas; incluso afuera, se traslada con facilidad siempre que haya rampas y rebajes en las aceras. De pequeña no enfrentaba muchas dificultades relacionadas con su discapacidad porque sus padres la educaban en casa y podía jugar e interactuar con sus hermanos mayores. Sin embargo, ahora que sus hermanos se fueron a la universidad, los padres de Jess han decidido terminar con la educación en casa y enviarla a la escuela preparatoria pública.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0060__paragraph__L147">
+        <source>Jess was excited about the idea at first, but that soon gave way to anxieties she never had to experience before. Since she can&apos;t drive herself, she has to take the bus to school. It involves having someone to lift her up and down the steps because the bus isn&apos;t equipped with a lift system. Jess has to keep her walker folded up as she walks down the aisle. This means she has to use the back of the seats to stabilize herself. It&apos;s rough. The other kids basically ignore her, but a handful do tease her. It makes her self-conscious about how long it takes to get to an open seat. Jess hates riding the bus.</source>
+        <target>Al principio a Jess le entusiasmaba la idea pero pronto surgieron ansiedades que hasta entonces nunca había tenido que experimentar. Dado que no puede conducir, necesita tomar el autobús a la escuela. Esto implica que alguien la tiene que subir y bajar de los escalones ya que el autobús no está equipado con un sistema de elevación. Jess tiene que mantener su andador plegado mientras camina por el pasillo. Esto significa que tiene que usar el respaldo de los asientos para estabilizarse. Es muy difícil. Los otros niños básicamente la ignoran, pero un grupo se burla de ella. Se siente cohibida por el tiempo que demora en llegar a un asiento desocupado. Jess detesta viajar en el autobús.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0061__paragraph__L149">
+        <source>Once she is at school, things are a little better. Most of the classrooms are easy to get to, and her teachers assigned her the desk closest to the door, which helps. Jess&apos;s friend Andy carries her books for her sometimes, and people usually give her enough space to walk in the hallways. Still, Jess doesn&apos;t have many friends, and most people seem to think she different. Aside from how she walks, Jess knows she&apos;s a typical teenager and just wishes the other kids would get to know her better. What accommodations could help Jess with getting to and from school? In what ways do you relate to Jess&apos;s story? What might it be like for you if you had a disability that impeded your mobility?</source>
+        <target>Una vez que está en la escuela, las cosas mejoran un poco. Es fácil llegar a la mayoría de los salones de clase y los profesores le asignaron el escritorio más cercano a la puerta, lo que sirve de ayuda. La amiga de Jess, Andy, a veces le lleva los libros y las personas generalmente le dan espacio suficiente para que camine en los pasillos. A pesar de ello, Jess no tiene muchos amigos y la mayoría de las personas parecen considerarla diferente. Además de la manera en que camina, Jess sabe que es una adolescente típica y solo quiere que los otros chicos lleguen a conocerla mejor. ¿Qué adaptaciones ayudarían a Jess a ir y volver de la escuela? ¿De qué maneras te identificas con la historia de Jess? ¿Cómo sería para ti si tuvieras una discapacidad que impida tu movilidad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0062__image-alt__L153">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0063__h3__L161">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0064__paragraph__L163">
+        <source>Select one of the mobility disabilities listed below.</source>
+        <target>Selecciona una de las discapacidades de movilidad citadas a continuación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0065__list-item__L165">
+        <source>[ ] Amputation</source>
+        <target>[ ] Amputación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0066__list-item__L166">
+        <source>[ ] Paralysis</source>
+        <target>[ ] Parálisis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0067__list-item__L167">
+        <source>[ ] Cerebral palsy</source>
+        <target>[ ] Parálisis cerebral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0068__list-item__L168">
+        <source>[ ] Stroke</source>
+        <target>[ ] Derrame cerebral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0069__list-item__L169">
+        <source>[ ] Multiple sclerosis</source>
+        <target>[ ] Esclerosis múltiple</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0070__list-item__L170">
+        <source>[ ] Muscular dystrophy</source>
+        <target>[ ] Distrofia muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0071__list-item__L171">
+        <source>[ ] Arthritis</source>
+        <target>[ ] Artritis</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0072__list-item__L172">
+        <source>[ ] Spinal cord injury</source>
+        <target>[ ] Lesión de la médula espinal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0073__paragraph__L174">
+        <source>Research the disability using information from at least three different sources. Use the Accessing Valid and Reliable Resources Skill Cue for finding valid and reliable sources. Write a summary of your findings and be sure to include the following information:</source>
+        <target>Investiga la discapacidad a través de información de al menos tres fuentes diferentes. Utiliza los Pasos para la habilidad de acceder a recursos válidos y confiables para encontrar fuentes válidas y confiables. Redacta un resumen de tus conclusiones y asegúrate de incluir la siguiente información:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0074__list-item__L176">
+        <source>A description of the condition or disability and how it affects mobility and independence</source>
+        <target>Una descripción de la afección o discapacidad y la manera en que afecta la movilidad y la independencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0075__list-item__L177">
+        <source>Statistics related to the disability, including differences by sex, age, or race that might exist</source>
+        <target>Estadísticas relacionadas con la discapacidad, incluidas diferencias por sexo, edad o raza que puedan existir</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0076__list-item__L178">
+        <source>Accommodations that may be needed to support the health equity and quality of life of the person with the condition or disability</source>
+        <target>Adaptaciones que puedan ser necesarias para apoyar la equidad en salud y la calidad de vida de la persona con la afección o discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0077__list-item__L179">
+        <source>Common misunderstandings people may have about the condition or disability</source>
+        <target>Malentendidos comunes que las personas puedan tener acerca de la afección o discapacidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0078__h3__L185">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0079__paragraph__L187">
+        <source>This lesson taught you about accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección te enseñó a acceder a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0080__paragraph__L191">
+        <source>Imagine a situation where you might be interacting with someone who is deaf or hard of hearing and role-play how you would interact. Think about verbal and nonverbal communication and pay special attention to active listening, respectful communication, and using empathy and compassion. Be sure to understand what is and isn&apos;t beneficial when communicating with that person. Repeat the process for someone who is blind or has a visual impairment.</source>
+        <target>Imagina una situación en la que estuvieras interactuando con alguien que es sordo o con dificultades auditivas y haz un juego de roles sobre cómo actuarías. Piensa en la comunicación verbal y no verbal y presta especial atención a la escucha activa, la comunicación respetuosa y al uso de la empatía y la compasión. Asegúrate de entender qué es beneficioso y qué no lo es a la hora de comunicarte con esa persona. Repite el proceso para alguien que es ciego o tiene un impedimento visual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0081__paragraph__L195">
+        <source>How might social and environmental influences on health have different impacts for a person with a mobility impairment compared to someone without a mobility impairment? Create a list of common social and environmental influences on health and then compare and contrast their potential impacts.</source>
+        <target>¿Cómo podrían las influencias sociales y ambientales sobre la salud tener diferentes impactos para una persona con un impedimento de movilidad comparado con alguien sin un impedimento de movilidad? Crea una lista de influencias sociales y ambientales comunes sobre la salud y luego compara y contrasta sus impactos potenciales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0082__h2__L201">
+        <source>Lesson Review: Disability and Inclusion</source>
+        <target>Revisión de la lección: Discapacidad e inclusión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0083__h3__L203">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0084__list-item__L205">
+        <source>A disability is unlike a disease or an illness. A person with a disability has some loss of function somewhere in their body.</source>
+        <target>Una discapacidad es diferente a una enfermedad o una dolencia. Una persona con una discapacidad tiene una función reducida en alguna parte de su cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0085__list-item__L206">
+        <source>Impairments, which are losses in function that occur with a disability, can be visual, audial, mobility, cognitive, or emotional.</source>
+        <target>Los impedimentos, que son pérdidas de función que ocurren con una discapacidad, pueden ser visuales, auditivos, de movilidad, cognitivos o emocionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0086__list-item__L207">
+        <source>Many factors can influence the health and well-being of a person with a disability such as severity of the impairment, level of independence a person maintains, social and cultural influences, accessibility of environment and technology, and the degree of support the person has.</source>
+        <target>Muchos factores pueden influir en la salud y el bienestar de una persona con una discapacidad, como la gravedad del impedimento, el nivel de independencia que mantiene la persona, las influencias sociales y culturales, la accesibilidad del ambiente y la tecnología y el grado de apoyo que tiene la persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0087__list-item__L208">
+        <source>Disability inclusion is a process of first determining the relationship between the way a person functions and their ability to participate in society and then making a reasonable accommodation, or appropriate adjustment to the system, to address a person&apos;s need.</source>
+        <target>La inclusión de la discapacidad es un proceso de determinar primero la relación entre la forma que funciona una persona y su capacidad de participar en la sociedad y luego hacer una adaptación razonable, o ajuste adecuado del sistema, para atender las necesidades de la persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0088__list-item__L209">
+        <source>Universal design is the process of creating and designing an environment (or the products, services, or spaces within) so that all people can access, understand, and use it to the greatest possible degree.</source>
+        <target>El diseño universal es el proceso de crear y diseñar un ambiente (o los productos, servicios y espacios que lo componen) de modo que todas las personas puedan acceder, entenderlo y usarlo en la mayor medida posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0089__h3__L211">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0090__list-item__L213">
+        <source>A person with a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ has some loss of function somewhere in the body.</source>
+        <target>Una persona con un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ tiene una función reducida en alguna parte del cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0091__list-item__L214">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the loss of function that results from a disability.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es la pérdida de función como resultado de una discapacidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0092__list-item__L215">
+        <source>Factors that can influence the health of individuals with disabilities include the degree of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ the person has from others.</source>
+        <target>Los factores que pueden influir en la salud de los individuos con discapacidades incluyen el grado de \_\_\_\_\_\_\_\_\_\_\_\_\__ que tenga esa persona de los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0093__list-item__L216">
+        <source>The Americans with Disabilities Act ensures that people with disabilities receive \_\_\_\_\_\_\_\_\_\_\_\_\_\_ accommodations.</source>
+        <target>La Ley de Estadounidenses con Discapacidades garantiza que las personas con discapacidades reciban adaptaciones \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0094__list-item__L217">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ design is the creation and design of an environment and the products and services in it that are used by the most people to the greatest degree possible.</source>
+        <target>El diseño \_\_\_\_\_\_\_\_\_\_\_\_\__ es la creación y el diseño de un ambiente y los productos y servicios que lo componen, utilizados por la mayoría de las personas en el mayor grado posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0095__h3__L219">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0096__paragraph__L221">
+        <source>Analyze your environment from the perspective of someone who uses a wheelchair, someone who is blind, and someone who has limited use of their hands (cannot do small movements easily). Make a list of activities that would prove to be challenging for each person and propose as many reasonable accommodations as possible to assist them.</source>
+        <target>Analiza tu ambiente desde el punto de vista de alguien que usa una silla de ruedas, alguien que es ciego y alguien que tiene un uso limitado de sus manos (no puede hacer pequeños movimientos con facilidad). Elabora una lista de actividades que serían un desafío para cada una de esas personas y sugiere tantas adaptaciones razonables como sea posible para ayudarlas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0097__h3__L223">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-3-2__0098__paragraph__L225">
+        <source>Search your home to find a product (e.g., a remote control) or design element (e.g., a doorknob or lock) that would be difficult for some segments of the population to use. Come up with a new design for the product, or create a new product, that is more universally accessible. Review the seven principles of universal design when creating your design. Explain your design in writing and include diagrams or images as needed.</source>
+        <target>Revisa tu casa para encontrar un producto (por ejemplo, un control remoto) o elemento de diseño (por ejemplo, un picaporte o cerradura) que sería difícil de operar para algunos segmentos de la población. Idea un nuevo diseño para el producto, o crea un producto nuevo, que sea más universalmente accesible. Cuando crees tu diseño, repasa los siete principios del diseño universal. Explica tu diseño por escrito e incluye diagramas o imágenes cuando sea necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-3-2.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

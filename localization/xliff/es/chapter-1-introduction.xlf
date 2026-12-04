@@ -1,0 +1,331 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-1-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-1-introduction__0001__h1__L8">
+        <source>Chapter 1: Understanding My Health</source>
+        <target>Capítulo 1: Entender mi salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0002__paragraph__L10">
+        <source>**LESSON 1.1** Exploring Health and Wellness</source>
+        <target>**LECCIÓN 1.1** Explorar la salud y el bienestar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0003__paragraph__L11">
+        <source>**LESSON 1.2** Developing Skills for Healthy Living</source>
+        <target>**LECCIÓN 1.2** Desarrollar habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0004__paragraph__L12">
+        <source>**LESSON 1.3** My Immune System</source>
+        <target>**LECCIÓN 1.3** Mi sistema inmunológico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0005__paragraph__L13">
+        <source>**LESSON 1.4** Communicable Diseases</source>
+        <target>**LECCIÓN 1.4** Enfermedades transmisibles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0006__paragraph__L14">
+        <source>**LESSON 1.5** Noncommunicable Diseases</source>
+        <target>**LECCIÓN 1.5** Enfermedades no contagiosas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0007__image-alt__L18">
+        <source>Photograph of five smiling teenagers standing together in a school hallway with lockers in the background. They are diverse in appearance and are smiling and laughing together.</source>
+        <target>Fotografía de cinco adolescentes sonrientes de pie juntos en el pasillo de una escuela, con casilleros al fondo. Son de apariencia diversa y están sonriendo y riendo juntos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0008__h2__L22">
+        <source>Understanding My Health: My Well-Being</source>
+        <target>Entender mi salud: Mi bienestar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0009__paragraph__L24">
+        <source>This chapter focuses on understanding the behaviors that will help you be healthy and well. Respond to each statement in the following chart by circling the response that is most accurate for you. When you are done, add up your points. A score closer to 45 means that you do many of the things that will keep you healthy. Be sure to notice if you scored lower in some sections compared to others. If so, you may want to pay extra attention to those sections of this book.</source>
+        <target>Este capítulo está orientado a comprender las conductas que te ayudarán a estar saludable y bien. Responde a cada afirmación en la siguiente tabla marcando con un círculo la respuesta que consideres más acertada. Cuando hayas terminado, suma tus puntos. Un puntaje más cercano a 45 indica que haces muchas de las cosas que te mantendrán saludable. Fíjate si calificas más bajo en algunas secciones que en otras. En ese caso, deberías prestar más atención a esas secciones en este libro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0010__table-cell__L28">
+        <source>Always</source>
+        <target>Siempre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0011__table-cell__L28">
+        <source>Sometimes</source>
+        <target>A veces</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0012__table-cell__L28">
+        <source>Never</source>
+        <target>Nunca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0013__table-cell__L30">
+        <source>**Physical well-being**</source>
+        <target>**Bienestar físico**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0014__table-cell__L31">
+        <source>I am physically active most days of the week.</source>
+        <target>Estoy físicamente activo la mayoría de los días de la semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0015__table-cell__L32">
+        <source>My body feels good and is free of pain most of the time.</source>
+        <target>Mi cuerpo se siente bien y sin dolores la mayor parte del tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0016__table-cell__L33">
+        <source>I have the energy I need to do the things I want to do.</source>
+        <target>Tengo la energía que necesito para hacer las cosas que quiero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0017__table-cell__L34">
+        <source>**Emotional well-being**</source>
+        <target>**Bienestar emocional**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0018__table-cell__L35">
+        <source>I feel good about myself.</source>
+        <target>Me siento bien conmigo mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0019__table-cell__L36">
+        <source>I feel happy most of the time.</source>
+        <target>Me siento feliz la mayor parte del tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0020__table-cell__L37">
+        <source>I don&apos;t usually feel stressed.</source>
+        <target>Habitualmente no me siento estresado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0021__table-cell__L38">
+        <source>**Social well-being**</source>
+        <target>**Bienestar social**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0022__table-cell__L39">
+        <source>I have friends I trust and like being with.</source>
+        <target>Tengo amigos en quienes confío y con quienes me gusta estar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0023__table-cell__L40">
+        <source>I am thoughtful about what I post on social media.</source>
+        <target>Soy cuidadoso con lo que publico en las redes sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0024__table-cell__L41">
+        <source>I feel close to one or more members of my family.</source>
+        <target>Me siento cercano a uno o más miembros de mi familia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0025__table-cell__L42">
+        <source>**Spiritual well-being**</source>
+        <target>**Bienestar espiritual**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0026__table-cell__L43">
+        <source>I care for others and want them to be happy.</source>
+        <target>Me preocupo por los demás y quiero que sean felices.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0027__table-cell__L44">
+        <source>I value my life and believe that I matter.</source>
+        <target>Valoro mi vida y considero que yo importo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0028__table-cell__L45">
+        <source>I can feel hopeful even when things are hard.</source>
+        <target>Me siento optimista aun en momentos difíciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0029__table-cell__L46">
+        <source>**Intellectual well-being**</source>
+        <target>**Bienestar intelectual**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0030__table-cell__L47">
+        <source>I am curious about the world and ask questions.</source>
+        <target>Tengo curiosidad acerca del mundo y hago preguntas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0031__table-cell__L48">
+        <source>I like to get facts and information when making decisions.</source>
+        <target>Cuando tomo decisiones, me gusta tener datos e información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0032__table-cell__L49">
+        <source>I like to learn new things.</source>
+        <target>Me gusta aprender cosas nuevas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0033__paragraph__L51">
+        <source>My score for My Well-Being = \_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para Mi bienestar = \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0034__h2__L55">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0035__image-alt__L59">
+        <source>Photograph of a young woman in workout clothes mid-movement in what appears to be a fitness class or gym setting.</source>
+        <target>Fotografía de una joven con ropa deportiva en pleno movimiento, aparentemente en una clase de fitness o en un gimnasio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-1-introduction__0036__paragraph__L63">
+        <source>Your health is a big part of who you are as a person, and it can influence every aspect of your life. You might think about health as how your body feels. When someone asks &quot;How are you?&quot; you probably answer by saying, &quot;I feel fine&quot; or &quot;I&apos;m not so well.&quot; In both cases, you are sharing how you feel physically and emotionally. You are communicating information about your health and well-being. *Health* is a complex term that includes many different factors. In this chapter, you will explore what it means to be healthy, how to become and stay healthy, and the ways in which common diseases affect your body.</source>
+        <target>Tu salud es una parte importante de quién eres como persona, y puede influir en todos los aspectos de tu vida. Posiblemente creas que la salud es la forma en que se siente tu cuerpo. Cuando alguien te pregunta “¿Cómo estás?” probablemente respondas “Me siento bien” o “No estoy muy bien”. En ambos casos estás compartiendo cómo te sientes física y emocionalmente. Estás brindando información acerca de tu salud y tu bienestar. *Salud* es un término complejo que incluye muchos factores diferentes. En este capítulo explorarás qué significa estar saludable, cómo adquirir y mantener hábitos saludables y las maneras en que las enfermedades comunes afectan a tu organismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-1-introduction.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

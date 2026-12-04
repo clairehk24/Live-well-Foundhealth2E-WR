@@ -1,0 +1,75 @@
+{
+  "lesson": "9.1",
+  "title": "Relaciones y habilidades de comunicación",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "Relaciones"
+      ]
+    },
+    {
+      "answers": [
+        "social"
+      ]
+    },
+    {
+      "answers": [
+        "relación saludable"
+      ],
+      "accepts": [
+        "relacion saludable"
+      ]
+    },
+    {
+      "answers": [
+        "tóxica"
+      ],
+      "accepts": [
+        "toxica"
+      ]
+    },
+    {
+      "answers": [
+        "Comunicación"
+      ],
+      "accepts": [
+        "Comunicacion"
+      ]
+    },
+    {
+      "answers": [
+        "verbal"
+      ]
+    },
+    {
+      "answers": [
+        "no verbal"
+      ]
+    },
+    {
+      "answers": [
+        "activa"
+      ]
+    },
+    {
+      "answers": [
+        "pasiva"
+      ]
+    },
+    {
+      "answers": [
+        "agresiva"
+      ]
+    },
+    {
+      "answers": [
+        "pasivo agresivos"
+      ]
+    },
+    {
+      "answers": [
+        "asertivos"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+Build the Spanish edition of the Live Well Foundations of High School Health 2E Web Resource.
+
+DESTINATION
+C:\Users\ClaireC\OneDrive - hkusa.com\Coding\Live-well-Foundhealth2E-WR
+
+FOUNDATIONS IWT SOURCE — READ ONLY
+C:\Users\ClaireC\OneDrive - hkusa.com\Coding\live-well-foundshealth-2e
+
+COMPREHENSIVE WR IMPLEMENTATION TO REUSE — READ ONLY
+C:\Users\ClaireC\OneDrive - hkusa.com\Coding\Live-well-comphshealth2E-WR
+
+Goal
+Create the Foundations Spanish Web Resource using the existing Comprehensive
+Spanish WR’s design, organization, and functionality, populated entirely from
+the Foundations IWT’s approved sources.
+
+This is a resource hub with a home page and chapter pages containing:
+- Chapter introductory videos
+- Lesson vocabulary sets
+- Interactive lesson reviews
+- Interactive chapter reviews
+
+Do not include full textbook lesson packages.
+
+First inspect
+1. Read README.md, docs/CODEX_BUILD_REPORT.md, and
+   docs/prompts/original-spanish-wr-build-prompt.md in the Comprehensive WR.
+2. Read applicable AGENTS.md files and relevant technical documentation in
+   the Foundations source.
+3. Inspect the Foundations Spanish TOC, source formats, answer keys, glossary,
+   vocabulary overrides, audio, and video catalog.
+4. Derive the required chapters, lessons, resources, and ordering from the
+   Foundations Spanish TOC. Do not assume Comprehensive’s counts or numbering.
+
+Implementation
+Reuse and adapt the Comprehensive WR’s working implementation, including:
+- scripts/build.mjs
+- scripts/build-resource-hub.mjs
+- scripts/build-lesson-1-1-data.mjs
+- Relevant import, locale, ZIP, validation, and packaging utilities
+- site/resource-hub.css
+- site/resource-hub.js
+- Interaction tests and DOM harness
+
+Copy the necessary implementation into the destination. Keep both reference
+projects unchanged. Inspect any existing destination files and preserve existing
+work.
+
+Use the Comprehensive WR as a design/code reference, not as the content source.
+Do not carry its content, source manifest, generated output, or QA results into
+the finished Foundations resource.
+
+Canonical Foundations inputs
+Inspect and use the corresponding authoritative files in the Foundations IWT,
+including these locations where present:
+- content/es/toc.json
+- content/es/lessons/
+- content/es/review-answers/
+- content/data/health_glossary_bilingual.xlsx
+- content/glossary-aliases.json
+- content/es/vocab-card-labels.json
+- content/data/chapter_videos.json
+- Required vocabulary audio and fonts
+
+Verify the actual paths and schemas before adapting the importer and parser.
+If the Foundations project uses different locations or formats, adapt to those
+sources. Do not substitute Comprehensive content for missing Foundations content.
+
+Requirements
+1. Put all new code, copied dependencies, source snapshots, generated data,
+   and output in the destination.
+2. Preserve approved Spanish wording, punctuation, accents, titles, questions,
+   answer keys, accepted alternatives, and lesson-specific vocabulary labels.
+   Do not retranslate or invent editorial content.
+3. Generate pages from canonical Foundations sources. Do not rely on existing
+   IWT dist files being current or manually hardcode lesson content.
+4. Preserve the existing WR’s colors, typography, spacing, navigation, cards,
+   responsive layouts, and interactions. Allow Spanish text to wrap as needed.
+5. Keep navigation, buttons, instructions, feedback, and accessibility labels
+   in Spanish, with the document language set appropriately.
+6. Default vocabulary to Spanish while preserving the English/Spanish toggle,
+   corresponding definitions, and matching audio.
+7. Preserve checking, revealing, resetting, and score feedback for reviews.
+   Use Foundations Spanish answer keys and explicitly approved alternatives.
+8. Select each Foundations chapter’s Spanish video record. Do not silently
+   substitute an English or Comprehensive video.
+9. Preserve keyboard navigation, visible focus, semantic headings, modal
+   focus confinement, Escape handling, and focus restoration.
+10. Use relative paths and package required local assets. Ordinary builds and
+    the finished site must work without access to either reference project.
+    Hosted videos may remain external.
+11. Update product names, page titles, metadata, README, ZIP filename, source
+    provenance, and all Comprehensive-specific assumptions for Foundations.
+12. Inspect and update count assertions throughout builders, validators, and
+    tests to match the verified Foundations TOC.
+13. Record copied canonical source and asset hashes in a new source manifest.
+14. Report missing or ambiguous sources precisely. Preserve all independently
+    buildable work, and ask only for information that cannot be established
+    from the authorized sources.
+
+Deliver
+- Maintainable source files and build scripts in the destination
+- Upload-ready static site under dist/, with index.html at its root
+- Live-Well-Foundations-HS-Health-2E-Spanish-WR.zip containing the deployable site
+- README with exact build, refresh, packaging, and local-preview commands,
+  dependencies, source locations, resource counts, and output locations
+- A brief build report explaining the adaptation and any unresolved issues
+
+Validate
+- Check every chapter and lesson against the Foundations Spanish TOC.
+- Check vocabulary, glossary resolution, audio mappings, question/answer
+  associations, approved answer alternatives, and Spanish video selection.
+- Check local links, assets, fragments, IDs, and accessibility label targets.
+- Adapt and run the actual runtime interaction tests.
+- Verify ZIP integrity and parity with dist/, including root index.html.
+- Confirm both reference projects remain unchanged.
+- Preview the site in a real browser where available. Review the home page
+  and representative early, middle, and final chapters at desktop and mobile
+  widths; test navigation, vocabulary switching, audible audio, review actions,
+  modal keyboard behavior, and video playback.
+- Clearly distinguish structural and simulated interaction checks from actual
+  browser, visual, audio, and video checks. State any checks that could not run.
+
+Proceed through implementation, a working local build, validation, packaging,
+and a usable local preview. Explain major structural decisions briefly as you
+work. Finish with verified resource counts, output paths, preview instructions,
+validation results, and unresolved issues.
+
+Do not publish, deploy, or push to GitHub.

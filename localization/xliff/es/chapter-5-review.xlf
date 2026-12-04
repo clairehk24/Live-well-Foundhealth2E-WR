@@ -1,0 +1,961 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-5-review.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-5-review__0001__h1__L8">
+        <source>Chapter 5 Review: Managing Good Nutrition</source>
+        <target>Capítulo 5 Revisión: Manejo de una buena nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0002__h2__L10">
+        <source>Action Plan: Improving My Body Image</source>
+        <target>Plan de acción: Mejorar mi imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0003__paragraph__L12">
+        <source>Use the My Action Plan worksheet to improve your body image or body weight. Here is an example.</source>
+        <target>Utiliza la ficha Mi plan de acción para mejorar tu imagen corporal o peso corporal. Aquí hay un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0004__h3__L16">
+        <source>My Action Plan: Improving My Body Image</source>
+        <target>Mi plan de acción: Mejorar mi imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0005__paragraph__L18">
+        <source>**Step 1: Identify the health behavior you are going to work on.**</source>
+        <target>**Paso 1: Identifica la conducta de salud en la que vas a trabajar.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0006__figure-caption__L20">
+        <source>I am going to celebrate my physical skills and worry less about my appearance.</source>
+        <target>Celebraré mis habilidades físicas y me preocuparé menos por mi apariencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0007__paragraph__L22">
+        <source>**Step 2: Write a realistic SMART goal(s).**</source>
+        <target>**Paso 2: Escribe una meta SMART realista.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0008__paragraph__L24">
+        <source>Write one or two short-term goals (one day to one month long).</source>
+        <target>Escribe una o dos metas a corto plazo (de un día a un mes).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0009__figure-caption__L26">
+        <source>I will avoid making negative comments about myself when I am working out or at practice.</source>
+        <target>Evitaré hacer comentarios negativos sobre mí cuando estoy haciendo ejercicios o en una práctica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0010__figure-caption__L28">
+        <source>I will share with a friend one thing I felt good about each day that is related to my body&apos;s ability to move, be fit, or be athletic.</source>
+        <target>Compartiré con un amigo una cosa con la que me haya sentido bien cada día que esté relacionada con la capacidad de mi cuerpo de moverse, estar en forma o ser atlético.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0011__paragraph__L30">
+        <source>Write a long-term goal (one to six months or more).</source>
+        <target>Escribe una meta a largo plazo (de uno a seis meses o más).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0012__figure-caption__L32">
+        <source>I will be a good positive body role model to my teammates and classmates.</source>
+        <target>Seré un buen modelo corporal positivo para mis compañeros de equipo y de clase.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0013__paragraph__L34">
+        <source>**Step 3: Make a plan.**</source>
+        <target>**Paso 3: Diseña un plan.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0014__paragraph__L36">
+        <source>Identify two to five strategies (action steps) you could do to meet your goal.</source>
+        <target>Identifica de dos a cinco pasos (estrategias) que podrías dar para cumplir tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0015__figure-caption__L38">
+        <source>I will wear a hairband on my wrist at practice as a reminder to avoid saying negative things.</source>
+        <target>Usaré una cinta en mi muñeca durante la práctica como recordatorio para evitar decir cosas negativas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0016__figure-caption__L40">
+        <source>I will ask my friends to call me out if I make a negative comment about my body.</source>
+        <target>Les pediré a mis amigos que me llamen la atención si hago un comentario negativo sobre mi cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0017__figure-caption__L42">
+        <source>I will pay extra attention to my achievements in sports and PE class and will write those things down on a list that I can look at every day. I&apos;ll put a check mark next to each item that I shared with someone else.</source>
+        <target>Prestaré especial atención a mis logros en los deportes y en la clase de educación física y escribiré esas cosas en una lista que pueda mirar todos los días. Pondré una marca al lado de cada punto que comparta con otra persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0018__paragraph__L44">
+        <source>**Step 4: Do your plan and track your progress.**</source>
+        <target>**Paso 4: Implementa tu plan y lleva un registro de tu progreso.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0019__paragraph__L46">
+        <source>**Short-term goal 1**</source>
+        <target>**Meta a corto plazo 1**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0020__list-item__L47">
+        <source>[x] Met  [ ] Not met  Date: *September 7*</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: *7 de septiembre*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0021__paragraph__L49">
+        <source>**Short-term goal 2**</source>
+        <target>**Meta a corto plazo 2**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0022__list-item__L50">
+        <source>[x] Met  [ ] Not met  Date: *September 14*</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: *14 de septiembre*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0023__paragraph__L52">
+        <source>**Long-term goal**</source>
+        <target>**Meta a largo plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0024__list-item__L53">
+        <source>[ ] Met  [x] Not met  Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>[ ] Cumplida [x] No cumplida Fecha: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0025__paragraph__L55">
+        <source>If you met your goal, what supports and actions helped you to be successful?</source>
+        <target>Si cumpliste tu meta, ¿qué apoyos y acciones te ayudaron a lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0026__figure-caption__L57">
+        <source>Taking pride in my athletic and fitness accomplishments made me feel differently about how I look.</source>
+        <target>Sentirme orgulloso de mis logros deportivos y de aptitud física me hizo sentirme diferente sobre cómo me veo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0027__paragraph__L59">
+        <source>If you did not meet your goal, what barriers made it harder for you to be successful?</source>
+        <target>Si no cumpliste tu meta, ¿qué barreras hicieron que fuera más difícil lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0028__figure-caption__L61">
+        <source>I am not yet fully proud of my appearance, but I am no longer mean to myself. Society makes it hard — everyone expects you to criticize yourself, and other people are always judging everyone else&apos;s looks.</source>
+        <target>Todavía no estoy del todo orgulloso de mi apariencia, pero ya no soy duro conmigo mismo. La sociedad lo hace difícil: todos esperan que te critiques a ti mismo y las personas siempre juzgan la apariencia de los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0029__h2__L65">
+        <source>Test Your Knowledge</source>
+        <target>Evalúa tus conocimientos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0030__paragraph__L67">
+        <source>Select the best answer for each question.</source>
+        <target>Selecciona la mejor respuesta para cada pregunta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0031__list-item__L69">
+        <source>Which age group should have a diet of 40 to 50 percent fat?</source>
+        <target>¿Qué grupo etario debería tener una dieta de 40 a 50 por ciento de grasa?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0032__list-item__L70">
+        <source>a. infants</source>
+        <target>a. bebés</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0033__list-item__L71">
+        <source>b. young children</source>
+        <target>b. niños en edad preescolar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0034__list-item__L72">
+        <source>c. adolescents</source>
+        <target>c. adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0035__list-item__L73">
+        <source>d. older adults</source>
+        <target>d. adultos mayores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0036__list-item__L75">
+        <source>The mineral that helps your bones grow and your muscles function is called</source>
+        <target>El mineral que ayuda a que tus huesos crezcan y a que tus músculos funcionen se llama</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0037__list-item__L76">
+        <source>a. iron</source>
+        <target>a. hierro</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0038__list-item__L77">
+        <source>b. calcium</source>
+        <target>b. calcio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0039__list-item__L78">
+        <source>c. folate</source>
+        <target>c. folato</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0040__list-item__L79">
+        <source>d. vitamin C</source>
+        <target>d. vitamina C</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0041__list-item__L81">
+        <source>Which is the best description of what food insecurity is?</source>
+        <target>¿Cuál es la mejor descripción de lo que significa la inseguridad alimentaria?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0042__list-item__L82">
+        <source>a. being anxious about how much food to eat</source>
+        <target>a. estar ansioso por cuánto comer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0043__list-item__L83">
+        <source>b. eating most of your meals away from home</source>
+        <target>b. comer la mayoría de las comidas fuera de casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0044__list-item__L84">
+        <source>c. not having access to enough healthy foods</source>
+        <target>c. no tener acceso a suficientes alimentos saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0045__list-item__L85">
+        <source>d. not knowing what kinds of foods are healthy</source>
+        <target>d. no saber qué tipos de alimentos son saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0046__list-item__L87">
+        <source>The four steps to food safety are</source>
+        <target>Los cuatro pasos para la inocuidad de los alimentos son</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0047__list-item__L88">
+        <source>a. separate, clean, cook, chill</source>
+        <target>a. separar, limpiar, cocinar, enfriar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0048__list-item__L89">
+        <source>b. transport, cook, chill, dispose</source>
+        <target>b. transportar, cocinar, enfriar, desechar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0049__list-item__L90">
+        <source>c. produce, process, distribute, prepare</source>
+        <target>c. producir, procesar, distribuir, preparar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0050__list-item__L91">
+        <source>d. separate, clean, cook, dispose</source>
+        <target>d. separar, limpiar, cocinar, desechar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0051__list-item__L93">
+        <source>Body image is</source>
+        <target>La imagen corporal es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0052__list-item__L94">
+        <source>a. the thoughts, feelings, and behaviors you have about your body and appearance</source>
+        <target>a. los pensamientos, sentimientos y conductas que tienes sobre tu cuerpo y apariencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0053__list-item__L95">
+        <source>b. how you look to others</source>
+        <target>b. cómo miras a los demás</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0054__list-item__L96">
+        <source>c. your BMI</source>
+        <target>c. tu IMC</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0055__list-item__L97">
+        <source>d. all of the above</source>
+        <target>d. todas las anteriores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0056__list-item__L99">
+        <source>Positive body image is related to</source>
+        <target>La imagen corporal positiva se relaciona con</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0057__list-item__L100">
+        <source>a. lower self-esteem</source>
+        <target>a. autoestima más baja</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0058__list-item__L101">
+        <source>b. lower self-confidence</source>
+        <target>b. menor autoconfianza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0059__list-item__L102">
+        <source>c. BMI</source>
+        <target>c. IMC</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0060__list-item__L103">
+        <source>d. higher self-confidence</source>
+        <target>d. mayor autoconfianza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0061__list-item__L105">
+        <source>The process of repeatedly losing and regaining weight is called</source>
+        <target>El proceso de perder y recuperar peso repetidamente se denomina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0062__list-item__L106">
+        <source>a. weight recycling</source>
+        <target>a. reciclaje de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0063__list-item__L107">
+        <source>b. weight cycling</source>
+        <target>b. ciclo de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0064__list-item__L108">
+        <source>c. weight training</source>
+        <target>c. entrenamiento de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0065__list-item__L109">
+        <source>d. weight rebound</source>
+        <target>d. rebote de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0066__list-item__L111">
+        <source>Which BMI is associated with being overweight?</source>
+        <target>¿Qué IMC se asocia con el sobrepeso?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0067__list-item__L112">
+        <source>a. under 20</source>
+        <target>a. menos de 20</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0068__list-item__L113">
+        <source>b. 20 to 24.9</source>
+        <target>b. 20 a 24.9</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0069__list-item__L114">
+        <source>c. 25 to 29.9</source>
+        <target>c. 25 a 29.9</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0070__list-item__L115">
+        <source>d. over 30</source>
+        <target>d. más de 30</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0071__list-item__L117">
+        <source>Which set of traits is least healthy for a person to have?</source>
+        <target>¿Qué conjunto de rasgos es menos saludable para una persona?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0072__list-item__L118">
+        <source>a. active, fat around hips and thighs</source>
+        <target>a. activo, grasa alrededor de las caderas y los muslos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0073__list-item__L119">
+        <source>b. less active, fat around the waist</source>
+        <target>b. menos activo, grasa alrededor de la cintura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0074__list-item__L120">
+        <source>c. very active, has a high BMI</source>
+        <target>c. muy activo, con IMC alto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0075__list-item__L121">
+        <source>d. active on job, average weight</source>
+        <target>d. activo en el trabajo, peso promedio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0076__list-item__L123">
+        <source>When you record what you eat for one to three days it is called a</source>
+        <target>Cuando registras lo que comes durante uno a tres días, se denomina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0077__list-item__L124">
+        <source>a. food log</source>
+        <target>a. registro de comidas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0078__list-item__L125">
+        <source>b. fitness log</source>
+        <target>b. registro de aptitud física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0079__list-item__L126">
+        <source>c. nutrition diary</source>
+        <target>c. diario de nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0080__list-item__L127">
+        <source>d. nutrition checklist</source>
+        <target>d. lista de verificación de nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0081__h2__L129">
+        <source>Project-Based Learning: Beautiful Body Week</source>
+        <target>Aprendizaje basado en proyectos: Semana del Cuerpo Hermoso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0082__h3__L131">
+        <source>What to Remember</source>
+        <target>Qué recordar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0083__paragraph__L133">
+        <source>Health is more than your appearance. It is important to teach all people to love who they are and to take the best care of themselves that they can. It is also important to avoid weight prejudice and to treat others with respect. When we focus only on how we look, we often feel like we are never good enough. We can also make unhealthy choices just trying to look a certain way.</source>
+        <target>La salud es más que tu apariencia. Es importante enseñar a todas las personas a amar lo que son y a cuidarse lo mejor que puedan. También es importante evitar el prejuicio de peso y tratar a los demás con respeto. Cuando nos enfocamos solo en cómo nos vemos, a menudo sentimos que nunca somos lo suficientemente buenos. También podemos tomar decisiones poco saludables solo para tratar de lucir de cierta manera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0084__h3__L135">
+        <source>Who It Is For</source>
+        <target>Para quién es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0085__paragraph__L137">
+        <source>This is an advocacy campaign for the students in your school. The goal is to raise the awareness of these issues and to empower people to make healthier choices.</source>
+        <target>Esta es una campaña de apoyo para los estudiantes de tu escuela. El objetivo es crear conciencia sobre estos problemas y empoderar a las personas para que tomen decisiones más saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0086__h3__L139">
+        <source>Why It Is Important</source>
+        <target>Por qué es importante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0087__paragraph__L141">
+        <source>Providing positive messages about beauty and health promotes the acceptance of people of all shapes and sizes and encourages healthy nutrition choices for all people.</source>
+        <target>Brindar mensajes positivos sobre la belleza y la salud promueve la aceptación de personas de todas las formas y tallas y fomenta opciones de nutrición saludables para todos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0088__h3__L143">
+        <source>What to Do</source>
+        <target>Qué hacer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0089__paragraph__L145">
+        <source>Develop an advocacy campaign that will last one week. Each day you will focus on a specific part of body image and healthy nutrition. Select the topics from the following list or create your own topics with your teacher&apos;s approval.</source>
+        <target>Desarrolla una campaña de apoyo y promoción que dure una semana. Cada día te concentrarás en una parte específica de la imagen corporal y la nutrición saludable. Selecciona los temas de la siguiente lista o crea tus propios temas con la aprobación de tu maestro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0090__list-item__L147">
+        <source>[ ] Positive body image</source>
+        <target>[ ] Imagen corporal positiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0091__list-item__L148">
+        <source>[ ] Weight prejudice</source>
+        <target>[ ] Prejuicio de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0092__list-item__L149">
+        <source>[ ] Healthy weight</source>
+        <target>[ ] Peso saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0093__list-item__L150">
+        <source>[ ] Unrealistic media images</source>
+        <target>[ ] Imágenes en los medios poco realistas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0094__list-item__L151">
+        <source>[ ] Social media and body shaming</source>
+        <target>[ ] Redes sociales y humillación corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0095__list-item__L152">
+        <source>[ ] Healthy ways to lose and gain weight</source>
+        <target>[ ] Formas saludables de perder y ganar peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0096__list-item__L153">
+        <source>[ ] Other: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>[ ] Otro: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0097__h3__L155">
+        <source>How to Do It</source>
+        <target>Cómo hacerlo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0098__paragraph__L157">
+        <source>Develop a &quot;Beautiful Body Week&quot; campaign using social media platforms or posters, flyers, postcards, or other materials.</source>
+        <target>Desarrolla una campaña de la “Semana del Cuerpo Hermoso” utilizando plataformas de redes sociales o afiches, folletos, postales u otros materiales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0099__paragraph__L159">
+        <source>For your campaign, focus on providing factual information that is encouraging and supportive. When selecting information, remember to use valid and reliable sources. Each day of your campaign should include the following:</source>
+        <target>Para tu campaña, céntrate en proporcionar información objetiva que sea alentadora y apoye tu mensaje. Cuando selecciones información, recuerda usar fuentes válidas y confiables. Cada día de tu campaña debe incluir lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0100__list-item__L161">
+        <source>Important facts and figures</source>
+        <target>Hechos y cifras importantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0101__list-item__L162">
+        <source>Important definitions and an explanation of the issue</source>
+        <target>Definiciones importantes y una explicación del problema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0102__list-item__L163">
+        <source>Examples, images, and stories that will help people understand the issue</source>
+        <target>Ejemplos, imágenes e historias que ayuden a las personas a comprender el problema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0103__list-item__L164">
+        <source>Specific action items that people can follow</source>
+        <target>Elementos de acción específicos que las personas puedan seguir</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0104__paragraph__L166">
+        <source>Your campaign needs to work at your school. Make a list of the resources you have available to you and come up with a plan on what you will do. Consider making posters, flyers, postcards, or other materials to put up at school or to hand out. If you are using social media, make sure to have your teacher&apos;s permission and have all posts approved before making them public.</source>
+        <target>Tu campaña debe funcionar en tu escuela. Haz una lista de los recursos que tienes a tu disposición y elabora un plan sobre lo que harás. Considera la posibilidad de hacer carteles, folletos, postales u otros materiales para colocarlos en la escuela o distribuirlos. Si estás usando redes sociales, asegúrate de tener autorización de tu profesor y de tener todas las publicaciones aprobadas antes de hacerlas públicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0105__h2__L168">
+        <source>Cross-Curricular Connections: Writing</source>
+        <target>Conexiones intercurriculares: Escritura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-5-review__0106__paragraph__L170">
+        <source>Create a short story with a first-person point of view about being overweight. Make sure the story relates their experiences with body image, weight prejudice, and weight loss. Include vivid descriptions and an interesting and engaging narrative. The story can be positive and inspirational, or it can reflect challenges of being overweight. Be sure to use empathy in your story.</source>
+        <target>Crea una historia breve con un punto de vista en primera persona sobre tener sobrepeso. Asegúrate de que la historia esté relacionada con su experiencia con la imagen corporal, los prejuicios de peso y la pérdida de peso. Incluye descripciones vívidas y una narrativa interesante y atractiva. La historia puede ser positiva e inspiradora o puede reflejar los desafíos de tener sobrepeso. Asegúrate de usar la empatía en tu historia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-5-review.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,47 @@
+{
+  "lesson": "2.4",
+  "title": "Ser un consumidor saludable",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "consumidor"
+      ]
+    },
+    {
+      "answers": [
+        "autocuidado"
+      ]
+    },
+    {
+      "answers": [
+        "farmacéutico"
+      ],
+      "accepts": [
+        "farmaceutico"
+      ]
+    },
+    {
+      "answers": [
+        "activo"
+      ]
+    },
+    {
+      "answers": [
+        "estudios preventivos"
+      ]
+    },
+    {
+      "answers": [
+        "asertivo"
+      ]
+    },
+    {
+      "answers": [
+        "médico de atención primaria"
+      ],
+      "accepts": [
+        "medico de atencion primaria"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-13-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-13-4__0001__h1__L7">
+        <source>LESSON 13.4: Prevention, Treatment, and Being Drug-Free</source>
+        <target>LECCIÓN 13.4: Prevención, tratamiento y una vida sin drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0004__list-item__L15">
+        <source>addictive potential</source>
+        <target>potencial adictivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0005__list-item__L16">
+        <source>behavioral therapy</source>
+        <target>terapia conductual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0006__list-item__L17">
+        <source>relapse</source>
+        <target>recaída</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0007__list-item__L18">
+        <source>substance use disorder</source>
+        <target>trastorno por consumo de sustancias tóxicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0008__list-item__L19">
+        <source>tolerance</source>
+        <target>tolerancia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0009__list-item__L20">
+        <source>withdrawal</source>
+        <target>abstinencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0010__h3__L22">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0011__paragraph__L24">
+        <source>Substance use disorders happen when you continue to take a drug even though you experience problems as a result of the drug. A substance use disorder can be a lifelong journey filled with tremendous challenges. In general, being drug-free makes friends, school, family, and life much easier.</source>
+        <target>Los trastornos por consumo de sustancias tóxicas ocurren cuando continúas consumiendo una droga aún cuando experimentas problemas como resultado de la droga. Un trastorno por consumo de sustancias tóxicas puede ser un viaje de por vida lleno de grandes desafíos. En general, no consumir drogas hace que los amigos, la escuela, la familia y la vida sean mucho más fáciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0012__h3__L26">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0013__list-item__L28">
+        <source>Describe what a substance use disorder is.</source>
+        <target>Describir qué es un trastorno por consumo de sustancias tóxicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0014__list-item__L29">
+        <source>Explain what addictive potential means.</source>
+        <target>Explicar qué significa potencial adictivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0015__list-item__L30">
+        <source>Select two barriers to being drug-free and assess why they may be barriers.</source>
+        <target>Seleccionar dos obstáculos para dejar de consumir drogas y evaluar por qué pueden ser obstáculos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0016__list-item__L31">
+        <source>Evaluate the importance of behavioral therapy in treating a substance use disorder.</source>
+        <target>Evaluar la importancia de la terapia conductual en el tratamiento de un trastorno por consumo de sustancias tóxicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0017__list-item__L32">
+        <source>Examine your school policies about drug use.</source>
+        <target>Revisar las políticas de tu escuela sobre el consumo de drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0018__h3__L34">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0019__paragraph__L36">
+        <source>Healthy Living Skills: Demonstrating Practices and Behaviors (Self-Awareness)</source>
+        <target>Habilidades para una vida saludable: Demostrar prácticas y conductas (conciencia de sí mismo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0020__h3__L38">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0021__paragraph__L40">
+        <source>What would be the consequences if you were found using or possessing marijuana at school? Are you aware of your school&apos;s policies related to the use, possession, and sale of illicit drugs? If so, list them. If you don&apos;t know what they are, where do you think you could find this information?</source>
+        <target>¿Cuáles serían las consecuencias si te encontraran con tenencia o consumo de marihuana en la escuela? ¿Estás al tanto de las políticas de tu escuela con relación al consumo, la tenencia y la venta de drogas ilegales? En caso afirmativo, enuméralas. Si no las conoces, ¿dónde crees que puedes encontrar esta información?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0022__h3__L42">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0023__paragraph__L44">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0024__h2__L48">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0025__paragraph__L52">
+        <source>**Kylie** began hanging out with people from her art class a while back to work on projects after school. Whenever their instructor left early, a couple of students would smoke a joint, saying it made them more creative and able to produce better art projects. In the beginning, everyone would smoke a little marijuana, and it wasn&apos;t a big deal. But then, one of the students, whose older brother is a drug dealer, brought in meth, and that&apos;s how they all started snorting meth as well. Kylie had never used it before, but she really loved how it made her feel the first time she did. Since that first time, Kylie&apos;s grades have dropped. She craves that high and can&apos;t wait to get more meth after school. Kylie is pretty sure she could quit if she actually wanted to. What kind of help might Kylie need and whom could she talk to?</source>
+        <target>Kylie comenzó a salir con personas de su clase de arte hace un tiempo para trabajar en proyectos después de la escuela. Cada vez que su profesor se iba temprano, un par de estudiantes fumaban un porro, diciendo que los hacía más creativos y capaces de producir mejores proyectos de arte. Al principio todos fumaban un poco de marihuana y no pasaba nada. Pero luego, uno de los estudiantes, cuyo hermano mayor es traficante de drogas, llevó meta, y así fue como todos comenzaron a inhalar meta también. Kylie nunca la había consumido antes, pero realmente le encantó cómo la hizo sentir la primera vez que lo probó. Desde esa primera vez, las calificaciones de Kylie bajaron. Desea el efecto que le produce la droga y no puede esperar a conseguir más meta después de la escuela. Kylie está bastante segura de que podría dejar de consumir si en realidad quisiera. ¿Qué tipo de ayuda podría necesitar Kylie y con quién podría hablar?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0026__h2__L56">
+        <source>Substance Use Disorder</source>
+        <target>Trastorno por consumo de sustancias tóxicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0027__paragraph__L58">
+        <source>A **substance use disorder** is a condition in which there is an uncontrolled use of a substance despite the harmful consequences from its use. Often, people who develop a substance use disorder know the drug is causing problems at school or with their family or friends, yet they are still compelled to continue using. To determine if a person has a substance use disorder, they must meet the criteria of a substance use disorder. The initial classification is determined by the number of criteria a person meets. For example, if a person met two or three of the criteria shown in figure 13.8, they would be classified as having a mild substance use disorder; four or five of the criteria classifies them as having a moderate substance use disorder; and six or more criteria indicates a severe substance use disorder.</source>
+        <target>Un **trastorno por consumo de sustancias tóxicas** es una enfermedad en la cual hay un consumo descontrolado de una sustancia a pesar de las consecuencias perjudiciales de su consumo. A menudo, las personas que desarrollan un trastorno por consumo de sustancias tóxicas saben que la droga les está causando problemas en la escuela o con su familia o amigos, sin embargo se sienten obligados a seguir consumiendo. Para determinar si una persona tiene un trastorno por consumo de sustancias tóxicas, deben reunir ciertos criterios. La clasificación inicial está determinada por el número de criterios que cumple una persona. Por ejemplo, si una persona cumpliera dos o tres de los criterios que se muestran en la figura 13.8, clasificaría como trastorno por consumo de sustancias tóxicas leve; si cumpliera cuatro o cinco de los criterios, clasificaría como trastorno por consumo de sustancias tóxicas moderado y si cumpliera seis o más de los criterios, clasificaría como trastorno por consumo de sustancias tóxicas grave.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0028__image-alt__L62">
+        <source>Illustrated diagram showing 11 numbered substance use disorder criteria arranged in two columns around a central illustration of a person. The criteria are: 1. Hazardous use: Using substances again and again, even when it puts you in danger. 2. Social and personal problems related to using: Continuing to use, even when it causes problems in relationships. 3. Neglecting major roles to use: Not managing to do what you should at work, home, or school because of substance use. 4. Withdrawal: Development of withdrawal symptoms, which can be relieved by taking more of the substance. 5. Tolerance: Needing more of the substance to get the effect you want. 6. Using larger amounts or for longer: Taking the substance in larger amounts or for longer than you&apos;re meant to. 7. Repeated attempts to control use or quit: Wanting to cut down or stop using the substance but not managing to. 8. Much time spent using: Spending a lot of time getting, using, or recovering from use of the substance. 9. Physical or psychological problems related to using: Continuing to use, even when you know you have a physical or psychological problem that could have been caused or made worse by the substance. 10. Activities given up to use: Giving up important social, occupational, or recreational activities because of substance use. 11. Cravings: Cravings and urges to use the substance.</source>
+        <target>Diagrama ilustrado que muestra 11 criterios numerados para el trastorno por consumo de sustancias tóxicas, dispuestos en dos columnas alrededor de una ilustración central de una persona. Los criterios son: 1\. Uso peligroso: Consumir sustancias una y otra vez, aun cuando te pone en peligro. 2\. Problemas sociales y personales relacionados con el consumo: Seguir consumiendo, aun cuando cause problemas en tus relaciones. 3\. Descuidar roles importantes para consumir: No lograr hacer lo que debes en el trabajo, en casa o en la escuela debido al consumo de sustancias. 4\. Abstinencia: Desarrollo de síntomas de abstinencia, que pueden aliviarse consumiendo más de la sustancia. 5\. Tolerancia: Necesitar más de la sustancia para obtener el efecto que deseas. 6\. Consumir cantidades mayores o durante más tiempo: Consumir la sustancia en mayores cantidades o durante más tiempo que el debido. 7\. Intentos reiterados de controlar el uso o dejar de consumir: Desear reducir o suspender el consumo de la sustancia pero no lograr hacerlo. 8\. Mucho tiempo gastado en consumir: Pasar mucho tiempo para obtener, consumir y recuperarte del consumo de la sustancia. 9\. Problemas físicos o psicológicos relacionados con el consumo: Seguir consumiendo, aun cuando sabes que tienes un problema físico o psicológico que pudo haber sido causado o empeorado por la sustancia. 10\. Actividades dejadas de lado para consumir: Dejar de lado actividades sociales, ocupacionales o recreativas importantes debido al consumo de sustancias. 11\. Antojos: Antojos y deseos de consumir la sustancia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0029__figure-caption__L64">
+        <source>Figure 13.8 Substance use disorder criteria.</source>
+        <target>Figura 13.8 Criterios para el trastorno por consumo de sustancias tóxicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0030__h3__L70">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0031__paragraph__L72">
+        <source>If you or someone you know meets any of the substance use disorder criteria, it is important that you take the steps needed to get help. Talk to a trusted adult right away to find out what you need to do for yourself or for your friend.</source>
+        <target>Si tú o alguien que conoces cumple alguno de los criterios de trastorno por consumo de sustancias tóxicas, es importante que tomes las medidas necesarias para obtener ayuda. Habla con un adulto de confianza de inmediato para saber qué tienes que hacer por ti o por tu amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0032__h2__L76">
+        <source>Addictive Potential of Drugs</source>
+        <target>Potencial adictivo de las drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0033__paragraph__L78">
+        <source>A drug&apos;s **addictive potential** is determined by the drug&apos;s ability to provide the following characteristics: The effects of the drug happen quickly; the feeling of great happiness and excitement go beyond normal expectations; and tolerance and withdrawal are both effects of the drug.</source>
+        <target>El **potencial adictivo** de una droga se determina por la capacidad de la droga de proporcionar las siguientes características: Los efectos de la droga ocurren rápidamente; la sensación de gran felicidad y excitación va más allá de las expectativas normales, y tanto la tolerancia como la abstinencia son ambos efectos de la droga.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0034__paragraph__L80">
+        <source>The more characteristics a drug has, the higher its addictive potential. Tolerance and withdrawal increase the addictive potential of a drug by making it difficult for a person to stop using without experiencing discomfort. If a person develops a **tolerance**, they require higher doses of the drug to have the same effect, and they will want to continue use of the drug to prevent withdrawal symptoms. **Withdrawal** is a group of symptoms that a person experiences when the quantity of the substance is reduced.</source>
+        <target>Cuantas más características tiene una droga, mayor es su potencial adictivo. La tolerancia y la abstinencia aumentan el potencial adictivo de una droga haciendo que sea difícil para la persona dejar de consumirla sin experimentar malestar. Si una persona desarrolla una **tolerancia**, necesitará mayores dosis de la droga para tener el mismo efecto y querrá continuar consumiendo para evitar los síntomas de abstinencia. **Abstinencia** es un grupo de síntomas que una persona experimenta cuando se reduce la cantidad de sustancia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0035__h2__L82">
+        <source>Effects of Drugs on the Brain</source>
+        <target>Efectos de las drogas en el cerebro</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0036__paragraph__L84">
+        <source>Drugs that have an addictive potential flood the brain with dopamine, the chemical responsible for feelings of excitement, relaxation, and stress relief. While dopamine is responsible for making people feel good, its real job is to help a person continue important behaviors like sleeping, eating, and forming friendships. When drugs are used, the effects of the increased amounts of dopamine tell the person&apos;s brain that it needs more of the drug, which becomes more important than food, sleep, or friendship.</source>
+        <target>Las drogas que tienen potencial adictivo llenan el cerebro de dopamina, la sustancia química responsable por las sensaciones de excitación, relajación y alivio del estrés. Si bien la dopamina es responsable de hacer que las personas se sientan bien, su trabajo real es ayudar a la persona a continuar con las conductas importantes tales como dormir, comer y forjar amistades. Cuando se consumen drogas, los efectos del aumento de la cantidad de dopamina le dicen al cerebro de la persona que necesita más droga, lo que se convierte en más importante que la alimentación, el sueño o la amistad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0037__paragraph__L86">
+        <source>Continued drug use causes the brain to reduce dopamine production, leading to the inability to be happy. To get the happy feeling back, the brain encourages the person to take more drugs in order to feel good again. At this point, the person needs drugs just to feel normal. Teens who use drugs frequently have difficulty with impulse control, judgment, planning, completing tasks, meeting goals, learning, and retaining information.</source>
+        <target>El consumo constante de drogas hace que el cerebro reduzca la producción de dopamina, lo que lleva a la incapacidad de ser feliz. Para recuperar la sensación de felicidad, el cerebro incentiva a la persona para que consuma más drogas para sentirse bien otra vez. En esta instancia, la persona necesita drogas solo para sentirse normal. Los adolescentes que con frecuencia consumen drogas tienen dificultades para controlar los impulsos, juzgar, planear, completar tareas, alcanzar metas, aprender y retener información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0038__h2__L88">
+        <source>Being Drug-Free</source>
+        <target>No consumir drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0039__paragraph__L90">
+        <source>Being drug-free is a behavior you choose. Sometimes it is difficult because peers and friends may encourage you to use, and in certain circumstances, it may be hard to say &quot;no.&quot; Being aware of why someone chooses not to use drugs is an important step in practicing healthy behaviors. Prevention programs are designed to teach teens that there are other options besides using drugs to have fun, make friends, and fit in. Research has shown that if a person delays the first time they use a drug until after the age of 21, their addictive potential chances drop significantly. Teens&apos; addictive potential is seven times greater if they try drugs before the age of 21. To be able to stand up to a peer or a friend and say &quot;no&quot; to using drugs takes belief in your values and confidence to do what is right in a difficult situation. It is being aware of what you want for yourself and having the strength to follow through even when it is challenging. Being drug-free is a way of life, and while it isn&apos;t always easy, it is worth the effort. Figure 13.9 shows the benefits and barriers to being drug-free.</source>
+        <target>No consumir drogas es una conducta que eliges. A veces es difícil porque los pares y amigos pueden incentivarte a consumir y, en determinadas circunstancias, puede ser difícil decir que no. Ser consciente de por qué alguien elige no consumir drogas es un paso importante para practicar conductas saludables. Los programas de prevención están diseñados para enseñarles a los adolescentes que hay otras opciones además del consumo de drogas para divertirse, hacer amigos y encajar en un grupo. Las investigaciones han demostrado que si una persona retrasa la primera vez que consume drogas hasta después de los 21 años, las chances de su potencial adictivo disminuyen de manera significativa. El potencial adictivo de los adolescentes es siete veces mayor si prueban las drogas antes de los 21 años. Ser capaz de enfrentarse a un par o un amigo y decir que no al consumo de drogas requiere convicción en tus valores y confianza para hacer lo que es correcto en una situación difícil. Significa ser consciente de lo que quieres para ti mismo y tener la fuerza para continuar incluso cuando es muy complicado. No consumir drogas es una forma de vida, y si bien no es siempre fácil, el esfuerzo vale la pena. La figura 13.9 muestra los beneficios y obstáculos de no consumir drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0040__image-alt__L94">
+        <source>Two-section illustrated reference chart showing the benefits and barriers of being drug-free. Benefits section lists five items with bold lead terms: Healthier life — People won&apos;t have the negative side effects caused by using drugs. Clean conscience — Drug users no longer have to lie or steal from their family and friends. Quality friendships — While drug users may think they have good friends, those people are only around if there are drugs. Real friends have mutual respect and are there for each other. Better educational and employment opportunities — Drug-free teens have a much broader array of options. Their grades will be better, paving the way for more choices of competitive colleges and universities from which to choose. Getting and keeping a job and having a successful career in the future are other opportunities that come with a drug-free lifestyle. Improved mental health — Teens&apos; minds will be clearer, and they will be able to make plans for their future. Barriers section lists six items with bold lead terms: A mentality of not needing treatment — Drug users may feel they don&apos;t need treatment and believe they can quit whenever they want. In reality, they are in denial of their problem. Not ready to stop using — When drug users experience uneasiness about quitting, it means they&apos;ve let their substance use disorder take over their lives. Financial problems — Cost of treatment is unaffordable for many families, so drug users often face not being able to get the professional help they need. Adverse impacts on education — Having to go into a treatment facility that requires being out of school for months can adversely affect a person&apos;s education (e.g., delaying graduation, falling so far behind and deciding to drop out, etc.). Concerns with reputation and friendships — Some users may not want to be seen as having a problem because they are more concerned about what others will think than they are about themselves. Users may also fear that attempts to seek help would only ostracize them from their friends, and no one likes losing friends. Lack of information — In some cases, drug users may not know where to go or whom to turn to for help, so they don&apos;t get the help they need.</source>
+        <target>Cuadro de referencia ilustrado en dos secciones que muestra los beneficios y los obstáculos de no consumir drogas. La sección de beneficios incluye cinco elementos con términos principales en negrita: Vida más saludable: las personas no tendrán los efectos secundarios negativos causados por el consumo de drogas. Conciencia limpia: los consumidores de drogas ya no tendrán que mentir o robar a sus familias o amigos. Amistades de calidad: si bien los consumidores de drogas pueden creer que tienen buenos amigos, esas personas solo están cerca si hay drogas. Los amigos verdaderos tienen respeto mutuo y están ahí el uno para el otro. Mejores oportunidades educativas y laborales: los adolescentes que no consumen drogas tienen una variedad mucho más amplia de opciones. Sus calificaciones serán mejores, lo que les abrirá el camino para más opciones de universidades competitivas entre las cuales elegir. Conseguir y mantener un trabajo y tener una carrera exitosa en el futuro son otras oportunidades que vienen con un estilo de vida sin consumo de drogas. Mejora en la salud mental: las mentes de los adolescentes estarán más claras, y podrán hacer planes para su futuro. La sección de obstáculos incluye seis elementos con términos principales en negrita: Una mentalidad de no necesitar tratamiento: las personas que consumen drogas sienten que no necesitan tratamiento y creen que pueden dejarlas cuando quieran. En realidad, niegan su problema. No estar preparados para dejar de consumir: cuando los consumidores de drogas experimentan malestar por dejar de consumir, significa que han dejado que su trastorno por consumo de sustancias tóxicas se apodere de sus vidas. Problemas financieros: el costo del tratamiento es inasequible para muchas familias, por lo que los consumidores de drogas a menudo se enfrentan a la imposibilidad de obtener la ayuda profesional que necesitan. Efectos adversos en la educación: tener que ir a un centro de tratamiento que requiere no asistir a la escuela durante meses puede afectar de manera negativa la educación de una persona (ej., retrasar la graduación, atrasarse demasiado y decidir abandonar la escuela, etc.). Preocupaciones por la reputación y las amistades: es posible que algunos consumidores no quieran que se vea que tienen un problema porque están más preocupados por lo que pensarán los demás que por ellos mismos. Es posible que los consumidores también tengan miedo de que los intentos de pedir ayuda solo los alejen de sus amigos, y a nadie le gusta perder amigos. Falta de información: en algunos casos, es posible que las personas que consumen drogas no sepan adónde ir o a quién pedir ayuda, por lo que no obtienen la ayuda que necesitan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0041__figure-caption__L96">
+        <source>Figure 13.9 Benefits and barriers of being drug-free.</source>
+        <target>Figura 13.9 Beneficios y obstáculos de no consumir drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0042__paragraph__L100">
+        <source>Schools can help educate teens about the risks of using different substances: alcohol, nicotine, OTC drugs, prescription drugs, and illicit drugs. While it&apos;s important to understand the risk factors of using drugs, it&apos;s also important to learn how to make good decisions, become more assertive, stand up to peer pressure, set goals, and build positive relationships.</source>
+        <target>Las escuelas pueden ayudar a educar a los adolescentes sobre los riesgos de consumir diferentes tipos de sustancias: alcohol, nicotina, medicamentos de venta libre, medicamentos recetados y drogas ilegales. Si bien es importante comprender los factores de riesgo de consumir drogas, también es importante aprender cómo tomar buenas decisiones, convertirse en más asertivo, soportar la presión de los pares, establecer metas y construir relaciones positivas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0043__paragraph__L102">
+        <source>Families and adult role models can also play a large part in teen substance use prevention. Teens who have an adult to talk to about the dangers of substance use are less likely to develop a substance use disorder. Be sure to always talk to a parent, guardian, or other trusted adult if you suspect someone you know is abusing drugs. It&apos;s also important for teens to understand and be able to talk about the mixed messages movies, streaming media, music, video games, and social media show so they can understand that drugs of any kind are not as harmless or fun in real life as media may show them to be.</source>
+        <target>Las familias y los adultos que sean modelos a seguir también pueden jugar un papel importante en la prevención del consumo de sustancias en los adolescentes. Los adolescentes que tienen un adulto con quien hablar sobre los peligros del consumo de sustancias tienen menos posibilidades de desarrollar un trastorno por consumo de sustancias tóxicas. Asegúrate de hablar siempre con uno de tus padres, tu tutor u otro adulto de confianza si sospechas que alguien que conoces está consumiendo drogas. También es importante que los adolescentes entiendan y sean capaces de hablar sobre los mensajes confusos que se muestran en películas, medios de streaming, música, video juegos y redes sociales para que puedan comprender que las drogas de cualquier tipo no son tan inocuas o divertidas en la vida real como se muestra en los medios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0044__h2__L104">
+        <source>Getting Help for a Substance Use Disorder</source>
+        <target>Pedir ayuda para un trastorno por consumo de sustancias tóxicas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0045__paragraph__L106">
+        <source>You or a friend should get help for a substance use disorder when you begin to realize you lack energy and don&apos;t want to do things you used to like to do. At this same time, you or your friend may also begin breaking promises you&apos;ve made about the substance you are using. For example, you or your friend may promise to use on weekends only, and then you find yourself using during the week as well. Other examples of when you should get help include when you or your friend begin having problems in school, at home, with other people, or with law enforcement.</source>
+        <target>Tú o un amigo deben pedir ayuda para un trastorno por consumo de sustancias tóxicas cuando comiencen a darse cuenta de que les falta energía y ya no quieren hacer las cosas que antes les gustaban. Al mismo tiempo, tú o tu amigo también pueden comenzar a romper las promesas que hayan hecho con relación a la sustancia que están consumiendo. Por ejemplo, tú o tu amigo pueden prometer consumir solo los fines de semana y luego se encuentran consumiendo también durante la semana. Otros ejemplos de cuándo debes pedir ayuda incluyen cuando tú o tu amigo comienzan a tener problemas en la escuela, en casa, con otras personas o con la policía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0046__list-item__L108">
+        <source>*School.* Not turning in assignments, doing poorly on tests, skipping classes or school, and not being involved in activities you or your friend once enjoyed are signs you need help.</source>
+        <target>*Escuela.* No entregar las tareas, obtener malas calificaciones en los exámenes, faltar a clases y no participar en actividades que tú o tu amigo solían disfrutar son señales de que necesitan ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0047__list-item__L109">
+        <source>*Home.* You or a friend may be fighting more with guardians or siblings at home than normal. You&apos;ve begun distancing yourself from family members by staying in your room more than usual.</source>
+        <target>*Casa.* Es posible que tú o un amigo estén peleando más de lo normal con sus tutores y hermanos en casa. Es posible que también te estés distanciando de los miembros de tu familia quedándote en tu habitación más de lo habitual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0048__list-item__L110">
+        <source>*Other people.* You or a friend are having more disagreements with friends, or you no longer want to do things with your friends. You may be distancing yourself from friends you normally hang out with.</source>
+        <target>*Otras personas.* Es posible que tú o tu amigo tengan más desacuerdos con sus amigos o que ya no quieran hacer cosas con sus amigos. Es posible que te estés distanciando de los amigos con los que normalmente sales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0049__list-item__L111">
+        <source>*Law enforcement.* New or ongoing problems with law enforcement may be a sign of a substance use disorder, and is also a sign of personal crisis.</source>
+        <target>*Policía.* Los problemas nuevos o constantes con la policía pueden ser una señal de trastornos por consumo de sustancias tóxicas, y también es una señal de una crisis personal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0050__paragraph__L113">
+        <source>If you are having any of these problems or are seeing them in a friend, it is important you talk with a guardian or trusted adult and get help as soon as possible.</source>
+        <target>Si tienes alguno de estos problemas o ves que un amigo los tiene, es importante que hables con un tutor o adulto de confianza y pidas ayuda lo antes posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0051__h2__L115">
+        <source>Treating Substance Use Disorders</source>
+        <target>Tratar trastornos por consumo de sustancias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0052__paragraph__L117">
+        <source>People with substance use disorders need support from family, friends, and professionals. Sometimes people can stop using drugs on their own or with the help of their family and friends. Other times, they need help from health care professionals such as drug and alcohol counselors, psychotherapists, and medical doctors. Treatment is based on the needs of the person, so no one treatment option works for everyone. Before treatment can begin, the person needs to have a substance use disorder assessment. The result of the assessment determines the appropriate level of treatment.</source>
+        <target>Las personas con trastornos por consumo de sustancias tóxicas necesitan el apoyo de la familia, los amigos y los profesionales. A veces, las personas pueden dejar de consumir drogas por su cuenta o con la ayuda de sus familias y amigos. Otras veces, necesitan la ayuda de profesionales de la salud, como consejeros de drogas y alcohol, psicoterapeutas y médicos. El tratamiento se basa en las necesidades de la persona, de manera que ninguna opción de tratamiento funciona para todos. Antes de que pueda comenzar el tratamiento, la persona debe pasar por una evaluación del trastorno por consumo de sustancias tóxicas. El resultado de la evaluación determina el nivel apropiado de tratamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0053__paragraph__L119">
+        <source>Substance use disorder treatment is complex due to the treatment being specifically tailored to each person. Treatment may include individual therapy, family therapy, group therapy, and education. **Behavioral therapy** may be used to help people with withdrawal symptoms along with medication, when appropriate, by teaching them how to handle cravings, avoid situations and people who might trigger the desire to use the drug again, and prevent a relapse. A **relapse** occurs when a person begins using drugs again after they have stopped using. In general, treatment can fall into the following treatment classifications:</source>
+        <target>El tratamiento del trastorno por consumo de sustancias tóxicas es complejo debido a que está hecho específicamente a medida para cada persona. El tratamiento puede incluir terapia individual, terapia familiar, terapia grupal y educación. La **terapia conductual** se puede utilizar para ayudar a las personas con los síntomas de abstinencia junto con la medicación, cuando es apropiado, enseñándoles cómo manejar los antojos, evitar situaciones y personas que pueden desencadenar el deseo de consumir de nuevo y prevenir una recaída. Una **recaída** ocurre cuando la persona comienza a consumir drogas de nuevo después de que dejó de consumir. En general, el tratamiento puede clasificarse de la siguiente manera:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0054__list-item__L121">
+        <source>Early intervention education</source>
+        <target>Educación de intervención temprana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0055__list-item__L122">
+        <source>Outpatient treatment of one to eight hours of services per week</source>
+        <target>Tratamiento ambulatorio de una a ocho horas de servicios semanales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0056__list-item__L123">
+        <source>Intensive outpatient treatment of nine to 20 hours of services per week</source>
+        <target>Tratamiento ambulatorio intensivo de nueve a 20 horas de servicios semanales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0057__list-item__L124">
+        <source>Residential inpatient treatment—24-hour residential care in which the person lives in a monitored setting</source>
+        <target>Tratamiento residencial con internación: atención residencial las 24 horas en que la persona vive en un ambiente supervisado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0058__list-item__L125">
+        <source>Medically managed intensive inpatient treatment—a person being admitted into a hospital setting and monitored by medical professionals</source>
+        <target>Tratamiento hospitalario intensivo clínicamente controlado: una persona ingresada en un ámbito hospitalario y supervisada por profesionales médicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0059__image-alt__L128">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0060__h2__L131">
+        <source>School Policies</source>
+        <target>Políticas escolares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0061__paragraph__L133">
+        <source>All schools have specific policies related to the use, possession, and sale of drugs on school grounds and at school functions on or off school grounds. Many schools also have policies for the use, possession, and sale of illicit drugs off school grounds if the teen is an athlete or a representative of the school through their involvement in other clubs or organizations. The school&apos;s student handbook describes how schools handle the use, possession, and sale of illicit drugs.</source>
+        <target>Todas las escuelas tienen políticas específicas relacionadas con el consumo, la tenencia y la venta de drogas en el predio escolar y en funciones escolares ya sea dentro o fuera del predio escolar. Muchas escuelas también tienen políticas para el consumo, tenencia y venta de drogas ilegales fuera del ámbito escolar si el adolescente es un deportista o un representante de la escuela a través de su participación en otros clubes u organizaciones. En el manual del estudiante se describe la forma en que las escuelas manejan el consumo, la tenencia y la venta de drogas ilegales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0062__paragraph__L135">
+        <source>An example of a school policy for the use, possession, and sale of illicit drugs would be contacting the police and possibly enforcing long-term suspension or a short-term suspension with a drug assessment and meetings with a drug counselor. There are often legal consequences for underage use of alcohol, drugs, and other substances, such as juvenile drug counseling, probation, and juvenile detention.</source>
+        <target>Un ejemplo de una política escolar para el consumo, la tenencia y la venta de drogas ilegales sería contactar a la policía y posiblemente aplicar una suspensión a largo plazo o una suspensión a corto plazo con un examen toxicológico y reuniones con un consejero de adicciones. Suele haber consecuencias legales para el consumo de alcohol, drogas u otras sustancias por parte de menores de edad, como terapia para drogadicción juvenil, libertad condicional y detención juvenil.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0063__h3__L139">
+        <source>Career Connection: Social and Human Services Assistant</source>
+        <target>Orientación vocacional: Asistente de servicios sociales y humanos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0064__paragraph__L141">
+        <source>Social and human services assistants provide a range of services, including support for families, in a wide variety of fields, such as psychology, rehabilitation, and social work. They assist other workers, such as social workers, by connecting clients to benefits or community services. Social and human services assistants have many job titles, including addiction counselor assistant, social work assistant, case work aide, family service assistant, and human service worker. For people with addictions, human services assistants identify and match rehabilitation centers to the needs of their clients. They can also help find support groups for people who are dependent on alcohol, drugs, gambling, or other substances or behaviors. In addition, social and human services assistants may follow up with clients to ensure that they are receiving the intended services and that the services are meeting their needs. A high school diploma and on-the-job training are required to become a social and human services assistant.</source>
+        <target>Los asistentes de servicios sociales y humanos brindan una variedad de servicios, incluidos apoyo a familiares, en una amplia variedad de campos, tales como psicología, rehabilitación y trabajo social. Asisten a otros trabajadores, tales como los trabajadores sociales, conectando a los clientes con beneficios o servicios comunitarios. Los asistentes de servicios sociales y humanos pueden ocupar muchos puestos, incluidos asistente de consejería en adicciones, asistente de trabajo social, asistente de trabajo de casos, asistente de servicios familiares y trabajador de servicios humanos. Para las personas con adicciones, los asistentes de servicios humanos identifican y conectan los centros de rehabilitación con las necesidades de los clientes. También pueden ayudar a encontrar grupos de apoyo para personas que son adictas al alcohol, las drogas, el juego de apuestas u otras sustancias o conductas. Asimismo, los asistentes de servicios sociales y humanos pueden hacer un seguimiento de sus clientes para asegurar que estén recibiendo los servicios previstos y que dichos servicios respondan a sus necesidades. Los requisitos para ser un asistente de servicios sociales y humanos son tener título secundario y contar con capacitación práctica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0065__h2__L145">
+        <source>Community Laws</source>
+        <target>Leyes comunitarias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0066__paragraph__L149">
+        <source>The juvenile justice process is different from the criminal justice process for adults. A juvenile is anyone under the age of 18. Juvenile courts have a much wider range of options when dealing with offenders. Juvenile courts tend to focus on rehabilitating juveniles rather than sending them away to jail or prison. Juvenile court judges may use alternative sentencing options if they determine that a juvenile meets certain requirements. The judge takes into consideration a juvenile&apos;s criminal history, their character, the nature and circumstances of the crime committed, the risks and needs of the juvenile, and whether it is necessary to imprison the juvenile to protect the public. Juveniles who commit drug crimes for the first time and who are not charged with transportation or intent to sell illicit drugs have a better chance of qualifying for alternative sentencing.</source>
+        <target>El proceso de justicia de menores es diferente del proceso de justicia penal para adultos. Un menor es cualquier persona menor de 18 años. Los juzgados de menores tienen una variedad más amplia de opciones cuando tratan con los delincuentes. Los juzgados de menores tienden a centralizarse en rehabilitar a los menores en lugar de enviarlos a la cárcel o prisión. Los jueces de los juzgados de menores pueden utilizar opciones de sentencias alternativas si determinan que el menor cumple con ciertos requisitos. El juez tiene en cuenta los antecedentes penales del menor, su carácter, la naturaleza y las circunstancias del delito que cometió, los riesgos y necesidades del menor, y si es necesario encarcelarlo para proteger al público. Los menores que cometen delitos relacionados con las drogas por primera vez y que no están acusados de transporte o intención de comercializar drogas ilegales tienen mayores probabilidades de calificar para una sentencia alternativa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0067__image-alt__L152">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0068__paragraph__L157">
+        <source>Juveniles may commit and get charged with a wide variety of drug crimes, including:</source>
+        <target>Los menores pueden cometer y ser acusados de una gran variedad de delitos relacionados con las drogas que incluyen:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0069__list-item__L159">
+        <source>possession of an illicit substance,</source>
+        <target>tenencia de una sustancia ilegal,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0070__list-item__L160">
+        <source>sale of an illicit substance,</source>
+        <target>venta de una sustancia ilegal,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0071__list-item__L161">
+        <source>intent to distribute an illicit substance,</source>
+        <target>intención de distribuir una sustancia ilegal,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0072__list-item__L162">
+        <source>transportation of an illicit substance, and</source>
+        <target>transporte de una sustancia ilegal, y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0073__list-item__L163">
+        <source>cultivation of an illicit substance.</source>
+        <target>cultivo de una sustancia ilegal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0074__paragraph__L165">
+        <source>Even a small amount of illicit drugs can result in serious legal charges being filed.</source>
+        <target>Incluso una pequeña cantidad de drogas ilegales puede resultar en la presentación de serios cargos legales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0075__paragraph__L167">
+        <source>Alternative sentencing programs may include supervised or unsupervised probation, community service, electronic monitoring, Narcotics Anonymous (NA) meetings, behavioral management programs, therapy sessions, and outpatient and drug rehabilitation programs. Some alternative programs, if completed successfully, also allow the lowering or complete dismissal of charges.</source>
+        <target>Los programas de sentencias alternativas pueden incluir libertad condicional supervisada o no supervisada, servicio comunitario, monitoreo electrónico, reuniones con Narcóticos Anónimos (NA), programas de manejo conductual, sesiones de terapia y programas de tratamiento ambulatorio y rehabilitación de drogas. Algunos programas alternativos, si se completan de manera satisfactoria, también permiten el sobreseimiento o la reducción de los cargos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0076__h2__L169">
+        <source>Drug-Impaired Driving</source>
+        <target>Conducir bajo los efectos de las drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0077__paragraph__L171">
+        <source>Different types of drugs will have different effects on a person&apos;s brain. For example, marijuana can slow reaction time and decrease coordination; cocaine and methamphetamine can cause aggressiveness and recklessness; some prescription drugs such as opioids, muscle relaxants, and antidepressants can cause drowsiness and impair thinking and judgment; and some OTC drugs such as cold medicines can cause drowsiness or dizziness.</source>
+        <target>Diferentes tipos de drogas tendrán diferentes efectos en el cerebro de una persona. Por ejemplo, la marihuana puede reducir el tiempo de reacción y disminuir la coordinación; la cocaína y la metanfetamina pueden causar agresividad e imprudencia; algunos medicamentos recetados, como los opioides, los relajantes musculares y los antidepresivos pueden causar somnolencia y alterar el pensamiento y el juicio; y algunos medicamentos de venta libre como los medicamentos para el resfriado pueden causar somnolencia o mareos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0078__paragraph__L173">
+        <source>It is illegal for anyone in the United States to drive under the influence of any potentially impairing drug, no matter if it is prescribed or over the counter or is legal or illegal. At this time, drug-impaired driving is difficult to enforce because it can be difficult to determine if someone has used a specific drug: The only reliable roadside drug test currently available is for alcohol. Some drugs can stay in the body for days or weeks, making it difficult to determine if the drug impaired the driving at all. Many drivers who cause crashes often have both drugs and alcohol in their system, so it is also difficult to determine which substance had the greater impact. Law enforcement can request a blood sample be taken if they have probable cause to believe a person is driving under the influence of drugs.</source>
+        <target>Es ilegal para cualquier persona en los Estados Unidos manejar bajo la influencia de cualquier droga potencialmente perjudicial, sin importar si es recetada o de venta libre, o si es legal o ilegal. Actualmente, es difícil hacer cumplir esta norma porque puede ser difícil determinar si alguien consumió una droga específica. La única prueba toxicológica confiable de la que se dispone actualmente para realizar en las carreteras es para determinar el nivel de alcohol. Algunas drogas pueden permanecer en el cuerpo durante días o semanas, lo que hace difícil determinar si la droga afectó la conducción. Muchos conductores que causan choques a menudo tienen drogas y alcohol en su organismo, de manera que también es difícil determinar qué sustancia tuvo el mayor impacto. Las autoridades pueden solicitar que se tome una muestra de sangre si tienen causa probable para creer que una persona está conduciendo bajo la influencia de drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0079__paragraph__L175">
+        <source>Yet another challenge specific to marijuana is that each state has different standards. Some states have zero tolerance for marijuana drug-impaired driving. Some have zero tolerance for THC. Further complicating matters is that some states designate specific amounts of THC that a person could consume before it&apos;s considered illegal to drive. Some states don&apos;t even have specific laws for drug-impaired driving, so any legal implications would fall under having possession of a drug.</source>
+        <target>Otro desafío específico de la marihuana es que cada estado tiene estándares diferentes. Algunos estados tienen tolerancia cero con respecto a conducir bajo los efectos de la marihuana. Algunos tienen tolerancia cero para el THC. Otro tema complicado es que algunos estados determinan cantidades específicas de THC que una persona podría consumir antes de que se considere ilegal conducir. Algunos estados ni siquiera tienen leyes específicas con respecto a conducir bajo los efectos de las drogas, de manera que cualquier consecuencia legal recaería en la tenencia de drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0080__h3__L179">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0081__paragraph__L181">
+        <source>Search online to locate an outpatient treatment program and a residential treatment program for teens in your area. Make sure they are two different treatment programs and that both work with teens. After you have located the two treatment programs and filled out the following chart, discuss your findings with a classmate.</source>
+        <target>Busca en Internet un programa de tratamiento ambulatorio y un programa de tratamiento residencial para adolescentes en tu zona. Asegúrate de que sean dos programas de tratamiento diferentes y que ambos trabajen con adolescentes. Una vez que hayas encontrado dos programas de tratamiento y completado el siguiente cuadro, conversa sobre el tema con un compañero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0082__table-cell__L183">
+        <source>Outpatient treatment program</source>
+        <target>Programa de tratamiento ambulatorio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0083__table-cell__L183">
+        <source>Residential treatment program</source>
+        <target>Programa de tratamiento residencial</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0084__table-cell__L185">
+        <source>Program&apos;s name</source>
+        <target>Nombre del programa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0085__table-cell__L186">
+        <source>Program&apos;s location (If it&apos;s not in your city or town, about how far away is it?)</source>
+        <target>Ubicación del programa (si no se encuentra en tu ciudad o pueblo, ¿cuán lejos está?)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0086__table-cell__L187">
+        <source>Phone number</source>
+        <target>Número de teléfono</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0087__table-cell__L188">
+        <source>Website</source>
+        <target>Sitio web</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0088__table-cell__L189">
+        <source>Do they work with alcohol, tobacco, and drugs? List all that apply.</source>
+        <target>¿Trabajan con alcohol, tabaco y drogas? Enumera todos los que correspondan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0089__table-cell__L190">
+        <source>How many programs do they have for teens? List at least three.</source>
+        <target>¿Cuántos programas tienen para adolescentes? Enumera al menos tres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0090__h3__L196">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0091__paragraph__L198">
+        <source>This lesson focused on accessing valid and reliable resources. Here is one more way you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el acceso a recursos válidos y confiables. Aquí hay otra manera en la que puedes desarrollar habilidades para una vida saludable relacionada con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0092__paragraph__L202">
+        <source>Choosing to be drug-free may be difficult to do at times, so it is important that you have a plan ahead of time to help you. Develop a checklist of ways to stay drug-free: Include people you should spend time with, places you can go after school, activities or clubs you could be involved in, healthy ways to relieve stress, activities you can do if you are bored, and anything else you can think of. Write &quot;Ways I Can Stay Drug-Free&quot; on a piece of paper and list your ideas. Each time you successfully make each choice, put a checkmark, smiley face, or other mark next to the behavior. At the end of the month, reflect on your progress.</source>
+        <target>Elegir no consumir drogas puede ser difícil de hacer en ocasiones, entonces es importante que tengas un plan con anticipación para ayudarte. Realiza una lista de verificación de formas de evitar el consumo de drogas: Incluye gente con la que deberías pasar tiempo, lugares a los que puedes ir después de la escuela, actividades o clubes en los que podrías participar, maneras saludables de aliviar el estrés, actividades que puedes hacer si estás aburrido y cualquier otra cosa que se te pueda ocurrir. Escribe en un papel “Cosas que puedo hacer para no consumir drogas” y enumera tus ideas. Cada vez que lleves a cabo cada opción de manera satisfactoria, coloca un tilde, una cara sonriente u otra marca al lado de la conducta. Al final del mes, reflexiona sobre tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0093__paragraph__L206">
+        <source>Advocate for more school resources for teens with substance use disorders. Find out what resources are available in your school and community specifically for teens and advocate to your school board about providing more resources.</source>
+        <target>Aboga por más recursos escolares para los adolescentes con trastornos por consumo de sustancias tóxicas. Averigua qué recursos están disponibles en tu escuela y en tu comunidad específicamente para adolescentes y aboga ante tu junta escolar para que proporcionen más recursos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0094__h2__L212">
+        <source>Lesson Review: Prevention, Treatment, and Being Drug-Free</source>
+        <target>Revisión de la lección: Prevención, tratamiento y una vida sin drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0095__h3__L214">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0096__list-item__L216">
+        <source>A substance use disorder is a condition in which there is an uncontrolled use of a substance even though there are harmful consequences from its use (e.g., continuing use while knowing it&apos;s causing problems at school or with family or friends).</source>
+        <target>Un trastorno por consumo de sustancias tóxicas es una enfermedad en la que hay un consumo descontrolado de una sustancia a pesar de que su consumo tiene consecuencias perjudiciales (ej., continuar con el consumo sabiendo que está causando problemas en la escuela o con la familia o los amigos).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0097__list-item__L217">
+        <source>Substance use disorders are classified as mild, moderate, or severe, depending on the criteria met.</source>
+        <target>Los trastornos por consumo de sustancias tóxicas se clasifican en leves, moderados o graves, según los criterios que se cumplan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0098__list-item__L218">
+        <source>Addictive potential is determined by the drug&apos;s effects happening quickly, the feeling of great happiness and excitement beyond normal expectations, and whether both tolerance and withdrawal are effects of the drug.</source>
+        <target>El potencial adictivo se determina por la rapidez con que se producen los efectos de la droga, la sensación de gran felicidad y excitación más allá de las expectativas normales, y si tanto la tolerancia como la abstinencia son ambos efectos de la droga.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0099__list-item__L219">
+        <source>Barriers to being drug-free for teens can include users feeling they don&apos;t need treatment, aren&apos;t ready to stop using, can&apos;t afford the cost of treatment, worry about the negative impact of being out of school for an extended period of time, concern with what others may think, and don&apos;t know where to go for help.</source>
+        <target>Los obstáculos para que los adolescentes no consuman drogas pueden incluir que los consumidores sientan que no necesitan tratamiento, que no están preparados para dejar de consumir, que no pueden pagar el costo del tratamiento, que se preocupan por el impacto negativo de estar fuera de la escuela por un período prolongado de tiempo, preocupación por lo que los demás puedan pensar y no saber a dónde pedir ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0100__list-item__L220">
+        <source>Behavioral therapy can help with withdrawal symptoms by teaching people how to handle cravings, avoid situations and people who might trigger the desire to use the drug again, and prevent a relapse.</source>
+        <target>La terapia conductual puede ayudar con los síntomas de abstinencia enseñando a las personas cómo manejar los antojos, evitar situaciones y personas que pueden desencadenar el deseo de consumir de nuevo y prevenir una recaída.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0101__list-item__L221">
+        <source>School policies about teen drug use vary from school to school. Make sure to review your student handbook to know what your policies are.</source>
+        <target>Las políticas escolares sobre el consumo de drogas por parte de los adolescentes varían de una escuela a otra. Asegúrate de revisar el manual del estudiante de tu escuela para saber cuáles son sus políticas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0102__h3__L223">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0103__list-item__L225">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ disorder results from the use of a substance that you continue to use even though you experience problems as a result.</source>
+        <target>Un trastorno \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__ resulta del consumo de una sustancia que continúas consumiendo a pesar de experimentar problemas como consecuencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0104__list-item__L226">
+        <source>A drug&apos;s \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is increased by the level of difficulty and discomfort a person will have when trying to stop using the drug.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ de una droga se incrementa por el nivel de dificultad y malestar que tendrá una persona cuando intente dejar de consumir la droga.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0105__list-item__L227">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is when a person requires higher doses of a drug to have the same effect.</source>
+        <target>\_\_\_\_\_\_\__ es cuando la persona necesita dosis más altas de una droga para tener el mismo efecto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0106__list-item__L228">
+        <source>When a drug is no longer being used, or has been reduced substantially, the signs and symptoms a person experiences are known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando ya no se consume una droga, o se redujo de manera sustancial, los signos y síntomas que la persona experimenta se denominan \_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0107__list-item__L229">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ helps people learn how to modify their attitudes and behaviors related to using drugs.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ ayuda a las personas a aprender cómo modificar sus actitudes y conductas relacionadas con el consumo de drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0108__list-item__L230">
+        <source>When a person begins using drugs again after they have stopped, it is known as a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando la persona comienza a consumir drogas de nuevo después de que dejó de consumir se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0109__h3__L232">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0110__paragraph__L234">
+        <source>Discuss with a classmate the short- and long-term health consequences of substance use disorders. Then discuss what you think your school should do to help prevent substance use.</source>
+        <target>Conversa con un compañero de clase sobre las consecuencias para la salud a corto y largo plazo de los trastornos por consumo de sustancias tóxicas. Luego, discute qué piensas que debería hacer tu escuela para ayudar a prevenir el consumo de sustancias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0111__h3__L236">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-4__0112__paragraph__L238">
+        <source>Put together a list of resources in your community for people who have substance use problems. Give it to a family member or friend as a resource for themselves or for others they might know who have substance use issues.</source>
+        <target>Prepara una lista de recursos en tu comunidad para las personas que tienen problemas de consumo de sustancias. Entrégala a un miembro de tu familia o a un amigo como un recurso para ellos mismos o para otros que pudieran conocer que tengan problemas de consumo de sustancias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-4.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

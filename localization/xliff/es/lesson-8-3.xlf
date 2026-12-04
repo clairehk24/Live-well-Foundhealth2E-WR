@@ -1,0 +1,844 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-8-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-8-3__0001__h1__L7">
+        <source>LESSON 8.3: Depression and Mood Disorders</source>
+        <target>LECCIÓN 8.3: Depresión y trastornos del estado de ánimo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0004__list-item__L15">
+        <source>depression</source>
+        <target>depresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0005__list-item__L16">
+        <source>mood disorders</source>
+        <target>trastornos del estado de ánimo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0006__list-item__L17">
+        <source>sadness</source>
+        <target>tristeza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0007__h3__L19">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0008__paragraph__L21">
+        <source>Depression is the most common mental illness in the United States. More than 8 percent of the population suffers from depression each year, and depression is most common among young adults ages 18 to 25. When depression is not treated, it can affect a person&apos;s overall health and interfere with daily life.</source>
+        <target>La depresión es la enfermedad mental más común en los Estados Unidos. Más del 8 por ciento de la población padece depresión cada año, y la depresión es más común entre los adultos jóvenes de 18 a 25 años. Cuando la depresión no se trata, puede afectar la salud general de la persona e interferir con la vida cotidiana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0009__h3__L23">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0010__list-item__L25">
+        <source>Explain what mood disorders are and describe their characteristics using three examples.</source>
+        <target>Explicar qué son los trastornos del estado de ánimo y describir sus características con tres ejemplos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0011__list-item__L26">
+        <source>Describe risk factors associated with mood disorders.</source>
+        <target>Describir los factores de riesgo asociados con los trastornos del estado de ánimo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0012__list-item__L27">
+        <source>Compare and contrast sadness and depression.</source>
+        <target>Comparar y diferenciar la tristeza y la depresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0013__list-item__L28">
+        <source>Identify five signs of depression.</source>
+        <target>Identificar cinco señales de depresión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0014__h3__L30">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0015__paragraph__L32">
+        <source>Skill-Building Challenge: Decision Making (Self-Management)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones (Automanejo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0016__h3__L34">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0017__paragraph__L36">
+        <source>When was the last time you felt really sad? How long did your sadness last, and what impacts did it have on your daily activities and relationships?</source>
+        <target>¿Cuándo fue la última vez que te sentiste realmente triste? ¿Cuánto duró tu tristeza y qué impacto tuvo en tus actividades diarias y tus relaciones?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0018__h3__L38">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0019__paragraph__L40">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0020__h2__L44">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0021__paragraph__L48">
+        <source>**Ellie** knows that she is struggling with how sad she feels. Her only real friend moved to a new city, and her favorite aunt died last month. Ellie feels like everything is going wrong and nobody really cares about how she is feeling. Both her dads are always at work, and she is home alone a lot. Lately she&apos;s been keeping to herself, alone in her room even when they are home. She stopped using her social media altogether. Ellie likes to sleep because when she is awake, she just starts crying out of nowhere. Everything feels hopeless and like there is no real way out. She misses hanging out with her friend, and she and her dads fight more without her aunt being around. Ellie is experiencing depression. Where could she go for help? What might happen to her if she doesn&apos;t get the help she needs?</source>
+        <target>Ellie sabe que está teniendo dificultades con la tristeza que siente. Su única amiga verdadera se mudó a una nueva ciudad y su tía favorita murió el mes pasado. Ellie siente que todo está saliendo mal y que a nadie le importa realmente cómo se siente. Sus dos papás siempre están en el trabajo y ella pasa mucho tiempo sola en casa. Últimamente se encerró en sí misma, pasando tiempo sola en su habitación, incluso cuando ellos están en casa. Dejó de usar sus redes sociales por completo. A Ellie le gusta dormir porque cuando está despierta, empieza a llorar de la nada. Se siente desesperanzada y como si no hubiera una salida real. Extraña pasar tiempo con su amiga, y ella y sus papás pelean más desde que su tía no está. Ellie está sufriendo depresión. ¿Dónde podría buscar ayuda? ¿Qué podría pasarle si no consigue la ayuda que necesita?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0022__h2__L52">
+        <source>What Are Mood Disorders?</source>
+        <target>¿Qué son los trastornos del estado de ánimo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0023__paragraph__L54">
+        <source>**Mood disorders** affect a person&apos;s emotional state in ways that make the person experience long periods of extreme happiness, extreme sadness, or both. Figure 8.4 lists common types of depression and mood disorders. Major depression, persistent depressive disorder, and bipolar disorder are the most common mood disorders.</source>
+        <target>Los **trastornos del estado de ánimo** afectan el estado emocional de una persona de maneras que hacen que la persona experimente largos períodos de felicidad extrema, tristeza extrema o ambas. La figura 8.4 enumera los tipos comunes de depresión y trastornos del estado de ánimo. La depresión mayor, el trastorno depresivo persistente y el trastorno bipolar son los trastornos del estado de ánimo más comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0024__h2__L56">
+        <source>Causes of Mood Disorders</source>
+        <target>Causas de los trastornos del estado de ánimo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0025__paragraph__L58">
+        <source>There are many factors that might contribute to the development of mood disorders.</source>
+        <target>Hay muchos factores que pueden contribuir al desarrollo de los trastornos del estado de ánimo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0026__list-item__L60">
+        <source>*Imbalances in brain chemicals.* Imbalances in some brain chemicals like neurotransmitters may be one part of a person&apos;s mood disorder. However, chemical imbalances alone are not believed to cause a major mood disorder.</source>
+        <target>*Desequilibrios en las sustancias químicas del cerebro.* Los desequilibrios en algunas sustancias químicas del cerebro como los neurotransmisores pueden ser una parte del trastorno del estado de ánimo de una persona. Sin embargo, se cree que los desequilibrios químicos por sí solos no causan un trastorno del estado de ánimo importante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0027__list-item__L61">
+        <source>*Life events and psychosocial factors.* Major life events like divorce, a move to another city or location, or the death of a loved one or pet can result in loneliness, grief, and sadness and can be significant factors in the development of mood disorders. Other serious medical diagnoses like cancer can also contribute to mood disorders, as can alcohol and substance abuse.</source>
+        <target>*Acontecimientos de la vida y factores psicosociales.* Los acontecimientos importantes de la vida como el divorcio, mudarse a otra ciudad o lugar, o la muerte de un ser querido o de una mascota pueden provocar soledad, duelo y tristeza y pueden ser factores significativos en el desarrollo de trastornos del estado de ánimo. Otros diagnósticos médicos graves como el cáncer también pueden contribuir a los trastornos del estado de ánimo, al igual que el alcohol y el abuso de sustancias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0028__list-item__L62">
+        <source>*Genetics and family history.* When a family member is diagnosed with a mood disorder, the risk of mood disorders in other family members increases. Mood disorders are more frequently reported and diagnosed in women; however, women are more willing to seek help for mental disorders in general. Therefore, our understanding of how common such disorders are in men is likely distorted.</source>
+        <target>*Genética y antecedentes familiares.* Cuando a un miembro de la familia se le diagnostica un trastorno del estado de ánimo, el riesgo de trastornos del estado de ánimo en otros miembros de la familia aumenta. Los trastornos del estado de ánimo se reportan y diagnostican con mayor frecuencia en mujeres; sin embargo, en general las mujeres están más dispuestas a buscar ayuda para los trastornos mentales. Por lo tanto, nuestra percepción de cuán comunes son estos trastornos en los hombres probablemente esté distorsionada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0029__image-alt__L66">
+        <source>Illustrated panel titled &quot;Specific Types of Depression&quot; listing six disorders with descriptions and accompanying illustrations of brain and person imagery. Persistent depressive disorder — Ongoing major depression that lasts for two years or longer. Postpartum depression — Feelings of extreme sadness, anxiety, and exhaustion during pregnancy or after birth; can severely affect the mother&apos;s ability to complete daily caretaking of herself and the child. Psychotic depression — Severe depression with false beliefs (delusions) or hearing or seeing things that don&apos;t exist (hallucinations). Seasonal affective disorder — Depression during the winter months or in areas where there is less natural sunlight; typically leads to social withdrawal, increased sleep, and weight gain; typically returns every year. Bipolar disorder — Episodes of extremely low moods that meet the criteria for depression (called &quot;bipolar depression&quot;) mixed with extremely high moods. Disruptive mood dysregulation disorder — Diagnosed between ages 6 and 18, usually beginning by age 10; symptoms must be present for 12 months; irritable or angry mood most of the day, nearly every day; severe temper outbursts (verbal or behavioral) at least three times per week; trouble functioning in multiple settings (school, home, etc.) because of irritability.</source>
+        <target>Panel ilustrado titulado &quot;Tipos específicos de depresión&quot; que enumera seis trastornos con descripciones y acompañados de ilustraciones de imágenes del cerebro y de personas. El trastorno depresivo persistente: una depresión mayor continua que dura dos años o más. Depresión posparto: sentimientos de extrema tristeza, ansiedad y agotamiento durante el embarazo o después del parto; puede afectar seriamente la capacidad de la madre de realizar el cuidado diario de sí misma y del bebé. Depresión psicótica: depresión severa con creencias falsas (delirios) o escuchar o ver cosas que no existen (alucinaciones). Trastorno afectivo estacional: depresión durante los meses de invierno o en zonas donde hay menos luz natural; generalmente deriva en aislamiento social, aumento del sueño y aumento de peso; habitualmente se repite todos los años. Trastorno bipolar: episodios de estados de ánimo extremadamente bajos que cumplen con los criterios de depresión (conocida como depresión bipolar) combinados con estados de ánimo extremadamente altos. Trastorno de desregulación disruptiva del estado de ánimo: diagnosticado entre los 6 y 18 años, generalmente a partir de los 10 años; los síntomas deben manifestarse durante 12 meses; estado de ánimo irritable o de enfado la mayor parte del día, casi todos los días; arrebatos severos de mal temperamento (verbales o conductuales) al menos tres veces por semana; problemas para funcionar en diversos ámbitos (escuela, hogar, etc.) debido a la irritabilidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0030__figure-caption__L68">
+        <source>Figure 8.4 Specific types of depression and related mood disorders.</source>
+        <target>Figura 8.4 Tipos específicos de depresión y trastornos del estado de ánimo relacionados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0031__h2__L72">
+        <source>Understanding Depression</source>
+        <target>Entender la depresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0032__paragraph__L74">
+        <source>There are several types of depression. Major, or clinical, depression is a common but serious mood disorder that affects the way you feel, think, and handle daily activities like doing schoolwork, sleeping, having relationships, and eating. Anyone can become depressed, but females are slightly more likely than males to become depressed. In 2018, prior to the COVID-19 pandemic, 8 percent of teenagers suffered from major depression. That number increased to 10 percent in 2021. Depression is the most common mental health disorder among teens. Risk factors for teen depression include a personal or family history of depression, major life changes, trauma, stress, and certain physical illnesses and medications.</source>
+        <target>Hay varios tipos de depresión. La **depresión** mayor o clínica es un trastorno del estado de ánimo común pero grave que afecta la forma de sentir, pensar y manejar tareas diarias como hacer las tareas escolares, dormir, tener relaciones y alimentarse. Cualquiera puede deprimirse, pero las mujeres son levemente más propensas a la depresión que los varones. En 2018, antes de la pandemia de COVID-19, el 8 por ciento de los adolescentes sufría de depresión mayor. Ese número aumentó al 10 por ciento en 2021. La depresión es el trastorno mental más común entre los adolescentes. Los factores de riesgo para la depresión adolescente incluyen antecedentes personales o familiares de depresión; cambios importantes en la vida, traumas, estrés y ciertas enfermedades físicas y medicamentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0033__paragraph__L76">
+        <source>Depression can look different in different people. To be diagnosed with depression, a person must have symptoms for longer than two weeks. Symptoms of depression include the following:</source>
+        <target>La depresión puede manifestarse de distintas maneras en distintas personas. Para ser diagnosticada con depresión, una persona debe tener síntomas durante más de dos semanas. Los síntomas de la depresión incluyen los siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0034__list-item__L78">
+        <source>Feeling depressed throughout each day on most or all days</source>
+        <target>Sentirse deprimido a lo largo del día, la mayoría de los días o todos los días</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0035__list-item__L79">
+        <source>Lack of interest and enjoyment in activities you used to find pleasurable</source>
+        <target>Falta de interés y disfrute de actividades que solían parecerte placenteras</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0036__list-item__L80">
+        <source>Trouble sleeping, sleeping too much</source>
+        <target>Problemas para dormir o dormir demasiado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0037__list-item__L81">
+        <source>Trouble eating or eating too much, coupled with weight gain or weight loss</source>
+        <target>Problemas para comer o comer demasiado combinado con aumento o pérdida de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0038__list-item__L82">
+        <source>Irritability, restlessness, agitation</source>
+        <target>Irritabilidad, desasosiego, agitación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0039__list-item__L83">
+        <source>Extreme fatigue, loss of energy</source>
+        <target>Fatiga extrema, pérdida de energía</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0040__list-item__L84">
+        <source>Relationship problems</source>
+        <target>Problemas con las relaciones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0041__list-item__L85">
+        <source>Rebellious or high-risk behavior</source>
+        <target>Conducta rebelde o de alto riesgo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0042__list-item__L86">
+        <source>Unnecessary or excessive feelings of guilt or worthlessness</source>
+        <target>Sentimientos innecesarios o excesivos de culpa o sentirse inútil</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0043__list-item__L87">
+        <source>Frequent physical complaints (headaches, stomach aches, etc.)</source>
+        <target>Molestias físicas frecuentes (dolores de cabeza, dolores de estómago, etc.)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0044__list-item__L88">
+        <source>Difficulty with achieving in school or work</source>
+        <target>Dificultad para tener éxito en la escuela o el trabajo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0045__list-item__L89">
+        <source>Inability to concentrate or make decisions</source>
+        <target>Incapacidad de concentrarse o de tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0046__list-item__L90">
+        <source>Suicidal thoughts or actions, thinking a lot about death and dying</source>
+        <target>Pensamientos o acciones suicidas o pensar mucho en la muerte y en morirse</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0047__h3__L92">
+        <source>Depression and Health Conditions</source>
+        <target>Depresión y problemas de salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0048__paragraph__L94">
+        <source>People who are dealing with a major depression often struggle to take care of their health. Preparing food and eating healthy, attending to personal hygiene, engaging in physical activity, and getting adequate sleep are all challenges that depression causes. As a result, people who are suffering from depression can also develop other chronic illnesses, like high blood pressure, or they can be more susceptible to common illnesses, such as colds and the flu.</source>
+        <target>Las personas que atraviesan una depresión mayor con frecuencia tienen dificultades para cuidar de su salud. Preparar comida y comer sano, ocuparse de la higiene personal, hacer actividad física y dormir adecuadamente son todos desafíos que plantea la depresión. Como consecuencia, quienes padecen depresión pueden también desarrollar otras enfermedades crónicas, como la hipertensión arterial, o pueden ser más propensos a contraer enfermedades comunes, como los resfriados y la gripe.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0049__paragraph__L96">
+        <source>Depression may occur in people who are dealing with a serious medical illness, such as diabetes, cancer, heart disease, or Parkinson&apos;s disease. The chronic pain, social isolation, and medications associated with these conditions increase a person&apos;s risk for depression. Once the person becomes depressed, the symptoms of their disease can get worse. In this way, depression and chronic illnesses become a cycle, each making the other worse. Getting proper treatment for both the medical condition and the associated depression is needed in these cases.</source>
+        <target>La depresión puede afectar a las personas que están lidiando con una enfermedad grave, como diabetes, cáncer, enfermedad cardíaca o enfermedad de Parkinson. El dolor crónico, el aislamiento social y los medicamentos asociados con estas afecciones aumentan el riesgo de depresión de una persona. Una vez que la persona se deprime, los síntomas de su enfermedad pueden empeorar. De esta manera, la depresión y las enfermedades crónicas forman un ciclo en el que se empeoran mutuamente. En estos casos es necesario recibir un tratamiento adecuado tanto para la enfermedad como para la depresión asociada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0050__h2__L98">
+        <source>Sadness Versus Depression</source>
+        <target>Tristeza versus depresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0051__paragraph__L100">
+        <source>Sadness is different from depression. **Sadness** is a typical human emotion that we feel as a result of a situation or event, but it does not impede us from going about our daily tasks. When we are sad, we generally are able to recognize that things will get better. It is okay to feel sad when a situation is difficult, for example, when you are lonely or have an argument with a friend or a sibling. Sadness can last for several days or even up to two weeks. Depression is different from sadness because it is a state of being that limits a person&apos;s ability to engage in routine activities. **Depression** causes a feeling of hopelessness, and often people suffering from it don&apos;t see a way out. Depression interferes with a person&apos;s life and usually requires professional help to cure.</source>
+        <target>La tristeza es distinta de la depresión. La **tristeza** es una emoción humana típica que sentimos como consecuencia de una situación o evento, pero que no nos impide llevar a cabo nuestras tareas diarias. Cuando estamos tristes, por lo general somos capaces de reconocer que las cosas mejorarán. Está bien sentirse triste cuando una situación es difícil, por ejemplo cuando te sientes solo o si discutes con un amigo o un hermano. La tristeza puede durar varios días o incluso hasta dos semanas. La depresión es diferente de la tristeza porque es un estado que limita la capacidad de una persona para realizar actividades rutinarias. La depresión provoca un sentimiento de desesperanza y a menudo las personas que la padecen no ven una salida. La depresión interfiere con la vida de una persona y suele requerir de la ayuda de un profesional para curarla.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0052__h2__L102">
+        <source>Managing and Treating Depression</source>
+        <target>Manejar y tratar la depresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0053__paragraph__L104">
+        <source>When mood disorders like depression are correctly diagnosed and treated, people with the disorders can lead stable, productive, and healthy lives. Common approaches to treatment include antidepressants and mood-stabilizing medications, psychotherapy, family therapy or counseling, and brain stimulation therapies.</source>
+        <target>Cuando los trastornos del estado de ánimo como la depresión se diagnostican y tratan correctamente, las personas que los padecen pueden llevar vidas estables, productivas y saludables. Los enfoques más comunes de tratamiento incluyen antidepresivos y medicamentos estabilizadores del estado de ánimo, psicoterapia, terapia familiar o acompañamiento terapéutico, y terapias de estimulación cerebral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0054__paragraph__L106">
+        <source>Depression and other mood disorders are complex mental illnesses that require professional guidance and help. It is important to recognize that you alone cannot help yourself or others with these problems. Counseling by a mental health professional, medications, and appropriate support services can make a difference.</source>
+        <target>La depresión y otros trastornos del estado de ánimo son enfermedades mentales complejas que requieren orientación y asistencia profesional. Es importante reconocer que tú solo no puedes ayudarte a ti mismo ni a los demás con estos problemas. El acompañamiento terapéutico de un profesional de salud mental, la medicación y los servicios de apoyo adecuados pueden marcar la diferencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0055__h3__L110">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0056__paragraph__L112">
+        <source>Practice random acts of kindness by doing or saying something nice to three different people. Try to make at least one act anonymous so that the person doesn&apos;t know it was you who did it. Being kind and supportive to others will help you feel not only good about but also more confident about reaching out to others when you need support.</source>
+        <target>Practica actos de bondad espontáneos haciendo o diciendo algo agradable a tres personas diferentes. Trata de hacer al menos un acto anónimo para que la persona no sepa que fuiste tú quien lo hizo. Ser amable y solidario con los demás te ayudará no solo a sentirte bien sino también más seguro para acercarte a los demás en busca de apoyo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0057__h3__L118">
+        <source>Career Connection: School Counselor</source>
+        <target>Orientación vocacional: Consejero escolar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0058__paragraph__L120">
+        <source>School counselors work in all grade levels to help ensure academic success and to support the mental and emotional health of students. School counselors advise students to determine their path forward and work to match students&apos; skills, abilities, and interests with careers and educational opportunities. School counselors also work with parents, teachers, and community organizers to bring people together in support of the whole child. At younger grade levels, school counselors can play a critical role in evaluating and supporting the mental and emotional development of kids. School counselors must earn a master&apos;s degree in school counseling, complete clinical training hours, and pass a national licensing exam. The job forecast for school counselors is strong.</source>
+        <target>Los consejeros escolares trabajan en todos los niveles educativos para ayudar a asegurar el éxito académico y apoyar la salud mental y emocional de los estudiantes. Los consejeros escolares aconsejan a los estudiantes para determinar su camino a seguir y trabajan para combinar las habilidades, capacidades e intereses de los estudiantes con carreras y oportunidades educativas. Los consejeros escolares también trabajan con padres, maestros y organizadores comunitarios para unir a las personas a favor del desarrollo integral del niño. En los grados inferiores, los consejeros escolares pueden desempeñar un papel fundamental en la evaluación y el apoyo del desarrollo mental y emocional de los niños. Los consejeros escolares deben obtener una maestría en consejería escolar, completar horas de capacitación clínica y aprobar un examen que otorga una licencia nacional. La perspectiva de empleo para los consejeros escolares es buena.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0059__image-alt__L123">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0060__h2__L128">
+        <source>Self-Care and Depression</source>
+        <target>Autocuidado y depresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0061__paragraph__L130">
+        <source>In addition to medical treatment options, self-care is an important element to managing a mood disorder. The following lists self-care strategies:</source>
+        <target>Además de las opciones de tratamiento médico, el autocuidado es un elemento importante para manejar un trastorno del estado de ánimo. A continuación se mencionan las estrategias de autocuidado:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0062__list-item__L132">
+        <source>Stay physically active and get regular exercise.</source>
+        <target>Mantente físicamente activo y haz ejercicio regularmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0063__list-item__L133">
+        <source>Set realistic goals for yourself.</source>
+        <target>Establece objetivos realistas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0064__list-item__L134">
+        <source>Spend time with other people, especially those you trust and can talk to.</source>
+        <target>Pasa tiempo con otras personas, especialmente con aquellas en las que confías y con las que puedes hablar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0065__list-item__L135">
+        <source>Avoid isolating yourself and reach out to others for support.</source>
+        <target>Evita aislarte y busca apoyo en otras personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0066__list-item__L136">
+        <source>Respect that improving your condition will take time, even with medication.</source>
+        <target>Respeta que mejorar tu afección llevará tiempo, incluso con medicación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0067__list-item__L137">
+        <source>Avoid making sudden or rash decisions like quitting a job or school.</source>
+        <target>Evita tomar decisiones repentinas o apresuradas, como dejar un trabajo o la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0068__list-item__L138">
+        <source>Continue to learn about depression to help you understand your condition.</source>
+        <target>Continúa aprendiendo sobre la depresión para ayudarte a comprender tu afección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0069__h3__L142">
+        <source>Skill-Building Challenge: Decision Making</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0070__paragraph__L144">
+        <source>Making healthy decisions will affect all parts of your life, including your mental well-being. Use a decision tree described in the following paragraph to map the choices you have when you are dealing with a situation that could, or does, make you feel sad. Think of a situation you are or have been in and use it for your tree. If you are struggling to identify your own situation, try to create a realistic scenario based on someone you know or a character you know from a book, movie, or TV show.</source>
+        <target>Tomar decisiones saludables afectará todos los aspectos de tu vida, incluso tu bienestar mental. Utiliza el árbol de decisiones que se describe en el siguiente párrafo para trazar las opciones que tienes a la hora de lidiar con una situación que podría hacerte sentir triste o de hecho lo hace. Piensa en una situación en la que te encuentres o en la que hayas estado y utilízala para tu árbol. Si tienes dificultades para identificar tu propia situación, intenta crear un escenario realista basado en alguien que conozcas o en un personaje que conozcas de un libro, una película o un programa de televisión.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0071__paragraph__L146">
+        <source>A decision tree is a way to visually show the options you have when making a decision. It can help you move through all the important steps that are part of the Decision Making Skill Cue. Here is an example of a decision tree.</source>
+        <target>Un árbol de decisiones es un modo de visualizar las opciones que tienes a la hora de tomar una decisión. Puede ayudarte a recorrer todos los pasos importantes que son parte de los Pasos para la habilidad de tomar decisiones. Este es un ejemplo de un árbol de decisiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0072__image-alt__L150">
+        <source>Illustrated decision tree diagram. At the top is a box labeled &quot;Problem&quot; containing the text &quot;Sasha feels sad and alone.&quot; Two branches lead downward. The left branch is labeled &quot;Option 1 — Keep to herself and not talk about how she feels&quot; leading to a box labeled &quot;Outcome — Lose friends, get sadder, stop doing homework, stop doing things she loves.&quot; The right branch is labeled &quot;Option 2 — Talk to her mom about how she feels&quot; leading to a box labeled &quot;Outcome — Her mom supports her and she gets her help.&quot;</source>
+        <target>Diagrama ilustrado de árbol de decisiones. En la parte superior hay un recuadro etiquetado &quot;Problema&quot; que contiene el texto &quot;Sasha se siente triste y sola&quot;. Dos ramas descienden. La rama izquierda está etiquetada &quot;Opción 1 — Encerrarse en sí misma y no hablar sobre cómo se siente&quot;, que conduce a un recuadro etiquetado &quot;Resultado — Perder amigos, ponerse más triste, dejar de hacer la tarea, dejar de hacer las cosas que le gustan&quot;. La rama derecha está etiquetada &quot;Opción 2 — Hablar con su madre sobre cómo se siente&quot;, que conduce a un recuadro etiquetado &quot;Resultado — Su madre la apoya y le consigue ayuda&quot;.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0073__paragraph__L154">
+        <source>Once you have completed your tree, decide which decision you think has the best outcome, and explain your decision.</source>
+        <target>Una vez que hayas completado tu árbol, decide cuál es la decisión que crees tiene mejor resultado y explica por qué.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0074__h3__L160">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0075__paragraph__L162">
+        <source>This lesson focused on decision making. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en tomar decisiones. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0076__paragraph__L166">
+        <source>Where might someone in your community go to get treatment if they are experiencing depression? Identify as many valid and reliable resources as you can and create a list. Consider in-person clinics and treatment centers, medical facilities, and online treatment options.</source>
+        <target>¿Adónde podría ir alguien en tu comunidad para recibir tratamiento si sufre una depresión? Identifica tantos recursos válidos y confiables como puedas y crea una lista. Considera clínicas y centros de tratamiento, centros médicos y opciones de tratamiento en línea.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0077__paragraph__L170">
+        <source>Develop an action plan that you could use as self-care if you experienced prolonged sadness or depression. Use the list of self-care strategies in the lesson as well as the Demonstrating Practices and Behaviors Skill Cue to help guide your plan. Include a checklist or similar tool that would help you to monitor your progress. If you experience sadness or depression use your self-care action plan and reflect on its impact.</source>
+        <target>Desarrolla un plan de acción que podrías usar como autocuidado si sufrieras una tristeza prolongada o depresión. Usa la lista de estrategias de autocuidado de la lección además de los Pasos para la habilidad de demostrar prácticas y conductas para ayudarte a guiar tu plan. Incluye una lista de verificación o herramienta similar que te ayude a monitorear tu progreso. Si sufres tristeza o depresión, usa tu plan de acción de autocuidado y reflexiona sobre su impacto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0078__h2__L176">
+        <source>Lesson Review: Depression and Mood Disorders</source>
+        <target>Revisión de la lección: Depresión y trastornos del estado de ánimo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0079__h3__L178">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0080__list-item__L180">
+        <source>Mood disorders affect a person&apos;s emotional state by causing the person to experience long periods of extreme happiness, extreme sadness, or both.</source>
+        <target>Los trastornos del estado de ánimo afectan el estado emocional de una persona haciendo que experimente largos períodos de felicidad extrema, tristeza extrema o ambas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0081__list-item__L181">
+        <source>Common mood disorders include major depression and bipolar disorder. Mood disorders can also occur as a result of another medical condition or alongside substance abuse.</source>
+        <target>Los trastornos del estado de ánimo comunes son la depresión mayor y el trastorno bipolar. Los trastornos del estado de ánimo también pueden ocurrir como resultado de otra afección médica o junto con el abuso de sustancias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0082__list-item__L182">
+        <source>Sadness is a normal human emotion that may last from minutes to a couple of weeks. Depression, on the other hand, is a common but serious mood disorder that negatively affects how you feel, think, and handle daily activities.</source>
+        <target>La tristeza es una emoción humana normal que puede durar desde diez minutos hasta un par de semanas. En cambio, la depresión es un trastorno del estado de ánimo común pero grave que afecta de forma negativa cómo te sientes, cómo piensas y la manera en que manejas las tareas diarias.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0083__list-item__L183">
+        <source>Signs of depression include loss of interest and enjoyment in activities, changes to sleep and eating patterns, fatigue, difficulty concentrating, and suicidal thoughts or actions.</source>
+        <target>Los signos de la depresión son falta de interés y disfrute de actividades, cambios en los patrones del sueño y la alimentación, fatiga, dificultad para concentrarse y pensamientos o acciones suicidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0084__h3__L185">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0085__list-item__L187">
+        <source>Mood disorders can involve long periods of both extreme \_\_\_\_\_\_\_\_\_\_\_\_\_\_ and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los trastornos del estado de ánimo pueden involucrar largos períodos de \_\_\_\_\_\_\_\_\_\_\_\_\__ y \_\_\_\_\_\_\_\_\_\_\_\_\__ extremo/a.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0086__list-item__L188">
+        <source>Mood disorders may be influenced by chemical imbalances, life events, and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los trastornos del estado de ánimo pueden estar influenciados por desequilibrios químicos, eventos de la vida y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0087__list-item__L189">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a normal human emotion that may last from minutes to two weeks.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es una emoción humana normal que puede durar desde minutos hasta un par de semanas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0088__list-item__L190">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the most common mental disorder among teenagers.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es el trastorno mental más común entre los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0089__list-item__L191">
+        <source>Changes to sleep and eating patterns are potential signs of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los cambios en los patrones del sueño y la alimentación son signos potenciales de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0090__h3__L193">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0091__paragraph__L195">
+        <source>How could you help a younger student understand the difference between sadness and depression? Create a story, checklist, or tool that you could use with elementary students to teach them how to recognize when they or someone else is sad versus when they are depressed.</source>
+        <target>¿Cómo podrías ayudar a un estudiante más joven a comprender la diferencia entre la tristeza y la depresión? Inventa una historia, una lista de verificación o una herramienta que puedas usar con estudiantes de primaria para enseñarles cómo reconocer cuándo ellos u otras personas están tristes y cuándo están deprimidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0092__h3__L197">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-8-3__0093__paragraph__L199">
+        <source>Spend some time seeking out comic relief. Consider video clips from social media, favorite songs and movies, or funny people who make you laugh. Save your list and keep it in a convenient location for times when you feel down or sad and need something that will lift your mood. Share your list with others and encourage them to do the same.</source>
+        <target>Pasa tiempo buscando momentos de diversión. Mira videoclips en las redes sociales, canciones y películas favoritas, o personas divertidas que te hagan reír. Guarda tu lista en un lugar adecuado para los momentos en los que te sientes deprimido o triste y necesites algo que te levante el ánimo. Comparte tu lista con otras personas y alienta a que hagan lo mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-8-3.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,1411 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-12-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-12-1__0001__h1__L7">
+        <source>LESSON 12.1: Tobacco Products and Vaping</source>
+        <target>LECCIÓN 12.1: Productos de tabaco y vapeo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0004__list-item__L15">
+        <source>carcinogens</source>
+        <target>carcinógenos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0005__list-item__L16">
+        <source>e-cigarettes</source>
+        <target>cigarrillos electrónicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0006__list-item__L17">
+        <source>e-liquid</source>
+        <target>e-líquido</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0007__list-item__L18">
+        <source>nicotine</source>
+        <target>nicotina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0008__list-item__L19">
+        <source>secondhand aerosol</source>
+        <target>aerosol de segunda mano</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0009__list-item__L20">
+        <source>secondhand smoke</source>
+        <target>humo indirecto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0010__list-item__L21">
+        <source>thirdhand smoke</source>
+        <target>humo de tercera mano</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0011__list-item__L22">
+        <source>tobacco</source>
+        <target>tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0012__list-item__L23">
+        <source>vaping</source>
+        <target>vapear</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0013__h3__L25">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0014__paragraph__L27">
+        <source>E-cigarettes are heavily marketed toward teens, which has increased their popularity among teens who use them and think they are safer than other tobacco products. The addictive ingredient in tobacco is nicotine, which in combination with tobacco causes several short- and long-term health effects. Vaping (using an e-cigarette) gets its name from the clouds of vapor that are produced when using an e-cigarette device. Using e-cigarettes is a dangerous alternative to conventional smoking, primarily because of the much higher nicotine content found in many e-cigarettes. E-cigarettes entered the U.S. marketplace around 2007 and since 2014 have been the most commonly used tobacco product with U.S. youth. Due to e-cigarettes being relatively new there isn&apos;t enough information yet for health officials to determine all the potential health risks of vaping. Smoking or vaping also affects nonsmokers because of second- and thirdhand smoke.</source>
+        <target>Los cigarrillos electrónicos se comercializan mucho entre los adolescentes, lo que ha aumentado su popularidad entre los adolescentes que los usan y piensan que son menos peligrosos que otros productos de tabaco. El ingrediente adictivo en el tabaco es la nicotina, que en combinación con el tabaco provoca varios efectos para la salud a corto y largo plazo. Vapear (consumir cigarrillos electrónicos) recibe su nombre de las nubes de vapor que se generan al utilizar el dispositivo. El uso de cigarrillos electrónicos es una alternativa peligrosa al tabaquismo convencional, principalmente debido al contenido mucho más alto de nicotina que contienen muchos de ellos. Los cigarrillos electrónicos ingresaron al mercado estadounidense alrededor de 2007 y desde 2014 han sido el producto de tabaco más utilizado entre los jóvenes de los EE. UU. Debido a que los cigarrillos electrónicos son relativamente nuevos, aún no hay suficiente información para que las autoridades sanitarias determinen todos sus riesgos potenciales para la salud. Fumar o vapear también afecta a los no fumadores debido al humo indirecto o de tercera mano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0015__h3__L29">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0016__list-item__L31">
+        <source>Describe the difference between nicotine and tobacco.</source>
+        <target>Describir la diferencia entre nicotina y tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0017__list-item__L32">
+        <source>Explain short- and long-term health effects of tobacco products on a person.</source>
+        <target>Explicar los efectos a corto y largo plazo de los productos de tabaco en la salud de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0018__list-item__L33">
+        <source>Evaluate how vaping is as dangerous as smoking.</source>
+        <target>Evaluar cómo vapear es tan peligroso como fumar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0019__list-item__L34">
+        <source>Examine the impact of secondhand smoke, thirdhand smoke, and secondhand aerosol.</source>
+        <target>Examinar el impacto del humo indirecto, el humo de tercera mano y el aerosol de segunda mano.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0020__h3__L36">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0021__paragraph__L38">
+        <source>Skill-Building Challenge: Decision Making (Self-Awareness)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones (conciencia de sí mismo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0022__h3__L40">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0023__paragraph__L42">
+        <source>Can you name four types of tobacco products? Can you list the common ingredient found in all forms of tobacco?</source>
+        <target>¿Puedes nombrar cuatro tipos de productos de tabaco? ¿Puedes mencionar el ingrediente común que se encuentra en todas las formas de tabaco?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0024__h3__L44">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0025__paragraph__L46">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0026__h2__L50">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0027__paragraph__L54">
+        <source>**Amir** vaped only a couple of times each day with his friends at first and didn&apos;t think it was a big deal. As time progressed, he began vaping several times a day. Amir thinks he is more focused after he has been vaping. Amir sings in the school choir and was recently asked to be a lead singer in a band his brother is in. Amir has begun noticing that he can&apos;t hold notes as long as he used to, and after only a few songs, he feels out of breath and needs a break. Why do you think Amir is having trouble holding notes or singing for an extended period of time?</source>
+        <target>Amir vapeaba solo un par de veces al día con sus amigos al principio y no creía que fuera tan grave. Con el paso del tiempo, comenzó a vapear varias veces al día. Amir cree que está más concentrado después de haber estado vapeando. Canta en el coro de la escuela y hace poco le pidieron que fuera el cantante principal de una banda en la que está su hermano. Amir ha comenzado a notar que no puede sostener las notas tanto como antes, y después de tan solo unas pocas canciones siente que le falta el aire y necesita un descanso. ¿Por qué crees que Amir tiene problemas para sostener notas o cantar durante un período prolongado de tiempo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0028__h2__L58">
+        <source>Tobacco and Its Ingredients</source>
+        <target>El tabaco y sus ingredientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0029__paragraph__L60">
+        <source>**Tobacco** is a plant grown for its leaves, which are dried and put into tobacco products. Tobacco plants contain **nicotine**, the highly addictive chemical and main ingredient in tobacco. Nicotine stimulates the release of dopamine in the brain, which is the chemical responsible for feelings of excitement, relaxation, and stress relief. The release of dopamine and the feelings associated with it hook people into using tobacco products throughout the day in order to experience those feelings over and over again. Cigarettes and other forms of tobacco contain not only nicotine but also hundreds of other chemicals and substances (see figure 12.1).</source>
+        <target>El **tabaco** es una planta cultivada por sus hojas, que se secan y se usan para productos de tabaco. Las plantas de tabaco contienen **nicotina**, la sustancia química altamente adictiva y el ingrediente principal del tabaco. La nicotina estimula la liberación de dopamina en el cerebro, que es la sustancia química responsable de las sensaciones de excitación, relajación y alivio del estrés. La liberación de dopamina y las sensaciones asociadas con ella enganchan a las personas a consumir productos de tabaco a lo largo del día para experimentar esas sensaciones una y otra vez. Los cigarrillos y otras formas de tabaco no sólo contienen nicotina, sino cientos de otros químicos y sustancias (figura 12.1).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0030__image-alt__L64">
+        <source>Illustrated diagram of a cigarette with labeled callouts identifying common chemical components found in cigarettes and what else those chemicals are found in. Nicotine (pesticide). Butane (lighter fuel). Hydrogen cyanide (poison). Methanol (rocket fuel). Ammonia (cleaning products). Acetone (nail polish remover). Tar (road surfaces). Arsenic (poison). Cadmium (batteries). Carbon monoxide (exhaust fumes). Methane (animal waste). Toluene (industrial solvent).</source>
+        <target>Diagrama ilustrado de un cigarrillo con leyendas que identifican los componentes químicos más comunes que se encuentran en los cigarrillos y en qué otros productos se encuentran esas sustancias. Nicotina (pesticida) Butano (combustible para encendedores) Cianuro de hidrógeno (veneno) Metanol (combustible para cohetes) Amoníaco (productos de limpieza) Acetona (removedor de esmalte de uñas) Alquitrán (superficie de carreteras) Arsénico (veneno) Cadmio (baterías) Monóxido de carbono (gases de escape) Metano (desechos animales) Tolueno (solvente industrial)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0031__figure-caption__L66">
+        <source>Figure 12.1 Common cigarette components and what else they can be found in.</source>
+        <target>Figura 12.1 Componentes comunes de los cigarrillos y otras sustancias que pueden contener.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0032__h3__L72">
+        <source>Types of Tobacco Products</source>
+        <target>Tipos de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0033__paragraph__L74">
+        <source>Tobacco is found in different types of products. Some you may be familiar with and others may be new to you.</source>
+        <target>El tabaco se encuentra en distintos tipos de productos. Algunos pueden ser conocidos y otros pueden ser nuevos para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0034__paragraph__L76">
+        <source>**Cigarette** — A thin cylinder of ground or shredded tobacco that is wrapped in paper, lit, and smoked; the most conventional form of tobacco products.</source>
+        <target>**Cigarrillo** — Un cilindro delgado de tabaco molido o triturado que está envuelto en papel, se enciende y se fuma; la forma más convencional de los productos de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0035__paragraph__L78">
+        <source>**Cigar** — A tube of tobacco that is thicker than a cigarette, is wrapped in a tobacco leaf, lit, and smoked; includes regular cigars, cigarillos, and little filtered cigars.</source>
+        <target>**Cigarro** — Un tubo de tabaco más grueso que un cigarrillo, que está envuelto en una hoja de tabaco, se enciende y se fuma; incluye cigarros regulares, puritos y cigarros pequeños con filtro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0036__paragraph__L80">
+        <source>**Snuff and Snus** — Finely ground tobacco that can be moist, dry, or packaged in pouches that look like tea bags; all kept in the mouth between the lower lip or cheek and gums.</source>
+        <target>**Rapé y snus** — Tabaco finamente molido que puede estar húmedo, seco o envasado en bolsitas que parecen saquitos de té; todos se colocan en la boca, entre el labio inferior o la mejilla y las encías.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0037__paragraph__L82">
+        <source>**Electronic Cigarettes (E-Cigarettes)** — Also known as vape pens, electronic nicotine delivery systems (ENDS), and e-pipes; use e-liquid, which may contain nicotine (derived from tobacco) and different flavors, but do not contain tobacco itself; liquid is heated to create an aerosol the user inhales (vaping).</source>
+        <target>**Cigarrillos electrónicos** — También conocidos como bolígrafos vape, sistemas electrónicos de suministro de nicotina (ENDS) y pipas electrónicas; utilizan e-líquido, que puede contener nicotina (derivada del tabaco) y diferentes sabores, pero no contienen tabaco en sí; el líquido se calienta para crear un aerosol que el vapeador inhala (vapeo).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0038__paragraph__L84">
+        <source>**Dissolvables** — Finely ground tobacco pressed into shapes such as tablets, sticks, or strips that slowly dissolve in the mouth.</source>
+        <target>**Disolubles** — Tabaco finamente molido prensado en formas como pastillas, barras o tiras que se disuelven lentamente en la boca.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0039__paragraph__L86">
+        <source>**Pipe** — A tube with a small bowl at one end that is filled with tobacco, lit, and smoked.</source>
+        <target>**Pipa** — Un tubo con un pequeño cuenco en un extremo que se llena con tabaco, se enciende y se fuma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0040__paragraph__L88">
+        <source>**Chewing Tobacco** — Loose-leaf, plug, twist, or roll; all kept in the mouth between the cheek and gums.</source>
+        <target>**Tabaco de mascar** — Hojas sueltas o comprimidas en forma de cono, trenza o rollo que se colocan en la boca entre la mejilla y las encías.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0041__h2__L92">
+        <source>Tobacco Facts</source>
+        <target>Datos del tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0042__paragraph__L94">
+        <source>Tobacco product use in the United States is decreasing in high school students. According to the CDC, approximately 10 percent of high school students have used a tobacco product in the last 30 days. Yet e-cigarettes remain the most commonly used tobacco product by teens. Tobacco use overall is the number one cause of preventable deaths in the United States (see figure 12.2).</source>
+        <target>El consumo de los productos de tabaco está disminuyendo entre los estudiantes de preparatoria. Según los CDC, aproximadamente el 10 por ciento de los estudiantes de preparatoria ha consumido un producto de tabaco en los últimos 30 días. Sin embargo, los cigarrillos electrónicos siguen siendo el producto de tabaco más usado por los adolescentes. El consumo de tabaco en general es la causa número uno de muertes evitables en los Estados Unidos (figura 12.2).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0043__image-alt__L98">
+        <source>Infographic showing that tobacco product use causes over 480,000 deaths each year in the U.S., compared to other preventable death causes: HIV-related deaths 19,310 (2024); deaths due to excessive alcohol use 178,000 (2021); firearm-related deaths 48,830 (2021); motor vehicle deaths 39,508 (2021); deaths caused by illicit drug use 107,941 (2022).</source>
+        <target>Infografía que muestra que el consumo de productos del tabaco provoca más de 480 000 muertes al año en EE. UU., en comparación con otras causas de muerte evitables: Muertes relacionadas con el VIH 19 310 en 2024; Muertes inducidas por el alcohol 178 000 en 2021; Muertes relacionadas con armas de fuego 48 830 en 2021; Muertes por accidentes de tránsito 39 508 en 2021; Muertes por uso de drogas ilegales 107 941 en 2022.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0044__figure-caption__L100">
+        <source>Figure 12.2 Common preventable deaths in the United States per year.</source>
+        <target>Figura 12.2 Muertes evitables comunes en los Estados Unidos por año.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0045__h2__L104">
+        <source>Tobacco&apos;s Effects</source>
+        <target>Efectos del tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0046__paragraph__L106">
+        <source>No matter what type of tobacco you use, it will have a consequence on how you feel and look (see figure 12.3). Tobacco and nicotine will also affect your mental health regarding dopamine levels in your brain.</source>
+        <target>Sea cual sea el tipo de tabaco que consumas, tendrá consecuencias en cómo te sientes y cómo te ves (figura 12.3). El tabaco y la nicotina también afectarán tu salud mental con respecto a los niveles de dopamina en tu cerebro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0047__image-alt__L110">
+        <source>Illustrated diagram of a person with four labeled categories of tobacco-related health effects. Cardiovascular diseases: heart attacks, stroke, heart disease, atherosclerosis, high blood pressure, angina (chest pain). Respiratory diseases: emphysema, chronic bronchitis, asthma. Cancers: lung cancer, throat cancer, mouth cancer, other organ cancers. Other: diabetes, stomach ulcers, gum disease, bad breath, yellowing of fingernails, premature wrinkling, osteoporosis, reduced fertility, erectile dysfunction.</source>
+        <target>Diagrama ilustrado de una persona con cuatro categorías etiquetadas de efectos sobre la salud relacionados con el tabaco. Enfermedades cardiovasculares: ataques cardíacos, derrame cerebral, enfermedad coronaria, ateroesclerosis, presión arterial alta, angina (dolor de pecho). Enfermedades respiratorias: enfisema, bronquitis crónica, asma. Cánceres: cáncer de pulmón, cáncer de garganta, cáncer de boca, cáncer de otros órganos. Otras: diabetes, úlceras estomacales, enfermedad de las encías, mal aliento, uñas amarillentas, arrugas prematuras, osteoporosis, fertilidad reducida, disfunción eréctil</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0048__figure-caption__L112">
+        <source>Figure 12.3 Effects of tobacco on the body.</source>
+        <target>Figura 12.3 Efectos del tabaco en el organismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0049__h3__L116">
+        <source>Physical Effects of Tobacco Use</source>
+        <target>Efectos físicos del consumo de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0050__paragraph__L118">
+        <source>Teens who smoke may be more likely to develop asthma, bronchitis, and pneumonia. Asthma causes swelling and narrowing inside the lungs and restricts air supply. Bronchitis is an inflammation of the lining of the bronchial tubes, which carry air to and from the lungs. Pneumonia is an infection that inflames the air sacs in one or both lungs. All three of these conditions can cause coughing and difficulty breathing.</source>
+        <target>Los adolescentes que fuman pueden ser más propensos a desarrollar asma, bronquitis y neumonía. El asma provoca inflamación y un estrechamiento dentro de los pulmones que limita el suministro de aire. La bronquitis es una inflamación del revestimiento de los conductos bronquiales, que transportan el aire de y hacia los pulmones. La neumonía es una infección que inflama los alvéolos de uno o ambos pulmones. Estas tres condiciones pueden provocar tos y dificultad para respirar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0051__paragraph__L120">
+        <source>When smoke is inhaled, chemicals from the smoke are absorbed into the lungs. This can result in progressive lung diseases including emphysema and chronic obstructive pulmonary disease (COPD), for which there are no cures. Emphysema causes shortness of breath because the air sacs in the lungs have been damaged. COPD is due to the airflow from the lungs being clogged, so it is hard to get enough oxygen. Eight out of 10 cases of COPD are caused by smoking.</source>
+        <target>Cuando se inhala el humo, los pulmones absorben las sustancias químicas del humo. Esto puede resultar en enfermedades pulmonares progresivas, incluyendo enfisema y enfermedad pulmonar obstructiva crónica (EPOC), para las que no hay cura. El enfisema provoca falta de aire porque los alvéolos pulmonares han sido dañados. La EPOC se debe a que el flujo de aire de los pulmones está obstruido por lo que es difícil obtener suficiente oxígeno. Ocho de cada 10 casos de EPOC son causados por el tabaquismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0052__paragraph__L122">
+        <source>Nicotine is the main ingredient in tobacco and is very addictive. As table 12.1 shows, tobacco has multiple short- and long-term effects on the body.</source>
+        <target>La nicotina es el ingrediente principal del tabaco y es muy adictiva. Como muestra la tabla 12.1, el tabaco tiene múltiples efectos a corto y largo plazo en el organismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0053__figure-caption__L124">
+        <source>Table 12.1 Health Effects of Teen Tobacco Use</source>
+        <target>Tabla 12.1 Efectos sobre la salud del consumo de tabaco en adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0054__table-cell__L126">
+        <source>Short-term health effects</source>
+        <target>Efectos a corto plazo sobre la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0055__table-cell__L126">
+        <source>Long-term health effects</source>
+        <target>Efectos a largo plazo sobre la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0056__table-cell__L128">
+        <source>Less endurance due to decreased lung function, overall poorer physical performance, increased sports-related injuries due to decreased oxygen in blood, and poorer overall health</source>
+        <target>Menor resistencia debido a una disminución de la función pulmonar, un peor rendimiento físico general, más lesiones relacionadas con el deporte debido a la menor cantidad de oxígeno en sangre y una peor salud general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0057__table-cell__L128">
+        <source>More likely to continue smoking throughout adult life</source>
+        <target>Mayor probabilidad de seguir fumando a lo largo de la vida adulta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0058__table-cell__L129">
+        <source>Constant irritation of the mouth, pharynx, and larynx from inhaling hot gases and small particles while smoking; may develop into hoarseness and coughing</source>
+        <target>Irritación constante de la boca, faringe y laringe debido a la inhalación de los gases calientes y pequeñas partículas al fumar; puede convertirse en ronquera y tos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0059__table-cell__L129">
+        <source>Starting to smoke at a young age can significantly increase the risk of death from cardiovascular disease</source>
+        <target>Si se empieza a fumar a edad temprana puede aumentar significativamente el riesgo de muerte por enfermedad cardiovascular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0060__table-cell__L130">
+        <source>Resting heart rates that are two to three beats per minute faster than nonsmokers</source>
+        <target>Frecuencia cardíaca en reposo de dos a tres latidos por minuto más rápida que la de los no fumadores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0061__table-cell__L130">
+        <source>Increased risk of heart disease and stroke</source>
+        <target>Aumento del riesgo de sufrir enfermedad cardíaca y derrame cerebral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0062__table-cell__L131">
+        <source>Increased blood pressure</source>
+        <target>Aumento de presión arterial</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0063__table-cell__L131">
+        <source>Fifteen to 30 times more likely to get lung cancer than a nonsmoker</source>
+        <target>Quince a 30 veces más probabilidades de padecer cáncer de pulmón que un no fumador</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0064__table-cell__L132">
+        <source>More likely to see health professional for emotional or psychological problem, possibly due to nicotine addiction and continued use of tobacco to feel better</source>
+        <target>Mayor probabilidad de ver a un profesional de la salud por un problema emocional o psicológico, posiblemente debido a la adicción a la nicotina y al consumo continuo de tabaco para sentirse mejor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0065__table-cell__L132">
+        <source>Lung development impeded due to inhalation of chemicals, which prevents lungs from performing at full capacity; may lead to lung diseases including emphysema and COPD</source>
+        <target>Desarrollo pulmonar impedido debido a la inhalación de sustancias químicas, lo que impide que los pulmones funcionen a su capacidad total; puede provocar enfermedades pulmonares, incluyendo enfisema y EPOC</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0066__table-cell__L133">
+        <source>Nicotine changes the brain&apos;s structure, making it more likely to become addicted to other drugs</source>
+        <target>La nicotina cambia la estructura del cerebro, lo que hace que sea más probable volverse adicto a otras drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0067__table-cell__L133">
+        <source>Anxiety, depression, and negative effects on learning, memory, and cognition caused by tobacco acting as a central nervous system stimulant</source>
+        <target>Ansiedad, depresión y efectos negativos en el aprendizaje, la memoria y la capacidad cognitiva provocados por el tabaco que actúa como estimulante del sistema nervioso central</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0068__table-cell__L134">
+        <source>Yellowing of the teeth and fingertips along with development of leathery, dry skin</source>
+        <target>Dientes y puntas de los dedos amarillos y desarrollo de una piel curtida y seca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0069__table-cell__L134">
+        <source>Increased risk of getting tobacco-related cancers</source>
+        <target>Mayor riesgo de padecer tipos de cáncer relacionados con el tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0070__h3__L136">
+        <source>Effects of Nicotine on Your Mental Health</source>
+        <target>Efectos de la nicotina en la salud mental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0071__paragraph__L138">
+        <source>As you read earlier, nicotine in tobacco stimulates the release of dopamine in the brain, which temporarily improves mood. Within the first 10 seconds of inhaling, a dose of nicotine reaches the brain. Regular use of nicotine can lead to nicotine addiction, trapping the smoker in a perpetual cycle of using nicotine to increase dopamine. With every increase comes a decrease in dopamine as the nicotine supply drops, causing the user to use nicotine again to replicate the good feeling.</source>
+        <target>Como leíste antes, la nicotina del tabaco estimula la liberación de dopamina en el cerebro, lo que mejora temporalmente el estado de ánimo. Dentro de los primeros 10 segundos desde la inhalación, una dosis de nicotina llega al cerebro. El consumo regular de nicotina puede llevar a la adicción a la nicotina, atrapando al fumador en un ciclo continuo de consumo de nicotina para aumentar la dopamina. Con cada aumento hay una disminución de la dopamina a medida que disminuye el suministro de nicotina, lo que hace que el usuario consuma la nicotina nuevamente para repetir la buena sensación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0072__paragraph__L140">
+        <source>People may also use tobacco because they think it helps to reduce their stress, yet it is actually shown to increase tension and anxiety. As dopamine decreases, users often become anxious, which increases their desire for more nicotine. People with depression may have lower levels of dopamine than those without depression, and they may use tobacco as a means to increase deficient levels of dopamine in order to experience more positive feelings. One of the long-term effects of tobacco use is that it will actually slow the brain&apos;s ability to produce dopamine on its own—making users that much more reliant on highly addictive nicotine.</source>
+        <target>Las personas también pueden consumir tabaco porque creen que ayuda a reducir el estrés, pero en realidad se ha demostrado que aumenta la tensión y la ansiedad. A medida que disminuye la dopamina, los usuarios a menudo sienten ansiedad, lo que aumenta su deseo de consumir más nicotina. Las personas con depresión pueden tener niveles más bajos de dopamina que las que no tienen depresión, y pueden consumir tabaco como un medio para aumentar los niveles deficientes de dopamina y así experimentar sensaciones más positivas. Uno de los efectos a largo plazo del consumo de tabaco es que en realidad ralentiza la capacidad del cerebro para producir dopamina por sí mismo, lo que hace que los consumidores sean mucho más dependientes de la nicotina altamente adictiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0073__h3__L142">
+        <source>Social Consequences of Using Tobacco Products</source>
+        <target>Consecuencias sociales de consumir productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0074__paragraph__L144">
+        <source>Studies show teens are more likely to use a tobacco product in social situations where other teens are using as well. Even teens who may not normally use a tobacco product are more likely to use it in a social situation with others as a way of blending in. People view themselves as being friendlier, extroverted, and less socially anxious when using a tobacco product, which we have learned is in large part due to the increased dopamine that nicotine causes. Teens may view using a tobacco product in social settings only as an acceptable use, and doing it now and then won&apos;t have an impact on them. Yet due to the strong effect that dopamine release has, the occasional social settings may become more frequent and could lead to using on a regular basis to experience the same feelings found in those social settings. Humans in general tend to be influenced by the people they associate with. The social settings we put ourselves into can influence our physical and mental health as well.</source>
+        <target>Los estudios muestran que es más probable que los adolescentes consuman un producto de tabaco en situaciones sociales en las que otros adolescentes también consumen. Incluso los adolescentes que normalmente no consumen un producto de tabaco tienen más probabilidades de hacerlo en una situación social con otros como una forma de integrarse. Las personas se ven a sí mismas como más amigables, extrovertidas y menos ansiosas socialmente cuando consumen un producto de tabaco, lo cual, según hemos aprendido, se debe en gran parte al aumento de dopamina que provoca la nicotina. Los adolescentes pueden ver el hecho de consumir un producto de tabaco en entornos sociales solo como un consumo aceptable, y que hacerlo de vez en cuando no tendrá ningún impacto en ellos. Sin embargo, debido al fuerte efecto que tiene la liberación de dopamina, los entornos sociales ocasionales pueden volverse más frecuentes y pueden llevar a consumir de manera regular para experimentar las mismas sensaciones que se encuentran en esos entornos sociales. Los humanos en general tendemos a ser influenciados por las personas con las que nos vinculamos. Los entornos sociales en los que nos relacionamos también pueden influir en nuestra salud física y mental.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0075__h3__L146">
+        <source>Financial Consequences Associated With Using Tobacco Products</source>
+        <target>Consecuencias financieras asociadas con el consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0076__paragraph__L148">
+        <source>In general, smoking is expensive. A pack of cigarettes can cost between $6.50 and $13.00 depending on the state a person lives in. In comparison, a vape pen or e-cigarette can cost anywhere between $10.00 and $500.00 depending on the type and quality purchased. On average, people tend to spend about $80.00 on a vape pen or e-cigarette and about $60.00 per month on refill cartridges, e-liquid, or other related vaping products. A can of chew or snuff averages between $3.00 and $19.00 depending on where you live in the United States.</source>
+        <target>En general, fumar es caro. Un paquete de cigarrillos puede costar entre $6.50 y $13.00 dependiendo del estado en el que viva la persona. En comparación, un bolígrafo de vapeo o un cigarrillo electrónico pueden costar entre $10.00 y $500.00 dependiendo del tipo y la calidad que se compre. En promedio, las personas tienden a gastar alrededor de $80 en un vapeador o cigarrillo electrónico y alrededor de $60 por mes en cartuchos de recarga, líquido u otros productos de vapeo relacionados. Una lata de tabaco de mascar o rapé cuesta en promedio entre $3.00 y $19.00, según dónde vivas en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0077__paragraph__L150">
+        <source>In recent years, insurance companies have classified vaping the same as smoking or chewing tobacco when it comes to insurance policies, which means tobacco product users are charged higher rates than nonsmokers. Tobacco product users pay more for health and life insurance because they are considered at a higher risk for serious chronic illnesses. People who smoke or vape also tend to work fewer years, which results in a reduction in lifetime earnings, personal savings, and contributions to retirement plans. Overall, tobacco product-related illnesses in the United States costs more than $300 billion each year between direct medical care and lost productivity.</source>
+        <target>En los últimos años, las compañías de seguros han dado al vapeo la misma clasificación que al hábito de fumar o mascar tabaco en lo que respecta a pólizas de seguro, lo que significa que a los usuarios de productos de tabaco se les cobran tarifas más altas que a los no fumadores. Los usuarios de productos de tabaco pagan más por los seguros médicos y de vida porque se considera que corren un mayor riesgo de sufrir enfermedades crónicas graves. Las personas que fuman o vapean también tienden a trabajar menos años, lo que genera una reducción de las ganancias de toda la vida, los ahorros personales y los aportes a los planes de jubilación. En general, las enfermedades relacionadas con productos de tabaco en los Estados Unidos cuestan más de $ 300 mil millones cada año entre atención médica directa y pérdida de productividad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0078__h2__L152">
+        <source>Pregnancy and Tobacco Product Use</source>
+        <target>Embarazo y consumo de productos de tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0079__paragraph__L154">
+        <source>Female users of tobacco products have more difficulty becoming pregnant than females who do not use. Male users can have damaged sperm and have difficulty getting their partner pregnant. Smoking, vaping, or other tobacco use while pregnant can cause many health problems to the mother and her baby (see figure 12.4).</source>
+        <target>Las mujeres consumidoras de productos de tabaco tienen más dificultades para quedar embarazadas que las mujeres que no los consumen. Los varones consumidores pueden ver afectados sus espermatozoides y tener dificultades para dejar embarazada a su pareja. Fumar, vapear o usar otro producto de tabaco durante el embarazo puede generar muchos problemas de salud para la madre y el bebé (figura 12.4).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0080__image-alt__L158">
+        <source>Illustrated diagram of a pregnant woman with two labeled sections listing health effects. Mother: smoking doubles the risk of abnormal bleeding during pregnancy and delivery; ectopic pregnancy may occur (a fertilized egg implants itself outside the uterus and begins to grow, and always ends in a pregnancy loss); miscarriage may happen, which is when a baby dies in the womb; e-cigarettes can contain nicotine, which is not safe to use during pregnancy. Baby: one in five babies has low birth weight; babies are born prematurely (earlier than they should be); babies have weaker lungs, which makes it more difficult for them to breathe; sudden infant death syndrome (SIDS) may happen (this is when an infant dies unexpectedly in their sleep, and babies whose mothers smoke are three times more likely to die from SIDS); e-cigarettes containing nicotine can damage a developing baby&apos;s brain and lungs; flavors used in e-cigarettes may be harmful to the developing baby.</source>
+        <target>Diagrama ilustrado de una mujer embarazada con dos secciones etiquetadas en las que se enumeran los efectos sobre la salud. Madre: fumar duplica el riesgo de hemorragia anormal durante el embarazo y el parto; puede producirse un embarazo ectópico (esto ocurre cuando un óvulo fertilizado se implanta fuera del útero y comienza a crecer, un embarazo ectópico siempre deriva en la pérdida del embarazo); puede producirse un aborto espontáneo, que es cuando el bebé muere dentro del vientre; los cigarrillos electrónicos pueden contener nicotina, su uso no es seguro durante el embarazo. Bebé: uno de cada cinco bebés tiene bajo peso al nacer; los bebés nacen de forma prematura (antes de lo debido); los bebés tienen pulmones más débiles, lo que les dificulta la respiración; puede producirse el síndrome de muerte súbita del lactante (SMSL), esto es cuando un bebé muere inesperadamente mientras duerme, los bebés cuyas madres fuman tienen tres veces más probabilidades de morir por SMSL; los cigarrillos electrónicos que contienen nicotina pueden dañar el cerebro y los pulmones de un bebé en desarrollo; los sabores usados en los cigarrillos electrónicos pueden ser perjudiciales para el bebé en desarrollo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0081__figure-caption__L160">
+        <source>Figure 12.4 Effects of smoking on the mother&apos;s and baby&apos;s health.</source>
+        <target>Figura 12.4 Efectos del tabaquismo en la salud de la madre y del bebé.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0082__h2__L164">
+        <source>Health Effects of Smokeless Tobacco</source>
+        <target>Efectos del tabaco sin humo sobre la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0083__paragraph__L166">
+        <source>Smokeless tobacco is also a serious risk to your mouth and overall health. Smokeless tobacco contains twice as much nicotine as conventional cigarettes, making it even more addictive than cigarettes. A single can of chewing tobacco has as much nicotine as four packs of cigarettes. Smokeless tobacco also contains **carcinogens**, just like cigarettes. There are a number of health consequences of smokeless tobacco that teens need to be aware of:</source>
+        <target>El tabaco sin humo también supone un grave riesgo para la boca y la salud general. El tabaco sin humo contiene dos veces más nicotina que los cigarrillos convencionales, lo que lo hace aún más adictivo que los cigarrillos. Una sola lata de tabaco de mascar tiene tanta nicotina como cuatro paquetes de cigarrillos. El tabaco sin humo también contiene **carcinógenos**, al igual que los cigarrillos. El tabaco sin humo tiene una serie de consecuencias para la salud que los adolescentes deben conocer:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0084__list-item__L168">
+        <source>Can lead to nicotine addiction</source>
+        <target>Puede producir adicción a la nicotina.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0085__list-item__L169">
+        <source>Can cause cancer of the mouth, esophagus, or pancreas (a gland that helps with digestion and maintaining proper blood sugar levels)</source>
+        <target>Puede causar cáncer de boca, de esófago o de páncreas (una glándula que ayuda con la digestión y a mantener los niveles adecuados de azúcar en sangre).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0086__list-item__L170">
+        <source>Destroys gum tissue and causes cavities, tooth decay, and bone loss around the teeth</source>
+        <target>Destruye el tejido de las encías y genera caries, deterioro dental y pérdida de hueso alrededor de los dientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0087__list-item__L171">
+        <source>Causes tooth discoloration and bad breath</source>
+        <target>Causa decoloración de los dientes y mal aliento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0088__list-item__L172">
+        <source>Can cause leukoplakia, which can occur on the gums, inside of the cheek, and beneath the tongue (Leukoplakia is usually a white or grayish patch that tends to harden and have an irregular shape to it. It usually appears in an area near where the smokeless tobacco is held against the cheek.)</source>
+        <target>Puede causar leucoplasia, que puede ocurrir en las encías, en el interior de la mejilla y debajo de la lengua. (La leucoplasia suele ser una mancha blanca o grisácea que tiende a endurecerse y tiene una forma irregular. Por lo general, aparece en un área cerca de donde permanece el tabaco sin humo contra la mejilla).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0089__h2__L174">
+        <source>E-Cigarettes</source>
+        <target>Cigarrillos electrónicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0090__paragraph__L176">
+        <source>**E-cigarettes** have many different names, such as e-cigs, vape pens, vapes, mods, tank systems, and ENDS, which stands for electronic nicotine delivery systems. E-cigarettes are battery-operated devices that heat a liquid and produce an aerosol that e-cigarette users inhale and exhale (see figure 12.5). The aerosol can contain the following: nicotine; flavorings; ultrafine chemical particles that can be inhaled into the lungs (from the e-liquid and from the metal in the heating coil of the e-cigarette); cancer-causing chemicals; and heavy metals such as nickel, tin, and lead. Using an e-cigarette is often known as vaping. **Vaping** is the act of inhaling and exhaling aerosol produced by an e-cigarette.</source>
+        <target>Los **cigarrillos electrónicos** tienen muchos nombres diferentes, como e-cigs, bolígrafos de vapeo, vapeadores, mods, sistemas de depósito y ENDS, que es la sigla en inglés de sistemas electrónicos de suministro de nicotina. Los cigarrillos electrónicos son dispositivos a batería que calientan un líquido y producen un aerosol que los usuarios inhalan y exhalan (figura 12.5). El aerosol puede contener lo siguiente: nicotina; saborizantes; partículas químicas ultrafinas que pueden ser inhaladas en los pulmones (del e-líquido y del metal en la bobina de calentamiento del cigarrillo electrónico); sustancias químicas cancerígenas y metales pesados como níquel, estaño y plomo. El uso de un cigarrillo electrónico se conoce como vapear. **Vapear** es el acto de inhalar y exhalar el aerosol producido por un cigarrillo electrónico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0091__image-alt__L180">
+        <source>Illustrated cross-section diagram of the internal parts of an e-cigarette, with labeled callouts. Nicotine cartridge at the left end. Atomizer next to the cartridge. Vaporizing chamber below. Heating coil below the vaporizing chamber. Voltage control in the middle. Rechargeable battery occupying the main body. LED indicator at the right end.</source>
+        <target>Diagrama ilustrado en sección transversal de las partes internas de un cigarrillo electrónico, con elementos etiquetados. Cartucho de nicotina en el extremo izquierdo. Atomizador situado junto al cartucho. Cámara vaporizadora a continuación. Serpentín de calentamiento situado debajo de la cámara de vaporización. Control de voltaje en el centro. Batería recargable que ocupa el cuerpo principal. Indicador LED en el extremo derecho.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0092__figure-caption__L182">
+        <source>Figure 12.5 The internal parts of an e-cigarette.</source>
+        <target>Figura 12.5 Las partes internas de un cigarrillo electrónico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0093__paragraph__L186">
+        <source>E-cigarettes come in many shapes and sizes. Some look like regular cigarettes and are usually disposable. Others look like USB flash drives or pens while others use tank systems, which are larger devices known as mods. The e-cigarettes that are in the form of USB drives, pens, and mods all have internal batteries and are all rechargeable. One appeal of e-cigarettes for teens is their close resemblance to commonly used items such as markers, USB flash drives, and highlighters, making them easy to hide in plain sight.</source>
+        <target>Los cigarrillos electrónicos vienen en muchas formas y tamaños. Algunos se ven como cigarrillos comunes y suelen ser descartables. Otros parecen dispositivos de memoria USB o bolígrafos mientras que otros usan sistemas de depósito, que son dispositivos más grandes conocidos como *mods*. Los cigarrillos electrónicos en formato de dispositivos de memoria USB, bolígrafos y *mods* tienen baterías internas y son recargables. Un atractivo de los cigarrillos electrónicos para los adolescentes es su gran parecido con elementos de uso común, como marcadores, dispositivos de memoria USB y resaltadores, lo que los hace fáciles de ocultar a simple vista.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0094__paragraph__L188">
+        <source>Most types of e-cigarettes have a battery, a heating element, and a place to hold liquid. The liquid, often referred to as **e-liquid**, usually contains nicotine, flavoring, and other chemicals. The amount of aerosol produced by the e-cigarette affects how much nicotine is consumed.</source>
+        <target>La mayoría de los tipos de cigarrillos electrónicos tienen una batería, un elemento de calentamiento y un lugar para contener el líquido. El líquido, con frecuencia denominado **e-líquido**, en general contiene nicotina, saborizantes y otras sustancias químicas. La cantidad de aerosol producida por el cigarrillo electrónico afecta la cantidad de nicotina que se consume.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0095__paragraph__L190">
+        <source>E-liquid comes in a number of flavors, including strawberry, bubblegum, orange, peppermint, coffee, cola, and pie flavors. The use of flavors is also part of the appeal to teens—it doesn&apos;t smell like traditional cigarettes, so it seems safer and more appealing. Teens cite the flavors as the leading reason for using e-cigarettes. For this reason, e-cigarettes using nicotine or synthetic nicotine in fruit flavors, as well as cartridges and flavored pods, are now regulated by the FDA. The sale of prefilled cartridge e-cigarettes in any flavor other than tobacco or menthol, unless authorized by the FDA, is prohibited.</source>
+        <target>El e-líquido viene en una serie de sabores, como frutilla, goma de mascar, naranja, menta, café, cola y pastel. El uso de sabores también es parte del atractivo para los adolescentes: no huele como los cigarrillos tradicionales, por lo que parece menos peligroso y más atractivo. Los adolescentes afirman que los sabores son la razón principal para consumir cigarrillos electrónicos. Por esta razón, los cigarrillos electrónicos con nicotina o nicotina sintética con sabores frutales, así como cartuchos y cápsulas con sabor, ahora están regulados por la FDA. Está prohibida la venta de cigarrillos electrónicos con cartuchos precargados con cualquier sabor que no sea tabaco o mentol, a menos que esté autorizado por la FDA.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0096__h2__L192">
+        <source>Who Uses E-Cigarettes?</source>
+        <target>¿Quién consume cigarrillos electrónicos?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0097__paragraph__L194">
+        <source>According to the CDC, more than one million teens in middle school and high school use e-cigarettes. The CDC has found that teens and young adults who are using e-cigarettes are at an increased risk to smoke cigarettes later in their lives, due in part to the addictive nature of nicotine. Some cigarette smokers, both young and older, are using e-cigarettes in places where cigarette smoking isn&apos;t allowed. By using two or more tobacco products, people are increasing their total exposure to nicotine and its harmful effects. Overall, the use of e-cigarettes seems to be more socially acceptable than smoking cigarettes. The aerosol doesn&apos;t smell bad like cigarette smoke does, nor does it make your breath and clothes smell bad. This is one of the more popular reasons people are using to justify their e-cigarette use.</source>
+        <target>Según los CDC, más de un millón de adolescentes en la escuela media y la preparatoria consumen cigarrillos electrónicos. Los CDC han descubierto que los adolescentes y los adultos jóvenes que usan cigarrillos electrónicos presentan un mayor riesgo de fumar cigarrillos más adelante en sus vidas, debido en parte a la naturaleza adictiva de la nicotina. Algunos fumadores, tanto jóvenes como más grandes, usan cigarrillos electrónicos en los lugares donde está prohibido fumar cigarrillos convencionales. Al consumir dos o más productos de tabaco, las personas aumentan su exposición total a la nicotina y sus efectos nocivos. En general, el uso de cigarrillos electrónicos parece ser más aceptable socialmente que fumar cigarrillos. El aerosol no huele mal como el humo del cigarrillo, ni hace que tu aliento y tu ropa huelan mal. Esta es una de las razones más populares que usa la gente para justificar el uso de cigarrillos electrónicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0098__h2__L196">
+        <source>E-Cigarettes Are a Dangerous Alternative to Smoking</source>
+        <target>Los cigarrillos electrónicos son una alternativa peligrosa al tabaco</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0099__paragraph__L198">
+        <source>E-cigarettes have been advertised as a safe alternative to smoking and as a method to help people try to quit smoking. A study by Harvard Health found that while some participants in their study stopped smoking, many began using e-cigarettes instead.</source>
+        <target>Los cigarrillos electrónicos han sido publicitados como una alternativa segura frente al tabaco y como un método para ayudar a las personas a dejar de fumar. Un estudio de Harvard Health reveló que si bien algunos de los participantes de su estudio dejaron de fumar, muchos empezaron a usar cigarrillos electrónicos en su lugar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0100__paragraph__L200">
+        <source>Whether a person smokes a conventional cigarette or an e-cigarette, nicotine usually becomes the main reason for doing so. Nicotine is the highly addictive component of tobacco, and although tobacco is not used in e-cigarettes, nicotine often is. There are approximately 10 milligrams of nicotine in a conventional cigarette, yet the average smoker inhales only some of the smoke from the cigarette and not all of each puff of the cigarette is absorbed in the lungs. On average, a person gets about 1 to 2 milligrams of nicotine in one cigarette. In contrast, a person vaping will use all the e-liquid, which usually contains a mixture of nicotine and flavoring. That means they are consuming a greater amount of nicotine through vaping than smoking a cigarette. For example, someone who uses a 2-milliliter e-liquid tank would get roughly the same amount of nicotine as if they had smoked 20 cigarettes. In general, 2 milliliters of e-liquid would last a low to moderate user approximately one day. E-liquids also come in a variety of nicotine strengths, which typically vary from 0 milligrams to 24 milligrams of nicotine, that also affect the amount of nicotine a user gets. It is possible to buy e-liquid that does not contain any nicotine, but users don&apos;t necessarily do that. Using e-liquid that does not contain nicotine is a better alternative when vaping, but again, the long-term, overall health risks of vaping in general are still unknown.</source>
+        <target>Ya sea que una persona fume un cigarrillo convencional o un cigarrillo electrónico, la nicotina por lo general se convierte en la principal razón para hacerlo. La nicotina es el componente altamente adictivo del tabaco y aunque el tabaco no se utiliza en los cigarrillos electrónicos, la nicotina a menudo está presente. Hay aproximadamente 10 miligramos de nicotina en un cigarrillo convencional, sin embargo, el fumador promedio inhala solo una parte del humo del cigarrillo y los pulmones no absorben la totalidad de cada bocanada. En promedio, una persona consume de 1 a 2 miligramos de nicotina en un cigarrillo. En cambio, una persona que vapea utilizará todo el e-líquido, que suele contener una mezcla de nicotina y saborizante. Eso significa que está consumiendo una mayor cantidad de nicotina al vapear que al fumar un cigarrillo. Por ejemplo, alguien que usa un depósito de e-líquido de 2 mililitros obtendría aproximadamente la misma cantidad de nicotina que si hubiera fumado 20 cigarrillos. En general, 2 mililitros de e-líquido le durarían aproximadamente un día a un usuario de consumo bajo a moderado. Los e-líquidos también vienen en una variedad de concentraciones de nicotina, que generalmente varían de 0 miligramos a 24 miligramos, que también afectan la cantidad de nicotina que recibe un usuario. Es posible comprar e-líquido que no contenga nicotina, pero los usuarios no necesariamente lo hacen. El uso de e-líquido que no contiene nicotina es una mejor alternativa cuando se vapea, pero como hemos mencionado anteriormente, los riesgos generales para la salud a largo plazo del vapeo en general aún se desconocen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0101__h2__L202">
+        <source>Health Risks and E-Cigarettes</source>
+        <target>Riesgos para la salud y cigarrillos electrónicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0102__paragraph__L204">
+        <source>Since e-cigarettes have only been popular in the mainstream since around 2017, the amount of research that has been done is fairly small in comparison to tobacco use. We know we still have a lot to learn about the long-term health effects e-cigarettes may have. Many of the health risks we currently are aware of are similar to those of smoking tobacco, but some are specific to vaping (see figure 12.6).</source>
+        <target>Dado que los cigarrillos electrónicos solo han sido tendencia mayoritaria desde alrededor de 2017, el volumen de investigación que se ha realizado es bastante pequeño en comparación con el consumo de tabaco. Sabemos que todavía tenemos mucho que aprender sobre los efectos a largo plazo que pueden tener los cigarrillos electrónicos en la salud. Muchos de los riesgos para la salud que actualmente conocemos son similares a los de fumar tabaco, pero algunos son específicos de vapear (figura 12.6).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0103__image-alt__L208">
+        <source>Illustrated diagram of a human body outline showing side effects of vaping organized by body area. Mouth and airways: irritation, cough, increased airway resistance. Heart and circulation: chest pain, increased blood pressure, increased heart rate. Stomach: vomiting, nausea.</source>
+        <target>Diagrama ilustrado del contorno del cuerpo humano en el que se muestran los efectos secundarios de vapear, clasificados por zonas del cuerpo. Boca y vías respiratorias: irritación, tos, mayor resistencia de las vías respiratorias. Corazón y circulación: dolor de pecho, aumento de presión arterial, aumento de ritmo cardíaco. Estómago: vómitos, náuseas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0104__figure-caption__L210">
+        <source>Figure 12.6 Side effects of vaping.</source>
+        <target>Figura 12.6 Efectos secundarios de vapear.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0105__paragraph__L216">
+        <source>Known and potential ongoing health risks of e-cigarettes are the following:</source>
+        <target>**Los riesgos para la salud conocidos y potenciales de los cigarrillos electrónicos son los siguientes:**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0106__list-item__L218">
+        <source>Most e-cigarettes contain nicotine, which is highly addictive and can harm the parts of the brain that control attention, learning, mood, and impulse control.</source>
+        <target>La mayoría de los cigarrillos electrónicos contiene nicotina, que es altamente adictiva y puede dañar las partes del cerebro que controlan la atención, el aprendizaje, el estado de ánimo y el control de los impulsos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0107__list-item__L219">
+        <source>Some e-cigarette batteries have been defective and have caused fires and explosions, resulting in serious injuries.</source>
+        <target>Algunas baterías de cigarrillos electrónicos han sido defectuosas y han provocado incendios y explosiones, generando lesiones graves.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0108__list-item__L220">
+        <source>It is unclear what all the ingredients are that comprise e-liquid flavors; therefore, the side effects of e-liquid are unknown at this time.</source>
+        <target>No está claro cuáles son todos los ingredientes que componen los sabores del e-líquido, lo que significa que los efectos secundarios del e-líquido se desconocen por el momento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0109__list-item__L221">
+        <source>Some youth and adults have been poisoned by swallowing, breathing, or absorbing e-liquid through their skin and eyes.</source>
+        <target>Algunos jóvenes y adultos se han intoxicado al tragar, respirar o absorber el e-líquido a través de la piel y los ojos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0110__list-item__L222">
+        <source>The aerosol from e-cigarettes contains cancer-causing chemicals, metals such as lead and tin, and ultrafine particles that can be inhaled into the lungs.</source>
+        <target>El aerosol de los cigarrillos electrónicos contiene sustancias químicas cancerígenas, metales como el plomo y el estaño y partículas ultrafinas que pueden ser inhaladas en los pulmones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0111__list-item__L223">
+        <source>Vaping can cause lung and cardiovascular diseases, recurrent coughing, heart palpitations, asthma, lung cancer, high blood pressure, headaches, and dizziness, among other health conditions. It also can reduce how well your immune system works.</source>
+        <target>Vapear puede generar enfermedades pulmonares y cardiovasculares, tos recurrente, palpitaciones, asma, cáncer de pulmón, presión arterial alta, dolores de cabeza y mareos, entre otras afecciones de salud. También puede reducir el buen funcionamiento de tu sistema inmunológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0112__image-alt__L226">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0113__h3__L233">
+        <source>Career Connection: Cancer Researcher</source>
+        <target>Orientación vocacional: Investigador del cáncer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0114__paragraph__L235">
+        <source>Cancer researchers work to prevent and treat cancer. They spend much of their time in a laboratory conducting lab procedures and research as well as reading charts and graphs from lab data. Other cancer researchers conduct clinical trials on humans to learn whether new treatments are more effective and to see whether there are fewer side effects than with the standard treatment. In a clinical trial, researchers test new options with cancer patients who have not responded to prior treatment, closely observing the patients to determine the effectiveness of a new drug. They test drugs for toxicity (how poisonous it is to the patients), side effects, and dosages. Cancer researchers also may write grant proposals for funding their projects. Large health organizations give money so that researchers can fund their projects that could be potentially helpful in treating cancer. Once their research project is complete, researchers publish their information in journals for other researchers to see the results of their studies. Cancer researchers employed by universities might also teach classes on subjects related to their cancer interest. Cancer researchers usually have at least one graduate degree, and many attend medical school or work toward a PhD in a science field.</source>
+        <target>Los investigadores del cáncer trabajan para prevenir y tratar el cáncer. Pasan gran parte de su tiempo en un laboratorio llevando a cabo procedimientos e investigaciones así como también leyendo cuadros y gráficos de datos de laboratorio. Otros investigadores del cáncer realizan ensayos clínicos en humanos para averiguar si los nuevos tratamientos son más efectivos y para ver si hay menos efectos secundarios que con el tratamiento estándar. En un ensayo clínico, los investigadores prueban nuevas opciones con pacientes de cáncer que no han respondido al tratamiento anterior, observando de cerca a los pacientes para establecer la efectividad de un nuevo fármaco. Prueban los fármacos en cuanto a toxicidad (cuán tóxico es para los pacientes), efectos secundarios y dosis. Los investigadores del cáncer también pueden redactar propuestas de subvenciones para financiar sus proyectos. Las grandes organizaciones de salud otorgan dinero para que los investigadores puedan financiar sus proyectos que podrían ser potencialmente útiles en el tratamiento del cáncer. Una vez que completan su proyecto de investigación, los investigadores publican su información en revistas especializadas para que otros investigadores vean los resultados de sus estudios. Los investigadores del cáncer empleados por universidades también pueden dictar clases sobre temas relacionados a su interés por el cáncer. Los investigadores del cáncer habitualmente tienen al menos un título de posgrado y muchos asisten a la facultad de medicina o trabajan para obtener un doctorado en un campo científico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0115__image-alt__L238">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0116__h2__L243">
+        <source>Secondhand Smoke, Secondhand Aerosol, and Thirdhand Smoke</source>
+        <target>Humo indirecto, aerosol de segunda mano y humo de tercera mano</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0117__paragraph__L247">
+        <source>Even if a person never smokes, they can be affected by being around people who do. Smoke from burning tobacco products, such as cigarettes, cigars, and pipes, and the smoke breathed out by a smoker are known as **secondhand smoke**. There are more than 7,000 known chemicals in tobacco smoke, and at least 250 of them are harmful. More than 60 of the chemicals, or **carcinogens**, are known to cause cancer. Anytime you breathe in tobacco smoke, you are being exposed to its harmful effects.</source>
+        <target>Aunque una persona no fume nunca, puede verse afectada por estar alrededor de personas que fuman. El humo que se desprende al encender productos de tabaco, como cigarrillos, cigarros y pipas y el humo exhalado por un fumador se conocen como **humo indirecto**. Hay más de 7000 sustancias químicas conocidas en el humo de tabaco y al menos 250 de ellas son perjudiciales. Se sabe que más de 60 de estas sustancias químicas, o **carcinógenos**, causan cáncer. Cada vez que respiras el humo del tabaco estás exponiéndote a sus efectos perjudiciales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0118__image-alt__L250">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0119__paragraph__L255">
+        <source>E-cigarettes, on the other hand, produce an aerosol, or vapor. The vapor that originates from the e-cigarette along with the vapor exhaled by the user are referred to as **secondhand aerosol**. Secondhand aerosol from vaping contains nicotine, ultrafine particles, and low levels of toxins that are known to cause cancer.</source>
+        <target>Los cigarrillos electrónicos, por otro lado, producen un aerosol o vapor. El vapor que se origina del cigarrillo electrónico junto con el vapor exhalado por el usuario se denomina **aerosol de segunda mano**. El aerosol de segunda mano del vapeo contiene nicotina, partículas ultrafinas y bajos niveles de toxinas que se sabe que provocan cáncer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0120__paragraph__L257">
+        <source>Both secondhand smoke and secondhand aerosol can cause health problems in children.</source>
+        <target>**Tanto el humo indirecto como el aerosol de segunda mano pueden causar problemas de salud en los niños.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0121__list-item__L259">
+        <source>Youth who breathe secondhand smoke and secondhand aerosol regularly get sick more often, specifically with bronchitis and pneumonia.</source>
+        <target>Los jóvenes que respiran humo indirecto y aerosol de segunda mano regularmente se enferman más seguido, específicamente de bronquitis y neumonía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0122__list-item__L260">
+        <source>Secondhand smoke and secondhand aerosol can trigger asthma attacks in youth. The asthma attacks are more severe and frequent if youth are around secondhand smoke on a regular basis.</source>
+        <target>El humo indirecto y el aerosol de segunda mano pueden desencadenar ataques de asma en los jóvenes. Los ataques de asma son más severos y frecuentes si los jóvenes están rodeados de humo indirecto regularmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0123__list-item__L261">
+        <source>The level of secondhand smoke and secondhand aerosol youth are exposed to directly links to the likelihood of those youth using tobacco products as teens and adults.</source>
+        <target>El nivel de humo indirecto y aerosol de segunda mano a los que los jóvenes están expuestos se relaciona directamente con la probabilidad de que esos jóvenes consuman productos de tabaco en la adolescencia y la adultez.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0124__list-item__L262">
+        <source>Secondhand smoke and secondhand aerosol can also impair a youth&apos;s ability to learn. While there isn&apos;t much research on the long-term effects of secondhand aerosol on youth, it can be reasonably argued that secondhand aerosol and secondhand smoke have similar effects.</source>
+        <target>El humo indirecto y el aerosol de segunda mano también pueden afectar la capacidad de aprendizaje de los jóvenes. Si bien no hay mucha investigación sobre los efectos a largo plazo del aerosol de segunda mano en los jóvenes, se puede argumentar de manera razonable que el aerosol de segunda mano y el humo indirecto tienen efectos similares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0125__paragraph__L264">
+        <source>**Thirdhand smoke**, which has been studied only in the last few years, is the nicotine and chemical residue that can remain on furniture, walls, clothing, carpets, and all other surfaces for months after someone smokes. People are exposed to thirdhand smoke through skin contact. When a surface is touched that has smoke residue on it, that residue ends up on a person&apos;s hands. While common cleaning such as dusting, repainting, vacuuming, and airing out a room may help, it will not entirely eliminate this residue.</source>
+        <target>El **humo de tercera mano**, que se ha estudiado solo en los últimos años, es el residuo de nicotina y sustancias químicas que puede permanecer sobre muebles, paredes, ropa, alfombras y todas las demás superficies durante meses después de que alguien fuma. Las personas están expuestas al humo de tercera mano a través del contacto con la piel. Cuando una persona toca una superficie que tiene residuo de humo, ese residuo termina en sus manos. Si bien la limpieza común, como quitar el polvo, volver a pintar, pasar la aspiradora y ventilar una habitación puede ayudar, no eliminará por completo este residuo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0126__h3__L268">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">268</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0127__paragraph__L270">
+        <source>If you are around someone who is smoking or vaping, do your best to get as far away from the person as you can or open a nearby window to try to get fresh air.</source>
+        <target>Si estás cerca de alguien que fuma o vapea, intenta alejarte lo más posible de la persona o abre una ventana cercana para que entre aire fresco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0128__h3__L276">
+        <source>Skill-Building Challenge: Decision Making</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0129__paragraph__L278">
+        <source>Zakai vapes and wants Oaklynn to try it. They spend a lot of time together, and Zakai feels Oaklynn is being judgmental about vaping without ever having tried it. Zakai is certain that Oaklynn would like it if only they gave it a chance. Oaklynn is learning about the effects of vaping and nicotine in their health class and doesn&apos;t think it&apos;s a good idea, but Zakai has been vaping for a while and doesn&apos;t seem to have any of the effects they are learning about.</source>
+        <target>Zakai vapea y quiere que Oaklynn lo pruebe. Pasan mucho tiempo juntos y Zakai siente que Oaklynn critica el vapeo sin haberlo probado nunca. Zakai está seguro de que a Oaklynn le gustaría si lo probara. Oaklynn está aprendiendo sobre los efectos del vapeo y la nicotina en su clase de salud y no cree que sea una buena idea, pero Zakai ha estado vapeando hace un tiempo y no parece tener ninguno de los efectos sobre los que están aprendiendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">278</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0130__paragraph__L280">
+        <source>Using the information in this lesson and your decision-making steps, come to your decision as to whether Oaklynn should try vaping.</source>
+        <target>Utiliza la información de esta lección y los pasos para la toma de decisiones para llegar a una decisión respecto de si Oaklynn debería probar el vapeo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0131__h3__L286">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0132__paragraph__L288">
+        <source>This lesson focused on decision making. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la toma de decisiones. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">288</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0133__paragraph__L292">
+        <source>Create an anonymous survey to find out the types of tobacco products being used in your school and how frequently they are used. Make sure to include at least some of the examples listed in this lesson (e.g., cigarettes, cigars, pipes, smokeless tobacco, e-cigarettes) on your survey. Draw a blank line and label it &quot;Other&quot; to provide students the option to name a different type of tobacco product that may not have been included in your survey. You should also include a question about grade level so the information you collect can be more specific.</source>
+        <target>Elabora una encuesta anónima para averiguar qué tipos de productos de tabaco se consumen en tu escuela y con qué frecuencia. Asegúrate de incluir al menos algunos de los ejemplos mencionados en esta lección (ej., cigarrillos, cigarros, pipas, tabaco sin humo, cigarrillos electrónicos) en tu encuesta. Deja un espacio en blanco y etiquétalo como &quot;Otro&quot; para brindarles a los estudiantes la opción de nombrar un tipo diferente de producto de tabaco que tal vez no hayas incluido en tu encuesta. También deberías incluir una pregunta sobre el grado en el que está cada entrevistado para que la información que recopiles sea más específica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0134__paragraph__L294">
+        <source>Once you have collected all the data, create a bar graph or pie chart to show the types of tobacco products used in your school and how often they are being used. Create a message centered on the most popular tobacco products used to advocate for your school to assist students in being tobacco-free. Create your advocacy message using the format you think would work best—posters around your school, social media messages, daily announcements, or a combination of all three formats.</source>
+        <target>Una vez que hayas recabado todos los datos, crea un gráfico de barras o un gráfico de torta para mostrar los tipos de productos de tabaco consumidos en tu escuela y la frecuencia con la que se consumen. Crea un mensaje focalizado en los productos de tabaco más populares para abogar por tu escuela para ayudar a los estudiantes a no consumir tabaco. Elabora tu mensaje de apoyo y promoción utilizando el formato que creas que funcionaría mejor: carteles en tu escuela, mensajes en las redes sociales, anuncios diarios o una combinación de los tres formatos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0135__paragraph__L298">
+        <source>Find information on the similarities and differences between smoking and vaping. Create a poster or flyer that explains the information you found. Make sure you are using valid and reliable resources.</source>
+        <target>Busca información sobre las similitudes y diferencias entre fumar y vapear. Elabora un cartel o folleto que explique la información que encontraste. Asegúrate de usar recursos válidos y confiables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">298</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0136__h2__L304">
+        <source>Lesson Review: Tobacco Products and Vaping</source>
+        <target>Revisión de la lección: Productos de tabaco y vapeo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0137__h3__L306">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0138__list-item__L308">
+        <source>Nicotine is a highly addictive chemical and also the main ingredient in tobacco, a plant grown for its leaves, which are dried and put into commercial tobacco products.</source>
+        <target>La nicotina es una sustancia química altamente adictiva y también el ingrediente principal del tabaco, una planta que se cultiva por sus hojas, que se secan y se utilizan en productos comerciales de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">308</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0139__list-item__L309">
+        <source>Some common short-term effects of tobacco products include decreased lung function, overall poor physical performance, and increased sports-related injuries; teens who smoke are three times more likely to use alcohol.</source>
+        <target>Algunos efectos comunes a corto plazo de los productos del tabaco son disminución de la función pulmonar, bajo rendimiento físico general y aumento de las lesiones relacionadas con el deporte; los adolescentes que fuman son tres veces más propensos a consumir alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">309</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0140__list-item__L310">
+        <source>Some common long-term effects for users of tobacco products include being more likely to continue smoking as adults if they smoke regularly as a teen, having lungs that may never perform at full capacity, and experiencing higher rates of anxiety compared to nonsmokers.</source>
+        <target>Algunos efectos comunes a largo plazo para los consumidores de productos del tabaco son una mayor probabilidad de seguir fumando de adultos si fuman regularmente en la adolescencia, tener pulmones que tal vez nunca funcionen por completo y experimentar índices más altos de ansiedad en comparación con los no fumadores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">310</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0141__list-item__L311">
+        <source>Vaping is as, if not more, dangerous as smoking tobacco. The aerosol produced from the e-liquid contains extremely high levels of nicotine, ultrafine cancer-causing chemical particles, and heavy metals.</source>
+        <target>Vapear es tan peligroso, o incluso más, como fumar tabaco. El aerosol que produce el e-líquido contiene niveles extremadamente altos de nicotina, partículas de sustancias químicas ultrafinas que causan cáncer y metales pesados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">311</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0142__list-item__L312">
+        <source>Secondhand smoke and secondhand aerosol can cause adolescents to be sick more frequently, can trigger asthma attacks, and can impair adolescents&apos; ability to learn.</source>
+        <target>El humo indirecto y el aerosol de segunda mano pueden hacer que los adolescentes se enfermen con más frecuencia, pueden desencadenar ataques de asma y pueden afectar la capacidad de aprendizaje de los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">312</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0143__list-item__L313">
+        <source>Chemical residue from thirdhand smoke remains on all surfaces and cannot be entirely eliminated, even with regular cleaning; therefore, anyone who touches these surfaces gets this residue on their skin.</source>
+        <target>Los residuos de sustancias químicas del humo de tercera mano permanecen en todas las superficies y no se pueden eliminar por completo, incluso con una limpieza regular; por lo tanto, este residuo estará en la piel de cualquiera que toque estas superficies.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">313</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0144__h3__L315">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">315</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0145__list-item__L317">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ use is the number one cause of preventable deaths in the United States.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es la principal causa de muerte evitable en los Estados Unidos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">317</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0146__list-item__L318">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ triggers the brain to release dopamine and is the main ingredient in conventional cigarettes.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ hace que el cerebro libere dopamina y es el ingrediente principal de los cigarrillos convencionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">318</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0147__list-item__L319">
+        <source>A(n) electronic cigarette or \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is an electronic device that heats a liquid and produces an aerosol.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es un dispositivo electrónico que calienta un líquido y produce un aerosol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">319</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0148__list-item__L320">
+        <source>The act of inhaling and exhaling aerosol produced by an e-cigarette is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El acto de inhalar y exhalar el aerosol producido por un cigarrillo electrónico se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">320</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0149__list-item__L321">
+        <source>The liquid that heats into an aerosol and usually contains nicotine, flavoring, and other chemicals is known as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El líquido que se calienta y se convierte en aerosol y suele contener nicotina, saborizantes y otras sustancias químicas se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">321</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0150__list-item__L322">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is what is exhaled by someone who uses a tobacco product.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es lo que exhala alguien que consume un producto de tabaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">322</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0151__list-item__L323">
+        <source>More than 60 \_\_\_\_\_\_\_\_\_\_\_\_\_\_, or cancer-causing chemicals, are in tobacco smoke.</source>
+        <target>El humo del tabaco contiene más de 60 \_\_\_\_\_\_\_\_\_\_\_\_\_\_, o sustancias químicas que causan cáncer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">323</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0152__list-item__L324">
+        <source>Thirdhand smoke leaves a chemical \_\_\_\_\_\_\_\_\_\_\_\_\_\_ on surfaces that can transfer to your skin when you touch surfaces that are contaminated with it.</source>
+        <target>El humo de tercera mano deja un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ de sustancia química en las superficies que puede transferirse a la piel cuando se tocan superficies que están contaminadas con él.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">324</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0153__h3__L326">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">326</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0154__paragraph__L328">
+        <source>Substantial health risks were discussed in this lesson concerning vaping and overall tobacco use. Based on the information provided in the lesson, why do you think teens continue to vape despite knowing its short- and long-term health risks?</source>
+        <target>En esta lección se discutieron riesgos importantes para la salud relacionados con vapear y con el consumo de tabaco en general. En base a la información que se proporcionó en la lección, ¿por qué crees que los adolescentes continúan vapeando a pesar de conocer los riesgos para la salud a corto y largo plazo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">328</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0155__h3__L330">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">330</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-12-1__0156__paragraph__L332">
+        <source>Talk to an adult family member or close friend who has smoked or vaped before and discuss with them the effects of second- and thirdhand smoke or second- and thirdhand aerosol. If someone has smoked or vaped in your home or family car, examine the impact the residue in the home or car may still have on you, family, and friends.</source>
+        <target>Habla con un miembro de la familia o un amigo cercano adulto que haya fumado o vapeado antes y discute con ellos los efectos del humo indirecto o de tercera mano o del aerosol de segunda y tercera mano. Si alguien fumó o vapeó en tu casa o en el auto familiar, investiga el impacto que los residuos en la casa o el auto aún pueden tener sobre ti, tu familia y tus amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-12-1.md</context>
+          <context context-type="linenumber">332</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

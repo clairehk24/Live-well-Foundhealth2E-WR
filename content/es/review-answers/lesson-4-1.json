@@ -1,0 +1,48 @@
+{
+  "lesson": "4.1",
+  "title": "Entender los alimentos y los nutrientes",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "Calorías"
+      ],
+      "accepts": [
+        "Calorias"
+      ]
+    },
+    {
+      "answers": [
+        "Nutrientes"
+      ]
+    },
+    {
+      "answers": [
+        "fibra"
+      ]
+    },
+    {
+      "answers": [
+        "Proteínas"
+      ],
+      "accepts": [
+        "proteinas"
+      ]
+    },
+    {
+      "answers": [
+        "Agua"
+      ]
+    },
+    {
+      "answers": [
+        "Vitaminas",
+        "minerales"
+      ]
+    },
+    {
+      "answers": [
+        "bebida no nutritiva"
+      ]
+    }
+  ]
+}

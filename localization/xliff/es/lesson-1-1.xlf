@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-1-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-1-1__0001__h1__L7">
+        <source>LESSON 1.1: Exploring Health and Wellness</source>
+        <target>LECCIÓN 1.1: Explorar la salud y el bienestar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0004__list-item__L15">
+        <source>diagnosis</source>
+        <target>diagnóstico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0005__list-item__L16">
+        <source>disease</source>
+        <target>trastorno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0006__list-item__L17">
+        <source>health</source>
+        <target>salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0007__list-item__L18">
+        <source>heredity</source>
+        <target>herencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0008__list-item__L19">
+        <source>illness</source>
+        <target>enfermedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0009__list-item__L20">
+        <source>quality of life</source>
+        <target>calidad de vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0010__list-item__L21">
+        <source>wellness</source>
+        <target>bienestar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0011__h3__L23">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0012__paragraph__L25">
+        <source>Your health and well-being are important parts of your daily life. Understanding the difference between health and illness and knowing what contributes to your well-being are important first steps in helping you make healthy decisions.</source>
+        <target>Tu salud y bienestar son partes importantes de tu vida diaria. Comprender la diferencia entre salud y enfermedad y saber cuáles son los factores que contribuyen a tu bienestar son primeros pasos importantes que te ayudarán a tomar decisiones saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0013__h3__L27">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0014__list-item__L29">
+        <source>Explain the difference between health, wellness, and illness.</source>
+        <target>Explicar la diferencia entre salud, bienestar y enfermedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0015__list-item__L30">
+        <source>Describe the stages of behavior change.</source>
+        <target>Describir las etapas del cambio de conducta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0016__list-item__L31">
+        <source>Describe the interrelationship of individual, social, environmental, and genetic influences on a person&apos;s health.</source>
+        <target>Describir la interrelación de influencias individuales, sociales, ambientales y genéticas en la salud de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0017__list-item__L32">
+        <source>Analyze the relationship between healthy behaviors and personal health.</source>
+        <target>Analizar la relación entre conductas saludables y salud personal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0018__list-item__L33">
+        <source>Analyze the types of influences that affect personal health and wellness.</source>
+        <target>Analizar los tipos de influencias que afectan la salud personal y el bienestar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0019__h3__L35">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0020__paragraph__L37">
+        <source>Healthy Living Skills: Decision Making (Responsible Decision Making)</source>
+        <target>Habilidades para una vida saludable: Tomar decisiones (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0021__h3__L39">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0022__paragraph__L41">
+        <source>Why do you think it can be hard for people to change basic health behaviors like their exercise or eating habits? Explain your thinking.</source>
+        <target>¿Por qué consideras que puede ser difícil que las personas cambien comportamientos básicos de salud como sus hábitos de ejercicio o de alimentación? Explica tu razonamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0023__h3__L43">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0024__paragraph__L45">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0025__h2__L49">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0026__paragraph__L53">
+        <source>**Marcus** is a quiet person. He is a good student and an accomplished musician. The other students in band admire Marcus&apos;s work ethic and sense of humor. He always seems able to empathize with others and make difficult situations a little easier to deal with. Marcus has a strong circle of friends, and they love to spend time together playing music and practicing dance moves. Even though Marcus appears happy and people are drawn to his personality, his friends are unaware of the struggles he has.</source>
+        <target>Marcus es una persona tranquila. Es un buen estudiante y un músico consumado. Los otros estudiantes de banda admiran la ética de trabajo de Marcus y su sentido del humor. Siempre parece capaz de empatizar con los demás y de hacer que las situaciones difíciles sean un poco más fáciles de abordar. Marcus tiene un círculo sólido de amigos y les encanta pasar tiempo juntos tocando música y practicando pasos de baile. Si bien Marcus parece feliz y las personas se sienten atraídas por su personalidad, sus amigos no están al tanto de las dificultades que tiene.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0027__paragraph__L55">
+        <source>Marcus has a large family and doesn&apos;t get along with most of his siblings. He spends a lot of time alone and rarely sees his parents, who both work two jobs to support the family. Sometimes he doesn&apos;t sleep much because he feels anxious about his situation, and he never has friends over to the house because he is afraid of what they might think. The family rarely eats meals together. Marcus usually eats alone or with friends at school, and he has a pretty poor diet. He has no interest in sports and doesn&apos;t exercise. Two of his brothers are always smoking in the house, and that bothers him too.</source>
+        <target>Marcus tiene una familia numerosa y no se lleva bien con la mayoría de sus hermanos. Pasa mucho tiempo solo y rara vez ve a sus padres, que tienen dos empleos para mantener a la familia. A veces no duerme mucho porque se siente ansioso por esta situación, y nunca invita amigos a su casa por temor a lo que puedan pensar. La familia casi nunca come junta. Marcus generalmente come solo o con amigos en la escuela, y su dieta es bastante deficiente. No le interesan los deportes y no hace ejercicio. Dos de sus hermanos están siempre fumando en la casa, y eso también le molesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0028__paragraph__L57">
+        <source>Which factors have a positive impact on Marcus&apos;s health? Which behaviors can Marcus change in order to become healthier?</source>
+        <target>¿Qué factores tienen un impacto positivo en la salud de Marcus? ¿Qué conductas puede cambiar Marcus para ser más saludable?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0029__h2__L61">
+        <source>Health and Wellness</source>
+        <target>Salud y bienestar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0030__paragraph__L63">
+        <source>In 1947, the World Health Organization (WHO) issued a statement indicating that **health** is more than freedom from disease or illness. This recognition led to a more comprehensive definition of health, which now includes wellness. Not being sick doesn&apos;t mean you are well. **Wellness** (see figure 1.1) is the positive component of health that includes having a positive sense of personal well-being and quality of life (i.e., satisfaction with your current life status). Adopting healthy lifestyles enhances health and wellness.</source>
+        <target>En 1947, la Organización Mundial de la Salud (OMS) emitió un comunicado que señalaba que la **salud** es más que la falta de enfermedades o dolencias. Este reconocimiento condujo a una definición más amplia de la salud, que ahora incluye el bienestar. No estar enfermo no significa que estés bien. **Bienestar** (figura 1.1) es el componente positivo de la salud que incluye tener un sentido positivo del bienestar personal y la calidad de vida (o sea, satisfacción con tu situación de vida actual). Adoptar estilos de vida saludables mejora la salud y el bienestar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0031__h3__L67">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0032__paragraph__L69">
+        <source>Each day write down something you did that benefited each part of your wellness: spiritual, social, emotional, physical, and intellectual.</source>
+        <target>Todos los días anota algo que hayas hecho en beneficio de cada parte de tu bienestar: espiritual, social, emocional, físico e intelectual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0033__image-alt__L75">
+        <source>Circular diagram showing the five components of wellness. In the center is the word &quot;Wellness&quot; surrounded by five labeled segments: Social — Having lots of friends and social media likes isn&apos;t all that matters; you want to find meaningful connections and be able to adapt to different social situations easily. Physical — This allows you to do more than just get around your school or carry around your school bag; you can bounce back from being sick, cope with stress, and recover from injury. Spiritual — This connects you to a sense of purpose and helps you live an authentic life, and it also builds your empathy for others who might have different beliefs than you do. Emotional — Not only does this affect how you feel, it allows you to connect with others, manage stress, solve complex problems, and deal more easily with changes. Intellectual — This helps you do well in school, and it also means you can engage in creative activities that express who you are.</source>
+        <target>Diagrama circular que muestra los cinco componentes del bienestar. En el centro se encuentra la palabra &quot;Bienestar&quot; rodeada de cinco segmentos etiquetados: Social: tener muchos amigos y muchos «me gusta» en las redes sociales no es lo único que importa; debes aspirar a tener conexiones importantes y a poder adaptarte con facilidad a diferentes situaciones sociales. Físico: esto te permite hacer más cosas que moverte por la escuela o cargar tu mochila; puedes reponerte cuando estás enfermo, lidiar con el estrés y recuperarte de una lesión. Espiritual: esto te conecta con un sentido de propósito y te ayuda a vivir una vida auténtica; también desarrolla tu empatía por otras personas que pueden tener creencias diferentes a las tuyas. Emocional: esto no solo afecta la forma en que te sientes, sino que te permite conectarte con los demás, manejar tu estrés, resolver problemas complejos y enfrentar los cambios con más facilidad. Intelectual: esto te ayuda a desempeñarte bien en la escuela y también significa que puedes participar en actividades creativas que expresen quién eres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0034__figure-caption__L77">
+        <source>Figure 1.1 The five components of wellness.</source>
+        <target>Figura 1.1 Los cinco componentes del bienestar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0035__h2__L81">
+        <source>Illness and Disease</source>
+        <target>Malestar y enfermedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0036__paragraph__L83">
+        <source>Everyone gets sick from time to time. **Illness** is a general word we use to describe feeling unwell or not being fully healthy. A person may feel unwell for many reasons. For example, not getting enough sleep and eating poorly often lead to feelings of tiredness, irritability, and even nausea. Stress and anxiety are other examples that have a negative impact on our health. However, we can also feel ill because we have a disease. A **disease** is something that causes the body to function improperly. During a physical exam, a doctor uses a process to determine the nature of the disease to make a **diagnosis**. Some diseases, such as the common cold, are generally not that dangerous. Other diseases, such as cancer, are very complex and can be life threatening.</source>
+        <target>Todos nos sentimos mal de vez en cuando. **Malestar** es un término general que usamos para describir que nos sentimos mal o no estamos plenamente sanos. Una persona puede sentirse mal por varias razones. Por ejemplo, no dormir lo suficiente y comer mal suele llevar a sentir cansancio, irritabilidad e incluso náuseas. El estrés y la ansiedad son otros factores que tienen un impacto negativo en nuestra salud. No obstante, también podemos sentirnos mal porque tenemos una enfermedad. Una **enfermedad** es algo que hace que el cuerpo no funcione bien. Durante un examen físico, un médico usa un proceso para determinar la naturaleza de la enfermedad para hacer un **diagnóstico**. Algunas enfermedades, como el resfriado común, generalmente no son tan peligrosas. Otras enfermedades, como el cáncer, son muy complejas y pueden poner en riesgo la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0037__h2__L85">
+        <source>Influences on Health and Wellness</source>
+        <target>Influencias sobre la salud y el bienestar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0038__paragraph__L87">
+        <source>Many factors influence health and wellness (see figure 1.2), so making behavior modifications is challenging for people. When something has a strong influence on your health, we call it a *determinant*. Determinants can be individual, genetic, environmental, social, or lifestyle related. Determinants also interact with each other in ways that can affect health differently for different groups of people.</source>
+        <target>Hay muchos factores que influyen sobre la salud y el bienestar (figura 1.2), de modo que modificar conductas es difícil para las personas. Cuando algo tiene una influencia fuerte sobre tu salud, lo llamamos *determinante*. Los determinantes pueden ser individuales, genéticos, ambientales, sociales o relacionados con el estilo de vida. Los determinantes también interactúan entre sí de formas que pueden afectar la salud de manera diferente para grupos diferentes de personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0039__image-alt__L91">
+        <source>Venn diagram showing four overlapping categories of health determinants. Social Determinants (blue circle): relationships, family, friends, social media and cyber safety. Environmental Determinants (yellow circle): noise, light and sunlight, structures and spaces, pollution. Personal Determinants (orange circle): age, sex, genetics. Healthy Lifestyle Choices (extending from personal determinants): physical activity, healthy diet, stress management, personal health practices, personal safety, avoiding smoking, vaping, drugs, and alcohol.</source>
+        <target>Diagrama de Venn que muestra cuatro categorías superpuestas de determinantes de la salud. Determinantes sociales (círculo azul): relaciones, familia, amigos, redes sociales y seguridad en la Internet. Determinantes ambientales (círculo amarillo): ruido, luz y luz solar, estructuras y espacios, polución. Determinantes personales (círculo naranja): edad, sexo, genética. Opciones de estilo de vida saludables (que parten de determinantes personales): actividad física, dieta saludable, manejo del estrés, prácticas de salud personal, seguridad personal, evitar fumar, vapear, consumir drogas y alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0040__figure-caption__L93">
+        <source>Figure 1.2 Determinants of health.</source>
+        <target>Figura 1.2 Determinantes de la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0041__h3__L97">
+        <source>Individual Determinants</source>
+        <target>Determinantes individuales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0042__paragraph__L99">
+        <source>Among the factors that affect our health, there are some we simply cannot control. For example, you did not get to decide your **heredity**, the genes you inherited from your parents. Heredity, age, and sex are examples of individual determinants that influence health. As we age, our risk for disease and disability increases. Heredity contributes to a person&apos;s chance of developing certain diseases, ranging from common heart disease and cancers to much rarer forms. Even the sex a person is born with can influence health outcomes. On average, women live four to five years longer than men in the United States. Even though you can&apos;t control these things, you can learn to understand their influences and make choices that are best for you given your personal circumstances.</source>
+        <target>Entre los factores que afectan nuestra salud, hay algunos que directamente no podemos controlar. Por ejemplo, tú no decidiste tu **herencia**, los genes que heredaste de tus padres. La herencia, la edad y el sexo son ejemplos de determinantes individuales que influyen sobre la salud. A medida que envejecemos, nuestro riesgo de contraer una enfermedad o desarrollar una discapacidad aumenta. La herencia contribuye a la posibilidad de que una persona desarrolle determinadas enfermedades, que van desde las más comunes, como la enfermedad cardíaca y el cáncer, hasta otras mucho más raras. Incluso el sexo con el que nacemos juega un papel en nuestra salud. En los Estados Unidos, las mujeres viven en promedio cuatro a cinco años más que los hombres. Si bien no puedes controlar estos factores, puedes aprender a entender sus influencias y hacer las mejores elecciones dadas tus circunstancias personales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0043__h3__L103">
+        <source>Heredity</source>
+        <target>Herencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0044__paragraph__L105">
+        <source>We all inherit different characteristics from our birth parents. Heredity is the passing of characteristics from parent to child. Hair and eye color, skin color, height, and body type, as well as some health conditions or health risks, make up our heredity. Genes, which largely determine heredity, carry the information our bodies use to create all of our individual traits and characteristics. The way in which your genes are organized and sequenced makes you different from every other person. The study of genes, including their influence on our health, is called *genetics*.</source>
+        <target>Todos heredamos características diferentes de nuestros padres biológicos. Herencia es el traspaso de características de padres a hijos. El color del cabello y de los ojos, el color de la piel, la altura, el tipo de cuerpo, además de ciertas afecciones de salud o riesgos sanitarios, forman parte de nuestra herencia. Los genes, que en gran medida determinan la herencia, llevan la información que usa nuestro organismo para crear todos nuestros rasgos y características individuales. La forma en que están organizados y secuenciados tus genes te hace diferente de todas las demás personas. El estudio de los genes, incluida su influencia en nuestra salud, se llama *genética*.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0045__h3__L109">
+        <source>Environmental Determinants</source>
+        <target>Determinantes ambientales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0046__paragraph__L111">
+        <source>Environmental factors are another kind of determinant that affects your health. Loud noises, for example, may damage your hearing. Strong sunlight may be harmful to your eyes or cause skin cancer, and pollution may lead to or worsen asthma. The access you have to healthy food, recreational spaces, and exercise facilities and spaces can also influence your health.</source>
+        <target>Los factores ambientales son otro tipo de determinantes que afectan tu salud. Los ruidos fuertes, por ejemplo, pueden dañar tu oído. La luz solar intensa puede ser perjudicial para tus ojos o causar cáncer de piel y la contaminación ambiental puede provocar o empeorar el asma. El acceso que tienes a alimentos saludables, espacios de recreación e instalaciones y espacios para ejercitarte también pueden influir en tu salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0047__h3__L113">
+        <source>Social Determinants</source>
+        <target>Determinantes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0048__paragraph__L115">
+        <source>The people around you are part of your social environment. Those closest to you influence decisions you make and actions you take. For example, if you hang out with friends who avoid risky behaviors like vaping, smoking, and consuming alcohol, you are less likely to do those things too. If your friends like to be physically active and eat well, you are more likely to participate in those healthy behaviors.</source>
+        <target>Las personas que te rodean forman parte de tu ambiente social. Las personas más cercanas a ti influyen sobre las decisiones que tomas y las acciones que llevas a cabo. Por ejemplo, si pasas el rato con amigos que evitan conductas riesgosas, como vapear, fumar y consumir alcohol, también es menos probable que tú hagas esas cosas. Si a tus amigos les gusta estar físicamente activos y alimentarse bien, es más probable que tú participes de esas conductas saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0049__h3__L117">
+        <source>Healthy Lifestyle Determinants</source>
+        <target>Determinantes de estilo de vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0050__paragraph__L119">
+        <source>Living a healthy lifestyle reduces your risk of dying young or early. In fact, 60 percent of all deaths in the United States could be delayed by living a healthy lifestyle. We also know that healthy lifestyle choices improve the quality of a person&apos;s life. Your **quality of life** is the measure of how healthy, happy, and fulfilling your daily life is, regardless of disease or disability status. Making healthy choices provides many benefits: It increases your energy levels, allows you to have fuller experiences of the world, improves your mood, and brings greater stability in your emotional well-being. You can make several lifestyle choices that will lead to a longer, healthier, and happier life.</source>
+        <target>Llevar un estilo de vida saludable reduce tu riesgo de morir joven o de forma prematura. De hecho, el 60 por ciento de todas las muertes que ocurren en los Estados Unidos podrían demorarse con un estilo de vida saludable. También sabemos que las opciones de estilo de vida saludable mejoran la calidad de vida de las personas. Tu **calidad de vida** es la medida de lo saludable, feliz y gratificante que es tu vida diaria, independientemente de si padeces una enfermedad o discapacidad. Hacer elecciones saludables brinda muchos beneficios: aumenta tus niveles de energía, te permite vivir experiencias más plenas del mundo, mejora tu estado de ánimo y aporta mayor estabilidad a tu bienestar emocional. Puedes hacer varias elecciones de estilo de vida que contribuirán a una vida más larga, saludable y feliz.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0051__paragraph__L121">
+        <source>Healthy lifestyle choices include</source>
+        <target>Las opciones de estilo de vida saludable incluyen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0052__list-item__L123">
+        <source>getting regular physical activity on all or most days of the week,</source>
+        <target>realizar actividad física regular todos o casi todos los días de la semana,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0053__list-item__L124">
+        <source>eating a well-balanced diet of many fruits and vegetables and little or no sugar and salt,</source>
+        <target>seguir una dieta bien equilibrada con muchas frutas y verduras y poco o nada de azúcar y sal,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0054__list-item__L125">
+        <source>managing stress and anxiety,</source>
+        <target>controlar el estrés y la ansiedad,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0055__list-item__L126">
+        <source>getting regular and adequate sleep,</source>
+        <target>dormir de manera regular y adecuada,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0056__list-item__L127">
+        <source>practicing good hygiene and personal health,</source>
+        <target>practicar buenos hábitos de higiene y salud personal,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0057__list-item__L128">
+        <source>avoiding dangerous situations and maintaining boundaries (including online), and</source>
+        <target>evitar situaciones peligrosas y mantener tus límites (incluso en tu vida virtual), y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0058__list-item__L129">
+        <source>avoiding tobacco, vape products, alcohol, and drugs.</source>
+        <target>evitar el tabaco, los productos para vapear, el alcohol y las drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0059__paragraph__L131">
+        <source>When you practice healthy lifestyle choices, you will find a wide range of benefits:</source>
+        <target>Cuando practicas opciones de estilo de vida saludable, descubres una amplia gama de beneficios:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0060__list-item__L133">
+        <source>*Increased energy.* Getting regular physical activity and adequate sleep and eating a nutritious diet will help you feel more energetic.</source>
+        <target>*Aumento de energía.* Realizar actividad física con regularidad, dormir bien y seguir una dieta nutritiva te ayudará a sentirte con más energía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0061__list-item__L134">
+        <source>*Improved emotional stability.* Managing stress, adhering to a sound sleep regimen, and avoiding harmful substances (alcohol, tobacco, drugs) will make you feel happier more often and give you a better outlook on life.</source>
+        <target>*Mejor estabilidad emocional.* Controlar el estrés, atenerte a un buen régimen de sueño y evitar sustancias nocivas (alcohol, tabaco y drogas), te hará sentir más feliz con más frecuencia y te dará una mejor perspectiva de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0062__list-item__L135">
+        <source>*Enhanced learning.* Being well rested, eating a balanced diet, and getting plenty of regular physical activity will position you for having the best learning experiences.</source>
+        <target>*Mejor aprendizaje.* Estar bien descansado, llevar una dieta equilibrada y hacer mucha actividad física con regularidad te posicionará para tener las mejores experiencias de aprendizaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0063__list-item__L136">
+        <source>*Heightened confidence.* Taking care of yourself will help you feel your best and significantly boost your self-confidence in a range of settings and situations.</source>
+        <target>*Mayor confianza.* Cuidar de ti mismo te ayudará a sentirte óptimo y reforzará considerablemente tu autoconfianza en una variedad de ámbitos y situaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0064__list-item__L137">
+        <source>*Elevated goals and aspirations.* Modeling how to manage emotions and stress, plan and commit to healthy behaviors, and maintain boundaries (both on- and offline) at an early age will promote self-management skills for the future and contribute to long-term success.</source>
+        <target>*Metas y aspiraciones elevadas.* Enseñar a controlar las emociones y el estrés, a planificar y comprometerse con comportamientos saludables y a mantener los límites en una edad temprana (tanto en la vida virtual como en la vida real), fomentará habilidades de automanejo para el futuro y contribuirá con el éxito a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0065__h2__L139">
+        <source>Understanding Behavior Change</source>
+        <target>Entender el cambio de conducta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0066__paragraph__L141">
+        <source>Our health and wellness are directly related to our choices and behaviors. Fortunately, we know that health behaviors can be changed. We also know that changes often occur in stages rather than all at once. There are five stages of health behavior change, ranging from precontemplation to maintenance (see figure 1.3). The goal is to move from lower stages to higher stages and, ultimately, reach stage five.</source>
+        <target>Nuestra salud y bienestar están directamente relacionados con nuestras elecciones y conductas. Afortunadamente sabemos que las conductas de salud se pueden cambiar. También sabemos que los cambios suelen producirse en etapas y no de una vez. Hay cinco etapas en los cambios de conducta de salud, que van desde la precontemplación hasta el mantenimiento (figura 1.3). La meta es pasar de las etapas inferiores a las superiores y, por último, alcanzar la etapa cinco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0067__image-alt__L145">
+        <source>Illustrated diagram showing five stages of health behavior change depicted as a progression from left to right. Stage 1 Precontemplation — You have no intention to change the behavior. Stage 2 Contemplation — You acknowledge an intention to change the behavior. Stage 3 Preparation — You actively plan to change the behavior. Stage 4 Action — You change the behavior. Stage 5 Maintenance — You sustain the behavior change for at least six months.</source>
+        <target>Diagrama ilustrado que muestra cinco etapas del cambio de conductas en materia de salud, representadas como una progresión de izquierda a derecha. Etapa 1 Precontemplación: no tienes intención de cambiar la conducta. Etapa 2 Contemplación: reconoces una intención de cambiar la conducta. Etapa 3 Preparación: planeas activamente cambiar la conducta. Etapa 4 Acción: cambias la conducta. Etapa 5 Mantenimiento: mantienes el cambio de conducta durante al menos seis meses.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0068__figure-caption__L147">
+        <source>Figure 1.3 Stages of health behavior.</source>
+        <target>Figura 1.3 Etapas de conducta de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0069__paragraph__L151">
+        <source>In stage 1, a person refuses to recognize that change is necessary. For example, a person who smokes or uses nicotine may deny the need to stop. The person might say, &quot;I have no intention to stop.&quot; A person at stage 2 has thought about making a change but has not taken steps to implement it. This person might say, &quot;I&apos;m thinking about stopping.&quot; At stage 3, a person has not only thought about changing but also taken steps toward making the change. In the example shown in the figure, the person might download an app that explains steps to quitting and provides supports for their efforts.</source>
+        <target>En la etapa 1, una persona se niega a reconocer que el cambio es necesario. Por ejemplo, una persona que fuma o consume nicotina puede negar la necesidad de dejarlo. La persona podrá decir, “No tengo intenciones de dejar”. Una persona en la etapa 2 ha considerado hacer un cambio pero no ha dado pasos para implementarlo. Esta persona podrá decir, “Estoy pensando en dejar”. En la etapa 3, una persona no solo ha considerado cambiar sino que ha dado pasos en función de hacer el cambio. En el ejemplo que se ve en la figura, la persona podría descargar una aplicación que le explique los pasos para dejar de fumar y ofrezca apoyo por el esfuerzo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0070__paragraph__L153">
+        <source>By the time a person reaches stage 4, they have already made some changes but still need to make more. The person in figure 1.3 might have cut down the number of cigarettes or cartridges per day or even stopped smoking or vaping for a few days. At stage 5, a person has made a definitive change and is sticking with it. For example, they might have stopped smoking or vaping for six months or more. This stage is often referred to as maintenance because the person is adopting the healthy behavior on a regular basis.</source>
+        <target>Para cuando una persona alcanza la etapa 4, ya ha hecho algunos cambios pero todavía necesita hacer más. La persona de la figura 1.3 podría haber reducido la cantidad de cigarrillos o cartuchos diarios o incluso haber dejado de fumar o vapear durante algunos días. En la etapa 5, una persona ha hecho un cambio definitivo y lo mantiene. Por ejemplo, puede haber dejado de fumar o vapear hace seis meses o más. Esta etapa suele denominarse de mantenimiento, ya que la persona está adoptando la conducta saludable de forma regular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0071__paragraph__L155">
+        <source>It would be nice if people who want to change health behaviors could always move quickly from stage 1 to stage 5. But this is not always the case. For example, smokers who quit (reach maintenance) often do not find success right away. For some, it takes several tries over a period of many months. Others move through the stages more quickly. Regardless of how long it takes, people often move from a low stage to a higher stage and then fall back to a lower stage. Then they try again, each time moving to a higher stage. Of course, there are exceptions, but gradual change is most common. The stages have been used to help people improve all sorts of health behaviors, including eating patterns, physical activity, adoption of personal health habits, and avoidance of destructive habits other than smoking. Understanding how behavior change works can help you better appreciate the struggles and challenges you may face when trying to change your own behaviors.</source>
+        <target>Sería bueno si las personas que quieren cambiar a conductas saludables pudieran siempre avanzar rápidamente de la etapa 1 a la etapa 5. Pero este no siempre es el caso. Por ejemplo, los fumadores que dejan de fumar (alcanzan el mantenimiento), suelen no alcanzar el éxito de inmediato. Algunos deben hacer varios intentos a lo largo de varios meses. Otros avanzan por las etapas más rápidamente. Independientemente del tiempo que lleve, las personas a menudo pasan de una etapa baja a una etapa más alta y luego recaen a la etapa baja. Luego vuelven a intentarlo, avanzando cada vez a una etapa superior. Obviamente hay excepciones, pero el cambio gradual es el más frecuente. Las etapas han sido usadas para ayudar a las personas a mejorar todo tipo de conductas de salud, incluidos los patrones alimentarios, la actividad física, la adopción de hábitos personales saludables y la evasión de hábitos destructivos además de fumar. Comprender cómo funciona el cambio de conducta puede ayudarte a apreciar mejor las luchas y desafíos que podrás enfrentar cuando intentas hacer un cambio en tus propias conductas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0072__image-alt__L159">
+        <source>Photograph of a young woman sitting outdoors against a stone wall, looking thoughtfully to the side.</source>
+        <target>Fotografía de una joven sentada al aire libre, apoyada contra un muro de piedra, mirando pensativamente hacia un lado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0073__h3__L165">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0074__paragraph__L167">
+        <source>What are some of the influences on your wellness, and how important are they to you? Spend time thinking about influences related to family, peers, media, technology, community, values, and culture. Remember that wellness is not only being free from disease but also actively making healthy choices in all areas of your life.</source>
+        <target>¿Cuáles son algunas de las influencias sobre tu bienestar y qué importancia tienen para ti? Dedica tiempo a pensar sobre las influencias relacionadas con la familia, los compañeros, los medios, la tecnología, la comunidad, los valores y la cultura. Recuerda que el bienestar no es solo no padecer enfermedades sino también hacer elecciones saludables de manera activa en todas las áreas de tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0075__paragraph__L169">
+        <source>Once you&apos;ve identified as many influences as you can, write at least three of them, in order of greatest to least influence, for each category of wellness in the following list. For example, if reading books stimulates your intellectual curiosity, you would write &quot;books&quot; under &quot;Intellectual.&quot; After completing the list, reflect on the category of influence that has the most significant impact on you. Explain your reasoning for choosing that particular category.</source>
+        <target>Una vez que hayas identificado tantas influencias como puedas escribe al menos tres de ellas, en orden de mayor a menor, para cada categoría de bienestar de la lista siguiente. Por ejemplo, si leer libros estimula tu curiosidad intelectual, escribirías “libros” bajo “Intelectual”. Después de completar la lista, reflexiona sobre la categoría de influencia que tiene el impacto más significativo para ti. Explica tu razonamiento para elegir esa categoría en particular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0076__paragraph__L171">
+        <source>Wellness:</source>
+        <target>Bienestar:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0077__list-item__L172">
+        <source>Physical</source>
+        <target>Físico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0078__list-item__L173">
+        <source>Emotional</source>
+        <target>Emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0079__list-item__L174">
+        <source>Social</source>
+        <target>Social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0080__list-item__L175">
+        <source>Spiritual</source>
+        <target>Espiritual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0081__list-item__L176">
+        <source>Intellectual</source>
+        <target>Intelectual</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0082__h3__L182">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0083__paragraph__L184">
+        <source>This lesson focused on analyzing influences. Here are some additional ways in which you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en analizar influencias. Aquí hay algunas maneras adicionales en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0084__paragraph__L188">
+        <source>Select one healthy lifestyle choice identified in this lesson that you engage in regularly. Create a log that allows you to keep track of the practice or behavior (how often you engaged in the practice, for how long, or in what way). Include the ways in which you were supported in doing the behavior or the barriers you encountered during the week that made it harder to be successful. Reflect on your log, and identify any additional supports you need to further your success or any barriers you should address that affected your success during the week.</source>
+        <target>Selecciona una opción de estilo de vida saludable identificada en esta lección que practiques con regularidad. Crea un registro que te permita mantener un seguimiento de la práctica o conducta (con qué frecuencia adoptaste la práctica, durante cuánto tiempo o de qué manera). Incluye las maneras en que te apoyaron al realizar la conducta o las barreras que encontraste durante la semana que hicieron que fuera más difícil lograrlo. Reflexiona sobre tu registro e identifica apoyos adicionales que necesites para mantener tu éxito o barreras que deberías abordar que afectaron tu éxito durante la semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0085__paragraph__L192">
+        <source>Use the stages of change to tell a realistic story about someone who is trying to change a negative health behavior. Make sure the person in your story experiences all the stages of change. Think about and include potential supports and barriers they could encounter in making the decision to change. Include a realistic outcome for the person.</source>
+        <target>Usa las etapas del cambio para contar una historia realista sobre alguien que intenta cambiar una conducta de salud negativa. Asegúrate de que la persona de tu historia transite por todas las etapas del cambio. Piensa e incluye potenciales apoyos y barreras que podría encontrar al tomar la decisión de cambiar. Incluye un resultado realista para la persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0086__h2__L198">
+        <source>Lesson Review: Exploring Health and Wellness</source>
+        <target>Revisión de la lección: Explorar la salud y el bienestar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0087__h3__L200">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0088__list-item__L202">
+        <source>Health is the state of being free of illness or disease; emotions, social connections, and sense of purpose in life are also part of health.</source>
+        <target>Salud es el estado de no padecer enfermedades o dolencias; las emociones, las conexiones sociales y el sentido de propósito en la vida también son parte de la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0089__list-item__L203">
+        <source>Wellness is the positive component of health.</source>
+        <target>El bienestar es el componente positivo de la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0090__list-item__L204">
+        <source>*Illness* is a general word we use to describe feeling unwell or not being fully healthy.</source>
+        <target>*Malestar* es un término general que usamos para describir que nos sentimos mal o no estamos plenamente sanos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0091__list-item__L205">
+        <source>Individual influences on health include heredity, age, and sex.</source>
+        <target>Las influencias individuales sobre la salud incluyen la herencia, la edad y el sexo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0092__list-item__L206">
+        <source>People are more at risk for illness as they age.</source>
+        <target>Las personas tienen más riesgo de contraer enfermedades a medida que envejecen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0093__list-item__L207">
+        <source>*Heredity* refers to the characteristics you inherit from your birth parents. Our heredity is largely determined by our genes. Genetics is the study of genes.</source>
+        <target>*Herencia* se refiere a las características que heredas de tus padres biológicos. Nuestra herencia está determinada en gran medida por nuestros genes. La genética es el estudio de los genes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0094__list-item__L208">
+        <source>People move through different stages when trying to change health behaviors.</source>
+        <target>Las personas atraviesan diferentes etapas cuando intentan cambiar conductas de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0095__list-item__L209">
+        <source>Environmental influences include air and noise pollution and overexposure to sunlight.</source>
+        <target>Las influencias ambientales incluyen la contaminación atmosférica y sonora y la sobreexposición a la luz solar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0096__list-item__L210">
+        <source>Your social environment also affects your health. Here, your friends and family are particularly influential.</source>
+        <target>Tu ambiente social también afecta tu salud. Aquí, los amigos y la familia son particularmente influyentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0097__list-item__L211">
+        <source>Having a healthy lifestyle helps you to feel your best, have more energy, feel happier, learn better, and achieve your goals and aspirations.</source>
+        <target>Llevar un estilo de vida saludable te ayuda a sentirte óptimo, a tener más energía, a sentirte más feliz, a aprender mejor y a alcanzar tus metas y aspiraciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0098__list-item__L212">
+        <source>Your quality of life is a measure of how healthy, happy, and fulfilling your daily life is.</source>
+        <target>Tu calidad de vida es la medida de lo saludable, feliz y gratificante que es tu vida diaria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0099__h3__L214">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0100__list-item__L216">
+        <source>When someone is free of disease, we say that they are \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando alguien no padece ninguna enfermedad, decimos que es \_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0101__list-item__L217">
+        <source>The five components of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ are physical, emotional, social, spiritual, and intellectual.</source>
+        <target>Los cinco componentes del/de la \_\_\_\_\_\_\_\_\_\_\_\_\__ incluyen el aspecto físico, emocional, social, espiritual e intelectual.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0102__list-item__L218">
+        <source>When someone is not feeling well, we usually say that person has a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando alguien no se siente bien, generalmente decimos que esa persona tiene un/una \_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0103__list-item__L219">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the process a medical professional uses to determine the nature of a disease.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es el proceso que usa un profesional médico para determinar la naturaleza de una enfermedad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0104__list-item__L220">
+        <source>The third stage in the stages of change model is \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La tercera etapa del modelo de etapas del cambio es \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0105__list-item__L221">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the passing of characteristics from parent to child.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\__ es el traspaso de características de padres a hijos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0106__list-item__L222">
+        <source>When you have a healthy, happy, and fulfilling life, we say that you have a good \_\_\_\_\_\_\_\_\_\_\_\_\_\_ of life.</source>
+        <target>Cuando tienes una vida saludable, feliz y gratificante decimos que tienes un/una buen/buena \_\_\_\_\_\_\_\_\__ de vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0107__list-item__L223">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ causes the body to not function correctly.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ impide el buen funcionamiento del cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0108__h3__L225">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0109__paragraph__L227">
+        <source>How do you think the influences on your health will change as you age? Think about life in decades (10-year periods such as ages 20-29). For each decade, describe what you think the biggest influences on a person&apos;s health would be at that age. Explain your response.</source>
+        <target>¿De qué manera piensas que cambiarán las influencias sobre tu salud a medida que envejezcas? Piensa en la vida en términos de décadas (períodos de 10 años, como las edades entre 20 y 29). Por cada década, describe lo que consideras serían las mayores influencias en la salud de una persona de esa edad. Explica tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0110__h3__L229">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-1-1__0111__paragraph__L231">
+        <source>Give the wellness questionnaire from the start of this chapter to someone in your family or household. Explain what each component of wellness means and ask them about what influences their wellness. How do their influences compare to yours?</source>
+        <target>Comparte el cuestionario de bienestar del principio de este capítulo con un miembro de tu familia o de tu hogar. Explícale lo que significa cada componente del bienestar y pregúntale qué influye en su bienestar. ¿Cómo se comparan sus influencias con las tuyas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-1-1.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

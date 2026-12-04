@@ -1,0 +1,56 @@
+{
+  "lesson": "10.5",
+  "title": "Relaciones y violencia",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "violencia"
+      ]
+    },
+    {
+      "answers": [
+        "negligencia"
+      ]
+    },
+    {
+      "answers": [
+        "de ancianos"
+      ]
+    },
+    {
+      "answers": [
+        "doméstica"
+      ],
+      "accepts": [
+        "domestica"
+      ]
+    },
+    {
+      "answers": [
+        "agresión sexual"
+      ],
+      "accepts": [
+        "agresion sexual"
+      ]
+    },
+    {
+      "answers": [
+        "Trata de personas"
+      ],
+      "accepts": [
+        "tráfico sexual",
+        "trafico sexual"
+      ]
+    },
+    {
+      "answers": [
+        "límites personales"
+      ],
+      "accepts": [
+        "límites",
+        "limites personales",
+        "limites"
+      ]
+    }
+  ]
+}

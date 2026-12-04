@@ -1,0 +1,1177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-5-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-5-4__0001__h1__L7">
+        <source>LESSON 5.4: Your Body Image</source>
+        <target>LECCIÓN 5.4: Tu imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0004__list-item__L15">
+        <source>body image</source>
+        <target>imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0005__list-item__L16">
+        <source>body shaming</source>
+        <target>humillación corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0006__list-item__L17">
+        <source>disordered eating</source>
+        <target>trastornos alimentarios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0007__list-item__L18">
+        <source>eating disorders</source>
+        <target>alimentación desordenada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0008__list-item__L19">
+        <source>negative body image</source>
+        <target>imagen corporal negativa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0009__list-item__L20">
+        <source>positive body image</source>
+        <target>imagen corporal positiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0010__list-item__L21">
+        <source>social comparison</source>
+        <target>comparación social</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0011__list-item__L22">
+        <source>weight prejudice</source>
+        <target>prejuicio de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0012__h3__L24">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0013__paragraph__L26">
+        <source>How you feel about your body can influence the choices you make throughout the day. It is important to understand what influences your body image, how a negative body image can affect your health, and how to improve your body image.</source>
+        <target>Cómo te sientes con tu cuerpo puede influir en las decisiones que tomes durante el día. Es importante comprender qué influye en tu imagen corporal, cómo una imagen corporal negativa puede afectar tu salud, y cómo mejorar tu imagen corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0014__h3__L28">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0015__list-item__L30">
+        <source>Explain what body image is.</source>
+        <target>Explicar qué es la imagen corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0016__list-item__L31">
+        <source>Explain why having a positive body image is important.</source>
+        <target>Explicar por qué es importante tener una imagen corporal positiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0017__list-item__L32">
+        <source>Compare and contrast common eating disorders.</source>
+        <target>Compara y contrasta trastornos alimentarios comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0018__list-item__L33">
+        <source>Describe how media, including social media, influence body image.</source>
+        <target>Describe cómo los medios, incluidas las redes sociales, influyen en la imagen corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0019__list-item__L34">
+        <source>Identify five ways to improve your body image.</source>
+        <target>Identificar cinco formas de mejorar tu imagen corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0020__h3__L36">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0021__paragraph__L38">
+        <source>Case Study: Maria&apos;s Struggle (Relationship Skills)</source>
+        <target>Estudio de caso: La lucha de María (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0022__h3__L40">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0023__paragraph__L42">
+        <source>How often do you compare yourself to images you see in the media? How do you feel when you compare yourself to others?</source>
+        <target>¿Con qué frecuencia te comparas con las imágenes que ves en los medios? ¿Cómo te sientes cuando te comparas con los demás?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0024__h3__L44">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0025__paragraph__L46">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0026__h2__L50">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0027__paragraph__L54">
+        <source>**Kelly** just started her first year of high school. She has always been tall and thin. Her younger sister Dierdre is strong and more athletic, and Kelly wishes she looked more like her. Kelly tries to avoid showing more than her face on her social posts. Sometimes she&apos;ll post a full image if she&apos;s wearing baggy pants or a heavy sweater that makes her feel bigger and stronger. At school Kelly tries to eat as much as she can, but a lot of her friends are actually trying to lose weight so she ends up feeling uncomfortable eating in front of them. She often eats bite-size candies and chocolate during the day, just to get more calories. Sometimes she&apos;ll also sneak one of her mom&apos;s protein drinks from home to have at school. Kelly feels awkward being tall and is jealous of her sister and friends because they are more proportioned than she is. How does the way Kelly feels about her body influence her nutritional choices?</source>
+        <target>Kelly acaba de empezar su primer año de escuela preparatoria. Siempre ha sido alta y delgada. Su hermana menor, Dierdre, es fuerte y más atlética, y a Kelly le gustaría parecerse más a ella. Kelly trata de evitar mostrar más que su cara en sus publicaciones en redes sociales. A veces publica una imagen completa si está usando pantalones sueltos o un suéter grueso que la hace sentir más grande y más fuerte. En la escuela, Kelly trata de comer todo lo que puede, pero muchas de sus amigas están tratando de bajar de peso, así que termina sintiéndose incómoda de comer delante de ellas. A menudo come bocaditos de golosinas y chocolates durante el día, solo para incorporar más calorías. A veces también se lleva a escondidas una de las bebidas proteicas de su madre para tomar en la escuela. Kelly se siente incómoda por ser alta y está celosa de su hermana y sus amigas porque son más proporcionadas que ella. ¿Cómo influye la forma en que Kelly se siente en relación con su cuerpo en sus elecciones nutricionales?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0028__h2__L58">
+        <source>What Is Body Image?</source>
+        <target>¿Qué es la imagen corporal?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0029__paragraph__L60">
+        <source>It is very common for people to struggle with body image. Your **body image** includes your thoughts, feelings, and behaviors related to your body size, shape, and appearance. Body image is not what you project to others or how you actually look; it is how you feel about yourself and the way you look. Models and other people who are considered physically beautiful can suffer from **negative body image**. When someone has a distorted view of their appearance, or they think and feel negatively about how they look, they have a negative body image. In contrast, a person with a **positive body image** has a realistic sense of how they look and is less likely to believe their character, value, or worth is tied to their appearance.</source>
+        <target>Es muy común que las personas tengan dificultades con su imagen corporal. Tu **imagen corporal** incluye tus pensamientos, sentimientos y comportamientos relacionados con el tamaño, la forma y la apariencia de tu cuerpo. La imagen corporal no es lo que proyectas a los demás o cómo te ves realmente; es cómo te sientes contigo mismo y con tu apariencia. Los modelos y otras personas consideradas físicamente hermosas pueden sufrir de **imagen corporal negativa**. Cuando alguien tiene una imagen distorsionada de su apariencia o piensa y siente de manera negativa sobre cómo se ve, tiene una imagen corporal negativa. Por el contrario, una persona con una **imagen corporal positiva** tiene un sentido realista de cómo se ve y es menos probable que piense que su carácter o su valor está ligado a su apariencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0030__h3__L64">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0031__paragraph__L66">
+        <source>Put Be Kind notes on the mirrors in your bathroom and your bedroom to remind yourself to say positive things about how you look whenever you look in the mirror.</source>
+        <target>Coloca notas amables en los espejos de tu baño y tu dormitorio para recordar que debes decir cosas positivas sobre cómo te ves cada vez que te miras en el espejo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0032__h3__L72">
+        <source>Benefits of a Positive Body Image</source>
+        <target>Beneficios de una imagen corporal positiva</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0033__list-item__L74">
+        <source>Good emotional health</source>
+        <target>Buena salud emocional</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0034__list-item__L75">
+        <source>Improved self-confidence</source>
+        <target>Mayor autoconfianza</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0035__list-item__L76">
+        <source>Improved self-esteem</source>
+        <target>Autoestima mejorada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0036__list-item__L77">
+        <source>Healthier relationships</source>
+        <target>Relaciones más saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0037__list-item__L78">
+        <source>Healthier habits (exercise, healthy eating)</source>
+        <target>Hábitos más saludables (ejercicio, alimentación saludable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0038__h2__L82">
+        <source>Negative Body Image and Health</source>
+        <target>La imagen corporal negativa y la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0039__paragraph__L84">
+        <source>People may think that a negative body image doesn&apos;t really cause any other issues. The truth is that negative body image is associated with a lot of other unhealthy behaviors. When a person does not like their appearance, they are more likely to have low self-esteem and to engage in unhealthy dieting practices, take supplements, smoke or vape, drink alcohol, and develop eating disorders (see figure 5.9). People make the mistake of thinking that these behaviors will help them feel better about themselves, but they don&apos;t. A negative body image is also related to higher rates of depression and suicide in teenagers.</source>
+        <target>Las personas pueden pensar que una imagen corporal negativa en realidad no causa ningún otro problema. La verdad es que la imagen corporal negativa se asocia con muchos otros comportamientos poco saludables. Cuando a una persona no le gusta su apariencia, es más probable que tenga baja autoestima y tenga hábitos de dieta poco saludables, tome suplementos, fume o vapee, beba alcohol y desarrolle trastornos alimentarios (figura 5.9). Las personas cometen el error de pensar que estos comportamientos les ayudarán a sentirse mejor consigo mismas, pero no es así. Una imagen corporal negativa también está relacionada con tasas más altas de depresión y suicidio en los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0040__image-alt__L88">
+        <source>Illustrated infographic showing statistics about negative body image across different populations, presented as callout labels around figures of people at various life stages. By age 13, 53% of American girls are unhappy with their bodies. This number grows to 78% by the time girls reach 17. Adolescents who use image-focused social media platforms like Instagram and Snapchat report more body dissatisfaction. 91% of teenage boys had increased their exercise with the goal of building muscle. 68% of boys studied changed their eating habits to gain muscle. 42% of 1st- through 3rd-grade girls want to be thinner. 50% of teenage girls and 33% of teenage boys reported feeling pressure to change their appearance based on what they see on social media.</source>
+        <target>Infografía ilustrada que muestra estadísticas sobre la imagen corporal negativa en diferentes poblaciones, presentadas como etiquetas destacadas alrededor de figuras de personas en diversas etapas de la vida. A los 13 años, el 53% de las niñas estadounidenses están disconformes con su cuerpo. Este número sube al 78% cuando las niñas tienen 17 años. Los adolescentes que usan plataformas de redes sociales con un foco en la imagen, como Instagram y Snapchat, reportan más insatisfacción con su cuerpo. El 91% de los adolescentes varones había aumentado su ejercicio con el objetivo de desarrollar músculo. El 68% de los varones estudiados cambió sus hábitos alimenticios para ganar músculo. El 42% de las niñas de 1ro. a 3er. grado quieren ser más delgadas. El 50% de las adolescentes y el 33% de los adolescentes varones informaron sentir presión para cambiar su aspecto por lo que ven en las redes sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0041__figure-caption__L90">
+        <source>Figure 5.9 People from all ages and walks of life can struggle with negative body image.</source>
+        <target>Figura 5.9 Las personas de todas las edades y estratos sociales pueden padecer una imagen corporal negativa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0042__h2__L94">
+        <source>Weight Prejudice</source>
+        <target>Prejuicio de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0043__paragraph__L96">
+        <source>One reason why people become focused on weight and body image is fear of how others will treat them if they are viewed as overweight or obese. **Weight prejudice** is the presence of negative beliefs, attitudes, and behaviors toward people who appear to be overweight or obese. Believing that all fat people are lazy or stupid is an example of weight prejudice.</source>
+        <target>Una de las razones por las que las personas se centran en el peso y la imagen corporal es el miedo a cómo los tratarán los demás si los ven obesos o con sobrepeso. El **prejuicio de peso** es la presencia de creencias, actitudes y conductas negativas hacia personas que parecen tener sobrepeso u obesidad. Creer que todas las personas gordas son perezosas o estúpidas es un ejemplo de prejuicio de peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0044__paragraph__L98">
+        <source>Negative physical, social, and psychological consequences have been associated with weight prejudice just as with other forms of prejudice. Even though we see more diverse images in the media than we used to, weight prejudice against people has become more common in the United States over the past 10 years. Studies show that overweight and obese people are often stereotyped as lazy, unsuccessful, unintelligent, or lacking in self-discipline. These labels can result in prejudice and discrimination against obese people in the workplace, health care facilities, educational institutions, the mass media, and within close family and personal relationships. It is important to reflect on any bias you may have toward people who are overweight or obese and to remember that we are all different sizes and shapes. Everyone should be seen for their character and not judged on their appearance — including on their weight.</source>
+        <target>Se han asociado consecuencias físicas, sociales y psicológicas negativas con el prejuicio de peso al igual que con otras formas de prejuicio. Aunque vemos imágenes más diversas en los medios de lo que solíamos ver, el prejuicio contra personas por el peso se ha vuelto más común en los Estados Unidos durante los últimos 10 años. Los estudios demuestran que a las personas con sobrepeso y obesas se las suele caracterizar como perezosas, no exitosas, poco inteligentes o carentes de autodisciplina. Estas etiquetas pueden resultar en prejuicio y discriminación contra personas obesas en el lugar de trabajo, en centros de atención médica, instituciones educativas y medios masivos, y dentro de la familia cercana y las relaciones personales. Es importante reflexionar sobre cualquier prejuicio que tengas contra personas que tienen sobrepeso o son obesas, y recordar que todos somos de diferentes formas y tallas. Todos deben ser vistos por su carácter y no juzgados por su apariencia, incluido su peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0045__h2__L100">
+        <source>Media Influences on Body Image</source>
+        <target>Influencias de los medios en la imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0046__paragraph__L102">
+        <source>We all see media images every day that portray ideal figures. Models and celebrities are paid to sell all sorts of products. Their beauty is equated with wealth, success, and power in most forms of entertainment including video games and social media. These ideal images are not realistic. The ideal woman in most media images is relatively thin, tall, and large-chested. She often has very narrow hips, large eyes and lips, and long hair. The ideal man is typically shown as extremely fit with cut abdominal muscles, broad shoulders, a tan, and a full head of hair.</source>
+        <target>Todos vemos imágenes de los medios todos los días que retratan figuras ideales. Se les paga a modelos y celebridades para vender todo tipo de productos. Su belleza se equipara con riqueza, éxito y poder en la mayoría de las formas de entretenimiento, incluidos los videojuegos y las redes sociales. Estas imágenes ideales no son realistas. La mujer ideal en la mayoría de las imágenes de los medios es relativamente delgada, alta y con pechos exuberantes. A menudo tiene caderas muy estrechas, ojos y labios grandes y cabello largo. El hombre ideal suele mostrarse extremadamente en forma con músculos abdominales bien marcados, hombros anchos, bronceado y una cabellera tupida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0047__paragraph__L104">
+        <source>It is common for people to compare themselves to these media images and to feel bad when they do. We call this behavior **social comparison**. The truth is that 95 percent of people lack the genetic traits to look like these models and celebrities. When we compare ourselves to these images, we become vulnerable to the messages the media are selling us. Beauty products, weight-loss products, fitness services, and all sorts of other products promote an ideal image as a way to manipulate us into wanting to buy what companies are selling.</source>
+        <target>Es común que las personas se comparen con estas imágenes de los medios y se sientan mal cuando lo hacen. A este comportamiento lo llamamos **comparación social**. La verdad es que el 95 por ciento de las personas carecen de los rasgos genéticos para parecerse a estas modelos y celebridades. Cuando nos comparamos con estas imágenes, nos volvemos vulnerables a los mensajes que los medios nos están vendiendo. Los productos de belleza, los productos para bajar de peso, los servicios de aptitud física y todo tipo de otros productos promocionan una imagen ideal como una forma de manipularnos para que queramos comprar lo que venden las empresas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0048__image-alt__L108">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0049__figure-caption__L110">
+        <source>Healthy bodies come in a variety of sizes.</source>
+        <target>Los cuerpos saludables tienen una variedad de tamaños.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0050__h3__L114">
+        <source>Altering Images</source>
+        <target>Modificación de imágenes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0051__paragraph__L116">
+        <source>The images we see in the media and on social media are not only unrealistic but also typically altered digitally to remove imperfections. The shape of a person&apos;s face or features or their body size and shape can be changed. Imperfections on the skin can be erased; hair can be made to look fuller and shinier. In fact, 100 percent of fashion images are digitally altered in some way (see figure 5.10), and 70 percent of women aged 18 to 35 admit to altering their own images on social media before posting them. This means that even the people in the photos usually don&apos;t look like their image.</source>
+        <target>Las imágenes que vemos en los medios y en las redes sociales no solo son poco realistas, sino que también suelen estar modificadas digitalmente para eliminar las imperfecciones. La forma de la cara o los rasgos de una persona o el tamaño y la forma de su cuerpo se pueden cambiar. Las imperfecciones de la piel se pueden borrar; el cabello se puede hacer lucir más abundante y brillante. De hecho, el 100 por ciento de las imágenes de moda se alteran digitalmente de alguna manera (figura 5.10) y el 70 por ciento de las mujeres de entre 18 y 35 años admiten haber alterado sus propias imágenes en las redes sociales antes de publicarlas. Esto significa que incluso las personas en las fotos generalmente no se parecen a su imagen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0052__image-alt__L120">
+        <source>Split-face photograph of the same woman showing the unedited version on one side and the digitally retouched version on the other side, illustrating how fashion images are digitally altered.</source>
+        <target>Fotografía de la misma mujer con el rostro dividido, mostrando la versión sin editar en un lado y la versión retocada digitalmente en el otro, lo que ilustra cómo se alteran digitalmente las imágenes de moda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0053__figure-caption__L122">
+        <source>Figure 5.10 One hundred percent of fashion images are digitally altered in some way.</source>
+        <target>Figura 5.10 El cien por ciento de las imágenes de moda están alteradas digitalmente de alguna manera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0054__h3__L126">
+        <source>Social Media</source>
+        <target>Redes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0055__paragraph__L128">
+        <source>Altered images aren&apos;t the only way media can influence body image. When you post a picture on social media and others comment on how you look, it can affect your body image. Teenagers are particularly vulnerable to connecting likability on social media with body image. When a posted photo gets a lot of likes and positive comments, body image can temporarily go up. Teens admit to only posting photos that represent their best selves or those that are &quot;thinspirational&quot; (inspiring or celebrating thinness) so that they can get more likes. These types of behaviors further perpetuate expectations around beauty and size and are also a subtle form of weight prejudice.</source>
+        <target>Las imágenes alteradas no son la única forma en que los medios pueden influir en la imagen corporal. Cuando publicas una imagen en las redes sociales y otros comentan cómo te ves, puede afectar tu imagen corporal. Los adolescentes son particularmente vulnerables a conectar los &quot;me gusta&quot; en las redes sociales con la imagen corporal. Cuando una foto publicada recibe muchos me gusta y comentarios positivos, la imagen corporal puede subir temporalmente. Los adolescentes admiten que solo publican fotos que representan lo mejor de sí mismos o aquellas que inspiran o celebran la delgadez para que puedan obtener más &quot;me gusta&quot;. Estos tipos de conductas perpetúan aún más las expectativas en torno a la belleza y la talla y también son una forma sutil de prejuicio de peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0056__paragraph__L132">
+        <source>**Body shaming** is a type of bullying behavior when making cruel comments about someone&apos;s body, and it is unfortunately common on social media. Body shaming someone is very hurtful and can have damaging effects on a person&apos;s self-esteem and well-being. If someone is body shaming you on a regular basis, consider avoiding that person on social media. You should also think about whether you make comments to others that could be considered body shaming. If you do, make a commitment to stop and to celebrate other people instead.</source>
+        <target>La **humillación corporal** es un tipo de hostigamiento cuando se hacen comentarios crueles sobre el cuerpo de una persona, y lamentablemente es común en las redes sociales. Humillar corporalmente a alguien es muy doloroso y puede tener efectos perjudiciales en la autoestima y el bienestar de una persona. Si alguien te humilla de forma regular, considera evitar a esa persona en las redes sociales. También debes pensar si haces comentarios a otras personas que podrían considerarse humillación corporal. Si lo haces, asume el compromiso de dejar de hacerlo y, en su lugar, motiva a otras personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0057__image-alt__L136">
+        <source>Decorative</source>
+        <target>Mensajes de texto entre dos personas: «Me encanta cómo te ves hoy.» «Gracias. Al menos me veo mejor que Morgan.» «Sí. Qué feo le queda lo que lleva puesto.» «¿Crees que siquiera se miró en el espejo hoy?» «No hubiera venido a la escuela si lo hubiera hecho.»</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0058__h3__L144">
+        <source>Remember FACE When Using Social Media</source>
+        <target>Recuerda la sigla FACE al usar las redes sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0059__paragraph__L146">
+        <source>Use the FACE acronym to limit how social media influences your body image.</source>
+        <target>Utiliza el acrónimo FACE para limitar cómo las redes sociales influyen en tu imagen corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0060__paragraph__L148">
+        <source>**F** — Filter out sites that make you feel bad when you see them.</source>
+        <target>**F** — Filtra los sitios que te hacen sentir mal cuando los ves.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0061__paragraph__L150">
+        <source>**A** — Avoid being social media friends with people who use social media to be mean or to cut others down.</source>
+        <target>**A** — Asegúrate de evitar ser amigo en las redes sociales de personas que usan las redes para ser crueles o maltratar a otros.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0062__paragraph__L152">
+        <source>**C** — Be careful of comparisons; remember, you are unique and don&apos;t need to compare yourself to others.</source>
+        <target>**C** — Cuídate con las comparaciones; recuerda, tú eres único y no necesitas compararte con los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0063__paragraph__L154">
+        <source>**E** — Evaluate the images you see, and recognize that most images are altered.</source>
+        <target>**E** — Evalúa las imágenes que ves y reconoce que la mayoría de las imágenes están alteradas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0064__h2__L158">
+        <source>Other Influences on Body Image</source>
+        <target>Otras influencias en la imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0065__paragraph__L160">
+        <source>The media are a powerful influence on body image, but they are not the only one. A parent or guardian who pressures you to look a certain way or to lose weight influences how you view your body image. This is especially common among mothers and their daughters. On the other hand, a parent or guardian who has a positive body image can help you have one too. How they talk about and treat their own bodies will influence how you feel about yourself.</source>
+        <target>Los medios son una poderosa influencia en la imagen corporal, pero no son los únicos. Un padre, una madre o un tutor que te presiona para que te veas de determinada manera o que pierdas peso influye en la forma en que percibes tu imagen corporal. Esto es especialmente común entre las madres y sus hijas. Por otro lado, un padre, una madre o un tutor que tiene una imagen corporal positiva puede ayudarte a tener una también. La forma en que hablan sobre sus cuerpos y cómo los tratan influirá en cómo te sientes contigo mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0066__paragraph__L162">
+        <source>Friends, teammates, coaches, and teachers can also influence how you feel about your body. For example, if you are teased by friends, your body image will be negatively influenced. If you play a sport, your teammates can also pressure you to take supplements or go on fad diets. These types of pressures make us feel inadequate or like we aren&apos;t good enough as we are. If a coach or teacher makes a comment to you about how you should lose weight, you are also likely to experience a negative body image. All of these groups and individuals can also influence you in a positive way if they support you and focus on complimenting your achievements instead.</source>
+        <target>Los amigos, compañeros de equipo, entrenadores y profesores también pueden influir en cómo te sientes con respecto a tu cuerpo. Por ejemplo, si tus amigos se burlan de ti, tu imagen corporal se verá influenciada negativamente. Si practicas un deporte, tus compañeros de equipo también pueden presionarte para que tomes suplementos o sigas dietas de moda. Este tipo de presiones nos hacen sentir inadecuados o como si no fuéramos lo suficientemente buenos tal como somos. Si un entrenador o maestro te hace un comentario sobre cómo debes perder peso, también es probable que experimentes una imagen corporal negativa. Todos estos grupos e individuos también pueden influenciarte de manera positiva si en cambio te apoyan y se enfocan en felicitarte por tus logros.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0067__h3__L166">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0068__paragraph__L168">
+        <source>Challenge yourself to post authentic photos that show you as you really are and like your friends’ photos that do the same.</source>
+        <target>Desafíate a publicar fotos auténticas que te muestren como realmente eres y dales me gusta a las fotos de tus amigos que hacen lo mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0069__h2__L172">
+        <source>Disordered Eating and Eating Disorders</source>
+        <target>Alimentación desordenada y trastornos alimentarios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0070__paragraph__L174">
+        <source>One of the major challenges associated with negative body image is **disordered eating**, a range of irregular eating behaviors like skipping meals, stress eating, periodic fasting or occasional bingeing, or eating only certain foods or avoiding certain categories of foods completely. People believe they can change their weight or appearance by engaging in these unhealthy eating habits. Disordered eating can result in a variety of health consequences such as a higher risk of obesity and eating disorders, bone loss, gastrointestinal issues, electrolyte and fluid imbalances, low heart rate and blood pressure, and increased anxiety, depression, and social isolation.</source>
+        <target>Uno de los principales problemas asociados con una imagen corporal negativa es la **alimentación desordenada**, una variedad de conductas alimentarias irregulares como saltarse comidas, comer por estrés, hacer ayuno periódico o atracones ocasionales, o comer solo ciertos alimentos o evitar ciertas categorías de alimentos por completo. Las personas creen que pueden cambiar su peso o su apariencia si adoptan estos hábitos alimentarios poco saludables. La alimentación desordenada puede provocar una variedad de consecuencias para la salud, como mayor riesgo de obesidad y trastornos alimentarios, pérdida de masa ósea, problemas gastrointestinales, desequilibrios electrolíticos y de fluidos, baja frecuencia cardíaca y presión arterial, y mayor ansiedad, depresión y aislamiento social.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0071__paragraph__L176">
+        <source>The signs and symptoms of disordered eating may include the following:</source>
+        <target>Las señales y síntomas de una alimentación desordenada pueden incluir lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0072__list-item__L178">
+        <source>Frequent dieting</source>
+        <target>Hacer dieta con frecuencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0073__list-item__L179">
+        <source>Having anxiety associated with eating specific foods or skipping meals</source>
+        <target>Tener ansiedad asociada con comer alimentos específicos o saltar comidas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0074__list-item__L180">
+        <source>Constantly gaining and losing weight</source>
+        <target>Subir y bajar de peso constantemente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0075__list-item__L181">
+        <source>Rigid rituals and routines surrounding food and exercise</source>
+        <target>Rituales y rutinas inflexibles relacionadas con el alimento y el ejercicio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0076__list-item__L182">
+        <source>Feelings of shame and guilt associated with eating</source>
+        <target>Sentimientos de vergüenza y culpa asociados con la comida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0077__list-item__L183">
+        <source>Preoccupation with food, weight, and body image that negatively affects quality of life</source>
+        <target>Preocupación por la comida, el peso y la imagen corporal que afectan negativamente la calidad de vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0078__list-item__L184">
+        <source>A feeling of loss of control around food, including compulsive eating habits</source>
+        <target>Una sensación de pérdida de control relacionado con la comida, incluidos hábitos alimentarios compulsivos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0079__list-item__L185">
+        <source>Trying to &quot;make up for bad eating&quot; by using exercise, fasting, restricting food, or purging</source>
+        <target>Tratar de “compensar la mala alimentación” a través del ejercicio, el ayuno, la restricción de alimentos o la purga</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0080__paragraph__L187">
+        <source>Disordered eating often leads to **eating disorders**. Eating disorders are serious, diagnosable mental illnesses that can develop at any time in a person&apos;s life but develop most commonly among teenagers. Depression and anxiety are common among those with eating disorders.</source>
+        <target>La alimentación desordenada a menudo conduce a **trastornos alimentarios**. Los trastornos alimentarios son enfermedades mentales graves que se pueden diagnosticar y que pueden desarrollarse en cualquier momento de la vida de una persona, pero se observan con mayor frecuencia entre los adolescentes. La depresión y la ansiedad son comunes entre las personas con trastornos alimentarios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0081__paragraph__L189">
+        <source>There are different types of eating disorders (see figure 5.11). In all eating disorders, people use food as a way to be in control of themselves and their lives. People of all sexes, genders, races, ethnicities, shapes, and sizes can have an eating disorder. All forms of eating disorders are very dangerous and can be fatal. Having an eating disorder is a long-term challenge that can take years of intense professional help to learn to overcome or manage. It is critical for anyone with symptoms of an eating disorder to seek professional help. To find help via phone, text, or messaging, contact the National Eating Disorders Alliance at www.nationaleatingdisorders.org or the National Alliance for Eating Disorders at www.findEDhelp.com.</source>
+        <target>Existen diferentes tipos de trastornos alimentarios (figura 5.11). En todos los trastornos alimentarios, las personas utilizan los alimentos como una forma de tener el control de sí mismos y de sus vidas. Personas de todos los sexos, géneros, razas, grupos étnicos, formas y tamaños pueden tener un trastorno alimentario. Todas las formas de trastornos alimentarios son muy peligrosas y pueden ser mortales. Tener un trastorno alimentario es un problema de largo plazo que puede llevar años de ayuda profesional intensa para aprender a superar o controlarlo. Es fundamental que cualquier persona con síntomas de un trastorno alimentario busque ayuda profesional. Para encontrar ayuda por vía telefónica, de texto o mensajes, comunícate con la Alianza Nacional de Trastornos Alimentarios en www.nationaleatingdisorders.org o la Alianza Nacional para los Trastornos Alimentarios en www.findEDhelp.com.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0082__image-alt__L193">
+        <source>Illustrated diagram showing five common eating disorders arranged around a central cloud graphic with the theme &quot;CONTROL over food = CONTROL over my body = CONTROL over my life.&quot; Anorexia — Restriction of eating; unhealthy weight loss; distorted body image. Bulimia — Binge eating followed by a behavior, such as vomiting, designed to undo the effects of the binge. Avoidant restrictive food intake disorder (ARFID) — Severe limitations on the type or amount of foods consumed; extreme &quot;picky eating.&quot; Orthorexia — An obsession with eating &quot;correctly&quot; or healthfully. Binge eating — Recurrent episodes of excessive eating, with feelings of shame and loss of control.</source>
+        <target>Diagrama ilustrado que muestra cinco trastornos alimentarios comunes dispuestos alrededor de un gráfico de nube central con el tema &quot;CONTROL sobre la comida = CONTROL sobre mi cuerpo = CONTROL sobre mi vida&quot;. Anorexia: Restricción de la ingesta de alimentos; pérdida de peso no saludable; imagen distorsionada del cuerpo Bulimia: Atracones de comida seguidos de un comportamiento, como vomitar, diseñado para contrarrestar los efectos del exceso Trastorno de alimentación selectiva restrictiva (ARFID): Limitaciones severas en el tipo o cantidad de alimentos que se consumen; “quisquillosos” extremos Ortorexia: Una obsesión por comer “correctamente” o de manera saludable Atracones de comida: Episodios recurrentes de comer en exceso, con sentimientos de vergüenza y pérdida de control</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0083__figure-caption__L195">
+        <source>Figure 5.11 Common eating disorders.</source>
+        <target>Figura 5.11 Trastornos alimentarios comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0084__h2__L199">
+        <source>Improving Your Body Image</source>
+        <target>Mejorar tu imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0085__paragraph__L201">
+        <source>There are things we can all do to improve our own body image. It is important to remember that it can be hard to feel good about yourself all the time. The key is to always work to appreciate your own good qualities and celebrate the qualities and achievements of others that aren&apos;t related to how they look.</source>
+        <target>Hay cosas que todos podemos hacer para mejorar nuestra propia imagen corporal. Es importante recordar que puede ser difícil sentirse bien con uno mismo todo el tiempo. La clave es trabajar siempre para apreciar tus propias buenas cualidades y celebrar las cualidades y logros de los demás que no estén relacionados con la forma en que se ven.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0086__h3__L205">
+        <source>Tips for Improving Your Body Image</source>
+        <target>Consejos para mejorar tu imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0087__list-item__L207">
+        <source>Accept your body. Be less of a critic and more of a friend to yourself.</source>
+        <target>Acepta tu cuerpo. Sé menos crítico y más amigo de ti mismo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0088__list-item__L208">
+        <source>Don&apos;t body shame yourself or others. Saying mean or negative things about how you or other people look is hurtful and can be harmful.</source>
+        <target>No te humilles por tu cuerpo ni lo hagas con los demás. Decir cosas malas o negativas sobre tu aspecto o el de otras personas es hiriente y puede ser dañino.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0089__list-item__L209">
+        <source>Focus on the things you like about yourself. Give yourself permission to feel good about who you are.</source>
+        <target>Concéntrate en las cosas que te gustan de ti mismo. Date permiso para sentirte bien con quien eres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0090__list-item__L210">
+        <source>Focus on what your body can do, not just on how it looks.</source>
+        <target>Concéntrate en lo que tu cuerpo puede hacer, no solo en cómo se ve.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0091__list-item__L211">
+        <source>Be mindful by paying attention to how your body feels, moves, and plays. Take care of your body.</source>
+        <target>Sé consciente y presta atención a cómo se siente, se mueve y juega tu cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0092__list-item__L212">
+        <source>Eat healthy foods and get plenty of physical activity and sleep.</source>
+        <target>Cuida de tu cuerpo. Consume alimentos saludables, haz mucha actividad física y duerme bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0093__h3__L218">
+        <source>Maria&apos;s Struggle</source>
+        <target>La lucha de María</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0094__paragraph__L220">
+        <source>Your friend Maria has always been popular at school. From the cool clothes they wear and their beautiful, olive complexion to being a good student and a star athlete who also happens to volunteer a lot in the local community, it&apos;s hard not to be jealous of Maria. Not to mention, their parents are both successful lawyers and Maria&apos;s oldest brother just got accepted into a good college.</source>
+        <target>Tu amiga María siempre ha sido popular en la escuela. Desde la ropa genial que usa y su hermoso cutis color aceituna hasta el hecho de ser una buena estudiante y una estrella deportiva que además trabaja mucho como voluntaria en la comunidad local, es difícil no sentir envidia de María. Por no mencionar que sus padres son exitosos abogados y el hermano mayor de María fue aceptado recientemente en una buena universidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0095__paragraph__L222">
+        <source>Lately you&apos;ve noticed that Maria has become hypercritical of how they look, calling themselves fat and ugly multiple times every day on social media. Maria&apos;s posts are mostly complaints about how they hate themselves in their clothes. Maria is very particular about how they pose for photos, too. It is hard for you to understand, because you think Maria is very attractive. You&apos;ve also noticed how they only pick at their food lately and seem to be almost obsessive about burning off calories.</source>
+        <target>Últimamente has notado que María se ha vuelto hipercrítica con su aspecto y se refiere a sí misma como gorda y fea en las redes sociales varias veces por día. Las publicaciones de María son principalmente quejas sobre cómo le queda la ropa. María además es muy particular en la forma en que posa en las fotos. Te cuesta entenderlo, porque piensas que María es muy atractiva. También has notado que últimamente apenas picotea la comida y parece casi obsesionada con quemar calorías.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0096__list-item__L226">
+        <source>How could you show support for Maria? What could you say to them that would express caring and affection?</source>
+        <target>¿Cómo podrías demostrarle apoyo a María? ¿Qué le podrías decir que exprese cariño y afecto?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0097__list-item__L227">
+        <source>How is Maria being influenced by social standards of beauty? How might Maria change the way they use social media to help them feel better about themselves and promote self-acceptance?</source>
+        <target>¿Cómo influyen en María los estándares sociales de la belleza? ¿Cómo podría María cambiar la forma en que usa las redes sociales para ayudarla a sentirse mejor con ella misma y promover la autoaceptación?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0098__image-alt__L231">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0099__h3__L239">
+        <source>Skill-Building Challenge: Analyzing Influences</source>
+        <target>Estímulo para el desarrollo de la habilidad: Analizar influencias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0100__paragraph__L241">
+        <source>Media play a big role in how we view ourselves and how we understand social expectations around appearance. Conduct a content analysis of your favorite television or social media shows. As you watch and consume your favorite media, keep track of how often people comment positively or negatively about their appearance or the appearance of others. Mark each positive and each negative comment using a tally mark (a line or check mark). In the notes and examples area, keep track of what types of things were said. For example, are the comments about weight, size, or fitness? Are they about hair, skin, makeup, or clothing? Are the comments different by gender, age, or ethnicity? When you are done, report the percentage of positive references and negative references. Summarize your observations and respond to the following question.</source>
+        <target>Los medios juegan un rol importante en cómo nos vemos a nosotros mismos y en cómo entendemos las expectativas sociales en torno a la apariencia. Realiza un análisis de contenido de tu programa de televisión o red social favorito. Mientras miras y consumes tu medio favorito, registra la frecuencia con que las personas hacen un comentario positivo o negativo sobre sus apariencias o las apariencias de los demás. Marca cada comentario positivo y cada comentario negativo con una marca de conteo (una línea o una tilde). En el área de notas y ejemplos, registra qué tipos de cosas se dijeron. Por ejemplo, ¿los comentarios son sobre peso, talla o aptitud física? ¿Son acerca del cabello, la piel, el maquillaje o la ropa? ¿Los comentarios difieren por género, edad o etnia? Cuando hayas terminado, informa el porcentaje de referencias positivas y negativas. Resume tus observaciones y responde la pregunta siguiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0101__paragraph__L243">
+        <source>How might your body image be influenced by the types of comments you are exposed to?</source>
+        <target>¿Cómo podría estar influenciada tu imagen corporal por los tipos de comentarios a los que estás expuesto?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0102__table-cell__L245">
+        <source>Type of comment</source>
+        <target>Tipo de comentario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0103__table-cell__L245">
+        <source>Tally</source>
+        <target>Conteo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0104__table-cell__L245">
+        <source>Notes and examples</source>
+        <target>Notas y ejemplos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0105__table-cell__L247">
+        <source>Positive</source>
+        <target>Positivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0106__table-cell__L248">
+        <source>Negative</source>
+        <target>Negativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0107__paragraph__L250">
+        <source>Positive comments %: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>% de comentarios positivos: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0108__paragraph__L252">
+        <source>Negative comments %: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>% de comentarios negativos: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0109__paragraph__L254">
+        <source>Observations: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Observaciones: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0110__h3__L260">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0111__paragraph__L262">
+        <source>This lesson focused on analyzing influences. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en analizar influencias. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0112__paragraph__L266">
+        <source>Write a song, poem, or rap that explains what body image is and how it affects a person&apos;s health and well-being. Include factual information and make your creation easy for others to remember. Use the Advocacy Skill Cue to help you consider important steps in this process.</source>
+        <target>Escribe una canción, un poema o un rap que explique qué es la imagen corporal y cómo afecta la salud y el bienestar de una persona. Incluye información objetiva y haz que tu creación sea fácil de recordar para otros. Usa los Pasos para la habilidad de apoyo y promoción para ayudarte a considerar pasos importantes en este proceso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0113__paragraph__L270">
+        <source>Your friends have all been posting videos lately that use images of people they think are too big with the hashtag #motivation next to it. They are all trying to be thinner, and they think this is funny and believe it helps them stay focused on their goals. Your sister was recently in one of their posts and you don&apos;t think what they are doing is right, but they are pressuring you to make similar posts. Use the decision-making process to analyze options when making this decision. What would you do?</source>
+        <target>Todas tus amigas han estado publicando videos últimamente que incluyen imágenes de personas que creen que son demasiado corpulentas con el hashtag #motivación. Todas están tratando de estar más delgadas, y creen que esto es divertido y les parece que las ayuda a mantener el foco en sus metas. Tu hermana apareció hace poco en una de esas publicaciones y crees que lo que están haciendo no está bien, pero te están presionando para que hagas publicaciones similares. Usa el proceso de toma de decisiones para analizar opciones cuando tomas esta decisión. ¿Qué harías?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">270</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0114__h2__L276">
+        <source>Lesson Review: Your Body Image</source>
+        <target>Revisión de la lección: Tu imagen corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0115__h3__L278">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">278</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0116__list-item__L280">
+        <source>Your body image includes your thoughts, feelings, and behaviors related to your body size, shape, and appearance.</source>
+        <target>Tu imagen corporal incluye tus pensamientos, sentimientos y comportamientos relacionados con el tamaño, la forma y la apariencia de tu cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0117__list-item__L281">
+        <source>Positive body image is linked to good emotional health, improved self-confidence and self-esteem, healthier relationships, and healthier habits like exercising regularly.</source>
+        <target>La imagen corporal positiva está relacionada con una buena salud emocional, una mayor autoconfianza y autoestima, relaciones más saludables y hábitos más saludables como hacer ejercicio con regularidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">281</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0118__list-item__L282">
+        <source>Media images represent a narrow view of beauty that 95 percent of people are genetically unable to meet.</source>
+        <target>Las imágenes de los medios representan una visión estrecha de la belleza que el 95 por ciento de las personas son genéticamente incapaces de lograr.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">282</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0119__list-item__L283">
+        <source>Body image can be improved. Accept yourself, don&apos;t body shame yourself or others, focus on characteristics you like about yourself, focus on what your body can do and not just how it looks, pay attention to how your body feels, and take care of your body.</source>
+        <target>La imagen corporal se puede mejorar. Acéptate a ti mismo, no te humilles por tu cuerpo ni lo hagas con los demás, concéntrate en las características que te gustan de ti, concéntrate en lo que tu cuerpo puede hacer y no solo en tu apariencia, presta atención a cómo se siente tu cuerpo y cuídalo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0120__list-item__L284">
+        <source>Eating disorders are serious, diagnosable mental illnesses that can develop in people of any gender at any age and require professional help to overcome.</source>
+        <target>Los trastornos alimentarios son enfermedades mentales graves que se pueden diagnosticar, que pueden desarrollarse en personas de cualquier género a cualquier edad y requieren ayuda profesional para superarlas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">284</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0121__h3__L286">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0122__list-item__L288">
+        <source>Your body image includes your thoughts, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and behaviors related to your body&apos;s size, shape, and appearance.</source>
+        <target>Tu imagen corporal incluye tus pensamientos, \_\_\_\_\_\_\_\_\_\_\_\_\__ y comportamientos relacionados con el tamaño, la forma y la apariencia de tu cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">288</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0123__list-item__L289">
+        <source>A person with a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ body image has a realistic sense of how they look and are less likely to believe their character, value, or worth is tied to their appearance.</source>
+        <target>Una persona con una imagen corporal \_\_\_\_\_\_\_\_\_\_\_\_\__ tiene un sentido realista de cómo se ve y es menos probable que crea que su carácter o valor está ligado a su apariencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0124__list-item__L290">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is a form of bullying on social media where people say mean things about how others look.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es una forma de hostigamiento en las redes sociales donde las personas dicen cosas malas sobre cómo se ven los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">290</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0125__list-item__L291">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ comparison happens when people compare themselves to media images and feel bad when they do.</source>
+        <target>La comparación \_\_\_\_\_\_\_\_\_\_\_\_\__ ocurre cuando las personas se comparan con las imágenes de los medios y se sienten mal cuando lo hacen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0126__list-item__L292">
+        <source>Irregular eating behaviors like skipping meals or eating only certain foods are symptoms of a condition called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Las conductas alimentarias irregulares, como saltarse comidas o comer solo ciertos alimentos, son síntomas de una afección llamada \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0127__h3__L294">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0128__paragraph__L296">
+        <source>How would you talk to a younger person about their body image if they were unhappy with their appearance? What would you want them to know? What tips or suggestions could you provide to help them manage the pressures they may be feeling about looking a certain way?</source>
+        <target>¿Cómo le hablarías a una persona más joven sobre su imagen corporal si estuviera disconforme con su apariencia? ¿Qué querrías que sepa? ¿Qué consejos o sugerencias le darías para ayudarla a manejar las presiones que puede estar sintiendo sobre verse de determinada manera?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">296</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0129__h3__L298">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">298</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-4__0130__paragraph__L300">
+        <source>Make your room a safe body image space. Take down images and posters that make you feel bad about yourself. Post positive messages to yourself on mirrors, doors, nightstands, and in drawers. Focus on what you like about yourself and what you can do well. Whenever you are in your safe space, don&apos;t allow yourself to say anything negative about your appearance. Finally, avoid body shaming yourself or anyone else.</source>
+        <target>Convierte tu habitación en un espacio seguro para tu imagen corporal. Elimina imágenes y afiches que te hagan sentir mal contigo mismo. Coloca mensajes positivos para ti mismo en espejos, puertas, mesitas de noche y en los cajones. Concéntrate en lo que te gusta de ti mismo y en lo que puedes hacer bien. Siempre que estés en tu espacio seguro, no te permitas decir nada negativo sobre tu apariencia. Por último, evita humillarte a ti mismo y a cualquier otra persona por el cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-4.md</context>
+          <context context-type="linenumber">300</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

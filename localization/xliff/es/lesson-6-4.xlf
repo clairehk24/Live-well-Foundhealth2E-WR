@@ -1,0 +1,1339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-6-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-6-4__0001__h1__L7">
+        <source>LESSON 6.4: Fitness Planning</source>
+        <target>LECCIÓN 6.4: Plan de aptitud física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0004__list-item__L15">
+        <source>fitness plan</source>
+        <target>plan de aptitud física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0005__list-item__L16">
+        <source>FITT formula</source>
+        <target>fórmula FITT</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0006__list-item__L17">
+        <source>frequency</source>
+        <target>frecuencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0007__list-item__L18">
+        <source>intensity</source>
+        <target>intensidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0008__list-item__L19">
+        <source>overload</source>
+        <target>sobrecarga</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0009__list-item__L20">
+        <source>progression</source>
+        <target>progresión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0010__list-item__L21">
+        <source>specificity</source>
+        <target>especificidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0011__list-item__L22">
+        <source>time</source>
+        <target>tiempo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0012__list-item__L23">
+        <source>type</source>
+        <target>tipo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0013__h3__L25">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0014__paragraph__L27">
+        <source>Fitness planning gives you the opportunity to develop a program to help you reach your fitness goals. Your fitness test results or examining an area you know needs improvement gives you crucial information for developing a personal fitness plan. By using your fitness plan, the FITT formula, and SMART goals, you have the ability to determine what you specifically need to do to reach your fitness goals.</source>
+        <target>El plan de aptitud física te brinda la oportunidad de desarrollar un programa para ayudarte a alcanzar tus metas de aptitud física. Los resultados de tu prueba de aptitud física o examinar un área que sabes que necesita mejorar te brinda información crucial para desarrollar un plan de aptitud física personal. Al utilizar tu plan de aptitud física, la fórmula FITT y las metas SMART, tienes la capacidad de determinar qué necesitas hacer específicamente para alcanzar tus metas de aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0015__h3__L29">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0016__list-item__L31">
+        <source>Complete your fitness plan using the FITT formula correctly.</source>
+        <target>Completar tu plan de aptitud física usando correctamente la fórmula FITT.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0017__list-item__L32">
+        <source>Explain why it is important to set SMART goals.</source>
+        <target>Explicar por qué es importante establecer metas SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0018__list-item__L33">
+        <source>Apply the training principles of specificity, overload, and progression to your fitness plan.</source>
+        <target>Aplicar los principios de entrenamiento de especificidad, sobrecarga y progresión a tu plan de aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0019__list-item__L34">
+        <source>Analyze why it is important to monitor your fitness plan.</source>
+        <target>Analizar por qué es importante controlar tu plan de aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0020__list-item__L35">
+        <source>Examine your use of technology when being physically active.</source>
+        <target>Examinar tu uso de tecnología cuando realizas actividad física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0021__h3__L37">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0022__paragraph__L39">
+        <source>Skill-Building Challenge: Goal Setting (Self-Management)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Establecer metas (automanejo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0023__h3__L41">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0024__paragraph__L43">
+        <source>Explain why you think it might be important to develop a weekly fitness plan to keep track of the physical activity you are doing. How would a fitness plan help you keep track of whether you are making progress toward your physical activity goals?</source>
+        <target>Explica por qué crees que podría ser importante desarrollar un plan semanal de aptitud física para realizar un seguimiento de la actividad física que realizas. ¿Cómo te ayudaría un plan de aptitud física a monitorear si estás progresando en función de tus metas de actividad física?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0025__h3__L45">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0026__paragraph__L47">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0027__h2__L51">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0028__paragraph__L55">
+        <source>**Anna** just finished her fitness test, and based on the results, she now wants to do better on the sit-up test when she does it again at the end of the semester. Anna currently can do eight sit-ups, so she sets a SMART goal of 15 sit-ups. List three exercises Anna could do at home to help increase her sit-up score.</source>
+        <target>Anna acaba de terminar su prueba de aptitud física y, basada en los resultados, ahora quiere mejorar en la prueba de abdominales cuando vuelva a realizarla al final del semestre. Actualmente Anna puede hacer ocho abdominales, de modo que establece una meta SMART de 15 abdominales. Nombra tres ejercicios que podría hacer Anna en casa para ayudarla a mejorar su puntaje de abdominales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0029__h2__L59">
+        <source>Your Personal Fitness Plan</source>
+        <target>Tu plan de aptitud física personal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0030__paragraph__L61">
+        <source>Now is the time to put what you have learned about physical activity into designing your own fitness plan. A **fitness plan** is a detailed plan you design to help you meet your fitness and activity goals. The fitness plan should include cardiorespiratory endurance, muscular strength, muscular endurance, and flexibility activities. To achieve success with this, it is recommended that you start by first determining your fitness levels for each component. The next section discusses this in further detail.</source>
+        <target>Ahora es el momento de aplicar lo que has aprendido sobre la actividad física en el diseño de tu propio plan de aptitud física. Un **plan de aptitud física** es un plan detallado que diseñas para ayudarte a cumplir tus metas de aptitud física y actividad. El plan de aptitud física debe incluir actividades de resistencia cardiorrespiratoria, fuerza muscular, resistencia muscular y flexibilidad. Para alcanzar el éxito se recomienda que empieces por determinar primero tus niveles de aptitud física para cada componente. La sección siguiente analiza esto con más detalle.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0031__h2__L63">
+        <source>Fitness Tests for Health-Related Fitness Components</source>
+        <target>Pruebas de aptitud física para los componentes de la aptitud física relacionada con la salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0032__paragraph__L65">
+        <source>Fitness testing is something your health teacher or physical education teacher may have you do. Completing the fitness tests would give you an idea about specific areas you may want to improve. The following list includes the most common fitness tests for each of the health-related fitness components.</source>
+        <target>Las pruebas de aptitud física son algo que tu maestro de salud o de educación física puede pedirte que hagas. Completar las pruebas de aptitud física te dará una idea sobre las áreas específicas en las que quizás debas mejorar. La siguiente lista incluye las pruebas de aptitud física más comunes para cada uno de los componentes de la aptitud física relacionada con la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0033__list-item__L67">
+        <source>Cardiorespiratory endurance. One-mile (1.6 km) run, 20-meter PACER test, three-minute step test</source>
+        <target>Resistencia cardiorrespiratoria. Carrera de una milla (1.6 km), prueba PACER de 20 metros, prueba del escalón de tres minutos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0034__list-item__L68">
+        <source>Muscular strength. Push-ups at a predetermined pace you need to keep up with</source>
+        <target>Fuerza muscular. Flexiones a un ritmo predeterminado que debes mantener</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0035__list-item__L69">
+        <source>Muscular endurance. One-minute sit-up test</source>
+        <target>Resistencia muscular. Prueba de abdominales de un minuto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0036__list-item__L70">
+        <source>Flexibility. Sit-and-reach test</source>
+        <target>Flexibilidad. Prueba de distancia dedos-planta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0037__h2__L72">
+        <source>FITT Formula</source>
+        <target>Fórmula FITT</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0038__paragraph__L74">
+        <source>Using the **FITT formula** (frequency, intensity, time, type) determines the amount of physical activity you should be doing for each of the health-related fitness components. **Frequency** is how often you exercise and depends on whether you are doing a cardiorespiratory endurance, muscular strength, muscular endurance, or flexibility activity. **Intensity** is how hard you exercise. If your activity is too easy, you won&apos;t gain many benefits from it; likewise, if it is too difficult, you might not continue with it. Intensity is different for each health-related fitness component you are working on. **Time** is how long you exercise and also depends on the activity you are doing. For cardiorespiratory endurance, your time is in minutes or hours. For muscular strength and muscular endurance, it is the number of sets and reps you perform. For flexibility, it is how long you hold a stretch. **Type** refers to the actual exercise you choose to do based on the fitness component you&apos;ve selected.</source>
+        <target>El uso de la **fórmula FITT** (frecuencia, intensidad, tiempo, tipo) determina la cantidad de actividad física que debes realizar por cada uno de los componentes de la aptitud física relacionada con la salud. La **frecuencia** es cada cuánto haces ejercicio, y depende de si estás realizando una actividad de resistencia cardiorrespiratoria, de fuerza muscular, de resistencia muscular o de flexibilidad. **Intensidad** es cuán duro te ejercitas. Si tu actividad es demasiado fácil, no obtendrás muchos beneficios de ella; del mismo modo, si es demasiado difícil, es posible que dejes de hacerla. La intensidad es diferente para cada componente de la aptitud física relacionada con la salud en el que estés trabajando. El **tiempo** es durante cuánto tiempo te ejercitas y también depende de la actividad que estés haciendo. Para la resistencia cardiorrespiratoria, tu tiempo está calculado en minutos u horas. Para fuerza muscular y resistencia muscular, es la cantidad de series y repeticiones que realizas. Para flexibilidad, es cuánto tiempo mantienes el estiramiento. El **tipo** se refiere al ejercicio real que eliges hacer basado en el componente de aptitud física que has seleccionado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0039__h3__L76">
+        <source>Cardiorespiratory Endurance and FITT Formula</source>
+        <target>Resistencia cardiorrespiratoria y fórmula FITT</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0040__paragraph__L78">
+        <source>To benefit from cardiorespiratory endurance exercise, you should do moderate-intensity aerobic exercise a minimum of five days a week, at an RPE level of four to five or 60 to 75 percent in your target heart rate zone. You could also do vigorous-intensity aerobic exercise at least three days a week for 20 to 25 minutes at an RPE level of six to seven or 75 to 90 percent in your target heart rate zone. See table 6.3 for guidelines for using the FITT formula.</source>
+        <target>Para beneficiarte del ejercicio de resistencia cardiorrespiratoria, debes realizar ejercicio aeróbico de intensidad moderada un mínimo de cinco días por semana, a un nivel de RPE de cuatro o cinco o de 60 a 75 por ciento en tu zona de frecuencia cardíaca deseada. También podrías hacer ejercicio aeróbico de intensidad vigorosa al menos tres días por semana durante 20 a 25 minutos a un nivel de RPE seis o siete o de 75 a 90 por ciento en tu zona de frecuencia cardíaca deseada. Consulta la tabla 6.3 para conocer las pautas para utilizar la fórmula FITT.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0041__figure-caption__L80">
+        <source>Table 6.3 Cardiorespiratory FITT Formula Intensity Guidelines</source>
+        <target>Tabla 6.3 Pautas de intensidad de la fórmula FITT cardiorrespiratoria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0042__table-cell__L82">
+        <source>Moderate intensity</source>
+        <target>Intensidad moderada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0043__table-cell__L82">
+        <source>Vigorous intensity</source>
+        <target>Intensidad vigorosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0044__table-cell__L84">
+        <source>Frequency</source>
+        <target>Frecuencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0045__table-cell__L84">
+        <source>5 days a week</source>
+        <target>5 días por semana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0046__table-cell__L84">
+        <source>3 days a week</source>
+        <target>3 días por semana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0047__table-cell__L85">
+        <source>Intensity</source>
+        <target>Intensidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0048__table-cell__L85">
+        <source>RPE levels 4–5 or 60%–75% in your target training zone</source>
+        <target>Niveles de RPE 4-5 o 60 %-75 % en tu zona de entrenamiento deseada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0049__table-cell__L85">
+        <source>RPE levels 6–7 or 75%–90% in your target training zone</source>
+        <target>Niveles de RPE 6-7 o 75 %-90 % en tu zona de entrenamiento deseada</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0050__table-cell__L86">
+        <source>Time</source>
+        <target>Tiempo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0051__table-cell__L86">
+        <source>60 min</source>
+        <target>60 min</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0052__table-cell__L86">
+        <source>20–25 min</source>
+        <target>20–25 min</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0053__table-cell__L87">
+        <source>Type</source>
+        <target>Tipo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0054__table-cell__L87">
+        <source>Aerobic activity</source>
+        <target>Actividad aeróbica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0055__table-cell__L87">
+        <source>Aerobic activity</source>
+        <target>Actividad aeróbica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0056__h3__L89">
+        <source>Muscular Strength and Muscular Endurance and FITT Formula</source>
+        <target>Fuerza muscular y resistencia muscular y fórmula FITT</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0057__paragraph__L91">
+        <source>To develop muscular strength, you will usually do fewer repetitions than for muscular endurance, and you will lift heavier weights. To develop muscular endurance, you will usually do more repetitions than for muscular strength, and you will lift lighter weights (see table 6.4).</source>
+        <target>Para desarrollar fuerza muscular, normalmente harás menos repeticiones que para resistencia muscular y levantarás pesos más pesados. Para desarrollar resistencia muscular, normalmente harás más repeticiones que para fuerza muscular y levantarás pesos más livianos (tabla 6.4).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0058__figure-caption__L93">
+        <source>Table 6.4 Muscular Strength and Muscular Endurance FITT Formula Guidelines</source>
+        <target>Tabla 6.4 Pautas de la fórmula FITT para fuerza muscular y resistencia muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0059__table-cell__L95">
+        <source>Muscular Strength</source>
+        <target>Fuerza muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0060__table-cell__L95">
+        <source>Muscular Endurance</source>
+        <target>Resistencia muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0061__table-cell__L97">
+        <source>Frequency</source>
+        <target>Frecuencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0062__table-cell__L97">
+        <source>3 days a week</source>
+        <target>3 días por semana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0063__table-cell__L97">
+        <source>3 days a week</source>
+        <target>3 días por semana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0064__table-cell__L98">
+        <source>Intensity</source>
+        <target>Intensidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0065__table-cell__L98">
+        <source>Moderate-heavy weights</source>
+        <target>Pesos moderados a pesados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0066__table-cell__L98">
+        <source>Light-moderate weights</source>
+        <target>Pesos ligeros a moderados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0067__table-cell__L99">
+        <source>Time</source>
+        <target>Tiempo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0068__table-cell__L99">
+        <source>1–3 sets of 8–12 reps</source>
+        <target>1–3 series de 8–12 repeticiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0069__table-cell__L99">
+        <source>1–3 sets of 15–20 reps</source>
+        <target>1–3 series de 15–20 repeticiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0070__table-cell__L100">
+        <source>Type</source>
+        <target>Tipo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0071__table-cell__L100">
+        <source>Muscular training activities</source>
+        <target>Actividades de entrenamiento muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0072__table-cell__L100">
+        <source>Muscular training activities</source>
+        <target>Actividades de entrenamiento muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0073__h3__L102">
+        <source>Flexibility and FITT Formula</source>
+        <target>Flexibilidad y fórmula FITT</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0074__paragraph__L104">
+        <source>To develop flexibility, you should do both dynamic and static stretching daily. Dynamic stretches are great for your warm-up as you slowly begin moving the muscles through their full range of motion and increase your heart rate. Static stretching should be done after the muscles are completely warmed up. This is often after your workout (i.e., during cool-down), and each stretch should be held from 15 to 30 seconds to a point of discomfort. It is important when holding a stretch that you do not experience pain of any kind. See table 6.5 for flexibility guidelines using the FITT formula.</source>
+        <target>Para desarrollar la flexibilidad, debes realizar tanto estiramientos dinámicos como estáticos a diario. Los estiramientos dinámicos son muy buenos para tu calentamiento ya que empiezas a mover los músculos lentamente hasta alcanzar el rango total de movimiento y aumentas tu frecuencia cardíaca. El estiramiento estático debe hacerse una vez que los músculos se han calentado por completo. Normalmente esto ocurre después de entrenar (es decir, durante el enfriamiento), y cada estiramiento debe sostenerse entre 15 y 30 segundos hasta un punto de incomodidad. Es importante que al realizar un estiramiento no experimentes ningún tipo de dolor. Consulta la tabla 6.5 para conocer las pautas de flexibilidad para utilizar la fórmula FITT.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0075__figure-caption__L106">
+        <source>Table 6.5 Flexibility FITT Formula Guidelines</source>
+        <target>Tabla 6.5 Pautas de flexibilidad de la fórmula FITT</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0076__table-cell__L110">
+        <source>Frequency</source>
+        <target>Frecuencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0077__table-cell__L110">
+        <source>Daily</source>
+        <target>Diariamente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0078__table-cell__L111">
+        <source>Intensity</source>
+        <target>Intensidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0079__table-cell__L111">
+        <source>To the point of discomfort</source>
+        <target>Hasta el punto de incomodidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0080__table-cell__L112">
+        <source>Time</source>
+        <target>Tiempo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0081__table-cell__L112">
+        <source>Hold each static stretch for 15 to 30 seconds</source>
+        <target>Mantén cada estiramiento estático durante 15 a 30 segundos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0082__table-cell__L113">
+        <source>Type</source>
+        <target>Tipo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0083__table-cell__L113">
+        <source>Static and dynamic stretching</source>
+        <target>Estiramiento estático y dinámico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0084__paragraph__L115">
+        <source>As you begin thinking about planning your fitness or activity program, consider responding to the following statements:</source>
+        <target>Cuando empieces a pensar en planificar tu programa de actividad o aptitud física, debes tener en cuenta responder a las siguientes indicaciones:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0085__list-item__L117">
+        <source>List activities you currently do that you enjoy and want to continue doing.</source>
+        <target>Enumera las actividades que realizas actualmente que disfrutas y deseas seguir haciendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0086__list-item__L118">
+        <source>List activities you have tried before and that you might want to try again.</source>
+        <target>Enumera las actividades que has probado antes y que quizás desees volver a intentar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0087__list-item__L119">
+        <source>List activities you have only seen but would like to try.</source>
+        <target>Enumera las actividades que solo has visto pero que te gustaría probar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0088__list-item__L120">
+        <source>List activities you know you don&apos;t like and will not do.</source>
+        <target>Enumera las actividades que sabes que no te gustan y que no harás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0089__paragraph__L122">
+        <source>After listing your activities, assign each activity to a health-related fitness component: cardiorespiratory endurance, muscular strength, muscular endurance, or flexibility. You want to design a fitness plan that is comprehensive. Creating lists like these provides insights on whether your activities cover all the health-related fitness components or if additional activities are needed.</source>
+        <target>Después de enumerar tus actividades, asigna cada actividad a un componente de la aptitud física relacionada con la salud: resistencia cardiorrespiratoria, fuerza muscular, resistencia muscular o flexibilidad. Debes diseñar un plan de aptitud física que sea integral. Crear listas como estas ayuda a saber si tus actividades cubren todos los componentes de la aptitud física relacionada con la salud o si es necesario agregar actividades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0090__h2__L124">
+        <source>Training Principles</source>
+        <target>Principios del entrenamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0091__paragraph__L126">
+        <source>As you think about the activities you will be doing as a part of your fitness plan and how they fit into the FITT formula, you will also want to consider the training principles of fitness. The training principles of fitness help you get as much out of your fitness plan as possible. They consist of **specificity**, **progression**, and **overload**.</source>
+        <target>Mientras piensas en las actividades que harás como parte de tu plan de aptitud física y cómo se ajustan a la fórmula FITT, también debes considerar los principios del entrenamiento de la aptitud física. Los principios del entrenamiento de la aptitud física te ayudan a aprovechar al máximo tu plan de aptitud física. Consisten en **especificidad**, **progresión** y **sobrecarga**.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0092__list-item__L128">
+        <source>*Specificity.* The exercises you do must be specific to improving certain muscles or particular types of fitness. For example, do push-ups and upper body exercises to improve on your push-ups. If you want to improve your running times, you need to run and do other cardiorespiratory endurance exercises.</source>
+        <target>*Especificidad.* Los ejercicios que haces deben ser específicos para mejorar determinados músculos o tipos particulares de aptitud física. Por ejemplo, debes hacer flexiones y ejercicios de la parte superior del cuerpo para mejorar tus flexiones. Si deseas mejorar tus tiempos de carrera, debes correr y hacer otros ejercicios de resistencia cardiorrespiratoria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0093__list-item__L129">
+        <source>*Progression.* As your workouts become easier, they need to be fine-tuned. To do this, gradually increase the amount or the intensity of the exercise to continue to see progress. Without fine-tuning, you will not meet your SMART goal.</source>
+        <target>*Progresión.* A medida que tus entrenamientos se vuelvan más fáciles, debes ajustarlos. Para ello, aumenta gradualmente la cantidad o la intensidad del ejercicio para seguir viendo el progreso. Sin un ajuste fino, no alcanzarás tu meta SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0094__list-item__L130">
+        <source>*Overload.* You must work your way to doing more physical activity than in previous workouts. This can happen by exercising more often, increasing the intensity of your exercise, exercising longer, or doing extra sets and reps. As with the progression principle, you need to challenge yourself to get new results.</source>
+        <target>*Sobrecarga.* Debes trabajar para realizar más actividad física que en los entrenamientos anteriores. Esto puede suceder haciendo ejercicio con más frecuencia, aumentando la intensidad de tu ejercicio, haciendo ejercicio durante más tiempo o haciendo más series y repeticiones. Del mismo modo que con el principio de progresión, necesitas desafiarte a obtener nuevos resultados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0095__image-alt__L134">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0096__h2__L138">
+        <source>Setting SMART Goals</source>
+        <target>Establecer metas SMART</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0097__paragraph__L140">
+        <source>Once you determine the health-related fitness components you want to work on, either through your fitness test results or by your own determination, it is time to set a SMART goal (see figure 6.15). If you are unsure about a specific goal to set, have a general goal to increase daily physical activity, and then be specific about what you are going to do each day to achieve your goal. Setting goals is important because they clarify what it is you want to achieve, help keep you accountable, and sustain your motivation.</source>
+        <target>Una vez que hayas determinado los componentes de la aptitud física relacionada con la salud en los que deseas trabajar, ya sea a través de los resultados de tu prueba de aptitud física o por tu propia determinación, es hora de establecer una meta SMART (figura 6.15). Si no estás seguro sobre cuál es la meta específica que debes establecer, debes tener una meta general de aumentar la actividad física diaria y luego ser específico sobre lo que vas a hacer cada día para lograr tu meta. Establecer metas es importante porque aclaran qué es lo que quieres lograr, te ayudan a asumir responsabilidades y sostienen tu motivación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0098__image-alt__L144">
+        <source>Illustrated SMART Goal Reminder diagram. Each letter of SMART is shown in a circle with its meaning and a guiding question. S = Specific: What exactly will you do? (Is it a cardiorespiratory activity? Muscular strength or endurance? Flexibility?) M = Measurable: How much or how often will you do this? (What is your new mile time? How many push-ups or curl-ups will you be able to do? How far will you be able to stretch?) A = Attainable: Is the goal something you can actually do with some effort? (You need to think about what you will be able to do in the amount of time you give yourself to achieve your goal.) R = Realistic: Does the goal make sense, and will it help you achieve what you want? (Is the goal associated with one of your fitness testing components or a physical activity you want to improve in?) T = Timely: When will the goal be met? How long will it take? (Find out when your next fitness test will be or what the timeline is for an activity goal you may have set for yourself.)</source>
+        <target>Diagrama ilustrado recordatorio de metas SMART. Cada letra de SMART se muestra en un círculo con su significado y una pregunta orientadora. S = Specific (específica): ¿Qué es lo que harás exactamente? (¿Es una actividad cardiorrespiratoria? ¿De fuerza muscular o resistencia? Flexibilidad. M = Measurable (medible): ¿Cuánto o con qué frecuencia lo harás? (¿Cuál es tu nuevo tiempo por milla? ¿Cuántas flexiones o abdominales podrás hacer? ¿Hasta dónde podrás estirarte?) A= alcanzable: ¿La meta es algo que realmente puedes hacer con un poco de esfuerzo? (Debes pensar sobre lo que podrás hacer en la cantidad de tiempo que te asignes para alcanzar tu meta). R = Realistic (realista): ¿Tiene sentido la meta y te ayudará a alcanzar lo que deseas? (¿La meta está asociada con alguno de los componentes de tu prueba de aptitud física o con una actividad física en la que quieras mejorar?) T = Timely (oportuna): ¿Cuándo se alcanzará la meta? ¿Cuánto tiempo llevará? (Averigua cuándo es tu próxima prueba de aptitud física o cuál es el plazo para la meta de una actividad que te hayas fijado).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0099__figure-caption__L146">
+        <source>Figure 6.15 A summary of how to set a SMART goal.</source>
+        <target>Figura 6.15 Un resumen sobre cómo establecer una meta SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0100__h3__L152">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0101__paragraph__L154">
+        <source>When setting a SMART fitness goal, make sure you enjoy doing the activities you&apos;ve chosen. Your workout should be something you look forward to rather than something you *have* to do. If you focus on activities you like to do along with some that may challenge you, you are more likely to be active on a regular basis and reach your fitness goal.</source>
+        <target>Cuando estableces una meta SMART de aptitud física, asegúrate de que disfrutas haciendo las actividades que has elegido. Tu entrenamiento debe ser algo que deseas hacer y no algo que *debes* hacer. Si te enfocas en actividades que te gusta hacer junto con algunas que pueden ser un desafío, es más probable que estés activo con regularidad y alcances tu meta de aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0102__paragraph__L158">
+        <source>After setting your SMART goal, you should decide on action steps to make sure you work toward achieving it. Your action steps for achieving your SMART goal will be your fitness plan based on the FITT formula and the training principles.</source>
+        <target>Después de establecer tu meta SMART, debes decidir los pasos de acción para asegurarte de que trabajarás para lograrla. Tus pasos para lograr tu meta SMART serán tu plan de aptitud física basado en la fórmula FITT y los principios del entrenamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0103__h3__L162">
+        <source>Use the FITT formula as a guideline for setting your SMART goal.</source>
+        <target>Usa la fórmula FITT como guía para establecer tu meta SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0104__paragraph__L164">
+        <source>**Frequency**—How often will you work on your goal?</source>
+        <target>**Frecuencia**—¿Con qué frecuencia trabajarás para alcanzar tu meta?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0105__paragraph__L165">
+        <source>**Intensity**—How hard will you work? Remember, this depends on your goal.</source>
+        <target>**Intensidad**—¿Con qué intensidad trabajarás? Recuerda que esto depende de tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0106__paragraph__L166">
+        <source>**Time**—How long do you need to do the activity for, or how many sets and reps?</source>
+        <target>**Tiempo**—¿Durante cuánto tiempo necesitas realizar la actividad, o cuántas series y repeticiones?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0107__paragraph__L167">
+        <source>**Type**—Will you work on a cardiorespiratory, muscular strength, muscular endurance, or flexibility activity?</source>
+        <target>**Tipo**—¿Trabajarás en una actividad cardiorrespiratoria, de fuerza muscular, de resistencia muscular o de flexibilidad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0108__paragraph__L171">
+        <source>Each week, you should create a fitness plan to help you stay on track to meet your SMART goal. Creating a fitness plan can be a great reminder to be physically active each day and can help you make it a part of your daily routine. It is important to schedule your physical activity into your day just as you schedule school or chores you have to do. If you don&apos;t plan for or set aside time for your activities, often it won&apos;t happen. See figure 6.16 for a fitness plan. Monday has been completed for you as an example.</source>
+        <target>Cada semana debes crear un plan de aptitud física que te ayude a mantenerte encaminado para alcanzar tu meta SMART. Crear un plan de aptitud física puede ser un gran recordatorio para realizar actividad física todos los días y puede ayudarte a incorporarlo a tu rutina diaria. Es importante programar la actividad física en tu día tal como programas la escuela o las actividades que tienes que hacer. A menudo, si no planificas o no reservas tiempo para tus actividades, no encontrarás el momento para hacerlo. Consulta la figura 6.16 para ver un plan de aptitud física. El lunes ya está completo a modo de ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0109__image-alt__L175">
+        <source>A weekly fitness plan table with columns labeled Day/date, Activity, Type, Time, and Comments. The header row explains each column: Activity = the activity or activities you did each day; Type = Cardiorespiratory, Muscular strength, Muscular endurance, Flexibility; Time = track how long you did the activity or keep track of your sets and reps; Comments = include any comments about the intensity of your workout or changes you want to make to it. The Monday row is filled in as an example: Activity — Elliptical machine; Lifting: bench press, arm curls, triceps press; Stretching: front arm cross body, arm stretch on wall, triceps stretch. Type — Cardiorespiratory, Muscular strength, Muscular endurance, Flexibility. Time — 20 min; 3 sets of 8; 30-sec hold for each stretch. Comments — Today&apos;s workout was great. I had a lot of energy going into it and even more when I was done. Rows for Tuesday through Sunday are blank.</source>
+        <target>Tabla de plan de acondicionamiento físico semanal con columnas etiquetadas Día/fecha, Actividad, Tipo, Tiempo y Comentarios. La fila de encabezado explica cada columna: Actividad = la actividad o actividades que hiciste cada día; Tipo = cardiorrespiratorio Fuerza muscular Resistencia muscular Flexibilidad; Tiempo = controla durante cuánto tiempo realizaste la actividad o registra tus series y repeticiones; Comentarios = incluye cualquier comentario que tengas sobre la intensidad de tus ejercicios o cambios que desees introducir. La fila del lunes está completada como ejemplo: Actividad — Máquina elíptica; Levantamiento: presas en banco, flexiones de brazos, prensa de tríceps; Estiramiento: brazo cruzado adelante del cuerpo, estiramiento de brazos sobre pared, estiramiento de tríceps. Tipo — Cardiorrespiratorio Fuerza muscular Resistencia muscular Flexibilidad Tiempo — 20 min; 3 series de 8; 30 segundos de sostén para cada estiramiento. Comentarios — El entrenamiento de hoy fue excelente. Tenía mucha energía al empezar y más aún al terminar. Las filas de martes a domingo están en blanco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0110__figure-caption__L177">
+        <source>Figure 6.16 Using a fitness plan will allow you to keep track of what you are doing on a daily and weekly basis, which will help you stay on track and motivated to meet your SMART goal.</source>
+        <target>Figura 6.16 El uso de un plan de aptitud física te permitirá realizar un seguimiento de lo que estás haciendo por día y por semana, lo que te ayudará a mantenerte encaminado y motivado para alcanzar tu meta SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0111__h2__L181">
+        <source>Monitoring Your Fitness Plan</source>
+        <target>Monitoreo de tu plan de aptitud física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0112__paragraph__L183">
+        <source>When you begin your fitness plan, determine how many weeks you have until you want to meet your goal. Each week, you should try to improve from the week before. Using the training principles allows you to make sure you are continuing to see improvement and challenging yourself each week as is safe and appropriate for your fitness level. At the halfway point toward your goal, reevaluate the goal you set to see whether it really is attainable or if you will exceed it. Make adjustments to your goal at this time if needed. There is nothing wrong with having to set a new goal—there can be many reasons why the goal you originally set was either too difficult or too easy. Monitoring your fitness plan to see whether it is working as you need it to is important for the following reasons:</source>
+        <target>Cuando comiences tu plan de aptitud física, determina cuántas semanas tienes hasta que desees alcanzar tu meta. Cada semana debes intentar mejorar con respecto a la semana anterior. Usar los principios del entrenamiento te permite asegurarte de que seguirás viendo mejoras y desafiándote cada semana en la medida que sea seguro y adecuado para tu nivel de aptitud física. A mitad de camino hacia tu meta, reevalúa la meta que estableciste para ver si realmente es alcanzable o si la superarás. Haz ajustes a tu meta en este momento si es necesario. No hay nada de malo en tener que establecer una nueva meta; puede haber muchas razones por las que la meta que estableciste originalmente resultó ser demasiado difícil o demasiado fácil. Controlar tu plan de aptitud física para ver si está funcionando como lo necesitas, es importante por las siguientes razones:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0113__list-item__L185">
+        <source>You will be more likely to reach your goals.</source>
+        <target>Será más probable que alcances tus metas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0114__list-item__L186">
+        <source>You will be able to see what you have already done and know what you still need to do for the week.</source>
+        <target>Podrás ver lo que ya has logrado y saber lo que aún necesitas hacer durante la semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0115__list-item__L187">
+        <source>It keeps you accountable to the goal you set.</source>
+        <target>Te hace responsable por la meta que estableciste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0116__list-item__L188">
+        <source>It gives you an opportunity to modify your goal.</source>
+        <target>Te da la oportunidad de modificar tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0117__list-item__L189">
+        <source>It can be motivating for you to see the progress you have made, or it can motivate you to keep working and to work harder if necessary.</source>
+        <target>Puede ser motivador para ti ver el progreso que has logrado o puede motivarte a seguir trabajando y trabajar más duro si es necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0118__list-item__L190">
+        <source>It helps keep you committed to your plan.</source>
+        <target>Te ayuda a mantenerte comprometido con tu plan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0119__h2__L192">
+        <source>Planning Your Fitness With Technology</source>
+        <target>Planificar tu aptitud física con la tecnología</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0120__paragraph__L194">
+        <source>Many apps such as MyFitness Pal, Nike Training Club, and 30 Day Fitness are available for use if you want to bypass having to write or type in a fitness plan. Each app has ideas for exercises you could do to help you meet your SMART goal. With so many choices, you should be able to easily find exercises that are different and will keep you interested in working out.</source>
+        <target>Hay muchas aplicaciones disponibles, como MyFitness Pal, Nike Training Club y 30 Day Fitness si quieres evitar tener que escribir un plan de aptitud física. Cada aplicación tiene ideas para ejercicios que podrías hacer para ayudarte a alcanzar tu meta SMART. Con tantas opciones, deberías poder encontrar fácilmente ejercicios que sean diferentes y que te mantengan interesado en el entrenamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0121__h3__L198">
+        <source>STEM in Health: Wearable Technology</source>
+        <target>CTIM en salud: Tecnología portátil</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0122__paragraph__L200">
+        <source>Wearable fitness technology helps you regularly track your health. It also makes you more aware of how many steps you took and your heart rate. Students involved with STEM programs are now getting opportunities to work with and help create wearable technology. At the prototype stage, they are putting together designs and custom-coded circuits that would be sewn on fabric, gloves, and tennis shoes. Initial designs focus on basic circuit boards. However, in time, as they continue to move forward, students will be shaping the future with a variety of more advanced wearable technology.</source>
+        <target>La tecnología de aptitud física portátil te ayuda a monitorear regularmente tu salud. También te hace más consciente sobre cuántos pasos diste y tu frecuencia cardíaca. Los estudiantes que participan en programas CTIM ahora tienen oportunidades de trabajar y ayudar a crear tecnología portátil. En la fase de prototipo, están elaborando diseños y circuitos codificados personalizados que se coserían en telas, guantes y zapatillas de tenis. Los diseños iniciales se enfocan en tableros de circuitos básicos. Sin embargo, con el tiempo y a medida que sigan progresando, los estudiantes estarán configurando el futuro con una variedad de tecnología portátil más avanzada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0123__image-alt__L204">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0124__h3__L212">
+        <source>Skill-Building Challenge: Goal Setting</source>
+        <target>Estímulo para el desarrollo de la habilidad: Establecer metas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0125__paragraph__L214">
+        <source>Using your fitness test scores or a specific area of fitness you have chosen to work on, decide on one or two areas you want to improve on between now and the end of the semester. Once you have decided what you want to work on, set a SMART goal to improve your specific area of fitness.</source>
+        <target>Utilizando los resultados de tu prueba de aptitud física o un área específica de aptitud física en la que hayas elegido trabajar, elige una o dos áreas en las que deseas mejorar desde ahora hasta el final del semestre. Una vez que hayas decidido en qué quieres trabajar, establece una meta SMART para mejorar tu área específica de aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0126__h3__L220">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0127__paragraph__L222">
+        <source>This lesson focused on goal setting. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la fijación de metas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0128__paragraph__L226">
+        <source>Identify one fitness or one nutrition concept you want to work on. They can be as simple or complex as you would like. An example might be doing 20 jumping jacks each day and drinking two glasses of water each day. Create a simple Monday through Sunday checklist where you can mark off whether you did your fitness or nutrition concept each day. At the end of the week, see how you did. If you were successful with achieving your concepts all seven days, reflect on why you think you were successful; for days missed, think about what prevented you from meeting your goals. Use simple checklists to be more consistent for your fitness and nutrition behaviors.</source>
+        <target>Identifica un concepto de aptitud física o uno de nutrición en el que quieras trabajar. Pueden ser tan simples o tan complejos como quieras. Un ejemplo podría ser hacer 20 saltos en tijera y beber dos vasos de agua cada día. Crea una lista de verificación simple de lunes a domingo, en la que cada día puedas marcar si cumpliste con tu concepto de aptitud física o nutrición. Al finalizar la semana fíjate cómo te fue. Si lograste alcanzar tus conceptos los siete días de la semana, reflexiona sobre a qué atribuyes tu éxito; por cada día perdido, piensa sobre qué te impidió cumplir tus metas. Usa listas de verificación simples para ser más consistente en tus conductas de aptitud física y nutrición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0129__paragraph__L230">
+        <source>Do you use any type of technology or media when you are physically active? Do you have a smart watch or a fitness tracker that helps you keep track of your heart rate, how far you have run, or how long you have been active? Do you like to listen to music when you exercise? If you exercise indoors, do you watch TV or stream shows on your phone or tablet? Or is your physical activity time when you completely unplug and don&apos;t use technology at all? Determine what influences your answers.</source>
+        <target>¿Utilizas algún tipo de tecnología o medios cuando haces actividad física? ¿Tienes un reloj inteligente o un monitor de aptitud física que te ayude a realizar un seguimiento de tu frecuencia cardíaca, de cuánto has corrido o de cuánto tiempo has estado activo? ¿Te gusta escuchar música cuando haces ejercicio? Si haces ejercicio en lugares cerrados, ¿miras televisión o algún programa en tu teléfono o tableta? ¿O el momento en que realizas actividad física es cuando te desconectas de todo y no utilizas la tecnología en absoluto? Determina qué influye en tus respuestas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0130__h2__L236">
+        <source>Lesson Review: Fitness Planning</source>
+        <target>Revisión de la lección: Plan de aptitud física</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0131__h3__L238">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0132__list-item__L240">
+        <source>A fitness plan is a detailed plan you design to help you meet your fitness and activity goals. An important component of a fitness plan is the FITT formula.</source>
+        <target>Un plan de aptitud física es un plan detallado que diseñas para ayudarte a cumplir tus metas de aptitud física y actividad. Un componente importante de un plan de aptitud física es la fórmula FITT.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0133__list-item__L241">
+        <source>The acronym FITT stands for frequency (how often you exercise), intensity (how hard you exercise), time (how long you exercise), and type (the actual exercise you choose to do).</source>
+        <target>El acrónimo FITT significa frecuencia (la regularidad con la que haces ejercicio), intensidad (cuán duro te ejercitas), tiempo (cuánto tiempo haces ejercicio) y tipo (el ejercicio real que eliges hacer).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0134__list-item__L242">
+        <source>Setting SMART goals is important for clarifying what it is you want to achieve, keeping you accountable, and helping you stay motivated.</source>
+        <target>Establecer metas SMART es importante para aclarar qué es lo que quieres lograr, seguir asumiendo la responsabilidad y ayudarte a seguir motivado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0135__list-item__L243">
+        <source>By applying the training principles of specificity, progression, and overload, you can adjust your exercises over time to get the most benefits from each workout.</source>
+        <target>Al aplicar los principios del entrenamiento de especificidad, progresión y sobrecarga, puedes ajustar tus ejercicios con el tiempo para obtener el máximo de beneficios de cada entrenamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0136__list-item__L244">
+        <source>Monitoring your fitness plan gives you the opportunity to reach and surpass your goals, be more efficient in your workouts, and be motivated and committed to your plan.</source>
+        <target>Monitorear tu plan de aptitud física te da la oportunidad de alcanzar y superar tus metas, ser más eficiente en tus entrenamientos y estar motivado y comprometido con tu plan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0137__list-item__L245">
+        <source>With technology being so prevalent, many students now use apps and smart watches when monitoring their workouts and streaming videos to enhance their workouts.</source>
+        <target>Con el uso tan extendido de la tecnología, muchos estudiantes ahora usan aplicaciones y relojes inteligentes para monitorear sus entrenamientos y videos para mejorarlos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0138__h3__L247">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0139__list-item__L249">
+        <source>A guide for meeting your fitness goals is a \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una guía para alcanzar tus metas de aptitud física es un/una \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0140__list-item__L250">
+        <source>The FITT formula is used to determine the \_\_\_\_\_\_\_\_\_\_\_\_\_\_, intensity, time, and type of physical activity you should be doing for each health-related fitness component.</source>
+        <target>La fórmula FITT se usa para determinar el/la \_\_\_\_\_\_\_\_\_\_\_\_\_\_, intensidad, tiempo y tipo de la actividad física que deberías hacer para cada uno de los componentes de la aptitud física relacionada con la salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0141__list-item__L251">
+        <source>In the FITT formula, how often you exercise is defined as \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>En la fórmula FITT, cada cuánto haces ejercicio se define como \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0142__list-item__L252">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is the actual exercise you choose to do based on the fitness component you are working on.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ es el ejercicio real que eliges hacer basado en el componente de la aptitud física sobre el que estás trabajando.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0143__list-item__L253">
+        <source>The training principle of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ states you must do certain kinds of exercise to improve particular muscles or types of fitness.</source>
+        <target>El principio del entrenamiento de \_\_\_\_\_\_\_\_\_\_\_\_\__ establece que debes hacer determinados tipos de ejercicio para mejorar determinados músculos o tipos de aptitud física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0144__list-item__L254">
+        <source>The training principles include \_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los principios del entrenamiento incluyen \_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_\_\_\_\_\_\__ y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0145__h3__L256">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0146__paragraph__L258">
+        <source>Show a classmate your fitness plan and explain to them how you are progressing toward your fitness goal. Discuss how you are monitoring your progress and whether you are on track to meet your fitness goal. Consider the value of the feedback and information your classmate shares with you about your fitness goal progress.</source>
+        <target>Muéstrale a un compañero tu plan de aptitud física y explícale cómo estás progresando en función de tu meta de aptitud física. Analiza cómo estás monitoreando tu progreso y si estás en vías de alcanzar tu meta de aptitud física. Considera el valor de la información y los comentarios que tu compañero comparte contigo sobre tu progreso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0147__h3__L260">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-6-4__0148__paragraph__L262">
+        <source>Teach a family member or friend how to set a SMART goal for incorporating physical activity into their daily life. Make sure to explain why it is important to set SMART goals.</source>
+        <target>Enséñale a un miembro de tu familia o a un amigo cómo establecer una meta SMART para incorporar la actividad física en su vida diaria. Asegúrate de explicarle por qué es importante establecer metas SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-6-4.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

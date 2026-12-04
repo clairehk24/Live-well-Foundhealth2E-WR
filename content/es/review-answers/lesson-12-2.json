@@ -1,0 +1,57 @@
+{
+  "lesson": "12.2",
+  "title": "Regulaciones e influencias en el consumo de productos de tabaco",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "internas"
+      ]
+    },
+    {
+      "answers": [
+        "externas"
+      ]
+    },
+    {
+      "answers": [
+        "sexo",
+        "riesgo",
+        "medios"
+      ]
+    },
+    {
+      "answers": [
+        "comercialización"
+      ]
+    },
+    {
+      "answers": [
+        "comercialización",
+        "distribución"
+      ],
+      "accepts": [
+        [
+          "comercializacion",
+          "ventas"
+        ],
+        [
+          "distribucion",
+          "ventas"
+        ]
+      ]
+    },
+    {
+      "answers": [
+        "promocionan",
+        "precios"
+      ],
+      "accepts": [
+        [
+          "anuncian",
+          "promocionan (o anuncian)"
+        ],
+        []
+      ]
+    }
+  ]
+}

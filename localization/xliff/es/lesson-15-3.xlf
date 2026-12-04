@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-15-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-15-3__0001__h1__L7">
+        <source>LESSON 15.3: Conservation and Living Green</source>
+        <target>LECCIÓN 15.3: Conservación y vida verde</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0004__list-item__L15">
+        <source>biodegradable</source>
+        <target>biodegradable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0005__list-item__L16">
+        <source>biodiversity</source>
+        <target>biodiversidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0006__list-item__L17">
+        <source>climate change</source>
+        <target>cambio climático</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0007__list-item__L18">
+        <source>composting</source>
+        <target>compostaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0008__list-item__L19">
+        <source>conservation</source>
+        <target>conservación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0009__list-item__L20">
+        <source>living green</source>
+        <target>vida verde</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0010__list-item__L21">
+        <source>recycling</source>
+        <target>reciclado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0011__list-item__L22">
+        <source>renewable energy source</source>
+        <target>fuente de energía renovable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0012__h3__L24">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0013__paragraph__L26">
+        <source>The environmental issues we face are enormously challenging. Solving them involves families, communities, laws, and regulations working together. While that can feel overwhelming, as an individual, you do have a real impact. Understanding the preservation and conservation of natural resources, and the sustainable use of materials will help you, and hopefully others around you, to make healthy choices. Making a commitment to live green is one of the most impactful things you can do to protect the environment.</source>
+        <target>Los problemas ambientales que enfrentamos son enormemente complejos. Resolverlos implica un trabajo conjunto entre familias, comunidades, leyes y normas. Si bien esto puede parecer abrumador, como individuo también tienes un impacto real. Comprender la preservación y conservación de los recursos naturales y el uso sostenible de los materiales te ayudará a ti y, con suerte, a quienes te rodean, a tomar decisiones saludables. Asumir el compromiso de llevar una vida verde es una de las cosas de mayor impacto que puedes hacer para proteger el ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0014__h3__L28">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0015__list-item__L30">
+        <source>Describe what climate change is.</source>
+        <target>Describir qué es el cambio climático.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0016__list-item__L31">
+        <source>Explain five ways to protect the environment.</source>
+        <target>Explicar cinco maneras de proteger el ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0017__list-item__L32">
+        <source>Provide two examples of commonly recycled products and what they are used for.</source>
+        <target>Brindar dos ejemplos de productos que comúnmente se reciclan y para qué se utilizan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0018__list-item__L33">
+        <source>Explain what it means to live green and identify four related actions.</source>
+        <target>Explicar qué significa vivir verde, e identificar cuatro acciones relacionadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0019__h3__L35">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0020__paragraph__L37">
+        <source>Skill-Building Challenge: Demonstrating Practices and Behaviors (Self-Management)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Demostrar prácticas y conductas (automanejo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0021__h3__L39">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0022__paragraph__L41">
+        <source>What does it mean to live green? Do you think about the environmental impact of your daily life? Why or why not?</source>
+        <target>¿Qué significa llevar una vida verde? ¿Piensas en el impacto ambiental de tu vida diaria? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0023__h3__L43">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0024__paragraph__L45">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0025__h2__L49">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0026__paragraph__L53">
+        <source>**George** is an environmentally conscious person. He joined the Save the Planet club at his school, and together, the members planted and care for the school garden. They&apos;re also working on getting additional recycling bins to place in convenient locations inside the school building and in areas around the school&apos;s outdoor campus. They put up signs to help other students know what to recycle and why it is important.</source>
+        <target>George es una persona consciente del ambiente. Se unió al club Save the Planet de su escuela y, juntos, los miembros sembraron y cuidan la huerta escolar. También están trabajando para colocar más contenedores de reciclado en lugares convenientes dentro del edificio de la escuela y en áreas alrededor del campus exterior de la escuela. Colocan carteles para ayudar a otros alumnos a saber qué reciclar y por qué es importante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0027__paragraph__L55">
+        <source>At home, no one seems to care about any of it—his parents don&apos;t even recycle. He wishes they would buy environmentally friendly products, but they seem to care more about saving money than saving the environment. George created his own recycling system in his room and carries bottles and cans to a local store where they let him use the recycling bins. He is proud of his efforts but wishes he could do more. What could George do to help his family make changes to their habits? What challenges do you think he would face?</source>
+        <target>En casa, a nadie parece importarle nada sobre el tema; sus padres ni siquiera reciclan. Desearía que compraran productos que sean respetuosos del ambiente, pero parece que les importa más ahorrar dinero que cuidar el ambiente. George creó su propio sistema de reciclado en su habitación y lleva botellas y latas a una tienda local donde lo dejan utilizar los contenedores de reciclado. Está orgulloso de sus esfuerzos pero desearía poder hacer más. ¿Qué podría hacer George para ayudar a su familia a cambiar sus hábitos? ¿Con qué desafíos piensas que se encontraría?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0028__h2__L59">
+        <source>Our Changing Environment</source>
+        <target>Nuestro ambiente cambiante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0029__paragraph__L63">
+        <source>**Climate change** refers to any significant change in temperature or precipitation (for example, rain or snow) that lasts for an extended period of time. As the human population grows and we produce more pollution in the air, we are contributing to climate change. This happens because gases released into the atmosphere trap heat from the sun and cause a gradual warming of the earth&apos;s surface.</source>
+        <target>El **cambio climático** se refiere a cualquier cambio significativo en la temperatura o precipitación (por ejemplo, lluvia o nieve) que se extiende por un periodo prolongado. A medida que aumenta la población humana y producimos más contaminación en el aire, contribuimos al cambio climático. Esto ocurre porque los gases que se liberan a la atmósfera atrapan el calor del sol y provocan un calentamiento gradual de la superficie terrestre.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0030__paragraph__L65">
+        <source>Our changing climate is wreaking havoc on Earth&apos;s systems. Weather events are more extreme and happen more frequently. Long-lasting heat waves are causing far more wildfires, and snow patterns have been turned on end. The rapid melting of polar glaciers is unprecedented, causing sea levels to rise and ocean corals to die. Places that were traditionally warmer are now colder. All these changes affect plant life and alter animal migration patterns and, ultimately, affect our own food growth and production. Nearly all scientists agree that this evidence is indicative of human activity being the driver of climate change. Most scientists also believe it is not too late to manage climate change if we alter our lifestyle choices.</source>
+        <target>El cambio climático está causando estragos en los sistemas de la Tierra. Los fenómenos meteorológicos son más extremos y se producen con mayor frecuencia. Las olas de calor prolongadas están causando muchos más incendios forestales y los patrones de nieve se han modificado drásticamente. El derretimiento rápido de los glaciares polares no tiene precedentes, lo que provoca el aumento del nivel del mar y la muerte de los corales oceánicos. Los lugares que tradicionalmente eran más cálidos ahora son más fríos. Todos estos cambios afectan la vida vegetal y alteran los patrones de migración de los animales y por último afectan nuestro propio cultivo y producción de alimentos. Casi todos los científicos están de acuerdo en que esta evidencia es indicativa de que la actividad humana es lo que impulsa el cambio climático. La mayoría de los científicos también cree que no es demasiado tarde para manejar el cambio climático si modificamos nuestras elecciones de estilo de vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0031__image-alt__L68">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0032__h2__L73">
+        <source>Conserving Natural Resources</source>
+        <target>Conservar los recursos naturales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0033__paragraph__L75">
+        <source>**Conservation** is the steps people take to prevent the exploitation, destruction, or neglect of natural resources. Through conservation efforts, we can preserve and maintain the **biodiversity**, or variety, of life in particular habitats and ecosystems. Another benefit of these conservation efforts is they maintain our food supply and help protect against climate change and natural disasters like landslides and wildfires.</source>
+        <target>La **conservación** se refiere a las medidas que toman las personas para prevenir la explotación, la destrucción o el abandono de los recursos naturales. A través de los esfuerzos de conservación, podemos preservar y mantener la **biodiversidad**, o variedad, de vida en hábitats y ecosistemas específicos. Otro beneficio de estos esfuerzos de conservación es que mantienen nuestro suministro de alimentos y ayudan a protegernos contra el cambio climático y los desastres naturales como deslizamientos de tierra e incendios forestales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0034__paragraph__L77">
+        <source>In order to take better care of the environment, policymakers create and pass laws and policies that govern our behaviors and help support conservation efforts. The U.S. Environmental Protection Agency (EPA) is the federal agency that establishes these laws and regulations. In addition to establishing laws, the EPA also regulates the disposal of chemical pollutants and enforces laws that protect human health. See figure 15.10 for the work the EPA does.</source>
+        <target>Para cuidar mejor el ambiente, los legisladores crean y aprueban leyes y políticas que rigen nuestras conductas y ayudan a apoyar los esfuerzos de conservación. La Agencia de Protección Ambiental de los EE. UU. (EPA) es la agencia federal que establece estas normas y reglamentos. Además de establecer las normas, la EPA también regula la eliminación de contaminantes químicos e implementa las leyes que protegen la salud humana. Consulta la figura 15.10 para ver el trabajo que hace la EPA.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0035__image-alt__L81">
+        <source>Illustrated diagram showing the work of the U.S. Environmental Protection Agency (EPA), represented as an umbrella over seven labeled areas. Clean Air Act — sets limits on the amount of pollutants that can come out of factories, power plants, and motor vehicles. Safe Drinking Water Act — requires mandatory testing of drinking water in cities and towns. Earth Day — the EPA established Earth Day, held on April 22 of each year, to raise awareness about environmental issues and get people to support protecting the environment. Resource Conservation and Recovery Act — sets the rules and regulations that govern the disposal of hazardous waste. Emergency Management — regulates how environmental disasters like oil spills are managed and cleaned up. Worker Protections — sets regulations to protect people who work with hazardous chemicals, like farm workers who work with pesticides. Land Revitalization Program — cleans up lands that have been contaminated so that they are safe to use again.</source>
+        <target>Diagrama ilustrado que muestra el trabajo de los Estados Unidos.  La Agencia de Protección Ambiental (EPA), representada como una entidad que engloba siete áreas específicas. Ley de Aire Limpio: establece los límites a la cantidad de contaminantes que pueden salir de fábricas, centrales eléctricas y vehículos. Ley de Agua Potable Segura: exige análisis obligatorios del agua potable en ciudades y pueblos. Día de la Tierra: la EPA estableció el Día de la Tierra, que se celebra el 22 de abril de cada año, para concientizar acerca de los problemas ambientales y lograr que las personas apoyen la protección del medio ambiente. La Ley de Conservación y Recuperación de Recursos: establece las reglas y regulaciones que rigen la eliminación de residuos peligrosos. Manejo de Emergencias: regula cómo se manejan y limpian los desastres ambientales, como derrames de petróleo. Protecciones de los trabajadores: establecen reglamentaciones para proteger a las personas que trabajan con sustancias químicas peligrosas, como los trabajadores agrícolas que trabajan con pesticidas. Programa de Revitalización de Tierras: limpia terrenos que han sido contaminados para que vuelvan a ser aptos para el uso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0036__figure-caption__L83">
+        <source>Figure 15.10 How the EPA works to protect the environment.</source>
+        <target>Figura 15.10 Cómo trabaja la EPA para proteger el ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0037__h2__L87">
+        <source>Protecting the Environment</source>
+        <target>Proteger el ambiente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0038__paragraph__L89">
+        <source>You can make individual choices every day that can help conserve resources and protect the environment. The EPA cites five ways to protect the environment: reduce, reuse, recycle, treat, dispose.</source>
+        <target>Puedes tomar decisiones individuales todos los días que pueden ayudar a conservar los recursos y proteger el ambiente. La EPA cita cinco formas de proteger el ambiente: reducir, reutilizar, reciclar, tratar, desechar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0039__h3__L91">
+        <source>Reduce</source>
+        <target>Reducir</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0040__paragraph__L93">
+        <source>The most impactful way to protect the environment is to reduce the amount of trash and pollution we create in the first place. This involves changing the way we make and use energy. Focusing on energy sources that create less pollution is one approach. For example, cars that don&apos;t burn gas and rely on electric power instead create less pollution. We can also use renewable energy sources. A **renewable energy source** is any type of energy that will never run out. Energy generated from the sun and from the wind are two examples of renewable energy. Reducing our consumption of nonrecyclable and nonbiodegradable products can also help keep pollutants out of circulation and can help reduce their impact.</source>
+        <target>La manera más efectiva de proteger el ambiente es en primer lugar reducir la cantidad de basura y contaminación que generamos. Esto implica cambiar la manera en la que producimos y utilizamos la energía. Un método es centralizarse en fuentes de energía que generen menos contaminación. Por ejemplo, los autos que no queman gasolina y dependen de la energía eléctrica generan menos contaminación. También podemos utilizar fuentes de energía renovable. Una **fuente de energía renovable** es cualquier tipo de energía que nunca se agotará. La energía generada por el sol y el viento son dos ejemplos de energía renovable. Reducir nuestro consumo de productos no reciclables y no biodegradables también puede ayudar a mantener los contaminantes fuera de circulación y puede ayudar a reducir su impacto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0041__h3__L95">
+        <source>Reuse</source>
+        <target>Reutilizar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0042__paragraph__L97">
+        <source>On average, each person in the United States produces five pounds (2 kg) of waste materials every day. It is very common for people in our society to buy a product and throw it away before it is used up or worn out. The stuff we collect contributes to environmental pollution when it is manufactured and when it is thrown out. To help protect the environment, buy fewer things you don&apos;t need and find ways to reuse the things you have. You can reuse something yourself, like finding a new use for a plastic shopping bag, or you can reuse something by giving it to someone who will use it if you no longer will. When you reuse items, you help reduce the need for more to be made and sold.</source>
+        <target>En promedio, cada persona en los Estados Unidos genera a diario cinco libras (2 kg) de materiales de desecho. Es muy común para las personas de nuestra sociedad comprar un producto y descartarlo antes de que se haya terminado o gastado. Las cosas que acumulamos contribuyen a la contaminación ambiental cuando se fabrican y cuando se desechan. Para ayudar a proteger el ambiente, compra menos cosas que no necesites y encuentra maneras de reutilizar las cosas que tienes. Puedes reutilizar algo tú mismo, como buscar un nuevo uso para una bolsa de compras de plástico, o puedes reutilizar algo que ya no uses dándoselo a alguien que lo aproveche. Cuando reutilizas productos, ayudas a reducir la necesidad de fabricar y vender más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0043__h3__L99">
+        <source>Recycle</source>
+        <target>Reciclar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0044__paragraph__L101">
+        <source>Another way to protect the environment is to recycle items whenever you can. **Recycling** is the process of collecting and processing materials that would otherwise be thrown away as trash and turning them into new products (see figure 15.11). When we recycle items, we reduce the amount of trash that goes into landfills.</source>
+        <target>Otra forma de proteger el ambiente es reciclar los productos siempre que puedas. El **reciclado** es el proceso de recoger y procesar materiales que de otro modo se descartarían como basura y convertirlos en productos nuevos (figura 15.11). Cuando reciclamos productos, reducimos la cantidad de basura que va a los vertederos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0045__image-alt__L105">
+        <source>Illustrated diagram showing what happens to commonly recycled items. A recycling bin in the center receives plastic bottles and paper. Recycled plastic bottles are made into: plastic lumber, buckets, new bottles, backpacks, carpet, Frisbees, playsets, and polar fleece. Recycled paper is made into: toilet paper, paper towels, tissue, new computer and notebook paper, and napkins.</source>
+        <target>Diagrama ilustrado que muestra qué sucede con los artículos que comúnmente se reciclan. En el centro hay un contenedor de reciclaje para botellas de plástico y papel. Las botellas de plástico recicladas se transforman en: madera plástica, cubetas, botellas nuevas, mochilas, tapetes, frisbees, juegos infantiles y tela polar. El papel reciclado puede transformarse en papel higiénico, toallas de papel, pañuelos de papel, papel nuevo para impresora o cuadernos, y servilletas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0046__figure-caption__L107">
+        <source>Figure 15.11 What happens to commonly recycled items.</source>
+        <target>Figura 15.11 Qué sucede con los productos que comúnmente se reciclan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0047__paragraph__L111">
+        <source>Most communities have recycling services for some plastics, paper products, and glass. Recycling can help to reduce the amount of new materials that need to be produced. This conserves natural resources and saves energy. It is important to realize that not all plastics can be recycled, so reducing the consumption of plastics is also an important element to conserving resources.</source>
+        <target>La mayoría de las comunidades cuentan con servicios de reciclado para algunos plásticos, productos de papel y vidrio. El reciclado puede ayudar a reducir la cantidad de materiales nuevos que es necesario producir. Esto conserva los recursos naturales y ahora energía. Es importante darse cuenta de que no todos los plásticos se pueden reciclar, así que reducir el consumo de plásticos también es un elemento importante para conservar los recursos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0048__h3__L115">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0049__paragraph__L117">
+        <source>Get an insulated reusable water bottle and use it for the school year. Be sure to pick a BPA-free bottle. Properly clean the bottle every day and deep clean it once a week. To deep clean the bottle, rinse the interior with diluted distilled white vinegar. Use about a teaspoon in two to three cups of water and let it sit in the bottle overnight. Rinse the bottle well in the morning and you will be good to go!</source>
+        <target>Consigue una botella térmica reutilizable para el agua y utilízala durante todo el año escolar. Asegúrate de elegir una botella libre de BPA. Limpia la botella como corresponde todos los días y realiza una limpieza profunda una vez a la semana. Para realizar una limpieza profunda de la botella, enjuaga el interior con vinagre blanco destilado diluido. Utiliza aproximadamente una cucharadita en dos o tres tazas de agua y déjalo reposar en la botella durante la noche. Enjuaga bien la botella a la mañana y ¡estarás listo para salir!</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0050__h3__L121">
+        <source>Treat</source>
+        <target>Tratar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0051__paragraph__L123">
+        <source>The fourth step to protecting the environment is to treat potentially dangerous substances. The goal is to protect people and the environment from the damage the substances cause. Treating contaminated water so that it is safe to use is an example. We also treat land that is contaminated so that it can be used for future projects. For example, land near old factories might contain high levels of lead, arsenic, or other contaminants. In order for that land to be safe for kids to play on or for people to garden in, the top layers of the soil need to be removed and replaced with soil that is safe. The removed contaminated soil is typically disposed of in a landfill.</source>
+        <target>El cuarto paso para proteger el ambiente es tratar las sustancias potencialmente peligrosas. La meta es proteger a las personas y el ambiente del daño que causan las sustancias. Un ejemplo es tratar el agua contaminada para que sea segura para el consumo. También tratamos la tierra que está contaminada para que se pueda utilizar para proyectos futuros. Por ejemplo, la tierra cerca de fábricas antiguas puede contener niveles altos de plomo, arsénico u otros contaminantes. Para que esa tierra sea segura para que jueguen los niños o para que la gente cultive en ella, las capas superiores del suelo deben eliminarse y reemplazarse con tierra que sea segura. El suelo contaminado que se retiró normalmente se desecha en un vertedero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0052__h3__L125">
+        <source>Dispose</source>
+        <target>Desechar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0053__paragraph__L127">
+        <source>The last step we can take is to properly dispose of materials that can&apos;t be recycled or otherwise treated. This can be as simple as not littering. It also includes properly disposing of any item containing toxic or dangerous substances so that they don&apos;t contaminate the water, soil, or air. Batteries are an example of a product that is hazardous and should be disposed of properly.</source>
+        <target>El último paso que podemos dar es desechar de manera correcta los materiales que no se pueden reciclar o tratar de otro modo. Esto puede ser tan simple como no tirar basura. También incluye la eliminación correcta de cualquier producto que contenga sustancias tóxicas o peligrosas para que no contaminen el agua, el suelo o el aire. Las baterías son un ejemplo de un producto peligroso que se debe eliminar de manera correcta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0054__h2__L129">
+        <source>What Does _Living Green_ Mean?</source>
+        <target>¿Qué significa _vida verde_?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0055__paragraph__L131">
+        <source>When we choose to be aware of how our choices impact our environment and when we change our behaviors as a result of that knowledge, we are **living green**. Living green may involve a series of small choices like buying products based on their packaging or manufacturing practices, or it can involve larger decisions like choosing to live within walking or bicycling distance from work in order to avoid commuting. When people choose to live green, they are choosing to protect the environment. In general, living green involves considering how to reduce our environmental impact while also reusing and recycling everyday products and items as much as you can.</source>
+        <target>Cuando elegimos ser conscientes de cómo nuestras elecciones impactan nuestro ambiente y cuando cambiamos nuestras conductas como resultado de ese conocimiento, estamos viviendo una **vida verde**. La vida verde puede involucrar una serie de pequeñas elecciones, como comprar productos en base a su envoltorio o prácticas de fabricación, o puede implicar decisiones más importantes como elegir vivir a una distancia del trabajo que permita ir caminando o en bicicleta para evitar el viaje diario. Cuando las personas eligen la vida verde, eligen proteger el ambiente. En general, una vida verde implica considerar cómo reducir nuestro impacto ambiental y al mismo tiempo reutilizar y reciclar productos y artículos diarios tanto como sea posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0056__image-alt__L134">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0057__h3__L139">
+        <source>Tips for Being a Green Student</source>
+        <target>Consejos para ser un alumno verde</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0058__paragraph__L141">
+        <source>Now is a great time to develop green habits. You can start by thinking about what you already do as a student and what you can change. You can also think about your habits at home. Here are a few ideas to help you be green.</source>
+        <target>Ahora es un gran momento para desarrollar hábitos verdes. Puedes comenzar pensando en lo que ya haces como alumno y qué podrías cambiar. También puedes pensar sobre tus hábitos en tu casa. Aquí hay algunas ideas para ayudarte a ser verde.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0059__paragraph__L143">
+        <source>*Take Notes Electronically* — If you are able to use an electronic device to take notes and study, you will reduce usage of not only ink but also paper (notebooks, flashcards, sticky notes).</source>
+        <target>**Toma notas de manera electrónica**: si puedes usar un dispositivo electrónico para tomar notas y estudiar, reducirás el uso no solo de tinta sino también de papel (cuadernos, fichas, notas adhesivas).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0060__paragraph__L145">
+        <source>*Carry a Water Bottle With You* — Reuse old water bottles several times, or purchase water bottles that you can refill. We can reduce the impact of plastics on the environment by taking this effort seriously. It is estimated that close to 80 percent of water bottles in the United States are not recycled. This is alarming because it takes more water to make a water bottle than it can hold! Some schools and universities even ban the sale of bottled water in order to encourage students to carry a reusable water bottle.</source>
+        <target>**Lleva una botella de agua contigo**: reutiliza botellas de agua viejas varias veces o compra botellas de agua que puedas rellenar. Podemos reducir el impacto de los plásticos en el ambiente si nos tomamos seriamente este esfuerzo. Se estima que cerca del 80 por ciento de las botellas de agua en los Estados Unidos no se recicla. ¡Esto es alarmante porque para fabricar una botella de agua se necesita más agua que la que puede contener! Algunas escuelas y universidades incluso prohíben la venta de agua embotellada para alentar a los alumnos a que lleven una botella de agua reutilizable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0061__paragraph__L147">
+        <source>*Use a Reusable Lunch Bag* — Avoid using a paper or plastic bag by using a reusable lunch bag to carry your lunch. Many of these bags are insulated so they have the added benefit of helping to keep your food fresh.</source>
+        <target>**Utiliza una bolsa de almuerzo reutilizable**: evita utilizar bolsas de papel o de plástico y en su lugar utiliza bolsas reutilizables para llevar tu almuerzo. Muchas de estas bolsas son aislantes por lo que tienen el beneficio adicional de ayudar a mantener la comida fresca.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0062__paragraph__L149">
+        <source>*Power Down* — When you&apos;re not using your computer or device, put it to sleep or power it down. At the end of the day make sure all computers at school are powered all the way off. Also be sure to turn off the lights any time you leave a room and no one else is there, even if you will only be gone a few minutes.</source>
+        <target>**Apaga**: cuando no utilices tu computadora o dispositivo, suspéndelos o apágalos. Al final del día asegúrate de que todas las computadoras de tu escuela estén totalmente apagadas. También asegúrate de apagar las luces cada vez que salgas de una habitación y no haya nadie más allí, aún cuando te vayas solo por unos minutos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0063__paragraph__L151">
+        <source>*Recycle Your Paper* — School usually involves paper. When you use paper for class or for your studies, recycle it when you are done.</source>
+        <target>**Recicla tu papel**: en la escuela por lo general se usa papel. Cuando utilices papel para la clase o para tus estudios, recíclalos cuando termines.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0064__paragraph__L153">
+        <source>*Walk, Bike, Carpool, or Use Public Transportation* — In addition to helping you live a healthier lifestyle, when you walk or bike, you will help cut down on the use of gasoline and reduce air pollution. You can also help the environment by carpooling with others or using public transportation if your school is too far to walk or bike to. Remember to always make smart decisions when walking or biking to school. Walk with someone, avoid isolated roads and spaces, and follow all traffic laws.</source>
+        <target>**Camina, anda en bicicleta, comparte viajes en auto o usa el transporte público**: además de ayudarte a vivir un estilo de vida más saludable, cuando caminas o andas en bicicleta ayudas a limitar el uso de gasolina y reducir la contaminación del aire. También puedes ayudar al ambiente compartiendo viajes en auto con otras personas o usando el transporte público si tu escuela está demasiado lejos para ir caminando o en bicicleta. Recuerda siempre tomar decisiones inteligentes cuando vas a la escuela caminando o en bicicleta. Camina acompañado de alguien, evita caminos y espacios solitarios y respeta todas las leyes de tránsito.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0065__paragraph__L155">
+        <source>*Take Only What You&apos;ll Eat* — Help reduce food waste by taking only food you are going to eat when you go through the cafeteria line. When we take less and throw out less, we help to create a more sustainable food market for everyone.</source>
+        <target>**Toma solo lo que vas a comer.**: ayuda a reducir el desperdicio de alimentos tomando solo la comida que vas a comer cuando estés en la fila de la cafetería. Cuando nos servimos menos y tiramos menos ayudamos a crear un mercado de alimentos más sostenible para todos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0066__h3__L161">
+        <source>Being Green at Home</source>
+        <target>Ser verde en casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0067__paragraph__L163">
+        <source>You may live in a home that recycles and is careful of its consumer habits, or maybe your family needs to make changes to become more environmentally friendly. Here are some green behaviors you and your family could adopt.</source>
+        <target>Puedes vivir en una casa que recicla y es cuidadosa de sus hábitos de consumo, o quizás tu familia necesite realizar cambios para volverse más amigable con el ambiente. Aquí hay algunas conductas verdes que tú y tu familia podrían adoptar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0068__paragraph__L165">
+        <source>*Reuse Bags* — Take reusable bags to the store with you to grocery shop instead of opting for paper or plastic. It&apos;s easy once you are in the habit. Using fewer bags per trip will add up to a lot of saved energy over a lifetime.</source>
+        <target>**Reutiliza las bolsas**: lleva bolsas reutilizables cuando vas a comprar alimentos en lugar de utilizar papel o plástico. Es fácil una vez que adquieres el hábito. El uso de menos bolsas por cada viaje sumará un enorme ahorro de energía durante toda la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0069__paragraph__L167">
+        <source>*Buy Less* — Only buy what you actually need. We live in a consumer culture and people often buy things to display success and wealth. If you only purchase what you absolutely need, you&apos;ll be going green and saving money, too.</source>
+        <target>**Compra menos**: compra solo lo que necesitas realmente. Vivimos en una cultura de consumo y las personas con frecuencia compran cosas para mostrar el éxito y la riqueza. Si solo compras lo que necesitas, serás verde y también ahorrarás dinero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0070__paragraph__L169">
+        <source>*Borrow More* — If you have the option, borrow items instead of buying them. This is especially important if you need to use an item only once or twice.</source>
+        <target>**Pide más prestado**: si tienes la opción, pide cosas prestadas en lugar de comprarlas. Esto es especialmente importante si necesitas utilizar un producto solo una o dos veces.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0071__paragraph__L171">
+        <source>*Use Energy-Efficient Light Bulbs* — Try to switch your bulbs to energy-efficient compact fluorescent (CFL) or LED bulbs. These types of bulbs may be a little more expensive, but they last up to five times longer than regular light bulbs and provide brighter light.</source>
+        <target>**Utiliza lámparas de bajo consumo**: intenta cambiar tus lámparas a lámparas fluorescentes compactas (CFL) o LED que son más eficientes. Estos tipos de lámparas pueden ser un poco más caras, pero duran hasta cinco veces más que las lámparas comunes y brindan una luz más brillante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0072__paragraph__L173">
+        <source>*Save Energy and Sleep Better* — Turn down the heat when you go to bed. People sleep better if the environment is slightly cooler, and you&apos;ll save energy and money.</source>
+        <target>**Ahorra energía y duerme mejor**: baja la calefacción cuando te vayas a la cama. Las personas duermen mejor si el ambiente está un poco más frío, y ahorrarás energía y dinero.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0073__paragraph__L175">
+        <source>*Eat Sustainable Seafood* — If your family eats seafood, consider including options that are labeled as sustainable. Seafood that is sustainable has the least impact on the environment and on the balance of fish populations.</source>
+        <target>**Come mariscos sostenibles**: si tu familia come mariscos, considera incluir opciones que estén etiquetadas como sostenibles. Los mariscos que son sostenibles tienen el menor impacto en el ambiente y en el equilibrio de las poblaciones de peces.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0074__paragraph__L177">
+        <source>*Eat Less Meat* — Cows produce more greenhouse gases than cars and other transportation. Raising cattle contributes to damaging the environment and to climate change. Eating less meat can have a significant influence on the environment. Consider choosing free-range, organic, and hormone- and antibiotic-free options when you eat meat.</source>
+        <target>**Come menos carne**: las vacas producen más gases de efecto invernadero que los autos y otros medios de transporte. La cría de ganado contribuye a dañar el ambiente y al cambio climático. Comer menos carne puede tener una influencia significativa en el ambiente. Considera elegir carne de vacas criadas en pastura, orgánicas, y libres de hormonas y antibióticos cuando comas carne.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0075__paragraph__L179">
+        <source>*Watch Your Water Usage* — Take simple steps to use less water at home. Turn off the water when you are not using it. This can mean turning it off while you brush your teeth or scrub the dishes. Take shorter showers—each person who shortens their shower by four minutes a day will save 3,650 gallons of water each year.</source>
+        <target>**Presta atención al uso del agua**: toma medidas simples para utilizar menos agua en casa. Cierra el agua cuando no la estés utilizando. Por ejemplo, cierra el grifo cuando te cepillas los dientes o lavas los platos. Toma duchas más cortas; cada persona que reduzca su ducha cuatro minutos diarios ahorrará 3650 galones de agua por año.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0076__paragraph__L181">
+        <source>*Buy Eco-Friendly Products* — A truly eco-friendly product keeps both environmental and human safety as a priority. Eco-friendly products are always nontoxic. Sometimes they include the use of sustainably grown or raised ingredients, are made from recycled materials, or are biodegradable products. A **biodegradable** product breaks down through natural decomposition, meaning less waste entering the environment.</source>
+        <target>**Compra productos ecológicos**: un producto que es verdaderamente ecológico tiene como prioridad la seguridad ambiental y humana. Los productos ecológicos son siempre no tóxicos. A veces incluyen el uso de ingredientes cultivados o criados de manera sostenible, son fabricados con materiales reciclados, o son productos biodegradables. Un producto **biodegradable** se descompone por descomposición natural, lo que significa que menos desechos ingresan al ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0077__h3__L185">
+        <source>Giving Back to the Environment</source>
+        <target>Retribuir al ambiente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0078__paragraph__L187">
+        <source>You can also think about ways to give back to the natural environment. One way to do that is to plant a tree. Trees add beauty to our yards, schools, and streets. Trees also provide much-needed shade, plus they help clean carbon dioxide out of the air and produce oxygen. People who live around green spaces that include trees and people who walk and exercise in greener environments report higher levels of happiness and lower levels of depression. Trees are good for the environment and they are good for us.</source>
+        <target>También puedes pensar maneras de retribuir al ambiente natural. Una forma de hacerlo es plantar un árbol. Los árboles aportan belleza a nuestros jardines, escuelas y calles. Los árboles también aportan una sombra muy necesaria y además ayudan a limpiar el dióxido de carbono del aire y producen oxígeno. Las personas que viven cerca de espacios verdes donde hay árboles y las personas que caminan y hacen ejercicio en ambientes más verdes reportan niveles más altos de felicidad y niveles más bajos de depresión. Los árboles son buenos para el ambiente y para nosotros.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0079__paragraph__L189">
+        <source>Another way to give back to the environment is to compost your food waste. **Composting** involves gathering food scraps and waste into outdoor bins and letting it decompose. When these materials decompose you can mix them into the soil of a garden or yard. The compost helps the soil be as healthy as it can be and supports the life of microbes, worms, and insects, which in turn help the plants to grow and thrive.</source>
+        <target>Otra manera de retribuirle al ambiente es hacer compost con los desechos de comida. El **compostaje** implica recolectar restos de alimentos y desechos en contenedores al aire libre y dejar que se descompongan. Cuando estos materiales se descomponen, puedes mezclarlos con el suelo de una huerta o jardín. El compost ayuda al suelo a ser lo más saludable posible y ayuda a la vida de microbios, gusanos e insectos, que a su vez ayudan a las plantas a crecer y florecer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0080__h3__L193">
+        <source>Skill-Building Challenge: Demonstrating Practices and Behaviors</source>
+        <target>Estímulo para el desarrollo de la habilidad: Demostrar prácticas y conductas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0081__paragraph__L195">
+        <source>Living green is both a social and a personal responsibility. Part of deciding to live green is thinking about your own values and strengths. To help protect the environment, you need to make choices every day that will help, or at least not harm, the environment. This lesson provided you with examples of ways you can live green. Select three to five of the ideas presented and try to do them consistently over a week or longer (depending on what your teacher says). Select ideas that you value and that are realistic. Write down—or better yet, type out—your choices and create a log to track your progress. Here is an example.</source>
+        <target>La vida verde es una responsabilidad tanto social como personal. Parte de decidir llevar una vida verde es pensar sobre tus propios valores y fortalezas. Para ayudar a proteger el ambiente necesitas hacer elecciones a diario que ayuden, o al menos no dañen, al ambiente. Esta lección te brindó ejemplos de las maneras en las que puedes llevar una vida verde. Elige de tres a cinco de las ideas presentadas e intenta llevarlas a cabo de manera constante durante una semana o más (según lo que te indique tu docente). Elige ideas que valores y que sean realistas. Escribe, o mejor aún tipea, tus elecciones y elabora un registro para seguir tu progreso. Aquí hay un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0082__table-cell__L197">
+        <source>Action or behavior</source>
+        <target>Acción o conducta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0083__table-cell__L197">
+        <source>Log of progress</source>
+        <target>Registro de progreso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0084__table-cell__L199">
+        <source>Bring a reusable water bottle to school every day.</source>
+        <target>Llevar todos los días una botella de agua reutilizable a la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0085__table-cell__L199">
+        <source>I did this every day except when I forgot to on Wednesday.</source>
+        <target>*Lo hice todos los días excepto el miércoles porque me olvidé.*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0086__table-cell__L200">
+        <source>Walk or ride my bike to school every day.</source>
+        <target>Ir a la escuela todos los días caminando o en bicicleta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0087__table-cell__L200">
+        <source>I walked four days. When it rained my mom gave me a ride.</source>
+        <target>*Caminé cuatro días. Cuando llovió mi mamá me llevó en auto.*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">200</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0088__table-cell__L201">
+        <source>Put my used papers in the right recycling bin.</source>
+        <target>Colocar los papeles usados en el contenedor correcto de reciclado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0089__table-cell__L201">
+        <source>I did this every day!</source>
+        <target>*¡Lo hice todos los días!*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0090__h3__L207">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0091__paragraph__L209">
+        <source>This lesson focused on demonstrating practices and behaviors. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la demostración de prácticas y conductas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0092__paragraph__L213">
+        <source>Research a company that makes eco-friendly products. Discuss the products the company makes and explain how they are different from traditional products. Compare and contrast production, manufacturing and consumer costs, and company mission statements.</source>
+        <target>Investiga una empresa que fabrique productos ecológicos. Discute los productos que fabrica la empresa y explica en qué se diferencian de los productos tradicionales. Compara y contrasta los costos de producción, fabricación y consumo y las declaraciones de misión de la compañía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0093__paragraph__L217">
+        <source>Talk to a friend, family member, or classmate about their commitment to living green. Use active listening skills and try to appreciate their point of view. Take a side for or against an environmental topic like electric cars and engage in a healthy debate on this topic.</source>
+        <target>Habla con un amigo, un miembro de la familia o un compañero de clase sobre su compromiso con la vida verde. Utiliza las habilidades de escucha activa y trata de entender su punto de vista. Toma partido a favor o en contra de un tema ambiental como los autos eléctricos y participa en un debate saludable sobre este tema.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0094__h2__L223">
+        <source>Lesson Review: Conservation and Living Green</source>
+        <target>Revisión de la lección: Conservación y vida verde</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0095__h3__L225">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0096__list-item__L227">
+        <source>Climate change refers to any significant change in the measures of climate that last for an extended period of time.</source>
+        <target>El cambio climático hace referencia a cualquier cambio significativo en las mediciones del clima que se extienden durante mucho tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0097__list-item__L228">
+        <source>Conservation refers to the steps people take to prevent the exploitation, destruction, or neglect of natural resources. Biodiversity refers to maintaining the balance of all living things in a given area.</source>
+        <target>La conservación se refiere a las medidas que toman las personas para prevenir la explotación, la destrucción o el abandono de los recursos naturales. La biodiversidad se refiere a mantener el equilibrio de todos los seres vivos en una zona determinada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0098__list-item__L229">
+        <source>We can protect the environment by reducing the amount of trash and pollution we create, by reusing and recycling products whenever possible, by carefully treating toxins so they do the least harm possible, and by safely disposing of environmentally dangerous substances.</source>
+        <target>Podemos proteger el ambiente reduciendo la cantidad de basura y contaminación que generamos, reutilizando y reciclando productos siempre que sea posible, tratando las toxinas de manera cuidadosa para que hagan el menor daño posible, y eliminando de manera segura las sustancias peligrosas para el ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0099__list-item__L230">
+        <source>Many products can be recycled and used in the manufacturing of other products.</source>
+        <target>Muchos productos se pueden reciclar y utilizar en la fabricación de otros productos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0100__list-item__L231">
+        <source>Living green means being aware of the impact your lifestyle and choices have on the environment. In general, living green involves reducing, reusing, and recycling everyday products and items as much as you can.</source>
+        <target>La vida verde significa ser consciente del efecto que tienen tu estilo de vida y tus elecciones en el ambiente. En general, la vida verde implica reducir, reutilizar y reciclar a diario tantos productos y artículos como puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0101__h3__L233">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0102__list-item__L235">
+        <source>When there is a change to a measure of climate that lasts for a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ period of time it is referred to as climate change.</source>
+        <target>Cuando hay un cambio en una medición del clima que dura un período de tiempo \_\_\_\_\_\_\_\_\_\_\_\_\_\_, se lo denomina cambio climático.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0103__list-item__L236">
+        <source>The sun and the wind are examples of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ energy sources.</source>
+        <target>El sol y el viento son ejemplos de fuentes de energía \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0104__list-item__L237">
+        <source>When we \_\_\_\_\_\_\_\_\_\_\_\_\_\_ items, we reduce the amount of trash that goes into landfills.</source>
+        <target>Cuando \_\_\_\_\_\_\__ productos, reducimos la cantidad de basura que va a los vertederos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0105__list-item__L238">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ product is something that will decompose naturally.</source>
+        <target>Un producto \_\_\_\_\_\_\_\_\_\_\__ es algo que se descompondrá de manera natural.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0106__list-item__L239">
+        <source>Living green involves making choices on a daily basis to reduce, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and recycle.</source>
+        <target>La vida verde implica tomar decisiones a diario para reducir, \_\_\_\_\_\_\_\_\_\_\_\_\__ y reciclar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0107__list-item__L240">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ involves gathering food scraps and waste into outdoor bins and letting it decompose.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\__ implica recolectar restos de alimentos y desechos en contenedores al aire libre y dejar que se descompongan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0108__h3__L242">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0109__paragraph__L244">
+        <source>Do you think it is appropriate to require people to individually change their behaviors in order to protect the environment? For example, should people be fined if they don&apos;t properly sort their personal garbage into appropriate recycling bins? Explain your thoughts and support them with facts when possible.</source>
+        <target>¿Piensas que es adecuado pedirles a las personas que cambien sus conductas individuales para proteger el ambiente? Por ejemplo, ¿se debería multar a las personas si no clasifican su basura en los contenedores correspondientes de reciclado? Explica tus ideas y fundamenta con hechos en la medida de lo posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0110__h3__L246">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-15-3__0111__paragraph__L248">
+        <source>In what ways does your home environment support or detract from living green? Make a list of the ways your family lives green and the ways it doesn&apos;t.</source>
+        <target>¿De qué manera el ambiente de tu hogar apoya o le resta valor a la vida verde? Elabora una lista de las maneras en las que tu familia lleva una vida verde y las maneras en que no lo hace.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-15-3.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-14-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-14-introduction__0001__h1__L8">
+        <source>Chapter 14: Injury Prevention, Safety, and First Aid</source>
+        <target>Capítulo 14: Prevención de lesiones, seguridad y primeros auxilios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0002__paragraph__L10">
+        <source>**LESSON 14.1** Injury Prevention and Safety at Home</source>
+        <target>**LECCIÓN 14.1** Prevención de lesiones y seguridad en el hogar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0003__paragraph__L11">
+        <source>**LESSON 14.2** Safety in the Community</source>
+        <target>**LECCIÓN 14.2** Seguridad en la comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0004__paragraph__L12">
+        <source>**LESSON 14.3** Safety Online</source>
+        <target>**LECCIÓN 14.3** Seguridad en Internet</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0005__paragraph__L13">
+        <source>**LESSON 14.4** First Aid and Emergency Procedures</source>
+        <target>**LECCIÓN 14.4** Primeros auxilios y procedimientos de emergencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0006__image-alt__L18">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0007__h2__L22">
+        <source>Understanding My Health: How Prepared Am I for an Emergency?</source>
+        <target>Entender mi salud: ¿Cuán preparado estoy para una emergencia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0008__paragraph__L24">
+        <source>Having some basic knowledge about what to do in case of an emergency can help keep you and others around you safe in many situations. Answer *yes* or *no* to each question by putting an X in the corresponding box. Add up the total number of *yes* responses and use the guide at the end of the assessment to evaluate your score.</source>
+        <target>Tener algunos conocimientos básicos sobre qué hacer en caso de una emergencia puede ayudar a mantenerte a ti y a los que te rodean a salvo en muchas situaciones. Responde *sí* o *no* a cada pregunta colocando una X en la casilla que corresponda. Suma el número total de respuestas afirmativas y utiliza la guía al final de la evaluación para examinar tu puntaje.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0009__table-cell__L28">
+        <source>Yes</source>
+        <target>Sí</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0010__table-cell__L28">
+        <source>No</source>
+        <target>No</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0011__table-cell__L30">
+        <source>I know how to reduce the risk of injuries in and around water.</source>
+        <target>Sé cómo reducir el riesgo de lesiones en y cerca del agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0012__table-cell__L31">
+        <source>I know how to prevent sunburns.</source>
+        <target>Sé cómo prevenir quemaduras causadas por el sol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0013__table-cell__L32">
+        <source>There are smoke alarms installed in my home.</source>
+        <target>Hay alarmas de humo instaladas en mi casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0014__table-cell__L33">
+        <source>I always wear a seat belt when I am in a motor vehicle.</source>
+        <target>Siempre utilizo el cinturón de seguridad cuando estoy en un vehículo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0015__table-cell__L34">
+        <source>I can be safe when using technology.</source>
+        <target>Puedo estar seguro cuando utilizo la tecnología.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0016__table-cell__L35">
+        <source>I feel prepared if there is an active shooter situation in my school.</source>
+        <target>Me siento preparado si hay una situación de un tirador activo en mi escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0017__table-cell__L36">
+        <source>I know basic first aid procedures.</source>
+        <target>Conozco los procedimientos básicos de primeros auxilios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0018__table-cell__L37">
+        <source>I know how to reduce the risk of injuries during sports and recreational activities.</source>
+        <target>Sé cómo reducir el riesgo de lesiones durante actividades deportivas y recreativas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0019__table-cell__L38">
+        <source>I know how to protect myself from hackers on social media and my phone.</source>
+        <target>Sé cómo protegerme de piratas informáticos en las redes sociales y en mi teléfono.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0020__table-cell__L39">
+        <source>I know how to stay safe in a natural disaster if one occurs where I live.</source>
+        <target>Sé cómo mantenerme a salvo en un desastre natural si ocurre alguno donde vivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0021__paragraph__L41">
+        <source>My score for How Prepared Am I for an Emergency? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of *yes* answers)</source>
+        <target>Mi puntaje para ¿Cuán preparado estoy para una emergencia? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de respuestas afirmativas)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0022__paragraph__L45">
+        <source>If you gave eight or more *yes* responses, you are well prepared to deal with a variety of emergency situations. If you gave six or seven *yes* responses, you are somewhat prepared to deal with a variety of emergency situations. If you gave five or fewer *yes* responses, you may be putting yourself at risk and may not be ready to deal with a variety of emergency situations.</source>
+        <target>Si marcaste ocho o más respuestas afirmativas, estás bien preparado para lidiar con una variedad de situaciones de emergencia. Si marcaste seis o siete respuestas afirmativas, estás algo preparado para lidiar con una variedad de situaciones de emergencia. Si marcaste cinco o menos respuestas afirmativas, puedes estar poniéndote en riesgo y puedes no estar preparado para lidiar con una variedad de situaciones de emergencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0023__h2__L47">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0024__image-alt__L51">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-introduction__0025__paragraph__L55">
+        <source>Injury prevention, safety, and first aid are interconnected in your home, your community, and online. In your home and community, you should work at keeping injuries from happening by making your home, school, neighborhoods, and communities as safe as possible. Injury prevention and safety are often focused on your physical well-being, yet we also know mental and emotional safety are just as important. Knowing first aid and emergency procedures will be helpful if you get into a situation in which you or someone else needs help.</source>
+        <target>La prevención de lesiones, la seguridad y los primeros auxilios están interconectados en tu casa, en tu comunidad y en Internet. En tu casa y en la comunidad, debes trabajar para evitar que se produzcan lesiones haciendo que tu casa, la escuela, los vecindarios y las comunidades sean lo más seguros posible. La prevención de lesiones y la seguridad a menudo se centran en tu bienestar físico, pero también sabemos que la seguridad mental y emocional son igual de importantes. Conocer los procedimientos de emergencia y primeros auxilios será útil si te encuentras en una situación en la cual tú o un tercero necesita ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-introduction.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

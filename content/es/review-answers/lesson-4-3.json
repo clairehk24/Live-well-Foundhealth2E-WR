@@ -1,0 +1,44 @@
+{
+  "lesson": "4.3",
+  "title": "Consejos y herramientas para comer bien",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "dieta"
+      ]
+    },
+    {
+      "answers": [
+        "equilibrio"
+      ]
+    },
+    {
+      "answers": [
+        "variedad"
+      ]
+    },
+    {
+      "answers": [
+        "adecuada"
+      ]
+    },
+    {
+      "answers": [
+        "etiqueta de información nutricional"
+      ],
+      "accepts": [
+        "etiqueta de informacion nutricional"
+      ]
+    },
+    {
+      "answers": [
+        "nutriente"
+      ]
+    },
+    {
+      "answers": [
+        "dietista"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "lesson": "5.2",
+  "title": "Acceso e inocuidad de los alimentos",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "inseguridad alimentaria"
+      ]
+    },
+    {
+      "answers": [
+        "Intoxicación alimentaria"
+      ],
+      "accepts": [
+        "enfermedad transmitida por alimentos",
+        "Intoxicacion alimentaria"
+      ]
+    },
+    {
+      "answers": [
+        "cadena alimentaria"
+      ]
+    },
+    {
+      "answers": [
+        "aditivos"
+      ]
+    },
+    {
+      "answers": [
+        "orgánicos"
+      ],
+      "accepts": [
+        "organicos"
+      ]
+    }
+  ]
+}

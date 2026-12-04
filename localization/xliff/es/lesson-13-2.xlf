@@ -1,0 +1,1618 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-13-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-13-2__0001__h1__L7">
+        <source>LESSON 13.2: Illicit Drugs</source>
+        <target>LECCIÓN 13.2: Drogas ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0004__list-item__L15">
+        <source>cocaine</source>
+        <target>cocaína</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0005__list-item__L16">
+        <source>edible</source>
+        <target>comestible</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0006__list-item__L17">
+        <source>fentanyl</source>
+        <target>fentanilo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0007__list-item__L18">
+        <source>GHB</source>
+        <target>GHB</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0008__list-item__L19">
+        <source>hallucinogens</source>
+        <target>alucinógenos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0009__list-item__L20">
+        <source>heroin</source>
+        <target>heroína</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0010__list-item__L21">
+        <source>illicit drugs</source>
+        <target>drogas ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0011__list-item__L22">
+        <source>inhalants</source>
+        <target>inhalantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0012__list-item__L23">
+        <source>marijuana</source>
+        <target>marihuana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0013__list-item__L24">
+        <source>MDMA</source>
+        <target>MDMA</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0014__list-item__L25">
+        <source>methamphetamine (meth)</source>
+        <target>metanfetamina (meta)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0015__list-item__L26">
+        <source>opioids</source>
+        <target>opioides</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0016__list-item__L27">
+        <source>Rohypnol</source>
+        <target>Rohypnol</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0017__list-item__L28">
+        <source>stimulants</source>
+        <target>estimulantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0018__h3__L30">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0019__paragraph__L32">
+        <source>Illicit drugs are drugs that are illegal to have and use. They essentially do one of three things: stimulate your central nervous system, depress your central nervous system, or cause you to hallucinate. Most of the illicit drugs described in this lesson are very addictive. While some of the drugs in this lesson are legal and can be prescribed by a doctor, they can become drugs of abuse when used incorrectly. This lesson will also discuss why teens use illicit drugs, how illicit drugs increase risky behaviors, and the warning signs of illicit drug use.</source>
+        <target>Las drogas ilegales son drogas cuya tenencia y consumo es ilegal. Fundamentalmente causan una de estas tres cosas: estimular tu sistema nervioso central, deprimir tu sistema nervioso central o causar alucinaciones. La mayoría de las drogas ilegales que se describen en esta lección son muy adictivas. Si bien algunas de las drogas que se mencionan en esta lección son legales y pueden ser recetadas por un médico, pueden convertirse en drogas de abuso si se usan de manera incorrecta. En esta lección también discutiremos por qué los adolescentes consumen drogas ilegales, cómo las drogas ilegales aumentan las conductas de riesgo, y las señales de alerta del consumo de drogas ilegales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0020__h3__L34">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0021__list-item__L36">
+        <source>Differentiate between a prescription drug and an illicit drug.</source>
+        <target>Diferenciar entre un medicamento recetado y una droga ilegal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0022__list-item__L37">
+        <source>Identify the different types of drugs based on a description.</source>
+        <target>Identificar los diferentes tipos de drogas en base a una descripción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0023__list-item__L38">
+        <source>Explain why some teens use illicit drugs.</source>
+        <target>Explicar por qué algunos adolescentes consumen drogas ilegales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0024__list-item__L39">
+        <source>Recognize five warning signs of teen drug use.</source>
+        <target>Reconocer cinco señales de alerta de consumo de drogas en adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0025__h3__L41">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0026__paragraph__L43">
+        <source>Skill-Building Challenge: Decision Making (Responsible Decision Making)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0027__h3__L45">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0028__paragraph__L47">
+        <source>Make three columns on your paper. Label one of the columns &quot;Stimulants,&quot; one &quot;Depressants,&quot; and one &quot;Hallucinogens.&quot; Under each column, list as many illicit drugs as you can think of that would fall into each of the three categories. Compare your answers to the illicit drugs discussed in the lesson to see if you were correct.</source>
+        <target>Haz tres columnas en tu hoja. Nombra una de las columnas como &quot;Estimulantes&quot;, una como &quot;Depresores&quot; y otra como &quot;Alucinógenos&quot;. Debajo de cada columna, menciona todas las drogas ilegales que se te ocurran que entrarían en cada una de las tres categorías. Compara tus respuestas con las drogas ilegales que discutimos en la lección para ver si estabas en lo correcto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0029__h3__L49">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0030__paragraph__L51">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0031__h2__L55">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0032__paragraph__L59">
+        <source>**Teo** is at a party with some friends. He knows most of the people there and is having a good time playing video games. Teo finishes his game and goes to the other room to get food. He notices Alicia, a student from his science class, and some guy he doesn&apos;t know talking *at* her rather than *to* her. Alicia looks upset. When the guy tries to grab her arm, she pulls away. The guy swipes her soda from her and walks toward the table to fill it up. The guy is looking around suspiciously, and Teo dodges eye contact when the guy looks in his direction. Teo slowly turns back toward the guy and thinks he sees him put some type of powder in Alicia&apos;s drink. The guy grins at Teo and takes the drink back to Alicia. Teo isn&apos;t positive the guy put something in her drink, but he feels pretty confident about what he saw. What do you think the guy put into Alicia&apos;s drink? What should Teo do?</source>
+        <target>Teo está en una fiesta con algunos amigos. Conoce a la mayoría de las personas que están allí y está pasando un buen rato jugando con los videojuegos. Teo termina su juego y va a la otra habitación a buscar comida. Ve a Alicia, una estudiante de su clase de ciencias, y a un chico que no conoce que le habla *a* ella en lugar de hablar *con* ella. Alicia parece estar molesta. Cuando el chico intenta agarrarla del brazo, ella se aleja. El chico le quita el refresco y va hacia la mesa para llenarlo. El chico mira a su alrededor de manera sospechosa y Teo evita el contacto visual cuando el chico mira en su dirección. Teo vuelve lentamente la mirada hacia el chico y cree verlo poner algún tipo de polvo en la bebida de Alicia. El chico le sonríe a Teo y le lleva la bebida a Alicia. Teo no está seguro de que el chico haya puesto algo en su bebida, pero se siente bastante seguro de lo que vio. ¿Qué crees que puso el chico en la bebida de Alicia? ¿Qué debería hacer Teo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0033__h2__L63">
+        <source>Illicit Drugs and Drugs of Abuse Overview</source>
+        <target>Resumen de drogas ilegales y drogas de abuso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0034__paragraph__L65">
+        <source>**Illicit drugs** are substances that are illegal to possess, have no medical applications, and can be dangerous to consume. They stimulate or slow the central nervous system or cause hallucinogenic effects. Hallucinogenic effects alter a person&apos;s awareness of their surroundings, including their own thoughts and feelings. Aside from many being highly addictive, illicit drugs are dangerous: Without regulation, their potency is often unknown because drug dealers may mix illegal substances with other dangerous drugs. Illicit drugs are often injected—adding yet another danger because sharing needles raises users&apos; risks of contracting diseases like HIV and hepatitis. Illicit drug use is associated with child abuse and prison sentences; common effects of using include missing work or school, being violent, and withdrawing from normal activities (see figure 13.3). Eighty percent of all child abuse and neglect cases involve drug or alcohol use.</source>
+        <target>Las **drogas ilegales** son sustancias cuya tenencia es ilegal, que no tienen aplicaciones médicas y que pueden ser peligrosas si se consumen. Estimulan o ralentizan el sistema nervioso central o causan efectos alucinógenos. Los efectos alucinógenos alteran la conciencia de la persona sobre su entorno, incluidos sus propios pensamientos y sentimientos. Además de que muchas son altamente adictivas, las drogas ilegales son peligrosas: sin una regulación, su potencia a menudo se desconoce porque los traficantes de drogas pueden mezclar sustancias ilegales con otras drogas peligrosas. Las drogas ilegales a menudo se inyectan, lo que agrega otro peligro más porque compartir agujas aumenta el riesgo de que las personas que consumen contraigan enfermedades como VIH y hepatitis. El uso de drogas ilegales está asociado con el abuso infantil y las condenas de prisión; los efectos comunes del consumo incluyen faltar al trabajo o a la escuela, ser violento y dejar de realizar las actividades normales (figura 13.3). El ochenta por ciento de todos los casos de abuso y negligencia infantil involucran consumo de drogas o alcohol.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0035__h3__L67">
+        <source>How Illicit Drugs Are Used</source>
+        <target>Cómo se consumen las drogas ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0036__paragraph__L69">
+        <source>These types of drugs are primarily injected, snorted, smoked, or swallowed. Intravenous injecting of drugs directly into the bloodstream through a vein with a syringe or needle is the fastest method for getting them directly into the bloodstream. This method is also referred to as *mainlining*. With an intravenous injection, the drug goes directly to the brain, resulting in an immediate high. Intravenous injections can result in infections at the site of the injection, the collapsing of veins, and artery damage. If syringes or needles are shared, it can result in bloodborne infectious diseases such as hepatitis B or hepatitis C, which causes chronic liver disease, and HIV.</source>
+        <target>Estos tipos de drogas principalmente se inyectan, se inhalan, se fuman o se ingieren. La inyección intravenosa de drogas a través de una vena con una jeringa o aguja es el método más rápido para que ingresen directamente en el torrente sanguíneo. Este método también se conoce como *mainlining*. Con una inyección intravenosa, la droga va directamente al cerebro, lo que provoca que la persona esté drogada de inmediato. Las inyecciones intravenosas pueden provocar infecciones en el lugar donde se aplicó la inyección, el colapso de las venas y daños en las arterias. Si se comparten jeringas o agujas, pueden provocar enfermedades infecciosas transmitidas por la sangre, como la hepatitis B o la hepatitis C, que provoca una enfermedad hepática crónica, y VIH.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0037__paragraph__L71">
+        <source>Ecstasy, cocaine, heroin, and amphetamines can be snorted. Within approximately 15 minutes, a user begins experiencing the high. Snorting drugs can lead to the deterioration of the lining of the nasal cavity and can also cause sinus infections. Sharing straws or other items used for snorting can lead to the spread of diseases such as hepatitis B and C.</source>
+        <target>El éxtasis, la cocaína, la heroína y las anfetaminas se pueden inhalar. En aproximadamente 15 minutos, la persona que consume comienza a experimentar el efecto. La inhalación de drogas puede provocar el deterioro del revestimiento de la cavidad nasal y también puede causar infecciones de los senos paranasales. Compartir sorbetes u otros productos que se usan para inhalar puede provocar la propagación de enfermedades como hepatitis B y C.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0038__paragraph__L73">
+        <source>Drugs that are smoked tend to get into the bloodstream rapidly, resulting in a quick sensation or high. Common drugs that are smoked include marijuana, heroin, and crack. Smoking drugs can lead to heart disease, cardiac arrest, stroke, emphysema, bronchitis, and pneumonia among other health issues.</source>
+        <target>Las drogas que se fuman tienden a ingresar rápidamente al torrente sanguíneo, lo que provoca una sensación o efecto rápidos. Las drogas comunes que se fuman son marihuana, heroína y crack. Fumar drogas puede provocar enfermedades cardíacas, paro cardíaco, derrame cerebral, enfisema, bronquitis y neumonía, entre otros problemas de salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0039__paragraph__L75">
+        <source>Swallowing drugs is the most common method of drug use. It is also considered the safest way to use a drug because the body is allowed time to absorb the drug. Vomiting as a defense mechanism can occur if something is ingested the body doesn&apos;t agree with.</source>
+        <target>Ingerir drogas es el método más común de consumo de drogas. También se considera la forma más segura de consumir una droga porque el cuerpo tiene tiempo para absorberla. El vómito como mecanismo de defensa puede ocurrir si se ingiere algo que el cuerpo no puede asimilar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0040__image-alt__L79">
+        <source>Illustrated diagram showing the effects of using illicit drugs. In the center are illustrations of four drugs: Cocaine (a rolled bill and powder), Heroin (a syringe and spoon), Pills (a bottle of pills), and Methamphetamine (a bag of crystals). Radiating outward from the center are labeled effects: Confusion; Neglecting to eat; Need for daily or regular drug use to function; Not caring for physical appearance; Continuing to use drugs even when health, work, school, or family are being harmed; Secretive behavior to hide drug use; Using drugs even when alone; Episodes of violence; Missing work or school or a decrease in performance; Making excuses to use drugs; Lack of control over drug abuse; No longer taking part in activities because of drug abuse; Hostility when confronted about drug dependence.</source>
+        <target>Diagrama ilustrado que muestra los efectos de usar drogas ilegales. En el centro hay ilustraciones de cuatro drogas: Cocaína (un billete enrollado y polvo), Heroína (una jeringa y una cuchara), Pastillas (un frasco de pastillas) y Metanfetamina (una bolsa de cristales). Irradiando hacia afuera desde el centro están los efectos etiquetados: Confusión; descuida la alimentación; necesita consumir drogas a diario o regularmente para funcionar; no se preocupa por su aspecto físico; sigue consumiendo drogas aunque están dañando su salud, el trabajo, la escuela o la familia; comportamiento reservado para ocultar el consumo de drogas; consume drogas incluso cuando está solo; episodios de violencia; falta al trabajo o a la escuela o su desempeño empeora; pone excusas para consumir drogas; falta de control sobre el abuso de drogas; ya no participa de actividades debido al abuso de drogas; hostilidad cuando se lo confronta acerca de la dependencia de las drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0041__figure-caption__L81">
+        <source>Figure 13.3 Effects of using illicit drugs.</source>
+        <target>Figura 13.3 Efectos del consumo de drogas ilegales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0042__h2__L85">
+        <source>Marijuana</source>
+        <target>Marihuana</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0043__paragraph__L87">
+        <source>**Marijuana** is a mind-altering psychoactive drug made from the *Cannabis sativa* plant. Marijuana (also known as cannabis) is one of the most popular drugs and is the most commonly used illicit drug by high school students in the United States. Often referred to as weed or pot, marijuana is commonly used in a variety of ways: by smoking and vaping, as a blunt (wrapped in cigar paper) or joint (wrapped in cigarette paper), and in a water pipe (bowl) or a bong (hookah). The main psychoactive ingredient in marijuana is delta-9-tetrahydrocannabinol (THC), a chemical that produces the intoxicating effects, or the high. Marijuana can also be consumed as an **edible**, which is food mixed with marijuana or THC. Marijuana edibles are often sold as chocolates and fruit-flavored gummies. Some people who use marijuana regularly may develop marijuana use disorder, which is when they are unable to stop using marijuana even though it&apos;s causing health and social problems in their lives.</source>
+        <target>La **marihuana** es una droga psicoactiva que altera la mente hecha de la planta *Cannabis sativa*. La marihuana (también conocida como cannabis) es una de las drogas más populares y es la droga ilegal que más consumen los alumnos de escuela preparatoria en los Estados Unidos. A menudo conocida como hierba o mota, la marihuana se consume normalmente de distintas formas: fumando y vapeando, como un blunt (envuelto en papel de cigarro) o porro (envuelto en papel de cigarrillo), y en una pipa de agua (cuenco) o un bong (hookah). El principal ingrediente psicoactivo de la marihuana es delta-9-tetrahidrocannabinol (THC), una sustancia química que produce los efectos estimulantes o de estar drogado. La marihuana también se puede consumir como un **comestible**, que es un alimento mezclado con marihuana o THC. Los comestibles de marihuana a menudo se venden como chocolates y gomitas con sabor a frutas. Algunas personas que consumen marihuana de manera regular pueden desarrollar un trastorno por consumo de marihuana, que es cuando no pueden dejar de consumir marihuana a pesar de que les está causando problemas sociales y de salud en sus vidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0044__image-alt__L90">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0045__figure-caption__L92">
+        <source>Marijuana has several street names, including weed, Mary Jane, pot, and ganja.</source>
+        <target>La marihuana tiene varios nombres callejeros, incluidos hierba, María Juana, mota y ganja.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0046__paragraph__L97">
+        <source>Marijuana is associated with a number of physical health effects, including respiratory issues similar to those from smoking tobacco or vaping, increased heart rate for up to three hours after smoking, increased weight due to a boost in appetite, weakened immune system, and poor coordination. Children born to women who consume marijuana while pregnant may have a low birth weight, attention problems, and difficulty with problem solving. Mental health effects include an altered sense of time, impaired judgment, memory problems, anxiety, and paranoia. Research has shown that marijuana use also affects brain development. The impact on the brain depends on the amount of THC in the marijuana, how often marijuana is used, a person&apos;s age at first use, and whether other substances, such as alcohol, are used simultaneously.</source>
+        <target>La marihuana está asociada con una serie de efectos en la salud física, incluidos problemas respiratorios similares a los de fumar tabaco o vapear, aumento de la frecuencia cardíaca hasta tres horas después de haber fumado, aumento de peso debido a un aumento del apetito, sistema inmunológico debilitado y coordinación deficiente. Los bebés que nacen de mujeres que consumen marihuana durante el embarazo pueden tener bajo peso al nacer, problemas de atención y dificultades para resolver problemas. Los efectos sobre la salud mental incluyen una alteración de la noción del tiempo, deterioro del juicio, problemas de memoria, ansiedad y paranoia. Las investigaciones han demostrado que el consumo de marihuana también afecta el desarrollo cerebral. El impacto en el cerebro depende de la cantidad de THC que haya en la marihuana, con qué frecuencia se la consume, la edad de la persona cuando la consume por primera vez y si otras sustancias, como el alcohol, se usan al mismo tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0047__paragraph__L99">
+        <source>People in the United States have varying viewpoints about the social (recreational) aspect of marijuana use. Those who view it positively cite the connection formed with their peers who are also using marijuana and a general acceptance by peers. On the other hand, those with negative views point to the experience of peer disapproval from friends who no longer want to be around them because of their marijuana use. Often people are left with friends who like them only when they are using marijuana. This potentially leads to isolation because they don&apos;t have many friends when they aren&apos;t using. From a social standpoint, users may also have more family problems and relationship issues than their peers who don&apos;t use marijuana. Financial problems may also arise if users have lower-paying jobs, have problems keeping jobs, or lose jobs due to drug-testing requirements.</source>
+        <target>Las personas en los Estados Unidos tienen diferentes puntos de vista sobre el aspecto social (recreativo) del consumo de marihuana. Aquellas personas que lo ven de manera positiva mencionan la conexión que forman con sus pares que también consumen marihuana y una aceptación general por parte de ellos. Por otro lado, aquellas personas con puntos de vista negativos señalan la experiencia de desaprobación por parte de amigos que ya no quieren estar cerca de ellos debido a que consumen marihuana. A menudo, las personas se quedan con amigos a quienes les agradan solo cuando consumen marihuana. Esto potencialmente lleva al aislamiento porque no tienen muchos amigos cuando no están consumiendo. Desde un punto de vista social, las personas que consumen también pueden tener más problemas familiares y de relaciones que sus pares que no consumen marihuana. También pueden surgir problemas financieros si las personas que consumen tienen trabajos mal pagos, tienen problemas para mantener sus trabajos o pierden sus trabajos debido a los requisitos de las pruebas sobre detección de drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0048__paragraph__L101">
+        <source>Marijuana is currently legal in many U.S. states and in the District of Columbia for people over the age of 21. Some states have approved medical marijuana only, and other states have also approved adult-use recreational marijuana. The federal government currently still deems marijuana use illegal.</source>
+        <target>Actualmente la marihuana es legal en muchos estados de los Estados Unidos y en el Distrito de Columbia para personas mayores de 21 años. Algunos estados aprobaron únicamente la marihuana medicinal, y en otros estados también aprobaron el uso recreativo de la marihuana para adultos. Actualmente, el gobierno federal aún considera que el consumo de marihuana es ilegal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0049__paragraph__L103">
+        <source>In states where medical marijuana is legal, it is sold in marijuana stores. Medical marijuana may be prescribed for patients with medical issues such as cancer, chronic pain, HIV, multiple sclerosis, seizure disorders, and glaucoma. Marijuana may also help alleviate nausea, anxiety, and other symptoms in serious medical conditions. The legalization of marijuana in some states has sent a mixed message to teens that marijuana is safe because it has become decriminalized and is used for medicinal purposes.</source>
+        <target>En los estados donde la marihuana medicinal es legal, se vende en tiendas de marihuana. La marihuana medicinal puede recetarse a pacientes con problemas de salud como cáncer, dolor crónico, VIH, esclerosis múltiple, trastornos convulsivos y glaucoma. La marihuana también puede ayudar a aliviar las náuseas, la ansiedad y otros síntomas en afecciones médicas graves. La legalización de la marihuana en algunos estados ha enviado un mensaje contradictorio a los adolescentes de que la marihuana es segura porque se ha despenalizado y se usa con fines medicinales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0050__paragraph__L105">
+        <source>Cannabidiol (CBD) can be found in both hemp and marijuana plants. Hemp is a specific variety of the *Cannabis sativa* plant that has more CBD and less than 0.3 percent THC. Cannabis is from a different variety of the *Cannabis sativa* plant and contains more THC and less CBD. CBD is non-psychoactive, which means it does not typically cause a high in the user. Hemp-derived CBD is legal in all 50 states and is widely marketed and sold in a variety of products in stores across the United States. However, these products are not approved by the FDA for the cure, treatment, or prevention of any disease. Cannabis-derived CBD is legal in those states in which marijuana is legally sold.</source>
+        <target>El cannabidiol (CBD) se puede encontrar tanto en plantas de cáñamo como de marihuana. El cáñamo es una variedad específica de la planta *Cannabis sativa* que tiene más CBD y menos del 0.3 por ciento de THC. El cannabis proviene de una variedad diferente de la planta *Cannabis sativa* y contiene más THC y menos CBD. El CBD no es psicoactivo, lo que significa que normalmente no causa en la persona que consume el estado de estar colocado. El CBD derivado del cáñamo es legal en los 50 estados y se comercializa y vende ampliamente en una variedad de productos en tiendas de todos los Estados Unidos. Sin embargo, estos productos no están aprobados por la FDA para la cura, el tratamiento o la prevención de ninguna enfermedad. El CBD derivado del cannabis es legal en aquellos estados en los que la marihuana se vende legalmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0051__h2__L107">
+        <source>Stimulants</source>
+        <target>Estimulantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0052__paragraph__L109">
+        <source>**Stimulants** speed up the body&apos;s systems. This class of drugs includes prescription drugs such as amphetamines—for example, Adderall (described in lesson 13.1)—used to treat ADHD, OTC diet pills (described in lesson 13.1), and illicit drugs such as cocaine and methamphetamine, described as follows:</source>
+        <target>Los **estimulantes** aceleran los sistemas orgánicos. Esta clase de drogas incluye medicamentos recetados como las anfetaminas, por ejemplo, Adderall (descrito en la lección 13.1), que se usa para tratar el TDAH, pastillas para adelgazar de venta libre (descritas en la lección 13.1) y drogas ilegales como la cocaína y la metanfetamina, que se describen a continuación:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0053__list-item__L111">
+        <source>**Cocaine** is a white crystalline powder derived from coca leaves. Crack cocaine, which is another common form of cocaine, looks like small, unevenly shaped white rocks. Cocaine has an almost immediate effect, making the user feel energetic, alert, and overly sensitive to sights, sounds, and touch. Tolerance happens quickly, causing users to use cocaine more frequently.</source>
+        <target>La **cocaína** es un polvo blanco y cristalino derivado de las hojas de coca. El crack, que es otra forma común de cocaína, se parece a rocas pequeñas de color blanco con forma irregular. La cocaína tiene un efecto casi inmediato, haciendo que el que la consume se sienta con energía, alerta e hipersensible a la luz, los sonidos y el tacto. La tolerancia ocurre rápidamente, lo que provoca que la persona consuma cocaína con más frecuencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0054__list-item__L113">
+        <source>**Methamphetamine (meth)** is one of the most common illegal drugs in the United States because it is so easy to make. Meth can be made with OTC ingredients including ephedrine or pseudoephedrine, a common ingredient in cold medicines. Meth creates excitement or a pleasurable high that makes people feel good in part due to the high level of dopamine that is released. Common side effects of meth use are meth mouth—a severe dental problem—and intense itching and scratching that leads to skin sores. Meth is extremely addictive and results in ongoing use despite negative outcomes.</source>
+        <target>La **metanfetamina (meta)** es una de las drogas ilegales más comunes en los Estados Unidos porque es muy fácil de hacer. La meta se puede hacer con ingredientes de venta libre como la efedrina o pseudoefedrina, ingredientes comunes en los medicamentos para los resfriados. La meta genera excitación o un estado extremadamente placentero, que hace que las personas se sientan bien en parte debido al nivel alto de dopamina que se libera. Los efectos secundarios comunes del consumo de meta son boca de meta, un problema bucal grave, y picazón y rascado intensos que llevan a lesiones cutáneas. La meta es extremadamente adictiva y provoca un consumo constante a pesar de las consecuencias negativas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0055__paragraph__L115">
+        <source>Stimulants can be snorted, smoked, injected, or taken as a pill. Effects on the mind include enhanced self-esteem, improved mental performance, reduced appetite, and extended sleeplessness. Effects on the body include headaches, chest pains, shaking, and vomiting. Stimulants can create a psychological dependence, which is a strong craving for the drug being used, in which a person has difficulty thinking about anything else as they depend on the drug to keep feeling a certain way. Women who use cocaine or methamphetamine during pregnancy may have premature babies with low birth weight, and their children may have behavior problems and heart and brain defects.</source>
+        <target>Los estimulantes se pueden inhalar, fumar, inyectar o tomar en forma de pastilla. Los efectos en la mente incluyen aumento de la autoestima, mejora de las facultades mentales, reducción del apetito e insomnio prolongado. Los efectos en el cuerpo incluyen dolores de cabeza, dolores en el pecho, temblores y vómitos. Los estimulantes pueden generar una dependencia psicológica, que es un fuerte deseo por la droga que se consume, en el que una persona tiene dificultad para pensar en cualquier otra cosa, ya que depende de la droga para seguir sintiéndose de una manera determinada. Las mujeres que consumen cocaína o metanfetamina durante el embarazo pueden dar a luz bebés prematuros con bajo peso al nacer y sus hijos pueden tener problemas de conducta y defectos cardíacos y cerebrales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0056__image-alt__L120">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0057__figure-caption__L121">
+        <source>Cocaine, a stimulant. Street names include coke, crack, rock, and snow.</source>
+        <target>La cocaína, un estimulante. Dentro de los nombres callejeros se encuentran coca, crack, piedra y nieve.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0058__image-alt__L125">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0059__figure-caption__L126">
+        <source>Methamphetamine, a stimulant. Street names include meth, speed, ice, and crystal.</source>
+        <target>La metanfetamina, un estimulante. Dentro de los nombres callejeros se encuentran meta, anfeta, hielo y cristal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0060__h2__L131">
+        <source>Opioids</source>
+        <target>Opioides</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0061__paragraph__L133">
+        <source>**Opioids**, or narcotics, occur naturally in the opium poppy plant. This class of drugs includes heroin (illicit), fentanyl (legally used for pain relief but also used illicitly), and prescription pain relievers such as codeine, oxycodone (OxyContin), hydrocodone (Vicodin), and morphine. Some prescription opioids are made directly from the plant; others are synthetically made in labs. Synthetic opioids are manufactured for valid medical purposes and also are produced in illicit labs. Similar to the legal form of the drug, illicit opioids often contain modified ingredients or have enhanced effects.</source>
+        <target>Los **opioides**, o narcóticos, se encuentran naturalmente en la planta de amapola o adormidera. Esta clase de drogas incluye la heroína (ilegal), el fentanilo (utilizado legalmente para aliviar el dolor, pero también utilizado de forma ilegal) y los analgésicos recetados como la codeína, la oxicodona (OxyContin), la hidrocodona (Vicodin) y la morfina. Algunos opioides recetados se producen directamente a partir de la planta; otros se producen de manera sintética en laboratorios. Los opioides sintéticos se fabrican con fines médicos válidos y también se producen en laboratorios ilegales. Al igual que la forma legal de la droga, los opioides ilegales a menudo contienen ingredientes modificados o tienen efectos mejorados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0062__paragraph__L135">
+        <source>Opioids can be smoked, injected, or taken as a pill. They relieve pain by stimulating the brain to release endorphins and dopamine. Endorphins reduce pain and increase pleasure, resulting in a positive feeling. Dopamine causes pleasure and increases behaviors that make a person happy. Opioid use can lead to physical and psychological dependence. Women who use opioids during pregnancy may have premature babies with low birth weight, and their babies may have birth defects and withdrawal symptoms.</source>
+        <target>Los opioides se pueden fumar, inyectar o tomar en forma de pastilla. Alivian el dolor al estimular el cerebro para que libere endorfinas y dopamina. Las endorfinas reducen el dolor y aumentan el placer, generando una sensación positiva. La dopamina provoca placer y aumenta las conductas que hacen feliz a una persona. El consumo de opioides puede producir dependencia física y psicológica. Las mujeres que usan opioides durante el embarazo pueden tener bebés prematuros con bajo peso al nacer y sus bebés pueden tener defectos de nacimiento y síntomas de abstinencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0063__paragraph__L137">
+        <source>Examples of opioids include the following:</source>
+        <target>Los ejemplos de opioides son los siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0064__list-item__L139">
+        <source>**Heroin** is made from morphine, which is a natural substance taken from the seedpod of the opium poppy plant. Heroin can be a white or brown powder or a sticky black substance known as black tar. The initial effects of heroin create a rush of satisfying feelings. Long-term effects may include an inability to make decisions, antisocial behavior, and heart and lung complications. Heroin users develop a tolerance requiring more of the drug, leading to a physical dependence and an addiction to the drug over time.</source>
+        <target>La **heroína** se elabora a partir de la morfina, que es una sustancia natural que se extrae de la vaina de semillas de la planta de amapola o adormidera. La heroína puede ser un polvo blanco o marrón o una sustancia negra pegajosa conocida como alquitrán negro. Los primeros efectos de la heroína generan un arrebato de sentimientos satisfactorios. Los efectos a largo plazo pueden incluir una incapacidad para tomar decisiones, conducta antisocial, y complicaciones coronarias y pulmonares. Las personas que consumen heroína desarrollan una tolerancia que hace que necesiten más de la droga, lo que lleva a una dependencia física y una adicción a la droga con el tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0065__list-item__L141">
+        <source>**Fentanyl** is a synthetic opioid that is used for pain relief. It is 100 times more potent than morphine and 50 times more potent than heroin as a pain reliever. The modifications made to fentanyl in illicit labs and illegal sales of this drug have resulted in a dramatic increase in overdose deaths. Fentanyl&apos;s effects include pain relief, relaxation, and happiness. Fentanyl is addictive due to its strength and effectiveness.</source>
+        <target>El **fentanilo** es un opioide sintético que se utiliza para aliviar el dolor. Es 100 veces más potente que la morfina y 50 veces más potente que la heroína como analgésico. Las modificaciones realizadas al fentanilo en laboratorios ilegales y las ventas ilegales de esta droga han resultado en un drástico aumento en las muertes por sobredosis. Los efectos del fentanilo incluyen alivio del dolor, relajación y felicidad. El fentanilo es adictivo debido a su potencia y eficacia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0066__list-item__L143">
+        <source>Prescription pain relievers such as codeine, oxycodone, hydrocodone, and morphine may be given to relieve pain after medical and dental surgeries or after athletic injuries, for example. While these types of opioids are highly effective in reducing pain, they can also create a psychological dependence even after a person no longer experiences physical pain. Almost half of all opioid deaths in the United States are caused by a prescription drug containing opioids. When these drugs are taken as prescribed, they provide pain relief, but when they are not used properly, they can result in addiction, overdose, and death.</source>
+        <target>Los analgésicos recetados como la codeína, oxicodona, hidrocodona y morfina se pueden administrar para aliviar el dolor después de cirugías médicas u odontológicas o después de lesiones deportivas, por ejemplo. Si bien estos tipos de opioides son muy efectivos para reducir el dolor, también pueden generar una dependencia psicológica incluso después de que la persona ya no siente dolor físico. Casi la mitad de todas las muertes por opioides en los Estados Unidos son causadas por medicamentos recetados que contienen opioides. Cuando estos medicamentos se toman siguiendo las indicaciones, brindan alivio del dolor, pero cuando no se usan de manera correcta, pueden resultar en adicción, sobredosis y la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0067__paragraph__L145">
+        <source>The misuse of and addiction to opioids is a national crisis that affects people of all ages, ethnicities, and incomes. Opioid use has become such a problem in the United States that naloxone, a medication designed to rapidly reverse opioid overdose, has been created and made available to the public. The OTC version, Narcan, is a nasal spray that is sprayed into one nostril while the patient lies on their back. Narcan is a life-saving medication that can temporarily stop or reverse the effects of an opioid overdose.</source>
+        <target>El uso indebido y la adicción a los opioides es una crisis nacional que afecta a personas de todas las edades, origen étnico y nivel de ingresos. El uso de opioides se ha convertido en un problema tan grande en los Estados Unidos que se creó y se puso a disposición del público la naloxona, un medicamento destinado a revertir rápidamente la sobredosis de opioides. La versión de venta libre, Narcan, es un aerosol nasal que se rocía en una fosa nasal mientras el paciente se encuentra recostado boca arriba. Narcan es un medicamento que salva vidas ya que puede frenar o revertir de manera transitoria los efectos de una sobredosis de opioides.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0068__image-alt__L150">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0069__figure-caption__L151">
+        <source>Heroin. Street names include big H, smack, and horse.</source>
+        <target>Heroína. Dentro de los nombres callejeros se encuentran H, pasta y caballo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0070__image-alt__L155">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0071__figure-caption__L156">
+        <source>Fentanyl is a potent and highly addictive opioid.</source>
+        <target>El fentanilo es un opioide potente y altamente adictivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0072__h2__L161">
+        <source>Inhalants</source>
+        <target>Inhalantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0073__paragraph__L165">
+        <source>**Inhalants** are invisible, dangerous substances found in common household products that produce chemical vapors that are inhaled through the nose or mouth to produce mind-altering effects. The high that inhalants produce usually lasts only a few minutes. Examples of inhalants include felt-tip markers, spray paint, hairspray, air freshener, nail polish remover, paint thinner, gasoline, canned whipped cream, helium, canned air, and rubber cement. Effects on the mind may include damage to the parts of the brain that control thinking, moving, vision, and hearing. Effects on the body include a slowing down of the body&apos;s overall functions, which can result in uncoordinated movement, general muscle weakness, and dizziness. Inhalant abuse can cause loss of consciousness and even death. It is rare for people to become addicted to inhalants. Children born to women who use inhalants during pregnancy may have delayed brain development and heart defects; as they get older, children also may develop learning disorders and have difficulty getting along with others.</source>
+        <target>Los **inhalantes** son sustancias invisibles y peligrosas que se encuentran en productos comunes del hogar; producen vapores químicos que se inhalan por nariz o por boca para producir efectos que alteran la mente. El efecto que producen los inhalantes suele durar solo unos minutos. Los ejemplos de inhalantes incluyen marcadores con punta de fieltro, pintura en aerosol, laca en aerosol para el cabello, aromatizadores, removedor de esmalte de uñas, disolvente, gasolina, crema batida enlatada, helio, aire enlatado y pegamento de caucho. Los efectos en la mente pueden incluir daño a las partes del cerebro que controlan el pensamiento, el movimiento, la visión y la audición. Los efectos en el cuerpo incluyen una ralentización de las funciones generales del cuerpo, lo que puede provocar movimientos descoordinados, debilidad muscular general y mareos. El abuso de inhalantes puede causar la pérdida del conocimiento e incluso la muerte. Es poco frecuente que las personas se vuelvan adictas a los inhalantes. Los niños que nacen de mujeres que usan inhalantes durante el embarazo pueden tener un retraso en el desarrollo cerebral y defectos cardíacos; a medida que crecen también pueden desarrollar trastornos de aprendizaje y dificultad para relacionarse con otras personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0074__image-alt__L168">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0075__figure-caption__L169">
+        <source>Inhalants. Street names include huff, rush, whippets, and gluey.</source>
+        <target>Inhalantes. Dentro de los nombres callejeros se encuentran mona, dragón, pvc y goma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0076__h2__L174">
+        <source>Steroids</source>
+        <target>Esteroides</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0077__paragraph__L176">
+        <source>Anabolic steroids are the lab-created version of the male hormone testosterone; they are used to promote muscle growth, enhance athletic performance, and improve physical appearance. Anabolic steroids are one of the most widely used performance-enhancing illicit drugs in all sports. Doctors occasionally will legally prescribe anabolic steroids to treat delayed puberty and muscle loss caused by disease as well as low levels of testosterone in men. Anabolic steroids are usually injected into a muscle. They can also be taken as a pill or applied to the skin as a cream or a patch. Effects on the mind include mood swings, aggression (sometimes referred to as *roid rage*), and impaired judgment. Effects on the body depend on the sex of the user. Men may experience shrinking testicles, decreased sperm production, and male-pattern baldness. Women may experience a deepening of the voice, a decrease in breast size, and an increase in facial and body hair. Pregnant women may be given steroids if they are at risk for late preterm births to reduce the risk of severe respiratory problems. Anabolic steroids are neither overly addictive nor result in overdoses.</source>
+        <target>Los esteroides anabólicos son una versión creada en laboratorio de la hormona masculina testosterona; se utilizan para estimular el crecimiento muscular, mejorar el rendimiento deportivo y mejorar la apariencia física. Los esteroides anabólicos son una de las drogas ilegales que más se consumen para mejorar el rendimiento en todos los deportes. A veces, los médicos recetan legalmente esteroides anabólicos para tratar retrasos en la pubertad y pérdida muscular a causa de enfermedades así como también niveles bajos de testosterona en hombres. Los esteroides anabólicos generalmente se inyectan en un músculo. También se pueden tomar en forma de pastilla o aplicarse en la piel en forma de crema o parche. Los efectos en la mente incluyen cambios en el estado de ánimo, agresión (a veces denominada *rabia del roid*) y alteración en el juicio. Los efectos en el cuerpo dependen del sexo de la persona que consume. Los hombres pueden experimentar encogimiento de los testículos, disminución en la producción de espermatozoides y calvicie de patrón masculino. Las mujeres pueden experimentar una voz más grave, una disminución en el tamaño del busto y un aumento del vello facial y corporal. A las mujeres embarazadas se les pueden administrar esteroides si están en riesgo de tener partos prematuros tardíos para reducir el riesgo de problemas respiratorios graves. Los esteroides anabólicos no son demasiado adictivos ni provocan sobredosis.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0078__image-alt__L179">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0079__figure-caption__L180">
+        <source>Anabolic steroids. Street names include roids, stackers, arnolds, and gym candy.</source>
+        <target>Esteroides anabólicos. Dentro de los nombres callejeros se encuentran roids, apiladores, arnolds y dulce de gimnasia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0080__h2__L183">
+        <source>Hallucinogens</source>
+        <target>Alucinógenos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0081__paragraph__L185">
+        <source>**Hallucinogens**, which have often been used for cultural rituals, are among the oldest known group of drugs used for their ability to alter human perception and mood. Hallucinogens are found in plants and mushrooms, but they can also be manufactured. They cause hallucinations that seem real—people often say they can see, hear, or feel experiences that are not real. Some people can develop a tolerance to certain hallucinogens such as LSD, while the hallucinogen PCP can be addictive. Women who use hallucinogens during pregnancy may have babies with birth defects, brain damage, and withdrawal symptoms—all of which depend on the hallucinogen used.</source>
+        <target>Los **alucinógenos**, que a menudo se han utilizado para rituales culturales, están dentro del grupo de drogas más antiguo conocido utilizado por su capacidad para alterar la percepción y el estado de ánimo de los humanos. Los alucinógenos se encuentran en plantas y hongos, pero también se pueden elaborar. Causan alucinaciones que parecen reales: las personas suelen decir que pueden ver, oír o sentir experiencias que no son reales. Algunas personas pueden desarrollar tolerancia a ciertos alucinógenos como el LSD, mientras que el alucinógeno PCP puede ser adictivo. Las mujeres que consumen alucinógenos durante el embarazo pueden tener bebés con defectos de nacimiento, daño cerebral y síntomas de abstinencia, todo lo cual depende del alucinógeno que haya consumido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0082__paragraph__L187">
+        <source>The following are examples of three hallucinogens:</source>
+        <target>Los siguientes son ejemplos de tres alucinógenos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0083__list-item__L189">
+        <source>LSD (lysergic acid diethylamide) is an odorless and colorless substance with a bitter taste made from lysergic acid found in a fungus. It is often used on absorbent paper, known as blotter paper, which is divided into small, decorated squares. Each square is one dose and dissolves in the mouth. LSD often alters time and depth perception along with extreme changes in mood. LSD may also cause users to experience flashbacks to a previous LSD experience days or even months after taking the last dose. People using LSD can quickly develop a tolerance requiring a much higher dose.</source>
+        <target>El LSD (dietilamida del ácido lisérgico) es una sustancia inodora e incolora con un sabor amargo hecha del ácido lisérgico que se encuentra en un hongo. A menudo se utiliza en papel absorbente, conocido como papel secante, que se divide en pequeños cuadrados decorados. Cada cuadrado es una dosis y se disuelve en la boca. El LSD a menudo altera la percepción del tiempo y la profundidad junto con cambios extremos en el estado de ánimo. El LSD también puede hacer que la persona que consume experimente recuerdos (flashbacks) de experiencias anteriores con LSD días o incluso meses después de haber tomado la última dosis. Las personas que consumen LSD pueden desarrollar rápidamente una tolerancia que requiere una dosis mucho más alta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0084__list-item__L191">
+        <source>PCP (phencyclidine), or angel dust, is usually found in the form of a white crystal powder. It is commonly smoked or snorted. PCP in low doses often makes people feel as if they are drunk. In high doses, people can experience hallucinations, seizures, and paranoia. Users may also experience a sense of invulnerability. PCP can be addictive.</source>
+        <target>La PCP (fenciclidina), o polvo de ángel, generalmente se encuentra en forma de un polvo de cristal blanco. Comúnmente se fuma o inhala. La PCP en dosis bajas a menudo hace que las personas se sientan como si estuvieran ebrias. En dosis altas, las personas pueden experimentar alucinaciones, convulsiones y paranoia. También pueden experimentar una sensación de invulnerabilidad. La PCP puede ser adictiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0085__list-item__L193">
+        <source>Mescaline is the active ingredient in peyote, a small, spineless cactus. The tops of the peyote cacti, or crowns, look like discs and are often referred to as buttons. Buttons are often chewed or soaked in water to produce an intoxicating liquid. Mescaline causes an altered perception of space and time, hallucinations, and a feeling of euphoria. Individuals who use mescaline can become tolerant quite quickly. Indigenous peoples in northern Mexico and the southwestern United States use peyote as part of their religious ceremonies.</source>
+        <target>La mescalina es el ingrediente activo del peyote, un cactus pequeño, sin espinas. Las puntas de los cactus peyote, o coronas, parecen discos y a menudo se los denomina botones. Los botones a menudo se mascan o se remojan en agua para producir un líquido embriagante. La mescalina provoca una percepción alterada del espacio y el tiempo, alucinaciones y sensación de euforia. Las personas que consumen mescalina pueden volverse tolerantes con bastante rapidez. Los pueblos indígenas del norte de México y el suroeste de los Estados Unidos usan el peyote como parte de sus ceremonias religiosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0086__image-alt__L198">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0087__figure-caption__L199">
+        <source>LSD, a type of hallucinogen. Street names include acid, blotter acid, dots, and window pane.</source>
+        <target>LSD, un tipo de alucinógeno. Los nombres callejeros incluyen ácido, ácido secante, micropuntos y cristal de ventana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0088__image-alt__L203">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0089__figure-caption__L204">
+        <source>Peyote crowns, a type of hallucinogen. Street names include buttons, mesc, and cactus.</source>
+        <target>Coronas de peyote, un tipo de alucinógeno. Los nombres callejeros incluyen botones, mesc y cactus.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0090__h2__L209">
+        <source>Club Drugs</source>
+        <target>Drogas de club</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0091__paragraph__L211">
+        <source>Club drugs, sometimes referred to as date rape drugs, are primarily used by teens and young adults at parties, concerts, and clubs. They are manufactured in illegal synthetic forms, so the dangers of taking these drugs increase because of the unknown ingredients used in production. Club drugs are primarily taken as a pill or liquid and are often mixed in a beverage. Information on use of club drugs during pregnancy is limited but may lead to premature births and babies with developmental issues.</source>
+        <target>Las drogas de club, a veces denominadas drogas para la violación en citas, son las que consumen principalmente los adolescentes y adultos jóvenes en fiestas, conciertos y clubes. Se fabrican en formas sintéticas ilegales, por lo que aumentan los peligros de tomarlas debido a los ingredientes desconocidos que se utilizan en la producción. Las drogas de club se toman principalmente en forma de pastilla o líquido y a menudo se mezclan en una bebida. La información sobre el uso de drogas de club durante el embarazo es limitada, pero puede causar partos prematuros y bebés con problemas de desarrollo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0092__paragraph__L213">
+        <source>Examples of club drugs are the following:</source>
+        <target>Los siguientes son ejemplos de drogas de club:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0093__list-item__L215">
+        <source>**MDMA** (3,4-methylenedioxymethamphetamine), often referred to as ecstasy or Molly, comes in pill or powder form, with the pills having a variety of logos and colors. It produces feelings of increased energy, distorted perceptions, and an altered understanding of place and time. MDMA causes an increase in the need to be touched, an increase in sexual arousal, and a sense of emotional closeness. These feelings can lead to unsafe sexual behaviors. Further research is needed to determine whether people can develop a tolerance for MDMA.</source>
+        <target>**MDMA** (3,4-metilendioximetanfetamina), a menudo conocida como éxtasis o Molly, viene en forma de pastilla o polvo, y las pastillas tienen una variedad de logos y colores. Produce sensaciones de energía aumentada, percepciones distorsionadas y una noción alterada del lugar y el tiempo. La MDMA provoca un aumento en la necesidad de ser tocado, un aumento en la excitación sexual y una sensación de intimidad emocional. Estas sensaciones pueden llevar a conductas sexuales peligrosas. Se necesita más investigación para determinar si las personas pueden desarrollar tolerancia a la MDMA.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0094__list-item__L217">
+        <source>**GHB** (gamma-hydroxybutyrate) is a colorless and odorless liquid that is mixed into beverages. GHB can cause people to black out, leaving them completely unaware of what has happened. Taking GHB in high doses can result in loss of consciousness and slowed breathing and heart rate as well as death. Regular use can lead to addiction.</source>
+        <target>**GHB** (gamma-hidroxibutirato) es un líquido incoloro e inodoro que se mezcla con las bebidas. El GHB puede provocar que las personas se desmayen, quedando completamente inconscientes de lo que sucedió. Tomar GHB en dosis altas puede provocar la pérdida del conocimiento y ralentización de la respiración y el ritmo cardíaco, así como la muerte. El consumo regular puede producir adicción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0095__list-item__L219">
+        <source>**Rohypnol** is a central nervous system depressant that is usually smuggled into the United States. Rohypnol is often dissolved in a person&apos;s drink without their knowledge, placing the unsuspecting person in a highly vulnerable situation. Rohypnol can cause temporary amnesia, impair judgment, reduce inhibitions, and cause physical dependence when taken regularly over time.</source>
+        <target>**Rohypnol** es un depresor del sistema nervioso central que por lo general entra de contrabando en los Estados Unidos. El Rohypnol a menudo se disuelve en la bebida de una persona sin su conocimiento, lo que coloca a la persona confiada en una situación muy vulnerable. El Rohypnol puede causar amnesia temporal, afectar el juicio, reducir las inhibiciones y causar dependencia física cuando se consume de manera regular a lo largo del tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0096__list-item__L221">
+        <source>Ketamine, also known as Special K or K, is an anesthetic that makes people feel detached from their pain and environment. Ketamine comes in a clear liquid or a white or off-white powder and can be easily mixed into beverages. Ketamine takes effect rapidly and makes people feel out of control by causing hallucinations and distorting their perceptions of sight and sound. Regular use may lead to physical and psychological dependence.</source>
+        <target>La ketamina, también conocida como Special K o K, es un anestésico que hace que las personas no sientan dolor y se sientan desconectadas de su entorno. La ketamina viene en forma de líquido transparente o en un polvo blanco o blancuzco y se puede mezclar fácilmente con las bebidas. El efecto de la ketamina es rápido y hace que la personas se sientan fuera de control causándoles alucinaciones y distorsionando sus percepciones visuales y auditivas. El consumo regular puede llevar a la dependencia física y psicológica.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0097__image-alt__L226">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0098__figure-caption__L227">
+        <source>MDMA. Street names include ecstasy, Molly, disco biscuit, E, hug drug, X, and XTC.</source>
+        <target>MDMA. Los nombres callejeros incluyen éxtasis, molly, galleta disco, E, abrazo, X y XTC.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0099__image-alt__L231">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0100__figure-caption__L232">
+        <source>GHB. Street names include liquidecstasy, G, and Georgia homeboy.</source>
+        <target>GHB. Dentro de los nombres callejeros se encuentran éxtasis líquido, G y Georgia homeboy.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0101__image-alt__L236">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0102__figure-caption__L237">
+        <source>Rohypnol. Street names include roofies, roach, forget-me pill, and R-2.</source>
+        <target>Rohypnol. Dentro de los nombres callejeros se encuentran rufis, roche, pastilla para olvidar y R2.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0103__h2__L242">
+        <source>Depressants</source>
+        <target>Depresores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0104__paragraph__L244">
+        <source>Depressants, which slow down brain activity, are useful for treating anxiety, stress, and sleep disorders. This class of drugs include benzodiazepines (Ativan, Valium, and Xanax), non-benzodiazepine sedative-hypnotics (Ambien and Lunesta), and barbiturates (muscle relaxers). Depressants come in pill or liquid form. Effects on the mind include induced sleep, anxiety relief, and possibly amnesia and confusion. Effects on the body include muscle relaxation, loss of motor coordination, weakness, and slurred speech. Extended use of depressants can lead to a physical dependence on the drug. Some depressants can be used safely during pregnancy.</source>
+        <target>Los depresores, que ralentizan la actividad cerebral, son útiles para tratar los trastornos de ansiedad, de estrés y del sueño. Esta clase de medicamentos incluye benzodiacepinas (Ativan, Valium y Xanax), hipnóticos sedantes no benzodiacepínicos (Ambien y Lunesta) y barbitúricos (relajantes musculares). Los depresores vienen en forma de pastillas o líquido. Los efectos sobre la mente incluyen sueño inducido, alivio de la ansiedad y posiblemente amnesia y confusión. Los efectos en el cuerpo incluyen relajación muscular, pérdida de coordinación motora, debilidad y dificultad en el habla. El consumo prolongado de depresores puede producir una dependencia física de la droga. Algunos depresores se pueden tomar de manera segura durante el embarazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0105__paragraph__L246">
+        <source>Examples of depressants include the following:</source>
+        <target>Los ejemplos de los depresores son los siguientes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">246</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0106__list-item__L248">
+        <source>Benzodiazepines are legally available only through prescription. The most commonly prescribed benzodiazepines are Ativan, Valium, and Xanax for treating anxiety disorders. They slow down the central nervous system and can cause sleepiness and relaxed mood. The use of benzodiazepines can lead to a physical dependence on the drug.</source>
+        <target>Las benzodiacepinas están disponibles legalmente solo con receta médica. Las benzodiacepinas más comúnmente recetadas son Ativan, Valium y Xanax para tratar los trastornos de ansiedad. Ralentizan el sistema nervioso central y pueden causar somnolencia y un estado de ánimo relajado. El consumo de benzodiacepinas puede producir dependencia física de la droga.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0107__list-item__L250">
+        <source>Non-benzodiazepine sedative-hypnotics are available through prescription and are used for the treatment of insomnia. Two of the most common non-benzodiazepine sedative-hypnotics are Ambien and Lunesta. Both decrease the amount of time it takes to get to sleep while increasing the amount of time spent sleeping. People using Ambien can develop a tolerance, and its use can result in a physical dependence. Lunesta has a high potential for addiction and abuse.</source>
+        <target>Los hipnóticos sedantes no benzodiacepínicos están disponibles con receta médica y se usan para el tratamiento del insomnio. Dos de los hipnóticos sedantes no benzodiacepínicos más comunes son Ambien y Lunesta. Ambos reducen el tiempo que se tarda en conciliar el sueño y aumentan el tiempo de sueño. Las personas que toman Ambien pueden desarrollar tolerancia y su uso puede provocar una dependencia física. Lunesta tiene un alto potencial de adicción y abuso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0108__list-item__L252">
+        <source>Barbiturates are available through prescription but are infrequently prescribed because there are similar medications with fewer risks. Barbiturates may be prescribed for anxiety, insomnia, and headaches. Barbiturates are highly addictive and lead to physical dependence and tolerance.</source>
+        <target>Los barbitúricos están disponibles con receta, pero se recetan con poca frecuencia porque existen medicamentos similares con menos riesgos. Los barbitúricos pueden recetarse para la ansiedad, el insomnio y los dolores de cabeza. Los barbitúricos son altamente adictivos y producen dependencia física y tolerancia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0109__image-alt__L255">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0110__figure-caption__L256">
+        <source>Benzodiazepines are most commonly prescribed as Ativan, Valium, and Xanax.</source>
+        <target>Las benzodiacepinas se recetan más comúnmente como Ativan, Valium y Xanax.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0111__h3__L261">
+        <source>Why Some Teens Use Illicit Drugs</source>
+        <target>Por qué algunos adolescentes consumen drogas ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0112__paragraph__L263">
+        <source>Teens experiment with drugs for a variety of reasons including the following.</source>
+        <target>Los adolescentes experimentan con drogas por una variedad de motivos incluyendo los siguientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">263</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0113__paragraph__L265">
+        <source>*Acceptance.* A fear of rejection by peers plays a huge role in teen drug use. Teens who think others are doing drugs may perceive experimenting with drugs as their only way to fit in.</source>
+        <target>*Aceptación.* El miedo al rechazo de los pares juega un papel muy importante en el consumo de drogas por parte de los adolescentes. Los adolescentes que piensan que los demás consumen drogas pueden percibir que experimentar con drogas es su única forma de encajar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">265</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0114__paragraph__L267">
+        <source>*Curiosity.* Teens may want to know what the effects of drugs feel like.</source>
+        <target>*Curiosidad.* Los adolescentes pueden querer saber cómo se sienten los efectos de las drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0115__paragraph__L269">
+        <source>*Pleasure.* Drugs interact with the chemicals in the brain to produce feelings of pleasure.</source>
+        <target>*Placer.* Las drogas interactúan con las sustancias químicas del cerebro para producir sensaciones de placer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0116__paragraph__L271">
+        <source>*Low self-esteem.* Teens may have low self-esteem because of their appearance, lack of friends, peer pressure, social media, bullies, and family, all of which can lead to the self-destructive behavior of using drugs.</source>
+        <target>*Autoestima baja.* Los adolescentes pueden tener baja autoestima debido a su apariencia, la falta de amigos, la presión de sus pares, las redes sociales, los hostigadores y la familia, todo lo cual puede llevar a conductas auto destructivas de consumo de drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">271</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0117__paragraph__L273">
+        <source>*Emotional distraction.* Teens may use drugs to lessen or forget their feelings of depression, social anxiety, stress, and physical pain.</source>
+        <target>*Distracción emocional.* Los adolescentes pueden consumir drogas para disminuir u olvidar sus sentimientos de depresión, ansiedad social, estrés y dolor físico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0118__paragraph__L275">
+        <source>*Performance enhancement.* In our competitive society, the constant pressure to be the best may turn some teens to using stimulants to enhance or improve their performance.</source>
+        <target>*Mejorar el rendimiento.* En nuestra sociedad competitiva, la presión constante para ser el mejor puede hacer que algunos adolescentes consuman estimulantes para aumentar o mejorar su rendimiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0119__paragraph__L277">
+        <source>*Boredom.* Teens may seek out drugs as a means for experiencing something thrilling or daring because they have nothing else to do.</source>
+        <target>*Aburrimiento.* Los adolescentes pueden buscar las drogas como un medio para experimentar algo emocionante u osado porque no tienen otra cosa que hacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0120__paragraph__L279">
+        <source>*Coping mechanism.* Teens who feel overwhelmed by problems may perceive drugs as an escape route. Once the drug wears off, however, their initial problems are still there. If they keep avoiding these problems through regular drug use, they risk developing addiction—an additional layer of problems.</source>
+        <target>*Mecanismo de afrontamiento.* Los adolescentes que se sienten abrumados por los problemas pueden ver a las drogas como una forma de escape. Sin embargo, una vez que el efecto de la droga desaparece, sus problemas iniciales siguen allí. Si continúan evitando estos problemas a través del consumo regular de drogas, corren el riesgo de desarrollar adicción: un problema más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0121__h2__L283">
+        <source>How Drug Use Affects School Performance</source>
+        <target>Cómo afecta el consumo de drogas en el rendimiento escolar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">283</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0122__paragraph__L285">
+        <source>Teens who misuse and abuse any drug have lower grades and higher absence and dropout rates. Dropping out makes them more likely than their peers to use alcohol, marijuana, and other illicit drugs. Research indicates that drug use not only may change the way the brain processes and retains information but also can have an effect on how well students think, focus, concentrate, and remember.</source>
+        <target>Los adolescentes que hacen uso indebido y abusan de cualquier droga tienen calificaciones más bajas y tasas más altas de ausentismo y abandono escolar. El abandono escolar los hace más propensos que sus pares a consumir alcohol, marihuana y otras drogas ilegales. Las investigaciones muestran que el consumo de drogas no solo puede cambiar la forma en que el cerebro procesa y retiene la información, sino que también puede tener un efecto en la forma en que los estudiantes piensan, se enfocan, se concentran y recuerdan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">285</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0123__paragraph__L287">
+        <source>Marijuana use in the teen years has shown to slow the development of judgment, reasoning, and complex thinking; continued use after high school may accelerate the aging of the brain. It has also been shown to impair emotional development and increase the likelihood of developing depression, anxiety, and other mental health problems. Heavy marijuana use in the teen years has also been shown to continue into adulthood.</source>
+        <target>Se ha demostrado que el consumo de marihuana en la adolescencia ralentiza el desarrollo del juicio, el razonamiento y el pensamiento complejo; el consumo continuo después de la escuela preparatoria puede acelerar el envejecimiento cerebral. También se ha demostrado que afecta el desarrollo emocional y aumenta la probabilidad de desarrollar depresión, ansiedad y otros problemas de salud mental. Asimismo, está comprobado que el consumo en exceso de marihuana en la adolescencia continúa hasta la edad adulta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">287</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0124__h3__L291">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0125__paragraph__L293">
+        <source>Using illicit drugs or abusing or misusing drugs of any kind won&apos;t help you with your problems. Talk to a trusted adult or friend about your problems and find solutions rather than masking your problems with drugs.</source>
+        <target>Consumir drogas ilegales, abusar de ellas o hacer uso indebido de cualquier tipo no te ayudará con tus problemas. Habla con un adulto o amigo de confianza sobre tus problemas y encuentra soluciones en lugar de ocultar tus problemas con las drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0126__h2__L297">
+        <source>How Drug Use Affects Athletic Performance</source>
+        <target>Cómo afecta el consumo de drogas en el rendimiento deportivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">297</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0127__paragraph__L299">
+        <source>Whether or not you realize it, drugs take a toll on your mind and body as well as your physical and athletic performance. Using drugs and being physically active or playing sports will affect your abilities and not in a positive way (see figure 13.4).</source>
+        <target>Te des cuenta o no, las drogas tienen un efecto negativo en tu mente y tu cuerpo al igual que en tu rendimiento físico y deportivo. Consumir drogas y ser físicamente activo o hacer deportes afectará tus capacidades y no de una manera positiva (figura 13.4).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0128__paragraph__L301">
+        <source>Trying to perform when using drugs affects you negatively in multiple ways. Depressant drugs, such as marijuana, alcohol, and opioids, slow down your breathing. Marijuana use reduces your lung capacity, making it harder to get oxygen to your muscles. Opioids tend to slow down your breathing and narrow your airway so that breathing becomes much more labored at a time when your body needs extra oxygen. Coordination is important when playing a sport or participating in an activity; by taking a depressant, it reduces your motor coordination so you may not react as you need to.</source>
+        <target>Intentar tener un buen rendimiento cuando consumes drogas te afecta negativamente de múltiples maneras. Las drogas depresoras, tales como la marihuana, el alcohol y los opioides, ralentizan tu respiración. El consumo de marihuana reduce tu capacidad pulmonar, lo que dificulta que los músculos reciban oxígeno. Los opioides tienden a ralentizar tu respiración y estrechar las vías respiratorias, de modo que la respiración se vuelve mucho más dificultosa en un momento en que tu cuerpo necesita más oxígeno. La coordinación es importante cuando estás haciendo algún deporte o participando en una actividad; al tomar un depresor, éste reduce tu coordinación motora, entonces es posible que no reacciones de la manera que necesitas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0129__paragraph__L303">
+        <source>Stimulants, such as cocaine and caffeine, increase your heart rate and put undue stress on your heart at a time when it is already beating harder than it has to. Cocaine increases your movements but also acts as a painkiller, so being active or playing sports while on cocaine is a bad combination. For example, you may injure yourself without even knowing it and continue playing, thereby causing even more damage. Stimulants can make you irritable and restless, which leads to becoming short-tempered with your teammates and making it difficult to concentrate on the game.</source>
+        <target>Los estimulantes tales como la cocaína y la cafeína aumentan tu frecuencia cardíaca y ejercen una presión excesiva en tu corazón en un momento en el que ya late más fuerte de lo que debe. La cocaína aumenta tus movimientos pero también actúa como un analgésico, por lo que estar activo o practicar deportes mientras estás bajo los efectos de la cocaína es una mala combinación. Por ejemplo, puedes lastimarte sin darte cuenta y continuar jugando, causando aún más daño. Los estimulantes pueden hacer que estés irritable e inquieto, lo que hace que estés irascible con tus compañeros de equipo y que sea difícil concentrarte en el juego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">303</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0130__image-alt__L307">
+        <source>Photograph of a female athlete bending down to touch her ankle on a gravel path outdoors, wearing yellow running shoes, suggesting an athletic injury.</source>
+        <target>Fotografía de una atleta femenina que se inclina para tocarse el tobillo en un camino de grava al aire libre, con zapatillas amarillas de correr, lo que sugiere una lesión deportiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">307</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0131__figure-caption__L309">
+        <source>Figure 13.4 The use of drugs can harm your athletic abilities.</source>
+        <target>Figura 13.4 El consumo de drogas puede dañar tus habilidades deportivas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">309</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0132__h2__L313">
+        <source>How Drug Use Affects Job Performance</source>
+        <target>Cómo afecta el consumo de drogas en el rendimiento laboral</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">313</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0133__paragraph__L315">
+        <source>Most people who abuse illicit drugs are employed. U.S. companies spend an estimated $81 billion dollars yearly on absenteeism, health care costs, and lost productivity—all related to drug abuse and addiction on the job. Substance use on the job also leads to an increase in physical injuries and fatalities depending on the type of job. Effects on job performance include the inability to focus or concentrate, which leads to the following:</source>
+        <target>La mayoría de las personas que abusan de las drogas ilegales tienen empleos. Las empresas estadounidenses gastan aproximadamente $ 81 mil millones de dólares al año en ausentismo, costos de atención médica y pérdida de productividad, todo relacionado con el abuso de drogas y la adicción en el trabajo. El consumo de sustancias en el trabajo también produce un aumento de lesiones físicas y muertes según el tipo de trabajo. Los efectos en el desempeño laboral incluyen la incapacidad para enfocarse o concentrarse, lo que produce lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">315</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0134__list-item__L317">
+        <source>Being less productive</source>
+        <target>Ser menos productivo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">317</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0135__list-item__L318">
+        <source>Using more sick days</source>
+        <target>Utilizar más días por enfermedad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">318</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0136__list-item__L319">
+        <source>Needlessly taking risks that cause employer financial and legal impacts</source>
+        <target>Tomar riesgos innecesariamente que causan impactos financieros y legales al empleador</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">319</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0137__list-item__L320">
+        <source>Selling illicit drugs to coworkers</source>
+        <target>Vender drogas ilegales a compañeros de trabajo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">320</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0138__list-item__L321">
+        <source>Engaging in illicit activities at work</source>
+        <target>Participar en actividades ilegales en el trabajo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">321</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0139__list-item__L322">
+        <source>Causing a decrease in employee morale</source>
+        <target>Causar una disminución en la moral de los empleados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">322</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0140__h2__L324">
+        <source>How Illicit Drug Use Increases Risky Behaviors</source>
+        <target>Cómo el consumo de drogas ilegales aumenta las conductas de riesgo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">324</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0141__paragraph__L326">
+        <source>Using illicit drugs directly correlates to engaging in risky behaviors such as unprotected sex, underage drinking, and dating violence, to name a few examples. According to the CDC, the more often teens use illicit drugs, the more often they engage in sexually risky behaviors, including unprotected sex and a higher number of sex partners. Teens who don&apos;t use any substances are the least likely to engage in sexual risk-taking. Several risk factors may lead teens to use illicit drugs and engage in risky behaviors:</source>
+        <target>Consumir drogas ilegales tiene una conexión directa con la participación en conductas de riesgo tales como el sexo sin protección, el consumo de alcohol en menores de edad y la violencia de pareja, a modo de ejemplo. Según los CDC, cuánto más a menudo los adolescentes consumen drogas ilegales, más a menudo se involucran en conductas sexuales de riesgo, incluido el sexo sin protección y una mayor cantidad de parejas sexuales. Los adolescentes que no consumen ninguna sustancia son los menos propensos a participar en actividades que conllevan riesgos sexuales. Varios factores de riesgo pueden llevar a que los adolescentes consuman drogas ilegales y se involucren en conductas de riesgo:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">326</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0142__list-item__L328">
+        <source>They have a family history of violence, physical or emotional abuse, mental illness, or drug use.</source>
+        <target>Tienen antecedentes familiares de violencia, abuso físico o emocional, enfermedad mental o consumo de drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">328</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0143__list-item__L329">
+        <source>Guardians don&apos;t see a problem with substance use or sexual risk-taking.</source>
+        <target>Los adultos responsables no creen que el consumo de sustancias o las conductas sexuales de riesgo sean un problema.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">329</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0144__list-item__L330">
+        <source>There is a lack of positive guardian influence.</source>
+        <target>Hay una falta de influencia positiva por parte de los adultos responsables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">330</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0145__list-item__L331">
+        <source>Friends also use illicit substances and engage in various risk behaviors.</source>
+        <target>Los amigos también consumen sustancias ilegales y se involucran en varias conductas de riesgo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">331</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0146__list-item__L332">
+        <source>There is a lack of school or positive peer connectedness.</source>
+        <target>Hay una falta de escolaridad o conectividad positiva con sus pares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">332</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0147__h2__L334">
+        <source>Warning Signs of Teen Drug Use</source>
+        <target>Señales de alerta de consumo de drogas en adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">334</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0148__paragraph__L336">
+        <source>Now that we have looked at the different types of drugs and the reasons why teens might use them, it is important to know the warning signs and possible consequences of drug use (see figure 13.5). This way if you ever see these signs in yourself or a friend, you will be able to seek help.</source>
+        <target>Ahora que hemos analizado los diferentes tipos de drogas y las razones por las que los adolescentes pueden consumirlas, es importante conocer las señales de alerta y las posibles consecuencias del consumo de drogas (figura 13.5). De esta manera, si alguna vez notas estas señales en ti mismo o en un amigo, podrás pedir ayuda.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">336</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0149__image-alt__L340">
+        <source>Illustrated diagram showing six potential signs of drug use. Each sign is labeled with text and accompanied by a small illustration. The six signs are: Sudden changes in friends, eating habits, sleeping patterns, physical appearance, or academic performance (shown with cartoon faces expressing various emotions); Sudden mood swings (shown with an angry cartoon face); Acting secretive (shown with a figure behind a locked door); Breaking rules or withdrawing from friends and family (shown with two figures in conflict); Making poor decisions, being irresponsible, and having a general lack of interest in anything (shown with a sleeping figure); Missing school or extracurricular activities (shown with a figure sitting away from a desk).</source>
+        <target>Diagrama ilustrado que muestra seis posibles signos de consumo de drogas. Cada signo está etiquetado con texto y acompañado de una pequeña ilustración. Los seis signos son: Cambio repentino de amigos, hábitos alimentarios, patrones de sueño, aspecto físico o desempeño académico (mostrado con caras de caricatura que expresan varias emociones); cambios repentinos en el estado de ánimo (mostrado con una cara de caricatura enojada); comportarse de manera reservada (mostrado con una figura detrás de una puerta cerrada con llave); incumple las reglas o se aleja de los amigos y la familia (mostrado con dos figuras en conflicto); toma malas decisiones, es irresponsable y tiene una falta de interés general por todo (mostrado con una figura durmiendo); falta a la escuela o a las actividades extracurriculares (mostrado con una figura sentada lejos de un escritorio).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">340</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0150__figure-caption__L342">
+        <source>Figure 13.5 Potential signs of drug use.</source>
+        <target>Figura 13.5 Señales potenciales de consumo de drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">342</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0151__h3__L348">
+        <source>Skill-Building Challenge: Decision Making</source>
+        <target>Estímulo para el desarrollo de la habilidad: Tomar decisiones</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">348</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0152__paragraph__L350">
+        <source>You and some of your friends heard there was going to be a big party Friday night. You decide to go, and when you get there, it is much bigger than you had imagined. Everyone seems to be having a great time. As you go into another room to find the rest of your friends, you realize they are smoking weed. You knew your friend Emily smoked weed with her older sister now and then, but you didn&apos;t know until now that your other friends smoked it too. Your friends all begin encouraging you to smoke weed with them.</source>
+        <target>Tú y algunos amigos se enteraron de que iba a haber una gran fiesta el viernes a la noche. Tú decides ir y cuando llegas, ves que la fiesta es mucho más grande de lo que te imaginaste. Todos parecen estar divirtiéndose muchísimo. Cuando entras en otro salón para encontrar al resto de tus amigos, te das cuenta de que están fumando marihuana. Sabías que tu amiga Emily fumaba marihuana con su hermana mayor de vez en cuando, pero no sabías hasta este momento que tus otros amigos también lo hacían. Todos tus amigos comienzan a alentarte a que fumes marihuana con ellos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">350</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0153__paragraph__L352">
+        <source>You know you shouldn&apos;t smoke weed, but your friends are starting to put a lot of pressure on you to give it a try. What do you do?</source>
+        <target>Sabes que no deberías hacerlo, pero tus amigos están insistiendo mucho para que la pruebes. ¿Qué haces?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">352</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0154__h3__L358">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">358</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0155__paragraph__L360">
+        <source>This lesson focused on decision making. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en tomar decisiones. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">360</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0156__paragraph__L364">
+        <source>Create two or three public service announcements about the signs and symptoms of legal and illicit drug use that could be read over the intercom at school. Use the Advocacy Skill Cue to help you organize your work and include at least three realistic alternatives students could do instead of using drugs or other harmful substances as part of your messages.</source>
+        <target>Crea dos o tres anuncios de servicio público sobre las señales y síntomas del consumo de medicamentos legales e ilegales que se puedan leer por el intercomunicador de la escuela. Utiliza los Pasos para la habilidad de apoyo y promoción para ayudarte a organizar tu trabajo e incluye en tus mensajes al menos tres alternativas realistas que los estudiantes podrían hacer en lugar de consumir drogas u otras sustancias nocivas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">364</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0157__paragraph__L368">
+        <source>Write a letter to a middle school student that explains why using marijuana in any form is unsafe. Make sure the letter is appropriate for middle school and include tips on how the student might avoid using marijuana in the future. Include statistics that might be interesting and impactful to the student.</source>
+        <target>Escribe una carta a un estudiante de escuela media que explique por qué es peligroso consumir marihuana en cualquiera de sus formas. Asegúrate de que la carta sea apropiada para la escuela media e incluye consejos sobre cómo el estudiante podría evitar el consumo de marihuana en el futuro. Incluye estadísticas que puedan ser interesantes e impactantes para el estudiante.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">368</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0158__h2__L374">
+        <source>Lesson Review: Illicit Drugs</source>
+        <target>Revisión de la lección: Drogas ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">374</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0159__h3__L376">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">376</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0160__list-item__L378">
+        <source>A prescription drug is legally prescribed by a doctor, bought at a pharmacy, and regulated by the FDA, and it has a low risk for addiction or side effects when used correctly.</source>
+        <target>Un medicamento recetado es indicado legalmente por un médico, se compra en una farmacia y está regulado por la FDA y tiene un bajo riesgo de adicción o efectos secundarios si se consume de manera correcta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">378</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0161__list-item__L379">
+        <source>An illicit drug is illegal to possess, has no medical use, can be dangerous to take, has no government regulation, and often is addictive with multiple side effects.</source>
+        <target>Una droga ilegal es una sustancia cuya tenencia es ilegal, no tiene uso médico, puede ser peligrosa de tomar, no tiene regulación gubernamental y, a menudo, es adictiva con muchos efectos secundarios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">379</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0162__list-item__L380">
+        <source>The following drug categories and drugs were discussed in this lesson: marijuana, stimulants (cocaine, methamphetamine), opioids (heroin, fentanyl, prescription pain relievers), inhalants, anabolic steroids, hallucinogens (LSD, PCP, mescaline), club drugs (MDMA, GHB, Rohypnol, ketamine), and depressants (benzodiazepines, non-benzodiazepine sedative-hypnotics, barbiturates).</source>
+        <target>En esta lección hemos analizado las siguientes categorías de drogas y medicamentos: marihuana, estimulantes (cocaína, metanfetamina), opioides (heroína, fentanilo, analgésicos recetados), inhalantes, esteroides anabólicos, alucinógenos (LSD, PCP, mescalina), drogas de club (MDMA , GHB, Rohypnol, ketamina) y depresores (benzodiacepinas, hipnóticos sedantes no benzodiacepínicos, barbitúricos).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">380</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0163__list-item__L381">
+        <source>Teens may use illicit drugs to fit in, feel good, forget, do better, relieve boredom, and fulfill their curiosity about the drugs&apos; effects.</source>
+        <target>Puede que los adolescentes consuman drogas ilegales para encajar, sentirse bien, olvidar, hacer mejor las cosas, mitigar el aburrimiento y satisfacer su curiosidad sobre los efectos de las drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">381</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0164__list-item__L382">
+        <source>Warning signs of teen drug use include breaking rules, acting secretive, making poor decisions, being absent, and lacking interest in anything.</source>
+        <target>Las señales de alerta de consumo de drogas en adolescentes incluyen romper las reglas, actuar de manera sigilosa, tomar malas decisiones, estar ausente y no tener interés en nada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">382</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0165__h3__L384">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">384</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0166__list-item__L386">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ drugs stimulate or slow the central nervous system or cause hallucinations.</source>
+        <target>Las drogas \_\_\_\_\_\_\_\_\__ estimulan o ralentizan el sistema nervioso central o causan alucinaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">386</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0167__list-item__L387">
+        <source>A fruit-flavored gummy mixed with marijuana or THC is known as a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una gomita con sabor a fruta mezclada con marihuana o THC se conoce como un/una \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">387</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0168__list-item__L388">
+        <source>When a person&apos;s awareness of their surroundings is altered, including their own thoughts and feelings, it is known as a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ effect.</source>
+        <target>Cuando se altera la conciencia de la persona sobre su entorno, incluidos sus propios pensamientos y sentimientos, se denomina efecto \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">388</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0169__list-item__L389">
+        <source>The active ingredient of \_\_\_\_\_\_\_\_\_\_\_\_\_\_ is THC.</source>
+        <target>El ingrediente activo del/de la \_\_\_\_\_\_\_\_\_\_\_\_\__ es el THC.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">389</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0170__list-item__L390">
+        <source>A \_\_\_\_\_\_\_\_\_\_\_\_\_\_ speeds up the body&apos;s systems.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\__ acelera los sistemas orgánicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">390</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0171__list-item__L391">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is made with OTC ingredients including ephedrine or pseudoephedrine, a common ingredient in cold medicines.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\_\_\_\__ se puede hacer con ingredientes de venta libre como la efedrina o pseudoefedrina, ingredientes comunes en los medicamentos para los resfriados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">391</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0172__list-item__L392">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ include heroin and prescription medicines such as oxycodone and hydrocodone.</source>
+        <target>Los/las \_\_\_\_\_\_\__ incluyen heroína y medicamentos recetados tales como la oxicodona e hidrocodona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">392</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0173__list-item__L393">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ promote muscle growth, enhance athletic performance, and improve physical appearance.</source>
+        <target>Los/las \_\_\_\_\_\_\_\_\_\__ estimulan el crecimiento muscular, mejoran el rendimiento deportivo y mejoran la apariencia física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">393</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0174__list-item__L394">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ produces feelings of increased energy, emotional closeness, and distorted perceptions of surroundings and time.</source>
+        <target>El/la \_\_\_\_\_\_\_\_\_\__ produce sentimientos de mayor energía, cercanía emocional y percepciones distorsionadas del entorno y el tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">394</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0175__list-item__L395">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are commonly used for anxiety disorders and insomnia.</source>
+        <target>Los/las \_\_\_\_\_\_\_\_\_\_\_\_\__ se usan comúnmente para los trastornos de ansiedad y el insomnio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">395</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0176__h3__L397">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">397</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0177__paragraph__L399">
+        <source>Brainstorm with a partner five reasons you think teens use illicit drugs. Then brainstorm one healthy alternative for each reason.</source>
+        <target>Piensa con un compañero cinco motivos por los que crees que los adolescentes consumen drogas ilegales. Luego piensa en una alternativa saludable para cada motivo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">399</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0178__h3__L401">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">401</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-13-2__0179__paragraph__L403">
+        <source>Ask older family members which illicit drugs were most commonly used when they were in high school. How do the drugs from then compare with today&apos;s drugs? Ask your family member if they could give you some reasons why illicit drugs were used when they were in high school and analyze whether the reasons are the same or different now.</source>
+        <target>Pregunta a los miembros mayores de tu familia qué drogas ilegales se consumían con mayor frecuencia cuando estaban en la preparatoria. ¿Cómo eran las drogas de antes en comparación con las de hoy en día? Pregúntale si podría darte algunas razones por las cuales se consumían drogas ilegales cuando estaba en la preparatoria y analiza si las razones son las mismas o diferentes ahora.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-13-2.md</context>
+          <context context-type="linenumber">403</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

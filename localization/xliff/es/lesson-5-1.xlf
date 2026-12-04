@@ -1,0 +1,1195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-5-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-5-1__0001__h1__L7">
+        <source>LESSON 5.1: Eating Well Across the Lifespan</source>
+        <target>LECCIÓN 5.1: Comer bien durante toda la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0004__list-item__L15">
+        <source>anemia</source>
+        <target>anemia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0005__list-item__L16">
+        <source>calcium</source>
+        <target>calcio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0006__list-item__L17">
+        <source>iron</source>
+        <target>hierro</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0007__list-item__L18">
+        <source>longevity</source>
+        <target>longevidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0008__h3__L20">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0009__paragraph__L22">
+        <source>Nutrition is important at every stage of life, and our specific nutritional needs change over time. During the teenage years, certain nutrients like calcium and iron become especially important. Understanding the nutritional needs of people as they move from infancy to older age can help you make healthy choices for yourself and for others.</source>
+        <target>La nutrición es importante en todas las etapas de la vida, y nuestras necesidades nutricionales específicas pueden variar con el paso del tiempo. Durante la adolescencia, determinados nutrientes como el calcio y el hierro son especialmente importantes. Entender las necesidades nutricionales de las personas a medida que pasan de la infancia a la vejez puede ayudarte a hacer elecciones saludables para ti y para los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0010__h3__L24">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0011__list-item__L26">
+        <source>Compare and contrast the nutritional needs of people across the lifespan.</source>
+        <target>Comparar y contrastar las necesidades nutricionales de las personas a lo largo de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0012__list-item__L27">
+        <source>Identify strategies that encourage children to eat healthy.</source>
+        <target>Identificar estrategias que alienten a los niños a comer de manera saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0013__list-item__L28">
+        <source>Explain why calcium is important during the teen years.</source>
+        <target>Explicar por qué el calcio es importante durante la adolescencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0014__list-item__L29">
+        <source>Use communication skills to make healthy nutrition decisions.</source>
+        <target>Utilizar las habilidades de comunicación para tomar decisiones nutricionales saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0015__h3__L31">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0016__paragraph__L33">
+        <source>Communicating for Healthy Eating (Relationship Skills)</source>
+        <target>Comunicarse para una alimentación saludable (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0017__h3__L35">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0018__paragraph__L37">
+        <source>In what ways have your eating habits changed since you were a young child? Do you ever think about how nutrition might affect the way you age?</source>
+        <target>¿De qué maneras crees que han cambiado tus hábitos alimentarios desde que eras un niño pequeño? ¿Alguna vez piensas en cómo la nutrición podría afectar la forma en que envejeces?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0019__h3__L39">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0020__paragraph__L41">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0021__h2__L45">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0022__paragraph__L49">
+        <source>**Quinn** is a picky eater. They love hamburgers and fries and pretty much avoid eating vegetables. Quinn&apos;s mom is vegetarian and their dad eats mostly seafood instead of other meat. Quinn is allowed to eat meat, but it sometimes makes them feel a little sick. Quinn generally eats a lot of junk food before and after dinner as well. Their favorite food options at school are bean and cheese burritos and French fries from the cafeteria. Quinn is a little heavy, but it doesn&apos;t bother them and even makes them feel tougher. Do you think Quinn should focus more on eating a healthy diet? Why or why not?</source>
+        <target>Quinn es muy selectivo con la comida. Le encantan las hamburguesas y las papas fritas y evita en gran medida comer verduras. La madre de Quinn es vegetariana y su padre come principalmente mariscos en lugar de otras carnes. Quinn está autorizado a comer carne, pero a veces lo hace sentirse un poco mal. Generalmente Quinn come mucha comida basura antes y también después de cenar. Sus opciones favoritas de comida en la escuela son burritos de frijoles y queso y papas fritas de la cafetería. Quinn está un poco excedido de peso, pero parece no molestarle e incluso lo hace sentirse más fuerte. ¿Crees que Quinn debería centrarse más en llevar una dieta saludable? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0023__image-alt__L53">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">53</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0024__h2__L59">
+        <source>Nutrition Across the Lifespan</source>
+        <target>Nutrición durante toda la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0025__paragraph__L61">
+        <source>The nutrition needs we experience at different phases of life reflect the needs our body has as it grows, develops, and ages. As a growing teenager, you have specific nutrition needs, such as increased intake of iron and calcium, that differ from the unique nutrition needs for infants, toddlers, young children, and older adults. Some of the major nutritional considerations for these groups are provided in table 5.1. Life circumstances—for example, pregnancy, certain medical treatments or procedures, and disease—also may disrupt and change a person&apos;s specific nutrition needs. As you age and experience different life circumstances, it is important to revisit your nutrition needs and goals.</source>
+        <target>Las necesidades nutricionales que experimentamos en diferentes etapas de la vida reflejan las necesidades de nuestro cuerpo a medida que crece, se desarrolla y envejece. Como adolescente en etapa de crecimiento, tienes necesidades nutricionales específicas, como una mayor ingesta de hierro y calcio, que difieren de las necesidades nutricionales singulares de bebés, niños pequeños, niños en edad preescolar y adultos mayores. Algunas de las principales consideraciones nutricionales para estos grupos se detallan en la tabla 5.1. Las circunstancias de la vida, como el embarazo, ciertos tratamientos o procedimientos médicos y enfermedades, también pueden perturbar y cambiar las necesidades nutricionales específicas de una persona. A medida que envejeces y atraviesas diferentes circunstancias de vida, es importante revisar tus necesidades y metas nutricionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0026__figure-caption__L63">
+        <source>Table 5.1 Lifespan Nutritional Needs</source>
+        <target>Tabla 5.1 Necesidades nutricionales a lo largo de la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0027__table-cell__L65">
+        <source>Life stage</source>
+        <target>Etapa de la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0028__table-cell__L65">
+        <source>General nutrition requirements</source>
+        <target>Requerimientos generales de nutrición</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0029__table-cell__L65">
+        <source>Unique considerations and concerns</source>
+        <target>Consideraciones y preocupaciones singulares</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0030__table-cell__L67">
+        <source>Infants (birth–12 months)</source>
+        <target>Bebés (nacimiento-12 meses)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0031__table-cell__L67">
+        <source>Diet should be 40–50% fat and no more than 20% protein. Infants rely on breast milk and formula for most nutrition.</source>
+        <target>La dieta debe ser 40-50 % de grasas y no más de 20 % de proteínas. Los bebés dependen de la leche materna y de la fórmula para la mayor parte de la nutrición.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0032__table-cell__L67">
+        <source>Infants begin to consume solid food at around 6 months. Food allergies, choking, dehydration, and digestive issues are concerns.</source>
+        <target>Los bebés empiezan a consumir alimentos sólidos alrededor de los 6 meses. Las alergias alimentarias, la asfixia por aspiración, la deshidratación y los problemas digestivos son temas de preocupación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0033__table-cell__L68">
+        <source>Toddlers (12–24 months)</source>
+        <target>Niños pequeños (12-24 meses)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0034__table-cell__L68">
+        <source>Total calorie needs rise to support increased movement and growth. Diets should be 30–40% fat and 45–65% carbohydrate. Toddlers need about 13 g of protein each day.</source>
+        <target>La necesidad calórica total aumenta para apoyar el mayor movimiento y el crecimiento. Las dietas deben ser 30-40 % de grasas y 45-65 % de carbohidratos. Los niños pequeños necesitan unos 13 g de proteínas por día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0035__table-cell__L68">
+        <source>Toddlers are often given multivitamins and minerals as well as fluoride supplements. Toddlers can overdose quickly, so any supplement should be approved by a physician and should not have more than 100% of the RDA for any vitamin or mineral.</source>
+        <target>Los niños pequeños generalmente reciben multivitaminas y minerales además de suplementos de flúor. Los niños pequeños pueden sufrir una sobredosis rápidamente, así que cualquier suplemento debe estar aprobado por un médico y no debe tener más de 100 % de la CDR de cualquier vitamina o mineral.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0036__table-cell__L69">
+        <source>Young children (3–5 years)</source>
+        <target>Niños en edad preescolar (3-5 años)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0037__table-cell__L69">
+        <source>Children grow about 2–4 in. (5–10 cm) per year until they reach adolescence. Calorie needs increase to meet this demand. Fat intake should be gradually reduced to reflect adult levels and the balance of macronutrients begins to look more like adolescents and adults.</source>
+        <target>Los niños crecen alrededor de 2-4 pulgadas (5-10 cm) por año hasta alcanzar la adolescencia. Las necesidades calóricas aumentan para satisfacer esta demanda. La ingesta de grasas se debe reducir gradualmente para reflejar niveles de adultos y el equilibrio de macronutrientes comienza a parecerse más al de adolescentes y adultos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0038__table-cell__L69">
+        <source>Dental cavities, low calcium intake, body image concerns, and food insecurity are primary concerns at this age. Children&apos;s eating habits are strongly influenced by family eating patterns as well as food access at school.</source>
+        <target>Las caries dentales, la baja ingesta de calcio, la preocupación por la imagen corporal y la inseguridad alimentaria son las principales preocupaciones en esta edad. Los hábitos alimentarios de los niños están muy influenciados por los patrones alimentarios de la familia y el acceso a alimentos en la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0039__table-cell__L70">
+        <source>Childhood (6–12 years)</source>
+        <target>Niñez (6-12 años)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0040__table-cell__L70">
+        <source>Nutritional needs in childhood mirror adult needs but are proportionally less. Children need a diet with a variety of fruits and vegetables, whole grains, fat-free and low-fat dairy, protein, and oils (healthy fats). Solid fats and added sugar should be limited, as should sodium.</source>
+        <target>Las necesidades nutricionales de la niñez son iguales a las de los adultos pero son proporcionalmente menores. Los niños necesitan una dieta con una variedad de frutas y verduras, cereales integrales, lácteos sin grasas y bajos en grasas, proteínas y aceites (grasas saludables). Las grasas sólidas y los azúcares agregados deben limitarse, al igual que el sodio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0041__table-cell__L70">
+        <source>Prepackaged meals and foods and sugary drinks often mean that children are particularly vulnerable to diets high in solid fats and added sugar, which can contribute to the development of chronic diseases earlier in life.</source>
+        <target>Las comidas y alimentos preenvasados y las bebidas azucaradas a menudo hacen que los niños sean particularmente vulnerables a dietas con alto contenido de grasas sólidas y azúcares agregados que pueden contribuir al desarrollo de enfermedades crónicas a una edad más temprana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0042__table-cell__L71">
+        <source>Teenagers and adults (13–70 years)</source>
+        <target>Adolescentes y adultos (13-70 años)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0043__table-cell__L71">
+        <source>Follow all standard nutrition guidelines for a diet that is moderate, balanced, adequate, and varied. Teens should ensure adequate calcium, vitamin D, and iron intake.</source>
+        <target>Seguir todas las pautas de nutrición estándar para una dieta que sea moderada, equilibrada, adecuada y variada. Los adolescentes deben asegurarse la ingesta adecuada de calcio, vitamina D y hierro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0044__table-cell__L71">
+        <source>Avoid eating excess calories, especially empty calories from sugar and alcohol. A multivitamin and mineral supplement may be needed to help ensure adequate vitamin and mineral intake.</source>
+        <target>Evitar comer calorías excesivas, especialmente las calorías vacías del azúcar y el alcohol. Puede ser necesario un suplemento multivitamínico y mineral para ayudar a garantizar la ingesta adecuada de vitaminas y minerales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0045__table-cell__L72">
+        <source>Older adults (70+)</source>
+        <target>Adultos mayores (70+)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0046__table-cell__L72">
+        <source>Total energy needs decline with age, so older adults need less food. At the same time, they need more vitamin D, calcium, fiber, and B complex vitamins. This makes it important to get nutrient-dense foods.</source>
+        <target>Las necesidades de energía total declinan con la edad, por lo que los adultos mayores necesitan menos alimento. Al mismo tiempo, necesitan más vitamina D, calcio, fibra y vitaminas del complejo B. Por ello es importante consumir alimentos ricos en nutrientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0047__table-cell__L72">
+        <source>Food preferences may change because aging reduces our sense of taste and smell and affects our gastrointestinal function. Many older adults also live on less money and are more isolated, so nutrition assistance and access to fresh, healthy foods are important.</source>
+        <target>Las preferencias alimentarias pueden cambiar dado que el avance de la edad reduce nuestro sentido del gusto y el olfato y afecta nuestra función gastrointestinal. Muchos adultos mayores también viven con menos dinero y están más aislados, así que la asistencia nutricional y el acceso a alimentos frescos y saludables son importantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0048__table-cell__L73">
+        <source>Pregnancy and lactation (breast feeding)</source>
+        <target>Embarazo y lactancia (amamantamiento)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0049__table-cell__L73">
+        <source>Pregnancy places a heavy demand on the body, creating a need for more calories and an increase of nearly all nutrients. When a mother is breastfeeding, total calories, fat calories, and vitamins A, C, E, all B-vitamins, sodium, and magnesium are essential for healthy breast milk.</source>
+        <target>El embarazo impone una fuerte exigencia al organismo y crea una necesidad de más calorías y un aumento de casi todos los nutrientes. Cuando una madre está amamantando, las calorías totales, las calorías de origen graso y las vitaminas A, C, E y todas las vitaminas B, el sodio y el magnesio son esenciales para una leche materna saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0050__table-cell__L73">
+        <source>Folate and iron are two particularly critical minerals during pregnancy. Deficiencies in these important minerals can have negative impacts on the health of the fetus. If the mother&apos;s nutrition is inadequate, it can result in neural tube defects, spina bifida, low birth weight, anemia, and other health challenges for the infant.</source>
+        <target>El folato y el hierro son dos minerales particularmente críticos durante el embarazo. Las deficiencias de estos importantes minerales pueden tener efectos negativos sobre la salud del feto. Si la nutrición de la madre es inadecuada, puede provocar defectos del tubo neural, espina bífida, bajo peso al nacer, anemia y otros problemas de salud para el bebé.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0051__h2__L75">
+        <source>Nutrition and the Teenage Years</source>
+        <target>Nutrición y los años de adolescencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0052__paragraph__L77">
+        <source>Most teenagers begin to make many of their own food and nutrition choices during middle school and high school. Although family still has an influence on nutrition decisions, peers gradually come into larger focus. During this time, many teens begin displaying their independence and establishing their own identity. They often are moving between school, activities, work, and family obligations. As a result, most adolescents don&apos;t consume enough fruits and vegetables. Easy, on-the-go beverages that are high in calories like soda, specialty coffees, and energy drinks and unhealthy convenience foods and snacks take the place of healthier options and become the more common nutrition choices. Yet, teens should be following the same nutrition advice for adults regarding adequacy, balance, variety, and moderation. There are specific minerals of special concern for adolescents as well. It is important for teenagers to realize that what they eat influences their **longevity** — the length or duration of one&apos;s life.</source>
+        <target>La mayoría de los adolescentes comienzan a tomar sus propias decisiones sobre su alimentación y nutrición durante la escuela media y la escuela preparatoria. Si bien la familia todavía influye en las decisiones nutricionales, los compañeros gradualmente cobran más protagonismo. Durante este período, muchos adolescentes empiezan a demostrar su independencia y a establecer su propia identidad. A menudo se mueven entre la escuela, las actividades, el trabajo y las obligaciones familiares. En consecuencia, la mayoría de los adolescentes no consume suficientes frutas y verduras. Las bebidas fáciles de consumir sobre la marcha con alto contenido de calorías, como las gaseosas, cafés especiales y bebidas energéticas, además de los alimentos y bocadillos preparados poco saludables, desplazan las opciones nutricionales más saludables y se convierten en las más frecuentes. Sin embargo, los adolescentes deben seguir el mismo consejo nutricional que los adultos con respecto a la adecuación, el equilibrio, la variedad y la moderación. También hay minerales específicos de especial interés para los adolescentes. Es importante que los adolescentes se den cuenta de que lo que comen influye en su **longevidad**, la longitud o duración de la vida de una persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0053__h2__L79">
+        <source>Minerals for Healthy Development</source>
+        <target>Minerales para un desarrollo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0054__paragraph__L81">
+        <source>Iron and calcium are two minerals that play critically important roles during the teenage years. **Iron** helps the hemoglobin in your blood carry oxygen to all of your cells, while **calcium** strengthens bones and assists in muscle contractions.</source>
+        <target>El hierro y el calcio son dos minerales que cumplen una función crítica durante la etapa de la adolescencia. El **hierro** ayuda a la hemoglobina de la sangre a transportar oxígeno a todas tus células, mientras que el **calcio** fortalece los huesos y asiste en las contracciones musculares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0055__h3__L83">
+        <source>Iron and Teen Health</source>
+        <target>Hierro y salud adolescente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0056__paragraph__L85">
+        <source>Eating a diet that is high in iron helps blood carry oxygen to the cells, which has a significant impact on your body&apos;s growth and development. Adequate amounts of iron are also essential to having sustained energy throughout the day. Without iron, your body can&apos;t produce enough red blood cells. Figure 5.1 shows iron-rich foods. Diets with iron deficiencies can lead to **anemia**, a condition resulting from low red blood cells. There are different forms of anemia including genetically linked forms like aplastic anemia (where not enough red cells are produced) and hemolytic anemia (where red cells are produced but are destroyed too quickly). Iron deficiency anemia is the most common form of anemia among teens and is linked to intake of dietary iron. Figure 5.2 shows symptoms of anemia.</source>
+        <target>Una dieta con alto contenido en hierro ayuda a la sangre a transportar oxígeno a las células, lo que tiene un gran impacto en el crecimiento y desarrollo de tu cuerpo. Las cantidades adecuadas de hierro también son esenciales para tener energía sostenida durante todo el día. Sin hierro, tu cuerpo no puede producir suficientes glóbulos rojos. La figura 5.1 muestra alimentos ricos en hierro. Las dietas con deficiencias de hierro pueden producir **anemia**, una afección que resulta de un bajo nivel de glóbulos rojos. Hay diferentes formas de anemia incluidas las formas genéticamente relacionadas como la anemia aplásica (donde no se producen suficientes glóbulos rojos) y la anemia hemolítica (donde se producen glóbulos rojos pero se destruyen demasiado rápido). La anemia por deficiencia de hierro es la forma más común de anemia entre los adolescentes y está relacionada con la ingesta de hierro en la dieta. La figura 5.2 muestra los síntomas de la anemia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">85</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0057__image-alt__L89">
+        <source>Three-tier illustrated graphic showing sources of iron in foods grouped by quantity. Great sources of iron (3.5 mg per serving): White beans, Dark chocolate, Spinach, Lentils, Shellfish, Liver, Green olives, Sesame seeds, Swiss chard, Beet greens. Good sources of iron (2.1 mg per serving): Beef, Lima beans, Pinto beans, Apricots, Chickpeas. Other sources of iron: Chicken or turkey, Ham, Quinoa, Tofu, Pumpkin seeds, Halibut, haddock, perch, salmon, or tuna.</source>
+        <target>Gráfico ilustrado de tres niveles que muestra las fuentes de hierro en los alimentos agrupadas por cantidad. Excelentes fuentes de hierro (3.5 mg por porción): Alubias blancas, chocolate negro, espinacas, lentejas, mariscos, hígado, aceitunas verdes, semillas de sésamo, acelgas, hojas de remolacha. Buenas fuentes de hierro (2.1 mg por porción): Carne de res, frijoles de lima, frijoles pintos, damascos, garbanzos. Otras fuentes de hierro: Pollo o pavo, jamón, quinoa, tofu, semillas de calabaza, fletán, abadejo, perca, salmón o atún.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0058__figure-caption__L91">
+        <source>Figure 5.1 Sources of iron in foods.</source>
+        <target>Figura 5.1 Fuentes de hierro en los alimentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0059__image-alt__L97">
+        <source>Illustrated diagram showing the cause and symptoms of anemia. At the top: &quot;Sometimes teens don&apos;t get adequate B12, folate, or iron in their diets.&quot; Below: &quot;If one of these nutrients is low, their bodies cannot make enough oxygen-carrying red blood cells. This condition is called anemia.&quot; At the bottom, radiating outward, the common symptoms of anemia are listed: Fatigue or weakness, Pale or yellowish skin, Chest pain, Fast or irregular heartbeat, Dizziness, Cold hands, Blood loss, Leg cramps, Insomnia, Red blood cell destruction.</source>
+        <target>Diagrama ilustrado que muestra la causa y los síntomas de la anemia. En la parte superior: “A veces los adolescentes no reciben suficiente B12, folato o hierro en sus dietas.” Abajo: “Si uno de estos nutrientes es escaso, sus organismos no pueden producir suficientes glóbulos rojos para transportar oxígeno. Este trastorno se conoce como anemia.” En la parte inferior, de arriba hacia abajo, se detallan los síntomas comunes de la anemia: fatiga o debilidad, piel pálida o amarillenta, dolor de pecho, latidos rápidos o irregulares, mareos, manos frías, hemorragia, calambres en las piernas, insomnio, destrucción de glóbulos rojos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0060__figure-caption__L99">
+        <source>Figure 5.2 Common symptoms of anemia.</source>
+        <target>Figura 5.2 Síntomas comunes de anemia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0061__paragraph__L103">
+        <source>On average, teenage boys should get 11 milligrams of iron a day, and teenage girls should get 15 milligrams. Girls require more iron, especially during puberty, to supplement for the blood loss that occurs during menstruation. Athletes who participate in a lot of exercise tend to lose more iron as well. Teens who eat a vegetarian or vegan diet should take extra precautions. They should track how much iron they are getting from plant-based sources and take an iron supplement if they are under the recommended daily value.</source>
+        <target>En promedio, los adolescentes varones deben consumir 11 miligramos de hierro por día y las adolescentes mujeres deben consumir 15 miligramos. Las mujeres requieren más hierro, especialmente durante la pubertad, para suplir la pérdida de sangre que ocurre durante la menstruación. Los atletas que hacen mucho ejercicio también tienden a perder más hierro. Los adolescentes que siguen una dieta vegetariana o vegana deben adoptar precauciones adicionales. Deben controlar cuánto hierro reciben de fuentes vegetales y tomar un suplemento de hierro si están por debajo del valor diario recomendado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0062__h3__L107">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0063__paragraph__L109">
+        <source>Try eating dried apricots dipped in dark chocolate for an iron-rich treat.</source>
+        <target>Trata de comer damascos secos bañados en chocolate amargo: una delicia rica en hierro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0064__h3__L113">
+        <source>Calcium, Vitamin D, and Teen Health</source>
+        <target>Calcio, vitamina D y salud adolescente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0065__paragraph__L115">
+        <source>Your bones grow quickly during adolescence. If you don&apos;t get enough calcium and vitamin D during this time, your bones will not reach their peak bone density. This increases your risk for fractures and other serious issues, such as osteoporosis, later in life. Calcium is a primary mineral that helps your bones grow and your muscles function. Vitamin D helps regulate the calcium in your blood. In order to support bone growth, teens need 1,300 milligrams of calcium and 600 IU of vitamin D daily. Figure 5.3 provides examples of foods that are good sources of calcium and vitamin D.</source>
+        <target>Tus huesos crecen rápidamente durante la adolescencia. Si no recibes suficiente calcio y vitamina D durante este período, tus huesos no alcanzarán su pico de densidad ósea. Esto aumenta el riesgo de fracturas y otros problemas graves, como la osteoporosis más adelante en la vida. El calcio es un mineral primario que ayuda al crecimiento de tus huesos y al funcionamiento de tus músculos. La vitamina D ayuda a regular el calcio en tu sangre. Para reforzar el crecimiento de los huesos, los adolescentes necesitan 1300 miligramos de calcio y 600 UI de vitamina D diarios. La figura 5.3 ofrece ejemplos de alimentos que son buenas fuentes de calcio y vitamina D.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0066__image-alt__L119">
+        <source>Six-panel illustrated graphic titled &quot;Calcium and Vitamin D&quot; showing food categories and practical tips. Dairy products (calcium and vitamin D) — Low-fat milk, cheese, cottage cheese, and yogurt. Tip: Bring yogurt in your lunch or have cheese with an apple for a snack. Vegetables (calcium) — Broccoli, dark green leafy vegetables like kale and collard greens, and mushrooms (also a good source of vitamin D). Tip: Try a green smoothie that has one or more vegetable and mushrooms. Soy foods (calcium) — Fortified tofu, soy milk, and soy yogurt. Tip: Try snacking on edamame (whole soybeans). Beans (calcium) — Baked beans, navy beans, white beans, and others. Tip: Eat chili or tacos made with beans instead of meat. Salmon (calcium and vitamin D). Tip: Try adding canned salmon to pasta or a salad. Foods with added calcium and vitamin D — Foods may also contain added calcium and vitamin D, such as orange juice, milk, breads, and cereals. Tip: Eat a cereal with added calcium in milk for breakfast.</source>
+        <target>Gráfico ilustrado de seis paneles titulado &quot;Calcio y vitamina D&quot; que muestra categorías de alimentos y consejos prácticos. Productos lácteos (calcio y vitamina D): leche, queso, queso cottage y yogur de bajo contenido graso. Consejo: trae yogur para tu almuerzo o come queso con una manzana como refrigerio. Verduras (calcio): brócoli, verduras de hoja verde oscura, como la col rizada y la berza, y setas (también una buena fuente de vitamina D). Consejo: Prueba un batido verde que tenga una o más verduras y setas. Alimentos de soja (calcio): tofu fortificado, leche de soja y yogur de soja Consejo: prueba el edamame como colación (habas de soja enteras). Frijoles (calcio): frijoles horneados, frijoles marinos, frijoles blancos y otros Consejo: come chile o tacos hechos con frijoles en lugar de carne. Salmón (calcio y vitamina D) Consejo: prueba de agregar salmón enlatado a la pasta o a una ensalada. Alimentos con calcio y vitamina D añadidos: los alimentos también pueden contener calcio y vitamina D agregados, como el jugo de naranja, la leche, los panes y los cereales. Consejo: come un cereal con calcio agregado en la leche para el desayuno.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0067__figure-caption__L121">
+        <source>Figure 5.3 Foods high in calcium and vitamin D.</source>
+        <target>Figura 5.3 Alimentos ricos en calcio y vitamina D.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0068__paragraph__L125">
+        <source>People begin to slowly lose bone mass after age 30. This means you have to pay attention to building strong bones before then. Many teens do not get the recommended amount of calcium in their diet. Teens and young adults who smoke or who drink caffeinated beverages like soda or coffee may get even less calcium. Caffeine can reduce how much calcium your body absorbs.</source>
+        <target>Las personas comienzan a perder masa ósea lentamente después de los 30 años. Esto significa que debes estar atento a desarrollar huesos fuertes antes de esa edad. Muchos adolescentes no obtienen la cantidad recomendada de calcio en su dieta. Los adolescentes y adultos jóvenes que fuman o beben bebidas con cafeína como refrescos o café pueden recibir incluso menos calcio. La cafeína puede reducir la cantidad de calcio que absorbe tu cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0069__paragraph__L127">
+        <source>Teens, especially girls, who don&apos;t get enough calcium are at risk of developing the bone disease osteoporosis, a condition where you have weak bones. Osteoporosis increases the risk of bone fractures, which can cause serious disability and even death. Calcium also acts like a messenger to help muscles contract. In calcium-deficient diets, the body takes calcium from bones to make up for the loss in order to keep the heart and other muscles working. This causes further weakening of the bones. Combining a calcium-rich diet with physical activities like walking, jogging, and dancing can actually help you maximize bone growth during adolescence. The stronger your bones are now, the more likely they will remain strong throughout your life.</source>
+        <target>Los adolescentes, especialmente las mujeres, que no obtienen suficiente calcio corren el riesgo de desarrollar la enfermedad ósea llamada osteoporosis, una afección en la que tienes huesos débiles. La osteoporosis aumenta el riesgo de fracturas óseas, que pueden causar una discapacidad grave e incluso la muerte. El calcio también actúa como un mensajero para ayudar a que los músculos se contraigan. En dietas deficientes en calcio, el cuerpo toma el calcio de los huesos para compensar la pérdida y así mantener el corazón y otros músculos funcionando. Esto da origen a un mayor debilitamiento de los huesos. Combinar una dieta rica en calcio con actividades físicas como caminar, trotar y bailar realmente puede ayudarte a optimizar el desarrollo de los huesos durante la adolescencia. Cuanto más fuertes sean tus huesos ahora, más probable será que sigan siendo fuertes durante toda tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0070__h2__L129">
+        <source>Communicating for Healthy Eating</source>
+        <target>Comunicarse para una alimentación saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0071__paragraph__L131">
+        <source>It can be hard or uncomfortable to ask for what you want when it comes to nutrition. Learning to communicate your wants and needs is important so that you can make healthy choices. Sometimes you need to say &quot;no&quot; to someone who wants you to make an unhealthy eating choice; other times, you may need to ask for assistance in making a smart decision.</source>
+        <target>Puede ser difícil o incómodo pedir lo que quieres cuando se trata de nutrición. Es importante aprender a comunicar tus deseos y necesidades para que puedas tomar decisiones saludables. A veces necesitas decirle “no” a alguien que quiere que hagas una elección alimentaria poco saludable; otras veces tal vez debas pedir asistencia para tomar una decisión inteligente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0072__h3__L133">
+        <source>Saying &quot;No&quot; to Unhealthy Food Choices</source>
+        <target>Decir &quot;No&quot; a las opciones de alimentos poco saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0073__paragraph__L135">
+        <source>It is common for people to offer food or to want you to eat something you would rather avoid. Oftentimes we don&apos;t want to turn down offers simply because we worry it would hurt the other person&apos;s feelings. The following section provides tips for saying &quot;no&quot; in unhurtful ways—an important skill for eating well.</source>
+        <target>Es común que las personas te ofrezcan comida o que quieran que comas algo que preferirías evitar. A menudo no queremos rechazar lo que nos ofrecen simplemente porque nos preocupa herir los sentimientos de la otra persona. La siguiente sección ofrece consejos para decir “no” sin herir a nadie, una habilidad importante para comer bien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0074__h3__L139">
+        <source>The Power of “No”</source>
+        <target>El poder del &quot;No&quot;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">139</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0075__paragraph__L141">
+        <source>Use the word *no*. There is no substitute. Everyone understands the meaning of the word *no*.</source>
+        <target>Usa la palabra *no*. No tiene sustituto. Todos comprenden el significado de la palabra *No*.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0076__paragraph__L143">
+        <source>Strong *no*: “No, I do not want to eat that.”</source>
+        <target>Un *&quot;no&quot;* firme: &quot;No, no quiero comer eso&quot;.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0077__paragraph__L145">
+        <source>Weak *no*: “I don’t know. I might eat one after I finish mine.”</source>
+        <target>Un *&quot;no&quot;* débil: &quot;No sé. Tal vez como uno después de terminar el mío&quot;.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0078__paragraph__L147">
+        <source>Communicate “no” nonverbally through body language.</source>
+        <target>Comunica “no” de manera no verbal, a través del lenguaje corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0079__paragraph__L149">
+        <source>For example:</source>
+        <target>Por ejemplo:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0080__paragraph__L151">
+        <source>**Wave it off.** Use a wave of your hand to help you say “no.”</source>
+        <target>**Di que no con la mano.** Realiza un ademán con la mano para ayudarte a decir que &quot;no&quot;.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0081__paragraph__L153">
+        <source>**Stand up straight to project confidence.** Slouching signals that you feel unsure.</source>
+        <target>**Párate erguido para transmitir seguridad.** Una postura encorvada sugiere que te sientes inseguro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0082__paragraph__L155">
+        <source>**Be serious.** Say “no” without laughing and joking around, otherwise people won’t think you are serious.</source>
+        <target>**Ponte serio.** Di “no” sin reírte ni hacer bromas; de otro modo las personas pensarán que no lo dices en serio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0083__paragraph__L157">
+        <source>**Use a strong voice to say “No, thank you.”** Often a “Thank you” or “Thanks for offering” helps the “no” be heard.</source>
+        <target>**Usa una voz firme para decir “No, gracias”.** A menudo, un &quot;Gracias&quot; o &quot;Gracias por ofrecerlo&quot; ayuda a que el &quot;no&quot; sea escuchado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0084__paragraph__L159">
+        <source>**Repeat the “no” message as often as needed.** If the person keeps asking, keep responding with “no.” If you say “No, thank you,” and a person asks “Are you sure?”, respond by saying “Yes, I am sure, thank you.”</source>
+        <target>**Repite el mensaje &quot;no&quot; tantas veces como sea necesario.** Si la persona sigue insistiendo, sigue respondiendo con un “no”. Si dices “No, gracias”, y la persona te pregunta “¿Estás seguro?”, responde “Sí, estoy seguro, gracias”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0085__image-alt__L163">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0086__h3__L169">
+        <source>Asking for Help</source>
+        <target>Pedir ayuda</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0087__paragraph__L171">
+        <source>If the food options you have are confusing, don&apos;t be afraid to ask for help or suggestions. You can also ask for help in making a healthier choice by asking for the food to be made a certain way. Here are some examples of how you might ask for help with nutrition decisions.</source>
+        <target>Si las opciones de alimentos que tienes son confusas, no tengas miedo de pedir ayuda o sugerencias. También puedes pedir ayuda para tomar una decisión más saludable pidiendo que los alimentos se preparen de cierta manera. A continuación, se muestran algunos ejemplos de cómo puedes solicitar ayuda con las decisiones nutricionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0088__list-item__L173">
+        <source>Use your research skills to look up nutrition information online before eating out. This can help you know which healthy choices the restaurant offers and make decisions easier once you arrive.</source>
+        <target>Utiliza tus habilidades de investigación para buscar información nutricional en línea antes de salir a comer. Esto puede ayudarte a saber qué opciones saludables ofrece el restaurante y puede facilitar las decisiones una vez que llegues.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0089__list-item__L174">
+        <source>Request more information from the wait staff by asking, &quot;Can you give me the nutrition information about the food on the menu?&quot;</source>
+        <target>Pide más información al personal de servicio diciendo &quot;¿Puede darme la información nutricional sobre los platos del menú?&quot;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0090__list-item__L175">
+        <source>If the food you want appears to be sold out at a food stand or food counter, ask, &quot;Do you know whether you have any more of these?&quot;</source>
+        <target>Si el plato que deseas parece haberse agotado en un puesto o mostrador de comida, pregunta: &quot;¿Sabe si tiene más de estos?&quot;</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0091__list-item__L176">
+        <source>Get another opinion when choosing food at a fast-food restaurant by asking, &quot;Which of these options has the fewest calories and fat?&quot;</source>
+        <target>Pide otra opinión cuando elijas comida en un restaurante de comida rápida preguntando, “¿Cuál de estas opciones tiene menos calorías y grasas?”</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0092__list-item__L177">
+        <source>Ask for a substitution on the menu. For example, &quot;Can I get this sandwich with mustard and whole wheat bread instead of mayonnaise and white bread?&quot;</source>
+        <target>Pide una variante del menú. Por ejemplo, “¿Puede traerme este sándwich con mostaza y pan integral en lugar de mayonesa y pan blanco?”</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0093__h3__L179">
+        <source>Negotiating for Healthy Food Choices</source>
+        <target>Negociar opciones de alimentos saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0094__paragraph__L181">
+        <source>Sometimes you need to negotiate with others. You and your friends might all want different things for lunch, and you have to decide what you will do. There may be tension or conflict between two or more people as you decide. Negotiation is a lot like decision making, except it involves working through a conflict with another person or other people. The following scenario is an example of how to successfully navigate a conflict.</source>
+        <target>A veces necesitas negociar con otros. Es posible que tú y tus amigos quieran comer cosas diferentes para el almuerzo y tienes que decidir qué harás. Puede haber tensión o conflicto entre dos o más personas mientras decides. La negociación se parece mucho a la toma de decisiones, excepto que implica resolver un conflicto con otra persona u otras personas. La siguiente situación es un ejemplo de cómo sortear con éxito un conflicto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0095__h3__L185">
+        <source>Steps for Resolving Conflict and Negotiating Healthy Food Choices</source>
+        <target>Pasos para resolver conflictos y negociar opciones de alimentos saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0096__list-item__L187">
+        <source>Identify the conflict. You and your friends want to go get lunch. However, Joaquin wants pizza, Emma wants tacos, and Jaylin wants a burger. No one seems willing to concede.</source>
+        <target>Identificar el conflicto. Tú y tus amigos quieren ir a almorzar. Sin embargo, Joaquín quiere pizza, Emma quiere tacos y Jaylin quiere una hamburguesa. Nadie parece estar dispuesto a ceder.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0097__list-item__L189">
+        <source>Brainstorm your options. You could (A) go to more than one place if there is time and the places are close enough together; (B) play rock, paper, scissors to decide where to go; or (C) agree that each person gets to take a turn choosing where to eat lunch and then decide who gets to choose today.</source>
+        <target>Pensar en distintas opciones. Podrías (A) ir a más de un lugar si hay tiempo y los lugares están suficientemente cerca entre sí; (B) jugar a piedra, papel o tijera para decidir dónde ir; o (C) acordar que se van a turnar para elegir dónde almorzar y luego decidir a quién le toca elegir hoy.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0098__list-item__L191">
+        <source>Evaluate the best option for all parties. There isn’t enough time to go to all three places. It doesn’t make sense to decide where to go by playing rock, paper, scissors because the same person could win each time you go out. You go to lunch every week, so it makes sense to take turns choosing.</source>
+        <target>Evaluar la mejor opción para todas las partes. No hay tiempo suficiente para ir a los tres lugares. No tiene sentido decidir adónde ir jugando a piedra, papel o tijera porque la misma persona podría ganar cada vez que salen a comer. Van a almorzar todas las semanas, por lo que tiene sentido turnarse para elegir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0099__list-item__L193">
+        <source>Reach a decision. Since it makes the most sense and seems the fairest, you decide to take turns.</source>
+        <target>Llegar a una decisión. Como tiene más sentido y parece ser lo más justo, deciden turnarse.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0100__list-item__L195">
+        <source>Do it. You decide the order, starting with Jaylin, then Joaquin, then you, and Emma.</source>
+        <target>Hacerlo. Tú decides el orden, empezando con Jaylin, luego Joaquín, luego tú y Emma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0101__list-item__L197">
+        <source>Reflect on how it went. Once we got to lunch, there were lots of options to choose from, so I was happy, and it worked out fine. It makes sense to just keep rotating who gets to choose.</source>
+        <target>Reflexionar acerca de cómo fue. Una vez que llegamos a almorzar, había muchas opciones para elegir, así que estaba feliz y todo salió bien. Tiene sentido seguir rotando quién elige.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0102__image-alt__L201">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0103__h3__L209">
+        <source>Skill-Building Challenge: Interpersonal Communication</source>
+        <target>Estímulo para el desarrollo de la habilidad: Comunicación interpersonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0104__paragraph__L211">
+        <source>Read each scenario and choose a communication strategy to use in the situation. Apply the strategy to the scenario and record what you think might happen as a result.</source>
+        <target>Lee cada escenario y elige una estrategia de comunicación para utilizar en la situación. Aplica la estrategia al escenario y registra lo que crees que podría suceder como resultado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0105__paragraph__L213">
+        <source>**Scenario A:** It is Jessep&apos;s birthday. Their friend Phoenix bought Jessep a fancy cupcake for their birthday and brought it to lunch for Jessep to eat. But Jessep is trying to cut back on sweets and added sugars and doesn&apos;t want to eat the cupcake.</source>
+        <target>**Escenario A:** Es el cumpleaños de Jessep. Su amigo Phoenix le compró a Jessep una linda magdalena para su cumpleaños y la llevó al almuerzo para que Jessep la coma. Pero Jessep está intentando reducir los dulces y los azúcares agregados y no quiere comer la magdalena.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0106__list-item__L215">
+        <source>What communication strategy or strategies could Jessep use to say &quot;no&quot; to the cupcake?</source>
+        <target>¿Qué estrategia o estrategias de comunicación podría usar Jessep para decirle “no” a la magdalena?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0107__list-item__L216">
+        <source>What is a potential outcome of using the strategy?</source>
+        <target>¿Cuál es el resultado potencial del uso de la estrategia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0108__paragraph__L218">
+        <source>**Scenario B:** Mark is trying to get more nutrients in his diet, but he doesn&apos;t know what to pick for his lunch. The food truck he is at has a lot of options, but some are foods he doesn&apos;t recognize and can&apos;t even pronounce.</source>
+        <target>**Escenario B:** Mark está tratando de incorporar más nutrientes a su dieta, pero no sabe qué elegir para el almuerzo. En el camión de comida en el que se encuentra hay muchas opciones, pero algunas son comidas que no reconoce y ni siquiera puede pronunciar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0109__list-item__L220">
+        <source>What communication strategy or strategies could Mark use to make the best choices to increase the nutrients in his diet?</source>
+        <target>¿Qué estrategia o estrategias de comunicación podría usar Mark para hacer las mejores elecciones para aumentar los nutrientes en su dieta?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0110__list-item__L221">
+        <source>What is a potential outcome of using the strategy?</source>
+        <target>¿Cuál es el resultado potencial del uso de la estrategia?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0111__h3__L227">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0112__paragraph__L229">
+        <source>This lesson focused on interpersonal communication. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la comunicación interpersonal. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0113__paragraph__L233">
+        <source>Eat a diet high in calcium, vitamin D, and iron. Identify three foods you like to eat that contain calcium or vitamin D. Then identify three other foods you enjoy eating that contain iron. Use realistic options that consider your supports and barriers. Make a daily checklist that lists all six foods and track how many of each food you eat each day for a week. Reflect on your progress and adjust your list if needed.</source>
+        <target>Consume una dieta rica en calcio, vitamina D y hierro. Identifica tres alimentos que te gusta comer que contienen calcio o vitamina D. Luego identifica otros tres alimentos que te gusta comer que contienen hierro. Usa opciones realistas que consideren tus apoyos y barreras. Haz una lista de verificación diaria en la que figuren los seis alimentos y registra qué cantidad de cada alimento comes cada día durante una semana. Reflexiona sobre tu progreso y ajusta tu lista si es necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">233</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0114__paragraph__L237">
+        <source>Select one of the populations discussed at the start of this lesson (infants, toddlers, younger children, older adults, pregnant women). Research more about the specific nutrition needs of this population. Use the Accessing Valid and Reliable Resources Skill Cue as a guide and remember to find more than one source of information. Create a &quot;How to Eat Healthy&quot; handout based on the information you find for the group you selected.</source>
+        <target>Selecciona una de las poblaciones analizadas al comienzo de esta lección (bebés, niños pequeños, niños en edad preescolar, adultos mayores y mujeres embarazadas). Investiga más sobre las necesidades nutricionales específicas de esta población. Utiliza los Pasos para la habilidad de acceder a recursos válidos y confiables como guía y recuerda buscar más de una fuente de información. Crea un folleto sobre “Cómo comer saludable” basado en la información que encuentres para el grupo seleccionado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0115__h2__L243">
+        <source>Lesson Review: Eating Well Across the Lifespan</source>
+        <target>Revisión de la lección: Comer bien durante toda la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0116__h3__L245">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0117__list-item__L247">
+        <source>Nutrition needs vary across the lifespan. Differences exist for infants, toddlers, young children, older adults, and pregnant women.</source>
+        <target>Las necesidades de nutrición varían a lo largo de la vida. Existen diferencias para bebés, niños pequeños, niños en edad preescolar, adultos mayores y mujeres embarazadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0118__list-item__L248">
+        <source>Iron is important for growth and development. If you don&apos;t get enough iron, you could develop anemia.</source>
+        <target>El hierro es importante para el crecimiento y el desarrollo. Si no obtienes suficiente hierro, podrías desarrollar anemia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0119__list-item__L249">
+        <source>Your bones grow rapidly during your teenage years. Getting adequate calcium and vitamin D will help you grow strong bones now, which will also mean you will have strong bones later in life.</source>
+        <target>Tus huesos crecen rápidamente durante los años de la adolescencia. Obtener el calcio y vitamina D adecuados te ayudará a desarrollar huesos fuertes ahora, lo que también significará que tendrás huesos fuertes más adelante en tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0120__list-item__L250">
+        <source>Calcium and vitamin D are found in dairy products, fortified cereals and juices, and tofu.</source>
+        <target>El calcio y la vitamina D se encuentran en los productos lácteos, los cereales y jugos fortificados y el tofu.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0121__list-item__L251">
+        <source>Learning to communicate your nutrition needs is important. Important skills to practice include saying &quot;no,&quot; asking for help, and negotiating conflict.</source>
+        <target>Aprender a comunicar tus necesidades nutricionales es importante. Las habilidades importantes para practicar incluyen decir “no”, pedir ayuda y negociar un conflicto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0122__h3__L253">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">253</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0123__list-item__L255">
+        <source>How long a person lives is their \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuánto tiempo vive una persona es su \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">255</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0124__list-item__L256">
+        <source>Meat, shellfish, and dark chocolate are examples of foods high in \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La carne, los mariscos y el chocolate amargo son ejemplos de alimentos con alto contenido de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0125__list-item__L257">
+        <source>Headaches, dizziness, and fatigue are symptoms of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los dolores de cabeza, mareos y fatiga son síntomas de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0126__list-item__L258">
+        <source>Dairy products are an excellent source of vitamin D and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los productos lácteos son una fuente excelente de vitamina D y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0127__list-item__L259">
+        <source>People begin to slowly lose bone mass after the age of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Las personas comienzan a perder masa ósea lentamente después de los \_\_\_\_\_\_\_\_\_\_\_\_\__ años.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0128__list-item__L260">
+        <source>The first step in negotiating for healthy food choices is to \_\_\_\_\_\_\_\_\_\_\_\_\_\_ the conflict.</source>
+        <target>El primer paso en la negociación de opciones de alimentos saludables es \_\_\_\_\_\_\_\_\_\_\_\_\__ el conflicto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0129__h3__L262">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0130__paragraph__L264">
+        <source>Reread the opening paragraph of this lesson. Which parts of Quinn&apos;s diet might be contributing to their calcium and iron intake? What recommendations would you make to Quinn to improve their intake of these minerals?</source>
+        <target>Relee el párrafo inicial de esta lección. ¿Qué partes de la dieta de Quinn podrían estar contribuyendo a su ingesta de calcio y hierro? ¿Qué recomendaciones le harías a Quinn para mejorar su ingesta de estos minerales?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0131__h3__L266">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-1__0132__paragraph__L268">
+        <source>Make a list of snacks and lunch items you like that are high in calcium and iron. Share your list with your parent or guardian. Set a SMART goal together to help increase one or both of these minerals in your diet.</source>
+        <target>Haz una lista de refrigerios y alimentos para el almuerzo que te gusten y que tengan un alto contenido de calcio y hierro. Comparte tu lista con tus padres o tutores. Fijen juntos una meta SMART para ayudar a aumentar uno o ambos de estos minerales en tu dieta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-1.md</context>
+          <context context-type="linenumber">268</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

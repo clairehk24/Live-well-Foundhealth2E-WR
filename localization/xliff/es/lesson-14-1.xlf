@@ -1,0 +1,1393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-14-1.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-14-1__0001__h1__L7">
+        <source>LESSON 14.1: Injury Prevention and Safety at Home</source>
+        <target>LECCIÓN 14.1: Prevención de lesiones y seguridad en el hogar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0004__list-item__L15">
+        <source>intentional injuries</source>
+        <target>lesiones intencionales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0005__list-item__L16">
+        <source>natural disasters</source>
+        <target>desastres naturales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0006__list-item__L17">
+        <source>safety conscious</source>
+        <target>consciente de la seguridad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0007__list-item__L18">
+        <source>unintentional injuries</source>
+        <target>lesiones involuntarias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0008__h3__L20">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0009__paragraph__L22">
+        <source>In the United States, unintentional injuries are the leading cause of death in people 15 to 19 years of age. Falls, accidental shootings, poisonings, drownings, and fires can all be prevented by paying more attention to what you are doing. Natural disasters can also lead to unintentional injuries and can happen anywhere and at any time. Being prepared for the natural disasters in your area can help prevent or lessen injuries, death, and significant property damage.</source>
+        <target>En los Estados Unidos, las lesiones no intencionales son la causa principal de muerte en personas de 15 a 19 años de edad. Las caídas, los disparos accidentales, las intoxicaciones, los ahogamientos y los incendios pueden prevenirse prestando más atención a lo que estás haciendo. Los desastres naturales también pueden provocar lesiones no intencionales y pueden ocurrir en cualquier lugar y en cualquier momento. Estar preparado para desastres naturales en tu zona puede ayudarte a prevenir o mitigar lesiones, la posibilidad de muerte y los daños materiales importantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0010__h3__L24">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0011__list-item__L26">
+        <source>Differentiate between unintentional and intentional injuries.</source>
+        <target>Diferenciar entre lesiones involuntarias e intencionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0012__list-item__L27">
+        <source>Analyze different ways to prevent falls in your home.</source>
+        <target>Analizar diferentes formas de prevenir caídas en tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0013__list-item__L28">
+        <source>Explain how to keep yourself and others safe from firearms in your home.</source>
+        <target>Explicar cómo protegerte a ti y a los demás cuando tienes armas de fuego en tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0014__list-item__L29">
+        <source>Create a plan of what you should do if there is a fire in your home.</source>
+        <target>Elaborar un plan sobre qué deberías hacer si hay un incendio en tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0015__list-item__L30">
+        <source>Design a plan for what you would do if there was a natural disaster in your area.</source>
+        <target>Diseñar un plan de lo que harías si ocurriera un desastre natural en tu zona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0016__h3__L32">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0017__paragraph__L34">
+        <source>Healthy Living Skills: Accessing Valid and Reliable Resources (Responsible Decision-Making)</source>
+        <target>Habilidades para una vida saludable: Acceder a recursos válidos y confiables (toma de decisiones responsable)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0018__h3__L36">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0019__paragraph__L38">
+        <source>If you have been in a natural disaster, describe what happened. Was there something you wish you had done differently or had with you that you didn&apos;t? Why or why not? If you haven&apos;t been in a natural disaster, explain what natural disaster could strike where you live and what you are most worried about.</source>
+        <target>Si estuviste en un desastre natural, describe lo que sucedió. ¿Hubo algo que desearías haber tenido o haber hecho diferente? ¿Por qué o por qué no? Si no estuviste en un desastre natural, explica qué tipo de desastre natural podría ocurrir en el lugar donde vives y qué es lo que más te preocupa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0020__h3__L40">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0021__paragraph__L42">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0022__h2__L46">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0023__paragraph__L50">
+        <source>**Xander** just got his driver&apos;s license and is excited to drive to school this morning. It is really cold outside, so he wants his car to be warm before he has to leave. He goes out to the garage to start it so it can warm up and goes back inside to finish getting ready. Xander is in the kitchen packing his lunch and suddenly starts to get a headache and feels dizzy. He&apos;s surprised by the suddenness and wonders what is happening. He finishes packing his lunch, and just as he opens the door from the kitchen to the garage, a wall of exhaust hits him. He quickly opens the garage door and runs out into the fresh air. What do you think is wrong with Xander? Why is it important to open the garage door while the car is warming up?</source>
+        <target>Xander acaba de obtener su licencia de conducir y está emocionado por conducir a la escuela esta mañana. Hace mucho frío afuera, así que quiere calentar el motor de su auto antes de tener que irse. Sale al garaje a ponerlo en marcha para que se caliente y vuelve a entrar para terminar de prepararse. Xander está en la cocina armando su vianda para el almuerzo y de repente comienza a tener dolor de cabeza y se siente mareado. Está sorprendido por lo súbito de estas sensaciones y se pregunta qué sucede. Termina de guardar su vianda, y ni bien abre la puerta de la cocina para ir al garaje, recibe el golpe de los gases en el rostro. Rápidamente abre la puerta del garaje y sale corriendo hacia el aire fresco. ¿Qué crees que le pasa a Xander? ¿Por qué es importante abrir la puerta del garaje mientras el coche se está calentando?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0024__h2__L54">
+        <source>Safety First</source>
+        <target>La seguridad primero</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0025__paragraph__L56">
+        <source>Injuries are the leading cause of death in youth 15 to 19 years of age. Most injuries are **unintentional injuries**—accidental or unplanned events such as motor vehicle crashes, drowning, poisoning, fires, and falls. Many unintentional injuries happen because people are not paying attention either to themselves or to what others are doing. **Intentional injuries** are caused by another person or are self-inflicted to cause injury such as violence, suicide, self-injury, and homicide. Being more **safety conscious**—trying to be safe and keep yourself and others from getting injured—can help you prevent many unintentional injuries. The benefits of reducing the risks for unintentional injuries in people of all ages include the potential to live free of disability or chronic pain and to avoid loss of productivity in all areas of your life.</source>
+        <target>Las lesiones son la causa principal de muerte en personas de 15 a 19 años de edad. La mayoría son **lesiones involuntarias**: eventos accidentales o imprevistos tales como accidentes automovilísticos, ahogamiento, intoxicación, incendios y caídas. Muchas lesiones involuntarias ocurren porque las personas no están prestando atención a sí mismos o a lo que están haciendo otras personas. Las **lesiones intencionales** son causadas por otra persona o son autoinfligidas para causar lesiones tales como violencia, suicidio, autolesión y homicidio. Ser más **consciente de la seguridad**: tratar de estar seguro y evitar que tú y los demás se lesionen puede ayudarte a prevenir muchas lesiones involuntarias. Los beneficios de reducir los riesgos de lesiones involuntarias en personas de todas las edades incluyen la posibilidad de vivir sin discapacidades o dolores crónicos y evitar la pérdida de productividad en todas las áreas de tu vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0026__image-alt__L59">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0027__h2__L62">
+        <source>Staying Safe at Home</source>
+        <target>Estar seguro en casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0028__paragraph__L64">
+        <source>Having the tendency to overlook or not think much about safety in our own homes occurs because we are naturally predisposed to feeling safe and comfortable there. Yet injuries and illnesses in our homes are very common. Four of the more common incidents in our home are associated with falls, poisoning, firearms, and fire.</source>
+        <target>Tener la tendencia a ignorar o no pensar mucho en la seguridad en nuestros propios hogares sucede porque estamos naturalmente predispuestos a sentirnos seguros y cómodos allí. Sin embargo, las lesiones y enfermedades en nuestras casas son muy comunes. Cuatro de los accidentes más comunes en nuestra casa están asociados con caídas, intoxicación, armas de fuego e incendios.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0029__h3__L66">
+        <source>Falls</source>
+        <target>Caídas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0030__paragraph__L68">
+        <source>Falls are the leading cause of nonfatal injuries for children and teens and among the most common, preventable, injury-related deaths in older adults. There are hazards in and around your home you may not even think about that could result in a fall, such as items left on the stairs you may not notice or electrical cords in areas you may trip on, and uneven yards or sidewalks. People can also fall while taking selfies either at home or in various locations. People are more focused on the selfie than on what they are doing and can easily become distracted, resulting in falls and serious injuries. Falls that result in injuries most often happen to children and teens because they tend to run more and are more easily distracted than adults are. Use the following tips for preventing falls in your home.</source>
+        <target>Las caídas son la causa principal de lesiones no fatales en niños y adolescentes y se encuentran entre las muertes más comunes relacionadas con lesiones que se pueden evitar en adultos mayores. Hay peligros dentro y fuera de tu casa que ni te puedes imaginar que pueden resultar en caídas, tales como objetos que se dejan en las escaleras y no ves o cables de electricidad en zonas donde puedes tropezar y desniveles en patios o aceras. Las personas también pueden caerse mientras se toman selfies en su casa o en otros lugares. Las personas están más concentradas en la selfie que en lo que están haciendo y pueden distraerse con facilidad, lo que provoca caídas y lesiones graves. Las caídas que resultan en lesiones suceden con mayor frecuencia en niños y adolescentes porque tienden a correr más y se distraen más fácilmente que los adultos. Sigue los siguientes consejos para prevenir caídas en tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0031__list-item__L72">
+        <source>Clear items off the floor so they aren&apos;t a tripping hazard.</source>
+        <target>No dejes objetos en el suelo para que no representen un peligro de tropiezos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0032__list-item__L73">
+        <source>Make sure there is good lighting, especially outside.</source>
+        <target>Asegúrate de que haya buena iluminación, especialmente fuera de la casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0033__list-item__L74">
+        <source>Use night lights so you don&apos;t trip in the dark.</source>
+        <target>Utiliza luces nocturnas para no tropezarte en la oscuridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0034__list-item__L75">
+        <source>Don&apos;t stand on chairs or tables to reach something high; use a step stool instead.</source>
+        <target>No te pares en sillas o mesas para tratar de alcanzar algo elevado; en su lugar utiliza un taburete tipo escalón.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0035__list-item__L76">
+        <source>If using a ladder, make sure someone else is there to steady it for you.</source>
+        <target>Si utilizas una escalera, asegúrate de que haya alguien más para estabilizarla por ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0036__image-alt__L80">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0037__h3__L86">
+        <source>Poisoning</source>
+        <target>Intoxicación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0038__paragraph__L88">
+        <source>Eating, drinking, inhaling, injecting, or absorbing through the skin an excessive amount of any substance that causes harm to a person results in poisoning. Children under the age of six tend to be unintentionally poisoned by ingesting personal care products (such as makeup, shampoo, or shaving cream), household cleaning supplies (especially detergent pods for laundry and dishwashers, because they look like candy), and the button batteries used in keyless remote door openers. Preteens and teens tend to be unintentionally poisoned by mixing different prescription medicines unknowingly.</source>
+        <target>Comer, beber, inhalar, inyectar o absorber a través de la piel una cantidad excesiva de cualquier sustancia que cause daño a una persona provoca intoxicación. Los niños menores de seis años tienden a intoxicarse accidentalmente por medio de la ingesta de productos para el cuidado personal (tales como maquillaje, champú o crema de afeitar), artículos de limpieza para el hogar (especialmente cápsulas de detergente para la ropa y lavavajillas, porque parecen caramelos), y las pilas de botón que se utilizan en los controles remotos para puertas. Los preadolescentes y adolescentes tienden a intoxicarse accidentalmente porque mezclan sin darse cuenta diferentes medicamentos recetados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0039__paragraph__L90">
+        <source>A different kind of poison that you may not think about is carbon monoxide. Carbon monoxide is an invisible, odorless, colorless gas created when fuels such as gasoline, natural gas, or propane burn incompletely. A person can be poisoned by a small amount of carbon monoxide over a long period of time or by a large amount of carbon monoxide over a short period of time. Carbon monoxide poisoning is often heard about when cars are left running in a closed space, like a garage. Carbon monoxide poisoning can lead to severe illness and even death.</source>
+        <target>Un tipo diferente de tóxico al que quizás no le prestes atención es el monóxido de carbono. El monóxido de carbono es un gas invisible, inodoro e incoloro que se crea cuando combustibles como la gasolina, el gas natural o el propano se queman de forma incompleta. Una persona puede intoxicarse con una pequeña cantidad de monóxido de carbono durante un periodo largo de tiempo o por una gran cantidad de monóxido de carbono durante un corto periodo de tiempo. A menudo se escucha hablar de intoxicación por monóxido de carbono cuando los autos se dejan encendidos en un espacio cerrado, como un garaje. La intoxicación por monóxido de carbono puede provocar enfermedades graves e incluso la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0040__paragraph__L92">
+        <source>If you think poisoning has occurred, you should call the Poison Control Center, 800-222-1222, or 911 immediately. The following are some tips to prevent poisoning.</source>
+        <target>Si crees que hubo una intoxicación, debes llamar de inmediato al Centro de Control de Intoxicaciones al 800-222-1222 o al 911. Los siguientes son algunos consejos para prevenir las intoxicaciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0041__list-item__L94">
+        <source>Only take prescription medicines that are prescribed to you and take them as prescribed.</source>
+        <target>Solo toma medicamentos recetados que se te hayan recetado a ti, y tómalos tal como te lo indicaron.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0042__list-item__L95">
+        <source>Always keep detergent pod containers closed, sealed, and stored out of the reach of children, as well as button batteries—especially if you have younger siblings who may not know what they are and may try to eat them.</source>
+        <target>Siempre mantén los contenedores de cápsulas de detergentes cerrados, sellados y guardados fuera del alcance de los niños, así como también las pilas de botón, especialmente si tienes hermanos más pequeños que pueden no saber qué son y pueden intentar comerlas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0043__list-item__L96">
+        <source>Have a working carbon monoxide detector in your home. Check with your guardian if you are unsure if you have these in your home.</source>
+        <target>Cuenta con un detector de monóxido de carbono que funcione en tu casa. Pregúntale a tu tutor si no estás seguro si lo tienen en tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0044__list-item__L97">
+        <source>If your carbon monoxide detector goes off, immediately move to a fresh air location outdoors and call 911.</source>
+        <target>Si tu detector de monóxido de carbono se activa, dirígete de inmediato a un lugar con aire fresco fuera de tu casa y llama al 911.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0045__h3__L99">
+        <source>Firearms</source>
+        <target>Armas de fuego</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0046__paragraph__L101">
+        <source>Firearm safety is another aspect of staying safe at home. Having an unlocked, loaded gun in your home increases the risk of both intentional and unintentional deaths, including injuries and suicides of children and teens. Most of the guns used by youth under the age of 18 in suicides, unintentional shootings, and intentional school shootings are from their home or the home of a relative or friend. According to the CDC, firearms are the leading cause of death for children and teens ages 1 to 17, resulting in an average of 7 deaths per day.</source>
+        <target>La seguridad de las armas de fuego es otro aspecto de la seguridad en casa. Tener un arma cargada y que no esté bajo llave en tu casa aumenta el riesgo de las muertes intencionales y involuntarias, incluidas lesiones y suicidios de niños y adolescentes. La mayoría de las armas que utilizan los jóvenes menores de 18 años de edad en suicidios, tiroteos involuntarios y tiroteos intencionales en las escuelas provienen de sus casas o de la casa de un familiar o un amigo. Según los CDC, las armas de fuego son la principal causa de muerte para los niños y adolescentes de 1 a 17 años, con un promedio de 7 muertes por día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0047__image-alt__L105">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0048__paragraph__L109">
+        <source>To help reduce the rate of gun violence, the CDC recommends the following actions be taken in all states:</source>
+        <target>Para ayudar a reducir la tasa de violencia con armas, los CDC recomiendan que se tomen las siguientes medidas en todos los estados:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0049__list-item__L111">
+        <source>Implement firearm licensing that includes background checks and requires safety training.</source>
+        <target>Implementar licencias para armas de fuego que incluyan verificaciones de antecedentes y requieran un entrenamiento en seguridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0050__list-item__L112">
+        <source>Establish policies that remove firearms from those at risk of harming themselves or others.</source>
+        <target>Establecer políticas que retiren las armas de fuego a aquellos que están en riesgo de lastimarse a sí mismos o a los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0051__list-item__L113">
+        <source>Implement community violence intervention programs. These programs use evidence-informed strategies to reduce violence through community-centered initiatives.</source>
+        <target>Implementar programas de intervención en la violencia comunitaria. Estos programas usan estrategias informadas en la evidencia para reducir la violencia a través de iniciativas centradas en la comunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0052__list-item__L114">
+        <source>Establish more stringent permitting for open and concealed carrying of firearms.</source>
+        <target>Establecer permisos más estrictos para la portación abierta y oculta de armas de fuego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0053__list-item__L115">
+        <source>Repeal all stand-your-ground laws. Stand-your-ground laws legally allow a person to use any type of force necessary, including using a gun to kill another person, when they reasonably believe it&apos;s necessary to defend themselves or others from an imminent threat of serious bodily injury or death.</source>
+        <target>Derogar todas las leyes de defensa propia que se llaman *stand-your-ground laws* en los Estados Unidos. Estas leyes permiten legalmente a una persona usar cualquier tipo de fuerza necesaria, incluido el uso de un arma de fuego para matar a otra persona, cuando cree razonablemente que es necesario para defenderse a sí mismo o a otros de una amenaza inminente de lesión física grave o la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0054__paragraph__L117">
+        <source>Use the following firearm safety tips to stay safe in your home.</source>
+        <target>Utiliza los siguientes consejos sobre la seguridad de las armas de fuego en tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0055__list-item__L119">
+        <source>Keep all firearms unloaded.</source>
+        <target>Mantener todas las armas de fuego descargadas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0056__list-item__L120">
+        <source>Use a firearm safe or lockbox to store firearms and keep it locked.</source>
+        <target>Guardar las armas de fuego en una caja de seguridad cerrada con llave.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0057__list-item__L121">
+        <source>Add gun locks to each firearm in addition to keeping them in a firearm safe.</source>
+        <target>Agregar candados de seguridad a cada una de las armas además de mantenerlas en una caja de seguridad bajo llave.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0058__list-item__L122">
+        <source>Keep the ammunition locked separately from the firearms.</source>
+        <target>Mantener las municiones bajo llave por separado de las armas de fuego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0059__list-item__L123">
+        <source>When using a gun for hunting, keep the safety lock in place until you are ready to fire.</source>
+        <target>Cuando utilices un arma para cazar, mantén la traba de seguridad en su lugar hasta que estés listo para disparar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0060__list-item__L124">
+        <source>Treat every gun as if it were real and loaded.</source>
+        <target>Manipula cada arma como si fuese real y estuviese cargada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0061__h3__L126">
+        <source>Fire</source>
+        <target>Incendios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0062__paragraph__L128">
+        <source>Fire safety involves both planning to keep fires from ever starting and what to do if a fire does happen. A fire needs oxygen to keep burning. The fire triangle is a simple way to understand the elements of fire (figure 14.1). Each side of the triangle represents one of the elements needed for fire: heat, fuel, and oxygen. If any one of these elements is removed, the fire will go out. By keeping your door closed you cut off the oxygen supply and help contain the fire.</source>
+        <target>La seguridad contra incendios implica tanto la planificación para evitar que se inicien y qué hacer si ocurre un incendio. El fuego necesita oxígeno para que la llama se mantenga viva. El triángulo del fuego es una forma simple de comprender los elementos del fuego (figura 14.1). Cada lado del triángulo representa uno de los elementos que se necesitan para el fuego: calor, combustible y oxígeno. Si se elimina alguno de estos elementos, el fuego se apagará. Mantener tu puerta cerrada hace que cortes el suministro de oxígeno y ayudes a contener el fuego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0063__image-alt__L132">
+        <source>Triangle diagram illustrating the fire triangle. The triangle is divided into three labeled sections: Oxygen on the left side, Heat on the right side, and Fuel along the bottom. A flame icon appears at the center of the triangle.</source>
+        <target>Diagrama triangular que ilustra el triángulo del fuego. El triángulo está dividido en tres secciones etiquetadas: Oxígeno, en el lado izquierdo, calor, en el lado derecho y combustible en la parte inferior. En el centro del triángulo aparece un icono de una llama.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0064__figure-caption__L134">
+        <source>Figure 14.1 The fire triangle.</source>
+        <target>Figura 14.1 El triángulo del fuego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0065__h3__L140">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0066__paragraph__L142">
+        <source>Create a fire escape plan with your family. Make sure to include a gathering place where your family will meet after they are away from the fire.</source>
+        <target>Elabora un plan de escape de incendios con tu familia. Asegúrate de incluir un lugar de encuentro en donde te reunirás con tu familia una vez que estén lejos del fuego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0067__h3__L148">
+        <source>Fire Safety Tips</source>
+        <target>Consejos de seguridad contra incendios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0068__list-item__L152">
+        <source>Change the batteries in the smoke alarms once a year.</source>
+        <target>Cambia las baterías de los detectores de humo una vez al año.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0069__list-item__L153">
+        <source>Stay in the kitchen; you should never leave a hot cooking surface unattended. Cooking fires are the number one cause of home fires.</source>
+        <target>Quédate en la cocina; nunca debes dejar una superficie de cocción caliente sin supervisión. Los incendios en la cocina son la causa número uno de incendios domésticos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0070__list-item__L154">
+        <source>Electrical cords can produce heat, so don&apos;t trap them under a rug or between furniture and the wall.</source>
+        <target>Los cables de electricidad pueden producir calor, así que no los coloques debajo de una alfombra o entre los muebles y la pared.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0071__list-item__L155">
+        <source>Place candles in tip-proof holders and extinguish them before leaving the room or going to sleep.</source>
+        <target>Coloca las velas en soportes a prueba de vuelcos y apágalas antes de salir de la habitación o antes de ir a dormir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0072__list-item__L156">
+        <source>Keep items that can catch on fire at least three feet away from anything that gets hot, such as wall heaters, space heaters, and fireplaces.</source>
+        <target>Mantén los objetos que puedan prenderse fuego al menos a tres pies (1m) de distancia de cualquier elemento que acumule calor, como calentadores de pared, calentadores de ambientes y chimeneas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0073__list-item__L160">
+        <source>Try to have two ways out of every room in your house.</source>
+        <target>Trata de tener dos maneras de salir de cada habitación de tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0074__list-item__L161">
+        <source>The first way out should be a door. Every way needs to be planned and practiced.</source>
+        <target>La primera salida debería ser una puerta. Todas las maneras deben planificarse y practicarse.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0075__list-item__L162">
+        <source>Stay low to the floor when escaping a fire.</source>
+        <target>Mantente cerca del piso cuando escapes de un incendio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0076__list-item__L163">
+        <source>Have a gathering place outside where everyone in your family will meet after they get out.</source>
+        <target>Escoge un lugar de encuentro fuera de la casa donde toda tu familia se reúna después de salir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0077__list-item__L164">
+        <source>After you get out, call 911. Stay outside no matter what; don&apos;t go back in for anyone or anything.</source>
+        <target>Una vez que hayas salido, llama al 911. Quédate afuera pase lo que pase; no regreses por nadie ni por nada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0078__paragraph__L166">
+        <source>Follow these steps if you live in a home:</source>
+        <target>Sigue estos pasos si vives en una casa:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0079__list-item__L168">
+        <source>Get out quickly.</source>
+        <target>Sal de inmediato.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0080__list-item__L169">
+        <source>If the fire alarm sounds, feel the door before opening and close all doors behind you as you leave. If the door is hot, find another way out.</source>
+        <target>Si suena la alarma contra incendios, toca la puerta antes de abrirla y cierra todas las puertas que vayas cruzando al salir. Si la puerta está caliente, encuentra otra salida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0081__list-item__L170">
+        <source>If you can&apos;t get out of your bedroom because of fire or smoke, stuff wet towels or sheets around the door and vents to keep smoke out.</source>
+        <target>Si no puedes salir de tu dormitorio por el fuego o el humo, coloca toallas o sábanas húmedas alrededor de la puerta y conductos de ventilación para evitar que entre el humo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">170</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0082__list-item__L171">
+        <source>If your clothes catch on fire, stop, drop, and roll is the best way to put out the fire.</source>
+        <target>Si tu ropa se prende fuego, detenerse, tirarse al suelo y rodar es la mejor forma de apagar el fuego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0083__list-item__L172">
+        <source>If you have a two-story house, have escape ladders to exit through windows.</source>
+        <target>Si tienes una casa de dos plantas, cuenta con escaleras de escape para salir por las ventanas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">172</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0084__paragraph__L174">
+        <source>Follow these steps if you live in a high-rise apartment or condominium building:</source>
+        <target>Sigue estos pasos si vives en un edificio de departamentos o condominio de muchos pisos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0085__list-item__L176">
+        <source>Know the locations of all the exit stairs from your floor in case the nearest one is blocked by fire or smoke.</source>
+        <target>Conoce las ubicaciones de todas las escaleras de salida de tu piso en caso de que la más cercana esté bloqueada por el fuego o el humo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0086__list-item__L177">
+        <source>If there is a fire, pull the fire alarm on your way out to notify the fire department and your neighbors.</source>
+        <target>Si hay un incendio, activa la alarma contra incendios al salir para avisar al cuartel de bomberos y a tus vecinos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0087__list-item__L178">
+        <source>If you can&apos;t get out of your apartment because of fire or smoke, stuff wet towels or sheets around the door and vents to keep smoke out.</source>
+        <target>Si no puedes salir de tu departamento por el fuego o el humo, coloca toallas o sábanas húmedas alrededor de la puerta y conductos de ventilación para evitar que entre el humo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0088__list-item__L179">
+        <source>Call 911 and tell them where you are.</source>
+        <target>Llama al 911 e informa dónde te encuentras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0089__list-item__L180">
+        <source>Open a window slightly and wave a bright towel or cloth to signal your location. Be prepared to close the window if it makes the smoke condition worse.</source>
+        <target>Abre levemente una ventana y agita una toalla o paño brillante para indicar tu ubicación. Si notas que esto intensifica el humo, cierra la ventana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0090__h2__L184">
+        <source>Natural Disasters</source>
+        <target>Desastres naturales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">184</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0091__paragraph__L186">
+        <source>**Natural disasters** include all types of severe weather, and they have the potential to be a significant threat to human health, safety, and property. Severe weather can happen anytime in any part of the country. Natural disasters include winter storms, floods, thunderstorms, tornadoes, hurricanes, and earthquakes. Other natural disasters that may occur where you live include volcano eruptions, wildfires, hurricanes, and tsunamis.</source>
+        <target>Los **desastres naturales** incluyen todos los tipos de fenómenos meteorológicos severos, y tienen el potencial de ser una amenaza importante para la salud, la seguridad y los bienes de las personas. El fenómeno meteorológico severo puede ocurrir en cualquier momento en cualquier parte del país. Los desastres naturales incluyen tormentas invernales, inundaciones, tormentas eléctricas, tornados, huracanes y terremotos. Otros desastres naturales que pueden ocurrir donde vives son erupciones volcánicas, incendios forestales, huracanes y tsunamis.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">186</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0092__image-alt__L190">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0093__h3__L196">
+        <source>Career Connection: Meteorologist</source>
+        <target>Orientación vocacional: Meteorólogo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0094__paragraph__L198">
+        <source>A meteorologist studies and predicts the weather and climate and how it may affect our lives and economy. Meteorologists have a bachelor&apos;s degree or higher in many different fields, such as physics, chemistry, or math. Many jobs are open to meteorologists, such as forecasting the weather on TV or the radio, teaching at a university, doing atmospheric research, tracking and warning of hazardous weather, and providing forensic services, which means testifying in court cases that involve the weather. The job outlook for meteorologists is very good and is projected to continue growing.</source>
+        <target>Un meteorólogo estudia y predice el tiempo y el clima y cómo puede afectar nuestras vidas y nuestra economía. Los meteorólogos tienen una licenciatura o título superior en muchas áreas diferentes, tales como física, química o matemática. Hay muchas oportunidades laborales para meteorólogos, tales como pronosticar el tiempo en la TV o la radio, enseñar en una universidad, realizar investigaciones atmosféricas, hacer seguimiento y advertencias sobre condiciones del tiempo peligrosas, y brindar servicios forenses, lo que significa declarar como testigo en casos judiciales que involucren el clima. El panorama laboral de los meteorólogos es muy bueno y se prevé que continúe creciendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">198</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0095__h2__L202">
+        <source>Preparing for Disaster</source>
+        <target>Prepararse para un desastre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">202</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0096__paragraph__L204">
+        <source>While natural disasters can&apos;t be prevented, you *can* learn how to prepare for them. Winter storms, floods, tornadoes, hurricanes, and thunderstorms are weather phenomena and can be predicted. Earthquakes, volcano eruptions, wildfires, and tsunamis are unpredictable; we can&apos;t tell when they may happen. Even though you won&apos;t know if an earthquake, volcano eruption, wildfire, or tsunami is going to happen, you can be prepared in case one does. See the Creating a Disaster Preparedness Plan sidebar.</source>
+        <target>Si bien los desastres naturales no se pueden prevenir, tú *puedes* aprender cómo prepararte. Las tormentas invernales, inundaciones, tornados, huracanes y tormentas eléctricas son fenómenos meteorológicos y se pueden predecir. Los terremotos, erupciones volcánicas, incendios forestales y tsunamis son impredecibles; no podemos decir cuándo ocurrirán. Si bien no sabes si ocurrirá un terremoto, una erupción volcánica, un incendio forestal o un tsunami, puedes estar preparado en caso de que ocurra alguno. Consulta el recuadro sobre Crear un plan de preparación para desastres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0097__paragraph__L206">
+        <source>While each natural disaster brings about unique situations, some general ways you can prepare and stay safe regardless of the natural disaster include the following.</source>
+        <target>Si bien cada desastre natural ocasiona situaciones únicas, algunas formas generales en las que puedes prepararte y mantenerte seguro independientemente del desastre natural son las siguientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0098__list-item__L208">
+        <source>Prepare for power outages and use generators outside only.</source>
+        <target>Prepárate para cortes de energía y utiliza generadores únicamente en el exterior.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0099__list-item__L209">
+        <source>Stay off roads if there is snow, ice, or flooding.</source>
+        <target>Evita circular por las calles si hay nieve, hielo o inundación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0100__list-item__L210">
+        <source>Always evacuate if told to do so.</source>
+        <target>Siempre evacúa si te dicen que debes hacerlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0101__paragraph__L212">
+        <source>**Lightning Strikes**</source>
+        <target>**Caída de rayos**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0102__list-item__L214">
+        <source>Avoid open areas and stay away from tall objects.</source>
+        <target>Evita las zonas abiertas y permanece alejado de los objetos altos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0103__list-item__L215">
+        <source>Unplug appliances and other electric devices such as TVs and computers.</source>
+        <target>Desenchufa los electrodomésticos y otros dispositivos eléctricos tales como televisores y computadoras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0104__paragraph__L217">
+        <source>**Tornadoes and Hurricanes**</source>
+        <target>**Tornados y huracanes**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0105__list-item__L219">
+        <source>Go to a basement, storm cellar, or small interior room without windows. Cover yourself with blankets or a mattress if possible to help protect you from flying debris or items falling on top of you. Only go to a basement area during a hurricane if flooding is not an issue.</source>
+        <target>Dirígete a un sótano, un refugio para tornados o una habitación interior pequeña sin ventanas. Cúbrete con mantas o un colchón si es posible para ayudar a protegerte de la voladura de escombros o de los objetos que caen sobre ti. Solo dirígete a un sótano durante un huracán si no hay riesgo de inundación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0106__list-item__L220">
+        <source>If in a vehicle:</source>
+        <target>Si te encuentras dentro de un vehículo:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0107__list-item__L221">
+        <source>Do not park under an overpass or a bridge because they may collapse.</source>
+        <target>No estaciones bajo un paso elevado o un puente porque se pueden derrumbar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0108__list-item__L222">
+        <source>Stay in the car with the seat belt on and put your head down below the windows. Cover yourself with blankets or coats if possible to help protect you from flying debris or items falling on top of you.</source>
+        <target>Permanece en el auto con el cinturón de seguridad puesto y baja la cabeza por debajo del nivel de las ventanas. Cúbrete con mantas o abrigos si es posible para ayudar a protegerte de la voladura de escombros o de los objetos que caen sobre ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0109__list-item__L223">
+        <source>If there is a ditch that is lower than the roadway, leave your car and lie in the ditch, covering your head with your hands, blankets, or coats.</source>
+        <target>Si hay una cuneta más baja que la calle, sal del auto y acuéstate en la cuneta, cubriendo tu cabeza con tus manos, mantas o abrigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">223</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0110__paragraph__L225">
+        <source>**Earthquakes**</source>
+        <target>**Terremotos**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">225</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0111__list-item__L227">
+        <source>*Drop* to your hands and knees under a desk or table if possible. *Cover* your head and neck with your arms if possible. *Hold* onto any furniture you may be under.</source>
+        <target>*Agáchate* con las manos y las rodillas en el suelo debajo de un escritorio o mesa si es posible. *Cúbret*e la cabeza y el cuello con tus brazos si es posible. *Sujétate* del mueble debajo del cual estás refugiado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0112__list-item__L228">
+        <source>If you are outdoors, watch out for possible falling objects.</source>
+        <target>Si te encuentras en el exterior, presta atención a posibles objetos que puedan caer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0113__h3__L232">
+        <source>Creating a Disaster Preparedness Plan</source>
+        <target>Crear un plan de preparación para desastres</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">232</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0114__paragraph__L234">
+        <source>Regardless of the natural disaster, it is important that you plan ahead. You can be more prepared for a natural disaster by completing the following steps.</source>
+        <target>Independientemente del tipo de desastre natural, es importante que planifiques con anticipación. Puedes estar más preparado para un desastre natural si completas los siguientes pasos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">234</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0115__list-item__L236">
+        <source>With your family, discuss how to prepare and respond to the types of emergencies (winter storms, floods, thunderstorms, tornadoes, hurricanes, earthquakes, volcano eruptions, wildfires, tsunamis, etc.) that are most likely to occur where you live, learn, work, and play.</source>
+        <target>Con tu familia, conversa sobre cómo prepararse y responder a los tipos de emergencias (tormentas invernales, inundaciones, tormentas eléctricas, tornados, huracanes, terremotos, erupciones volcánicas, incendios forestales, tsunamis, etc.) que sean más probables en el lugar donde vives, estudias, trabajas y juegas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">236</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0116__list-item__L237">
+        <source>Identify responsibilities for each member of your household and how you will work together as a team. Don&apos;t forget about your pets and who will take care of them.</source>
+        <target>Identifica las responsabilidades de cada miembro de tu hogar y cómo trabajarán juntos como un equipo. No te olvides de tus mascotas y quién las cuidará.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0117__list-item__L238">
+        <source>Practice as many elements of your plan as possible.</source>
+        <target>Practica tantos aspectos de tu plan como sea posible.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0118__paragraph__L240">
+        <source>Here are two websites that offer disaster preparedness plans:</source>
+        <target>Aquí hay dos sitios web que ofrecen planes de preparación para desastres:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0119__list-item__L242">
+        <source>The Federal Emergency Management Agency (FEMA) has the *Family Emergency Communication Plan*.</source>
+        <target>La Agencia Federal para el Manejo de Emergencias (FEMA, por sus siglas en inglés) tiene el *Plan de Comunicación Familiar para Emergencias*.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0120__list-item__L243">
+        <source>The American Red Cross has the *Family Disaster Plan Template*.</source>
+        <target>La Cruz Roja Americana tiene el *Plan Familiar para Casos de Desastre*.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0121__paragraph__L245">
+        <source>Here are things you can do to prepare for a natural disaster:</source>
+        <target>Aquí hay cosas que puedes hacer para prepararte para un desastre natural:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">245</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0122__list-item__L247">
+        <source>Listen to a radio or look online for information and instructions as to what is happening and what to do. If you have to try to get to shelter, watch for fallen power lines.</source>
+        <target>Escucha la radio o busca información e instrucciones en Internet sobre lo que está sucediendo y qué hacer. Si tienes que intentar ir a un refugio, presta atención a las líneas eléctricas caídas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0123__list-item__L248">
+        <source>Sign up for your community&apos;s warning system or your state&apos;s emergency alert system.</source>
+        <target>Inscríbete en el sistema de advertencias de tu comunidad o en el sistema de alertas de emergencias de tu estado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">248</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0124__list-item__L249">
+        <source>Make sure you have food that will keep if the power goes out, water, first aid supplies, medicines, flashlights, and batteries in case you are stuck at home for several days. Think about having supplies in your family cars in case you are stuck somewhere and cannot get home.</source>
+        <target>Asegúrate de tener alimentos que se conserven si se corta la energía, agua, insumos de primeros auxilios, medicamentos, linternas y baterías en caso de que te quedes atrapado en tu casa por varios días. Piensa en tener provisiones en los automóviles de la familia en caso de que te quedes varado en algún lugar y no puedas regresar a tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">249</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0125__list-item__L250">
+        <source>Make sure you have food and water for your animals as well.</source>
+        <target>Asegúrate también de tener comida y agua para tus animales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">250</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0126__list-item__L251">
+        <source>Plan how you will communicate with family members after a disaster. Often, the phone lines will be too busy to get through, so texting may be a better option.</source>
+        <target>Planifica cómo te comunicarás con los miembros de tu familia luego del desastre. Con frecuencia, las líneas telefónicas están muy saturadas para poder comunicarse, de manera que enviar mensajes puede ser una mejor opción.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">251</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0127__h3__L257">
+        <source>Skill-Building Challenge: Advocacy</source>
+        <target>Estímulo para el desarrollo de la habilidad: Apoyo y promoción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0128__paragraph__L259">
+        <source>Work in a group with other students in your class who have a similar interest in how you want to present this information. You may have seen national news stories about gun violence and want to try to do something to help prevent such an incident in your school and community. People need to know that most guns used by youth and teens are obtained from their home or from a family friend. Gun violence at school is not just about the person with the gun; it starts from where they got the gun to begin with, which involves the home and the community.</source>
+        <target>Trabaja en grupo con otros alumnos de tu clase que tengan un interés similar en cómo quieres presentar esta información. Puede que hayas visto noticias nacionales sobre historias de violencia con armas y quieres tratar de hacer algo para ayudar a prevenir un incidente de esta naturaleza en tu escuela y tu comunidad. Las personas necesitan saber que la mayoría de las armas que utilizan los jóvenes y adolescentes las obtienen de sus casas o de un amigo de la familia. La violencia con armas en la escuela no solo se trata de la persona que tiene el arma; comienza desde dónde se obtuvo el arma, lo que involucra a la casa y a la comunidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0129__paragraph__L261">
+        <source>You want to persuade family members and community members to lock their guns up so youth and teens cannot get to them. You also want to convince elementary, middle school, and high school students to speak up if they hear of someone having a gun at school or talking about harming others. Use the Advocacy Skill Cue to complete the challenge.</source>
+        <target>Quieres persuadir a los miembros de la familia y de la comunidad para que tengan sus armas bajo llave de manera que los jóvenes y adolescentes no puedan acceder a ellas. También quieres convencer a los alumnos de escuela primaria, media y preparatoria para que hablen si saben de alguien que lleva un arma a la escuela o dice que va a lastimar a otras personas. Utiliza los Pasos para la habilidad de apoyo y promoción para completar el desafío.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">261</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0130__h3__L267">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">267</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0131__paragraph__L269">
+        <source>This lesson focused on advocacy. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en las actividades de apoyo y promoción (*advocacy*). Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">269</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0132__paragraph__L273">
+        <source>Identify a natural disaster that could happen in your area (e.g., earthquake, tornado, tsunami, hurricane, wildfire). Conduct online research to determine what steps people in your community should take to stay safe during the disaster and to get the help they may need after the disaster. Use the information you find to create a public service announcement (PSA). Include information on the natural disaster: what it is, how likely it is to occur, how it may affect people in the area, what people may need to survive if they can&apos;t leave or get to their home, and a list of community resources as part of your information. Be sure to use valid and reliable sources of information when creating your PSA.</source>
+        <target>Identifica un desastre natural que podría suceder en tu zona (ej. terremoto, tornado, tsunami, huracán, incendio forestal). Realiza una investigación en Internet para determinar qué medidas deberían tomar las personas en tu comunidad para estar seguras durante el desastre y para obtener la ayuda que pudieran necesitar después del desastre. Utiliza la información que encuentres para crear un anuncio de servicio público (PSA). Incluye información sobre el desastre natural: qué es, qué probabilidad hay de que suceda, cómo puede afectar a las personas de la zona, qué pueden necesitar las personas para sobrevivir si no pueden irse o llegar a sus casas y una lista de recursos comunitarios como parte de tu información. Asegúrate de utilizar fuentes de información válidas y confiables cuando prepares tu anuncio de servicio público.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">273</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0133__paragraph__L277">
+        <source>The information in this lesson was on how to keep yourself safe: safety in your home, firearm safety, fire safety, and how to be safe in a natural disaster. There was also information on how to prepare for these situations, such as having gun locks and keeping firearms in a safe or lockbox, creating a fire escape plan, and preparing for a natural disaster. Many people will not take the steps necessary to prepare for these types of situations. Choose one of the three examples—firearm safety, a fire escape plan, or preparing for a natural disaster—and use the Analyzing Influences Skill Cue to respond to the following.</source>
+        <target>La información de esta lección se basó en cómo cuidar tu seguridad: seguridad en tu casa, seguridad con armas de fuego, seguridad contra incendios y cómo estar seguro en un desastre natural. También se compartió información sobre cómo prepararse para estas situaciones, como tener candados para armas y guardar armas de fuego en una caja fuerte o caja de seguridad, crear un plan de escape en caso de incendio y prepararse para un desastre natural. Muchas personas no toman las medidas necesarias para prepararse para este tipo de situaciones. Elige uno de los tres ejemplos: seguridad con armas de fuego, un plan de escape en caso de incendio o prepararse para un desastre natural, y utiliza los Pasos para la habilidad de analizar influencias para responder a lo siguiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0134__list-item__L279">
+        <source>List all possible influences that could cause a person to prepare for the situation you chose.</source>
+        <target>Enumera todas las posibles influencias que podrían hacer que una persona se prepare para la situación que elegiste.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0135__list-item__L280">
+        <source>Evaluate whether the influences are positive (proactive to the situation) or negative (reactive to the situation).</source>
+        <target>Evalúa si las influencias son positivas (proactivas ante la situación) o negativas (reactivas ante la situación).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0136__list-item__L281">
+        <source>What could be the possible positive outcomes if the person was proactive to the situation and what could be the possible negative outcomes if the person was reactive to the situation?</source>
+        <target>¿Cuáles podrían ser los posibles resultados positivos si la persona fuera proactiva ante la situación y cuáles podrían ser los posibles resultados negativos si la persona fuera reactiva ante la situación?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">281</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0137__h2__L287">
+        <source>Lesson Review: Injury Prevention and Safety at Home</source>
+        <target>Revisión de la lección: Prevención de lesiones y seguridad en el hogar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">287</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0138__h3__L289">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0139__list-item__L291">
+        <source>Most teen injuries are unintentional and can be prevented by paying more attention to what you are doing or what other people around you are doing. Intentional injuries are either caused by someone else or are self-inflicted.</source>
+        <target>La mayoría de las lesiones de los adolescentes son involuntarias y se pueden prevenir prestando más atención a lo que estás haciendo o lo que están haciendo las personas a tu alrededor. Las lesiones intencionales son causadas por un tercero o son autoinfligidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0140__list-item__L292">
+        <source>Falls are one of the most common unintentional, preventable injuries. They can be easily prevented by making sure the floor space is clear of items, there is good lighting outside so you can see at night, and paying attention to where you are going and what you are doing.</source>
+        <target>Las caídas son unas de las lesiones involuntarias evitables más comunes. Se pueden prevenir fácilmente asegurándote de que no haya cosas en el piso, de que haya buena iluminación en el exterior de manera que puedas ver en la noche y prestando atención a dónde vas y a lo que estás haciendo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0141__list-item__L293">
+        <source>Firearms should be kept unloaded and in a locked firearm safe. Locks can be added to individual firearms even in a firearm safe for extra safety. You should never treat a gun as if it were a toy and always assume a gun is loaded.</source>
+        <target>Las armas de fuego se deben mantener descargadas y en una caja de seguridad cerrada con llave. A las armas de fuego se les pueden agregar candados aún si están guardadas bajo llave para mayor seguridad. Nunca debes manipular un arma como si fuera un juguete y siempre debes asumir que el arma está cargada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0142__list-item__L294">
+        <source>The most important things to do if there is a fire in your home are to get out as quickly as possible and call 911 immediately. Know the different ways you can get out of a room and out of the house. If you live in an apartment building, know the locations of all the exit stairs from your floor. If you can&apos;t get out of your room or your house because there is smoke or fire, stuff wet towels or sheets around the door and vents to keep smoke out. Hang a brightly colored item out your window to let fire fighters know where you are if you cannot get out.</source>
+        <target>Lo más importante que debes hacer si hay un incendio en tu casa es salir al exterior lo más rápido posible y llamar de inmediato al 911. Conoce las diferentes maneras que tienes de salir de una habitación y de la casa. Si vives en un edificio de departamentos, conoce las ubicaciones de todas las escaleras de salida que hay en tu piso. Si no puedes salir de la habitación o de tu casa porque hay fuego o humo, coloca toallas o sábanas húmedas alrededor de la puerta y de los conductos de ventilación para evitar que entre el humo. Cuelga de tu ventana un objeto con colores brillantes para que los bomberos sepan dónde estás si no puedes salir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0143__list-item__L295">
+        <source>A natural disaster is any type of severe weather that has the potential to be a significant threat to human health, safety, and property. General guidelines for preparing for a natural disaster include making sure you have food that will keep if the power goes out, water, first aid supplies, medicines, flashlights, and batteries in case you are stuck at home for several days.</source>
+        <target>Un desastre natural es cualquier tipo de fenómeno meteorológico severo que tiene el potencial de ser una amenaza importante para la salud, la seguridad y los bienes de las personas. Los lineamientos generales para prepararse para un desastre natural son asegurarse de contar con alimentos que se conserven si se corta la energía, agua, insumos de primeros auxilios, medicamentos, linternas y baterías en caso de que te quedes atrapado en tu casa por varios días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0144__h3__L297">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">297</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0145__list-item__L299">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ injuries are caused by accidental or unplanned events.</source>
+        <target>Las lesiones \_\_\_\_\_\_\_\_\_\_\_\_\__ son causadas por eventos accidentales o no planeados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">299</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0146__list-item__L300">
+        <source>Suicide and homicide are two examples of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Suicidio y homicidio son dos ejemplos de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">300</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0147__list-item__L301">
+        <source>When you are trying to be safe and prevent yourself and others from getting injured, you are being \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando tratas de estar seguro y evitas que tú u otras personas se lesionen se dice que eres \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">301</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0148__list-item__L302">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ includes all types of severe weather that has the potential to be a significant threat to human health, safety, and property.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ es cualquier tipo de fenómeno meteorológico severo que tiene el potencial de ser una amenaza importante para la salud, la seguridad y los bienes de las personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">302</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0149__list-item__L303">
+        <source>Most guns used by youth under the age of 18 are from their \_\_\_\_\_\_\_\_\_\_\_\_\_\_ or the home of a \_\_\_\_\_\_\_\_\_\_\_\_\_\_ or \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La mayoría de las armas que usan los jóvenes menores de 18 años son de su \_\_\_\_\_\_\_\_\_\_\_\_\__ o de la casa de un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ o \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">303</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0150__list-item__L304">
+        <source>The three elements needed for fire are \_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los tres elementos que se necesitan para el fuego son \_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0151__h3__L306">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0152__paragraph__L308">
+        <source>Discuss with a friend or trusted adult what you would do if you heard about a classmate who was talking about bringing a gun to school. Would you tell someone, and if so, whom would you tell? Would you talk to the classmate beforehand? Why or why not? What would you do to protect yourself and others?</source>
+        <target>Discute con un amigo o un adulto de confianza qué harías si te enteraras de que un compañero de clase está hablando de llevar un arma a la escuela. ¿Le contarías a alguien, y de ser así, a quién? ¿Hablarías antes con tu compañero de clase? ¿Por qué o por qué no? ¿Qué harías para protegerte a ti mismo y a los demás?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">308</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0153__h3__L310">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">310</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-1__0154__paragraph__L312">
+        <source>Look around your house and see if you have any smoke alarms and carbon monoxide alarms. Both types of alarms tend to look similar, so you may need to ask a family member to differentiate the two. There should be a smoke alarm in each bedroom, in the hallway of the bedrooms, in the living room, near a stairway if you have one, and on every level of the home including the basement. Carbon monoxide alarms should be located in the hallway of the bedrooms and on every level of the home. Find out from a family member when they were last tested and when the batteries were changed. Smoke alarms and carbon monoxide alarms should be tested every month, and the batteries changed at least once a year.</source>
+        <target>Mira tu casa y fíjate si tienes alarmas de humo y alarmas de monóxido de carbono. Ambos tipos de alarmas tienden a ser similares, así que tal vez necesites consultarle a algún miembro de tu familia que las distinga. Debería haber una alarma de humo en cada dormitorio, en el pasillo de los dormitorios, en la sala de estar, cerca de la escalera si tienes una y en cada nivel de la casa incluido el sótano. Las alarmas de monóxido de carbono deben estar ubicadas en el pasillo de los dormitorios y en cada nivel de la casa. Consúltale a un miembro de tu familia cuándo se probaron por última vez y cuándo se cambiaron las baterías. Las alarmas de humo y las alarmas de monóxido de carbono se deben probar todos los meses y las baterías se deben cambiar al menos una vez al año.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-1.md</context>
+          <context context-type="linenumber">312</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

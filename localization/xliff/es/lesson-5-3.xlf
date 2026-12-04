@@ -1,0 +1,925 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-5-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-5-3__0001__h1__L7">
+        <source>LESSON 5.3: Maintaining a Healthy Weight</source>
+        <target>LECCIÓN 5.3: Mantener un peso saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0004__list-item__L15">
+        <source>anabolic steroids</source>
+        <target>esteroides anabólicos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0005__list-item__L16">
+        <source>body composition</source>
+        <target>composición corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0006__list-item__L17">
+        <source>body mass index (BMI)</source>
+        <target>índice de masa corporal (IMC)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0007__list-item__L18">
+        <source>fat distribution</source>
+        <target>distribución de grasas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0008__list-item__L19">
+        <source>healthy weight</source>
+        <target>peso saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0009__list-item__L20">
+        <source>obese</source>
+        <target>obeso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0010__list-item__L21">
+        <source>overweight</source>
+        <target>sobrepeso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0011__list-item__L22">
+        <source>weight cycling</source>
+        <target>ciclo de peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0012__h3__L24">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0013__paragraph__L26">
+        <source>Weight is a complex concept that involves our genetics, environment, and behaviors. Weight can be related to health, although it alone cannot predict your overall health status. Sometimes we make good and bad decisions about food, exercise, and other health habits if we focus too much on our weight. It is important to explore weight and to understand how it affects our choices.</source>
+        <target>El peso es un concepto complejo que involucra nuestra genética, nuestro entorno y nuestras conductas. El peso puede estar relacionado con la salud, pero por sí solo no puede predecir tu estado de salud general. A veces tomamos buenas y malas decisiones sobre la alimentación, el ejercicio y otros hábitos de salud si nos concentramos demasiado en nuestro peso. Es importante saber qué es el peso y comprender cómo afecta nuestras elecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0014__h3__L28">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0015__list-item__L30">
+        <source>Explain influences on body weight.</source>
+        <target>Explicar las influencias sobre el peso corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0016__list-item__L31">
+        <source>Describe what a healthy weight is.</source>
+        <target>Describir qué es un peso saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0017__list-item__L32">
+        <source>Explain healthy ways to lose and gain weight.</source>
+        <target>Explicar formas saludables de perder y aumentar de peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0018__list-item__L33">
+        <source>Explain the risks of fad diets and supplements, including anabolic steroids.</source>
+        <target>Explicar los riesgos de las dietas de moda y los suplementos, incluidos los esteroides anabólicos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0019__list-item__L34">
+        <source>Access valid and reliable information about weight-loss supplements.</source>
+        <target>Acceder a información válida y confiable sobre los suplementos para adelgazar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0020__h3__L36">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0021__paragraph__L38">
+        <source>What Is a Healthy Weight for Me? (Self-Awareness)</source>
+        <target>¿Cuál es mi peso saludable? (conciencia de sí mismo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0022__h3__L40">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0023__paragraph__L42">
+        <source>Identify five influences on your weight. List them in order from most significant to least significant influence. Do you think others experience these same influences in the same way? Explain your response.</source>
+        <target>Identifica cinco influencias sobre tu peso. Enuméralas en orden de mayor a menor influencia. ¿Crees que otras personas experimentan las mismas influencias de la misma manera? Explica tu respuesta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0024__h3__L44">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0025__paragraph__L46">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0026__h2__L50">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0027__paragraph__L54">
+        <source>**Elijah** has been overweight most of his life. In elementary school, he was teased and bullied on the bus almost every day. His mom and grandpa are overweight, and the family doesn&apos;t usually eat very healthy. Elijah tries to make healthier choices at school, but his friends give him a hard time about it. The worst part is that he knows some people think he is lazy and stupid just because he is overweight. He just wishes people would get to know him before they judge him. Most people don&apos;t know that he walks almost three miles (5 km) every day with his dog and bikes with his dad on most weekends. Elijah likes who he is and knows he is a funny and smart guy who has big plans for the future. What are some of the influences on Elijah&apos;s weight? Do you think Elijah is healthy? Why or why not?</source>
+        <target>Elijah ha tenido sobrepeso la mayor parte de su vida. En la escuela primaria se burlaban de él y lo hostigaban en el autobús casi todos los días. Su madre y su abuelo tienen sobrepeso y la familia normalmente no come de manera muy saludable. Elijah trata de hacer elecciones más saludables en la escuela, pero sus amigos no se lo hacen fácil. Lo peor es que él sabe que algunas personas piensan que es perezoso y tonto solo porque tiene sobrepeso. Solo desea que las personas lo conozcan antes de juzgarlo. La mayoría de las personas no sabe que camina casi tres millas (5 km) todos los días con su perro y que anda en bicicleta con su padre casi todos los fines de semana. A Elijah le gusta ser quien es y sabe que es un joven divertido e inteligente que tiene grandes planes para el futuro. ¿Cuáles son algunas de las influencias en el peso de Elijah? ¿Piensas que Elijah es una persona saludable? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0028__h2__L58">
+        <source>Why Is Weight Important?</source>
+        <target>¿Por qué es importante el peso?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0029__paragraph__L60">
+        <source>Obesity is common in American society today. Forty percent of all adults and almost 19 percent of all youth aged 2 to 19 are considered to be overweight. Obesity is known to be linked to an increased risk of a variety of diseases including type 2 diabetes, coronary heart disease, and some cancers. It is also important to know that weight is only part of the story. For example, we know that people who are physically active are generally healthier than people who aren&apos;t, regardless of what either person weighs. We also know that genetics, the environment, and behaviors each plays a role in influencing weight, which makes the topic of weight and health complex.</source>
+        <target>La obesidad es común en la sociedad estadounidense de hoy. Se considera que el 40 por ciento de todos los adultos y casi el 19 por ciento de todos los jóvenes de 2 a 19 años tienen sobrepeso. Se sabe que la obesidad está relacionada con un mayor riesgo de una variedad de enfermedades, incluida la diabetes tipo 2, la enfermedad coronaria y algunos tipos de cáncer. También es importante saber que el peso es solo una parte de la historia. Por ejemplo, sabemos que las personas que son físicamente activas son generalmente más saludables que las personas que no lo son, independientemente de su peso. También sabemos que la genética, el entorno y las conductas influyen en el peso, lo que hace que el tema del peso y la salud sea complejo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0030__image-alt__L64">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0031__h2__L68">
+        <source>Understanding Weight and Body Mass Index</source>
+        <target>Comprender el peso y el índice de masa corporal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0032__paragraph__L70">
+        <source>Your body weight refers to how many pounds (or kilograms) you weigh. You can determine your body weight by stepping on a scale. Your **body mass index (BMI)** is a standard way of explaining weight as it relates to height. BMI is slightly better than weight as a predictor of the health effects of being overweight. To determine your BMI, you need to know your weight in pounds and your height in inches. Most research and most doctors consider a person with a BMI of 25 to 29.9 to be **overweight** and a person with a BMI of 30 or more to be **obese**. A BMI chart is included in the online resources.</source>
+        <target>Tu peso corporal se refiere a la cantidad de libras (o kilos) que pesas. Puedes determinar tu peso corporal subiéndote a una báscula. Tu **índice de masa corporal (IMC)** es una forma estándar de explicar el peso en relación con la altura. El IMC es un poco mejor que el peso para predecir los efectos del sobrepeso en la salud. Para determinar tu IMC, necesitas saber tu peso en libras y tu altura en pulgadas. La mayoría de las investigaciones y la mayoría de los médicos consideran que una persona con un IMC de 25 a 29.9 tiene **sobrepeso** y que una persona con un IMC de 30 o más es **obesa**. Se incluye una tabla de IMC en los recursos en línea.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0033__h2__L72">
+        <source>What Is Body Composition?</source>
+        <target>¿Qué es la composición corporal?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0034__paragraph__L74">
+        <source>Your body is made up of different tissues: muscles, bones, organs, and fat. When you weigh yourself or calculate your BMI, you aren&apos;t getting any information about the composition of your body. **Body composition** refers to the ratio of lean (muscle) tissue to fat tissue in your body. A person with more lean tissue and less fat tissue is generally at lower risk for most diseases. This is true even if the person&apos;s weight is above average.</source>
+        <target>Tu cuerpo está formado por diferentes tejidos: músculos, huesos, órganos y grasa. Cuando te pesas o calculas tu IMC, no obtienes ninguna información sobre la composición de tu cuerpo. La **composición corporal** se refiere a la relación entre el tejido magro (músculo) y el tejido graso en tu cuerpo. Una persona con más tejido magro y menos tejido graso generalmente tiene un menor riesgo de contraer la mayoría de las enfermedades. Esto es válido incluso si el peso de la persona es superior al promedio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0035__paragraph__L76">
+        <source>The location of fat tissue on the body, or your **fat distribution**, can also play a role in your health (see figure 5.7). Abdominal fat, or fat located in and around the waist, is the most dangerous fat to have. Fat found around the hips and thighs is generally less dangerous to health. These are important factors to consider. For example, a strong, athletic female with a lot of muscle will weigh more than another person her size who has more body fat. If most of her body fat is around her hips and thighs, she may also be at lower risk for disease than a male of a similar size who has a fatter waist. In this example, physical activity levels, body composition, and body fat distribution tell us more about potential health risk than weight or BMI alone can.</source>
+        <target>La ubicación del tejido graso en el cuerpo, o tu **distribución de grasas**, también puede influir en tu salud (figura 5.7). La grasa abdominal, o la grasa que se encuentra en la zona de la cintura, es la grasa más peligrosa. La grasa que se encuentra alrededor de las caderas y los muslos generalmente es menos peligrosa para la salud. Estos son factores importantes a considerar. Por ejemplo, una mujer atlética y fuerte con mucho músculo pesará más que otra persona de su tamaño que tenga más grasa corporal. Si la mayor parte de su grasa corporal se encuentra alrededor de las caderas y los muslos, también puede tener un riesgo menor de contraer enfermedades que un hombre de tamaño similar que tiene una cintura más gruesa. En este ejemplo, los niveles de actividad física, la composición corporal y la distribución de la grasa corporal nos dicen más sobre el riesgo potencial para la salud que el peso o el IMC.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0036__image-alt__L80">
+        <source>Illustrated diagram comparing two body silhouettes labeled &quot;Apple vs. Pear.&quot; The left figure shows fat concentrated above the waist (apple-shaped distribution). The right figure shows fat concentrated below the waist (pear-shaped distribution). A horizontal line marks the division between above the waist and below the waist.</source>
+        <target>Diagrama ilustrado en el que se comparan dos siluetas corporales tituladas “Manzana vs.  Pera”. La imagen de la izquierda muestra la grasa concentrada por encima de la cintura (distribución en forma de manzana). La imagen de la derecha muestra la grasa concentrada por debajo de la cintura (distribución en forma de pera). Una línea horizontal marca la división entre la parte superior y la parte inferior de la cintura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0037__figure-caption__L82">
+        <source>Figure 5.7 Fat in the upper body is called an apple-shaped distribution; fat in the lower body is called a pear-shaped distribution.</source>
+        <target>Figura 5.7 La presencia de grasa en la parte superior del cuerpo se llama distribución en forma de manzana; la presencia de grasa en la parte inferior del cuerpo se llama distribución en forma de pera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0038__h2__L86">
+        <source>How Do We Measure Body Composition?</source>
+        <target>¿Cómo medimos la composición corporal?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0039__paragraph__L88">
+        <source>There are several different ways to estimate body composition and fat distribution (see table 5.3). The most common method uses calipers to pinch the fat at different points on the body. If you have ever stepped on a scale that claims to tell you what your body fat is, then you are also familiar with bioelectrical impedance, or BIA. It uses electrical currents to determine how much water is the body. Water is found in muscle and not in fat. If you have more water in your tissues, you have more muscle.</source>
+        <target>Existen varias formas diferentes de estimar la composición corporal y la distribución de la grasa (tabla 5.3). El método más común utiliza calibradores para pellizcar la grasa en diferentes puntos del cuerpo. Si alguna vez has subido a una báscula que te dice cuál es tu grasa corporal, entonces también estás familiarizado con la impedancia bioeléctrica o BIA. Utiliza corrientes eléctricas para determinar cuánta agua hay en el cuerpo. El agua se encuentra en los músculos y no en la grasa. Si tienes más agua en tus tejidos, entonces tienes más músculo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0040__figure-caption__L90">
+        <source>Table 5.3 Methods for Measuring Body Composition and Fat Distribution</source>
+        <target>Tabla 5.3 Métodos para medir la composición corporal y la distribución de la grasa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0041__table-cell__L92">
+        <source>Technique</source>
+        <target>Técnica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0042__table-cell__L92">
+        <source>Description</source>
+        <target>Descripción</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0043__table-cell__L94">
+        <source>Skinfold calipers</source>
+        <target>Calibradores de pliegues cutáneos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0044__table-cell__L94">
+        <source>Fat just below the skin is pinched and measured.</source>
+        <target>Se pellizca y se mide la grasa justo debajo de la piel.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0045__table-cell__L95">
+        <source>Bioelectrical impedance (BIA)</source>
+        <target>Impedancia bioeléctrica (BIA)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0046__table-cell__L95">
+        <source>A small current is sent through the body and the amount of water and lean tissue is estimated from the speed of the current. Handheld devices, body composition scales, and traditional electrode versions exist.</source>
+        <target>Se envía una pequeña corriente a través del cuerpo y se estima la cantidad de agua y tejido magro a partir de la velocidad de la corriente. Existen dispositivos de mano, básculas de composición corporal y versiones de electrodos tradicionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0047__table-cell__L96">
+        <source>Underwater weighing</source>
+        <target>Pesaje subacuático</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0048__table-cell__L96">
+        <source>A person is weighed while under water. The volume of the body and the underwater weight of the body are used to estimate the amount of fat tissue in the body.</source>
+        <target>Se pesa a una persona mientras está bajo el agua. El volumen del cuerpo y el peso del cuerpo bajo el agua se utilizan para estimar la cantidad de tejido graso en el cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0049__table-cell__L97">
+        <source>Waist-to-hip ratio</source>
+        <target>Índice cintura-cadera</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0050__table-cell__L97">
+        <source>The waist is measured at the narrowest point and the hips are measured at the widest point. The waist measure is divided by the hip measure. A number under 0.80 for females and 0.95 for males is considered healthy.</source>
+        <target>La cintura se mide en el punto más estrecho y las caderas se miden en el punto más ancho. La medida de la cintura se divide por la medida de la cadera. Un número por debajo de 0.80 para las mujeres y 0.95 para los hombres se considera saludable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">97</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0051__h2__L99">
+        <source>What Is a Healthy Weight for Me?</source>
+        <target>¿Cuál es mi peso saludable?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0052__paragraph__L101">
+        <source>Sometimes we hear mixed messages about weight and health. The reality is that we are all unique. Human beings come in all sorts of shapes and sizes, and we are all genetically different. The terms *underweight* and *overweight* are used as general descriptions that can help us think about things that might be influencing our health. Being underweight or overweight does not automatically mean you have a disease or have done something wrong. Your weight does not define who you are as a person, and it doesn&apos;t define your health.</source>
+        <target>A veces escuchamos mensajes contradictorios sobre el peso y la salud. La realidad es que todos somos únicos. Los seres humanos vienen en todo tipo de formas y tamaños y todos somos genéticamente diferentes. Los términos *bajo peso* y *sobrepeso* se utilizan como descripciones generales que pueden ayudarnos a pensar en las cosas que podrían estar influyendo en nuestra salud. Tener bajo peso o sobrepeso no significa automáticamente que tengas una enfermedad o que hayas hecho algo mal. Tu peso no define quién eres como persona y no define tu salud.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0053__paragraph__L103">
+        <source>What we do know is that each of us can work to be as healthy as possible. Finding the weight that is healthiest for you is important. A **healthy weight** is a weight that you are comfortable with and that can be maintained by following basic nutrition and physical activity guidelines. You and a friend could eat the exact same diet and do the exact same physical activity and still be two very different sizes and weights. It is important not to confuse weight with behaviors or to assume that someone behaves a certain way because of their weight. For example, an average-weight person who is sedentary and eats a poor diet is more likely to develop health problems than someone who is slightly overweight but gets daily physical activity and eats a healthy diet. What you do to take care of yourself is ultimately more important than what the scale says.</source>
+        <target>Lo que sí sabemos es que cada uno de nosotros puede trabajar para estar lo más saludable posible. Es importante encontrar el peso que sea más saludable para ti. Un **peso saludable** es un peso con el que te sientes cómodo y que puedes mantener siguiendo las pautas básicas de nutrición y actividad física. Tú y un amigo podrían seguir exactamente la misma dieta y hacer exactamente la misma actividad física y aún así tener dos tamaños y pesos muy diferentes. Es importante no confundir el peso con el comportamiento o asumir que alguien se comporta de cierta manera debido a su peso. Por ejemplo, una persona de peso promedio que es sedentaria y come una dieta deficiente tiene más probabilidades de desarrollar problemas de salud que alguien que tiene un ligero sobrepeso pero realiza actividad física diaria y sigue una dieta saludable. Lo que haces para cuidarte es, en última instancia, más importante que lo que dice la balanza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0054__h2__L105">
+        <source>Losing and Gaining Weight</source>
+        <target>Perder y ganar peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0055__paragraph__L107">
+        <source>There are both safe and unsafe ways to gain and lose weight. Most of the safest ways also take the longest to work, which can lead people to turn to unhealthy choices instead. As a teenager, you should consult with your parents and your physician before making any decisions about losing or gaining weight. Since your teenage years are a critical time for your body&apos;s growth and maturation, you want to make sure you don&apos;t do anything that might cause long-term health challenges.</source>
+        <target>Existen formas seguras y no seguras de subir y bajar de peso. La mayoría de las formas más seguras también toman más tiempo para funcionar, lo que puede llevar a las personas a optar por opciones poco saludables. Como adolescente, debes consultar con tus padres y tu médico antes de tomar cualquier decisión sobre la pérdida o el aumento de peso. Dado que la adolescencia es un momento crítico para el crecimiento y la maduración de tu cuerpo, debes asegurarte de no hacer nada que pueda causar problemas de salud a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0056__h3__L109">
+        <source>Gaining Muscle Mass</source>
+        <target>Ganar masa muscular</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">109</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0057__paragraph__L111">
+        <source>It is not uncommon for a person to want to gain muscle mass. Most people who are intentionally trying to gain weight want to gain muscle, not fat. The desire for increasing muscle mass is most common in males who are seeking to fit a perceived ideal appearance. Improving physical strength and athletic performance is another common reason given by both males and females who try to gain muscle. When you are trying to gain weight, it is important to focus on eating more nutrient-dense food. Eating foods high in sugar or fat may add weight more quickly, but the added weight is more likely to be body fat. Eating high amounts of protein is also not effective. The human body does not turn excess protein into muscle very easily. Eating a well-balanced, nutrient-dense diet higher in total calories and doing more resistance training is the most effective way to gain healthy lean body tissue. Even when diet and exercise are combined properly, some people simply are unable to become big and muscular.</source>
+        <target>No es raro que una persona quiera ganar masa muscular. La mayoría de las personas que intentan aumentar de peso intencionalmente quieren ganar masa muscular, no grasa. El deseo de aumentar la masa muscular es común en hombres que buscan ajustarse a una apariencia percibida como ideal. Mejorar la fuerza física y el desempeño deportivo es otro motivo frecuente que argumentan tanto hombres como mujeres que quieren aumentar su masa muscular. Cuando intentas ganar peso, es importante concentrarte en comer alimentos más densos en nutrientes. Comer alimentos con alto contenido de azúcar o grasa puede hacer que aumentes de peso más rápidamente, pero es más probable que el peso adicional sea grasa corporal. Comer grandes cantidades de proteínas tampoco es eficaz. El cuerpo humano no convierte el exceso de proteína en músculo con mucha facilidad. Consumir una dieta bien equilibrada y densa en nutrientes con más calorías totales y hacer más entrenamiento de resistencia es la forma más eficaz de obtener tejido corporal magro saludable. Incluso cuando la dieta y el ejercicio se combinan correctamente, algunas personas simplemente no pueden volverse grandes y musculosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0058__paragraph__L113">
+        <source>Supplements designed to help with weight gain are generally not effective and can include dangerous ingredients. **Anabolic steroids** are a class of hormones that can stimulate muscle growth. Using any product containing steroids is very dangerous. Steroids can cause permanent damage to the cardiovascular system, liver, and kidneys. They can also cause severe acne, hair loss, and mood swings.</source>
+        <target>Los suplementos diseñados para ayudar con el aumento de peso generalmente no son efectivos y pueden incluir ingredientes peligrosos. Los **esteroides anabólicos** son una clase de hormonas que pueden estimular el crecimiento muscular. Utilizar cualquier producto que contenga esteroides es muy peligroso. Los esteroides pueden causar daño permanente al sistema cardiovascular, al hígado y a los riñones. También pueden causar acné severo, caída del cabello y cambios de humor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0059__h3__L115">
+        <source>Healthy Weight Loss</source>
+        <target>Pérdida de peso saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0060__paragraph__L117">
+        <source>There is no easy way to lose weight. In fact, a healthy rate of weight loss is between one and two pounds (0.5 to 1 kg) per week. This means that a person should decrease calories or increase physical activity by about 500 to 1000 calories per day. Most people would need to do 60 to 90 minutes of additional physical activity every day to burn 500 extra calories each day. Combining physical activity with eating less usually makes it easier to achieve weight-loss goals. Cutting back on sugary drinks and desserts, reducing portion sizes, and cutting back on snacking between meals or at night are strategies that can help. Eating the right amount of nutrient-dense foods while also increasing physical activity is the healthiest way to lose body fat and weight. It is also a good idea to have friends and family support your efforts and to keep a positive attitude.</source>
+        <target>No existe una manera fácil de perder peso. De hecho, una tasa saludable de pérdida de peso es de entre una y dos libras (0.5 a 1 kg) por semana. Esto significa que una persona debe disminuir las calorías o aumentar la actividad física a un nivel de entre 500 y 1000 calorías por día. La mayoría de las personas necesitaría hacer entre 60 y 90 minutos adicionales de actividad física todos los días para quemar 500 calorías extra por día. Combinar la actividad física con comer menos normalmente facilita el alcance de las metas de pérdida de peso. Reducir las bebidas azucaradas y los postres, achicar el tamaño de las porciones y limitar los bocadillos entre comidas o por la noche son estrategias que pueden ayudar. Comer la cantidad adecuada de alimentos densos en nutrientes y a la vez aumentar la actividad física es la forma más saludable de perder peso y grasa corporal. También es una buena idea tener amigos y familiares que apoyen tus esfuerzos y mantener una actitud positiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0061__h3__L121">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">121</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0062__paragraph__L123">
+        <source>If you are trying to gain or lose weight by eating healthy and doing more physical activity, try using an app like MyFitnessPal to track both your food intake and your energy expenditure.</source>
+        <target>Si estás tratando de ganar o perder peso comiendo de manera saludable y haciendo más actividad física, intenta utilizar una aplicación como MyFitnessPal para rastrear tanto tu ingesta de alimentos como tu gasto de energía.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0063__h2__L127">
+        <source>Dangerous Dieting Habits</source>
+        <target>Hábitos de dieta peligrosos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0064__paragraph__L129">
+        <source>People often turn to fad diets and diet pills to try to lose weight (see figure 5.8). Oftentimes these products claim to offer quick and dramatic results. People who lose weight quickly on these diets and products often gain the weight back quickly as well. The process of repeatedly losing and regaining weight is called **weight cycling**. Weight cycling has been shown to slow down metabolism and increase body fat over time and can increase a person&apos;s risk for diseases. From a health perspective, it is often better to carry a few extra pounds than to repeatedly gain and lose weight.</source>
+        <target>Las personas suelen recurrir a dietas de moda y pastillas para adelgazar para intentar perder peso (figura 5.8). A menudo, estos productos dicen ofrecer resultados rápidos y drásticos. Las personas que pierden peso rápidamente con estas dietas y productos a menudo también recuperan el peso rápidamente. El proceso de perder y recuperar peso repetidamente se denomina **ciclo de peso** o efecto rebote. Se ha demostrado que el ciclo de peso ralentiza el metabolismo y aumenta la grasa corporal con el tiempo y puede aumentar el riesgo de enfermedades. Desde el punto de vista de la salud, suele ser mejor tener unas pocas libras de más que aumentar y bajar de peso reiteradamente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0065__paragraph__L131">
+        <source>It is important to consider the evidence behind any fad diet or supplement you might try. Many diet-related products rely on testimonials or personal stories that may not even be true. They also often include modified photos and false claims to sell their products. Pay special attention to the type of claims and promises these products make. Look for unbiased evidence and be sure to consider known or potential health risks when making a decision about using these products.</source>
+        <target>Es importante tener en cuenta la evidencia detrás de cualquier dieta o suplemento de moda que puedas probar. Muchos productos dietéticos recurren a testimonios o historias personales que hasta pueden no ser ciertas. También suelen incluir fotos modificadas y afirmaciones falsas para vender sus productos. Presta especial atención al tipo de afirmaciones y promesas que hacen estos productos. Busca evidencia imparcial y asegúrate de tener en cuenta los riesgos para la salud conocidos o potenciales cuando decidas usar estos productos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0066__image-alt__L135">
+        <source>Illustrated table showing four common fad diets and products with key features and risks for each. Intermittent fasting — Key features: Cycling between periods of eating and voluntary fasting on a regular schedule; eating all foods within a limited time frame each day or alternating eating and fasting days. Risks: May lead to fatigue, headaches, and irritability; difficult to maintain long term and dangerous for pregnant women and people with diabetes. Paleo or Keto — Key features: High consumption of meats, nuts, nonstarchy vegetables, fruits; no dairy, grains, or beans; no processed foods. Risks: Heart disease, kidney disease, vitamin D and calcium deficiencies. Gluten-free — Key features: Excludes breads, pastas, and other products containing gluten (like wheat); medically needed for people with celiac disease, a fad diet for others. Risks: Difficult to follow; processed foods and lack of naturally occurring fibers can cause multiple vitamin deficiencies. Supplements — Key features: Claims to reduce appetite, reduce absorption of nutrients, or increase fat burning; many contain high amounts of caffeine or other stimulants like caffeine; examples include orlistat, green coffee bean extract, and green tea extract. Risks: Increased heart rate, irritability, diarrhea, insomnia, kidney damage, liver damage, and possible heart attack.</source>
+        <target>Tabla ilustrada en la que se muestran cuatro productos y dietas de moda comunes, con las características principales y los riesgos de cada uno. Ayuno intermitente — Características principales: Alternar periodos de alimentación y ayuno voluntario según un cronograma regular; comer todos los alimentos dentro de un período de tiempo limitado cada día o alternar días de comida y de ayuno. Riesgos: Puede provocar fatiga, dolores de cabeza e irritabilidad; es difícil de mantener a largo plazo y resulta peligroso para mujeres embarazadas y personas con diabetes. Paleo o Keto: características principales: Alto consumo de carnes, frutos secos, verduras sin almidón, frutas; no se consumen lácteos, cereales ni frijoles; no se consumen alimentos procesados Riesgos: Enfermedad cardíaca, enfermedad renal, deficiencia de vitamina D y calcio. Sin gluten — Características principales: Excluye panes, pastas y otros productos que contienen gluten (como el trigo); médicamente necesario para personas celíacas, una dieta de moda para los demás Riesgos: Difícil de seguir; los alimentos procesados ​​y la falta de fibras naturales pueden causar deficiencias de múltiples vitaminas Suplementos — Características principales: Afirma reducir el apetito, reducir la absorción de nutrientes o aumentar la quema de grasa; muchos contienen altas cantidades de cafeína u otros estimulantes similares; los ejemplos incluyen orlistat, extracto de grano de café verde, extracto de té verde Riesgos: Aumento de la frecuencia cardíaca, irritabilidad, diarrea, insomnio, daño renal, daño hepático y posible ataque cardíaco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0067__figure-caption__L137">
+        <source>Figure 5.8 Common fad diets and products.</source>
+        <target>Figura 5.8 Productos y dietas de moda comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0068__h3__L143">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0069__paragraph__L145">
+        <source>There is no shortage of weight loss supplements and fad diets on the market. Conduct online research of a weight loss supplement or fad diet trend. You can begin by choosing something from figure 5.8, or you may find another option. Once you choose which supplement or diet to review, find at least three websites that provide information on the product. Analyze the information for validity and reliability and fill in the information in the following list. Pay particular attention to whether or not there is scientific and unbiased information available and the role that testimonials play in the marketing. Remember to use your Accessing Valid and Reliable Resources Skill Cue to help you.</source>
+        <target>Hay una abundancia de suplementos para bajar de peso y dietas de moda en el mercado. Realiza una investigación en línea sobre una tendencia en suplementos para la pérdida de peso o una dieta de moda. Puedes comenzar por elegir algo de la figura 5.8, o puedes encontrar otra opción. Una vez que elijas qué suplemento o dieta revisar, busca al menos tres sitios web que brinden información sobre el producto. Analiza la información para verificar su validez y confiabilidad y completa la información en la siguiente lista. Presta especial atención a si hay información científica e imparcial disponible y al papel que juegan los testimonios en la comercialización. Recuerda utilizar los Pasos para la habilidad de acceder a recursos válidos y confiables para ayudarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0070__list-item__L147">
+        <source>Name of supplement: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>Nombre del suplemento: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0071__list-item__L148">
+        <source>How does it claim to help with weight loss? \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>¿Cómo dice que ayuda a perder peso? \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0072__list-item__L149">
+        <source>Is the information logical and does it make sense (validity)? Yes or no?</source>
+        <target>¿La información es lógica y tiene sentido (validez)? ¿Sí o No?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0073__list-item__L150">
+        <source>Is the information consistent across sites (reliable)? Yes or no?</source>
+        <target>¿Es la información consistente en todos los sitios (confiable)? ¿Sí o No?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0074__list-item__L151">
+        <source>Is it a safe product? What are the risks of using it? \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>¿Es un producto seguro? ¿Cuáles son los riesgos de usarlo? \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0075__list-item__L152">
+        <source>Did you identify any potential misinformation when doing your research? Explain your answer. \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>¿Identificaste alguna potencial desinformación cuando realizabas tu investigación? Explica tu respuesta. \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0076__h3__L158">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0077__paragraph__L160">
+        <source>This lesson focused on accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el acceso a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0078__paragraph__L164">
+        <source>How does a person&apos;s cultural traditions and expectations influence their likelihood of being overweight? What cultural traditions and expectations exist in your community that might influence obesity rates?</source>
+        <target>¿Cómo influyen las expectativas y tradiciones culturales de una persona en su probabilidad de tener sobrepeso? ¿Qué expectativas y tradiciones culturales existen en tu comunidad que pueden influir en las tasas de obesidad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0079__paragraph__L168">
+        <source>If your friend asked you to stop at the supplement store to help them pick out a diet pill, what would you say to them? Describe a realistic conversation you might have with someone you know in this situation. Consider how empathy and compassion as well as collaboration and negotiation skills might help.</source>
+        <target>Si tu amigo te pidiera que pares en la tienda de suplementos para ayudarlo a elegir una píldora para bajar de peso, ¿qué le dirías? Describe una conversación realista que podrías tener en esta situación con alguien que conoces. Considera cómo podrían ayudar la empatía y la compasión, además de las habilidades de colaboración y negociación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0080__h2__L174">
+        <source>Lesson Review: Maintaining a Healthy Weight</source>
+        <target>Revisión de la lección: Mantener un peso saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">174</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0081__h3__L176">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">176</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0082__list-item__L178">
+        <source>Influences on body weight include genetics, the environment, and behaviors like diet and physical activity.</source>
+        <target>El peso corporal está influenciado por la genética, el entorno y comportamientos como la dieta y la actividad física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">178</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0083__list-item__L179">
+        <source>A healthy weight is a weight that you are comfortable with and that can be maintained by following basic nutrition and physical activity guidelines.</source>
+        <target>Un peso saludable es un peso con el que te sientes cómodo y que puedes mantener siguiendo las pautas básicas de nutrición y actividad física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0084__list-item__L180">
+        <source>Healthy weight gain requires eating a highly nutrient-dense diet and engaging in resistance training exercises.</source>
+        <target>El aumento de peso saludable requiere comer una dieta densa en nutrientes y realizar ejercicios de entrenamiento de resistencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">180</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0085__list-item__L181">
+        <source>Anabolic steroids can cause permanent damage to the cardiovascular system, liver, and kidneys. They can also cause severe acne, hair loss, and mood swings.</source>
+        <target>Los esteroides anabólicos pueden causar daño permanente al sistema cardiovascular, al hígado y a los riñones. También pueden causar acné severo, caída del cabello y cambios de humor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0086__list-item__L182">
+        <source>Healthy weight loss occurs at a rate of one to two pounds (0.5 to 1 kg) per week and is best achieved by a reduction of total calories and an increase in physical activity.</source>
+        <target>La pérdida de peso saludable ocurre a un ritmo de una a dos libras (0.5 a 1 kg) por semana y se logra mejor mediante una reducción de las calorías totales y un aumento de la actividad física.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">182</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0087__list-item__L183">
+        <source>People often turn to dangerous fad diets or diet pills to try to lose weight. These diets can work in the short term but often don&apos;t work for the long term.</source>
+        <target>Las personas suelen recurrir a dietas de moda o pastillas peligrosas para intentar perder peso. Estas dietas pueden funcionar a corto plazo, pero a menudo no funcionan a largo plazo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0088__h3__L185">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0089__list-item__L187">
+        <source>BMI stands for \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>IMC son las siglas de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">187</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0090__list-item__L188">
+        <source>A weight you can maintain by eating a well-balanced diet and doing regular physical activity is called your \_\_\_\_\_\_\_\_\_\_\_\_\_\_ weight.</source>
+        <target>Un peso que puedes mantener con una dieta bien equilibrada y haciendo actividad física con regularidad es tu peso \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">188</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0091__list-item__L189">
+        <source>Bioelectrical impedance is a method of measuring body \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La impedancia bioeléctrica es un método para medir el/la \_\_\_\_\_\_\_\_\_\_\_\_\__ corporal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0092__list-item__L190">
+        <source>An apple shape refers to a body type with more fat around the \_\_\_\_\_\_\_\_\_\_\_\_\_\_ than around the hips.</source>
+        <target>Una forma de manzana se refiere al tipo de cuerpo con más grasa en la/el \_\_\_\_\_\_\_\_\_\_\_\_\__ que en las caderas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">190</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0093__list-item__L191">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are a class of hormones that can stimulate muscle growth.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ son una clase de hormonas que pueden estimular el crecimiento muscular.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0094__list-item__L192">
+        <source>A person who loses weight in a healthy way will lose \_\_\_\_\_\_\_\_\_\_\_\_\_\_ pounds per week.</source>
+        <target>Una persona que pierde peso de manera saludable perderá \_\_\_\_\_\_\_\_\_\_\_\_\__ libra/s por semana.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0095__list-item__L193">
+        <source>When a person repeatedly gains and loses weight, it is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Cuando una persona gana y pierde peso repetidamente, se denomina \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0096__h3__L195">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0097__paragraph__L197">
+        <source>Read the following descriptions and decide which of the three you think is the healthiest person. Support your choice with facts.</source>
+        <target>Lee las siguientes descripciones y decide cuál de las tres crees que es la persona más saludable. Justifica tu elección con datos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0098__paragraph__L199">
+        <source>Trayvon: 68 inches (173 cm) tall and 160 pounds (73 kg). Waist-to-hip ratio of 1.10. Eats an okay diet but never works out.</source>
+        <target>Trayvon: 68 pulgadas (173 cm) de altura y 160 libras (73 kg). Índice cintura-cadera de 1.10. Lleva una dieta adecuada pero nunca hace ejercicio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0099__paragraph__L201">
+        <source>Mariah: 62 inches (157 cm) tall and 120 pounds (54 kg). Waist-to-hip ratio of 0.92. Loves to read and play video games while snacking on chips and cookies.</source>
+        <target>Mariah: 62 pulgadas (157 cm) de altura y 120 libras (54 kg). Índice cintura-cadera de 0.92. Le encanta leer y jugar videojuegos mientras come papas fritas y galletas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0100__paragraph__L203">
+        <source>Keni: 64 inches (163 cm) tall and 160 pounds (73 kg). Waist-to-hip ratio of 0.76. Loves to jog and run 5k races. Eats a well-balanced diet.</source>
+        <target>Keni: 64 pulgadas (163 cm) de altura y 160 libras (73 kg). Índice cintura-cadera de 0.76. Le encanta trotar y correr carreras de 5 km. Lleva una dieta bien equilibrada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0101__h3__L205">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-5-3__0102__paragraph__L207">
+        <source>Provide emotional support to a friend or family member who struggles with their body weight. Remind them that behaviors are more important than the numbers on a scale and encourage them to make healthy choices.</source>
+        <target>Brinda apoyo emocional a un amigo o familiar que tenga problemas con su peso corporal. Recuérdale que los comportamientos son más importantes que los números en una balanza y anímalo a tomar decisiones saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-5-3.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,1123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-2-3.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-2-3__0001__h1__L7">
+        <source>LESSON 2.3: Healthy Sleep and Rest</source>
+        <target>LECCIÓN 2.3: Sueño y descanso saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0004__list-item__L15">
+        <source>good quality sleep</source>
+        <target>buena calidad de sueño</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0005__list-item__L16">
+        <source>insomnia</source>
+        <target>insomnio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0006__list-item__L17">
+        <source>sleep debt</source>
+        <target>deuda de sueño</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0007__list-item__L18">
+        <source>sleep-deprived</source>
+        <target>privado de sueño</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0008__list-item__L19">
+        <source>unconscious</source>
+        <target>inconsciente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0009__h3__L21">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0010__paragraph__L23">
+        <source>Getting enough quality sleep and rest is one of the most important health behaviors you can have. Sleep is critical to the human body. When we are well rested, our body functions at its best. When we don&apos;t get enough sleep, we can have trouble in every part of our lives. How well you sleep affects how well you learn, how you feel, how your body functions and fights off disease, how well you interact with others, and how your body grows and develops. Developing healthy habits around sleep and rest is essential for having a good quality of life.</source>
+        <target>Lograr buena calidad de sueño y descanso es una de las conductas de salud más importantes que puedes practicar. El sueño es fundamental para el cuerpo humano. Cuando estamos bien descansados, nuestro cuerpo funciona mejor. Cuando no logramos dormir lo suficiente, podemos tener problemas en todos los aspectos de la vida. La calidad de tu sueño afecta tu nivel de aprendizaje, la forma en que te sientes, el funcionamiento de tu cuerpo y su capacidad de combatir enfermedades, la manera en que interactúas con los demás y la manera en que tu cuerpo crece y se desarrolla. Para tener una buena calidad de vida, es esencial desarrollar buenos hábitos de sueño y descanso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0011__h3__L25">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0012__list-item__L27">
+        <source>Explain why sleep is important.</source>
+        <target>Explicar por qué es importante el sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0013__list-item__L28">
+        <source>Explain how much sleep you need at different stages of life.</source>
+        <target>Explicar cuánto sueño necesitas en las diferentes etapas de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0014__list-item__L29">
+        <source>Explain common sleep problems.</source>
+        <target>Explicar problemas comunes del sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0015__list-item__L30">
+        <source>Describe ways to help improve how well you sleep.</source>
+        <target>Describir maneras de mejorar la forma en que duermes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0016__list-item__L31">
+        <source>Assess your sleep habits and develop a plan to improve your sleep quality.</source>
+        <target>Evaluar tus hábitos de sueño y desarrollar un plan para mejorar la calidad de tu sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0017__h3__L33">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0018__paragraph__L35">
+        <source>Skill-Building Challenge: Goal Setting (Self-Management)</source>
+        <target>Estímulo para el desarrollo de la habilidad: Establecer metas (automanejo)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0019__h3__L37">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0020__paragraph__L39">
+        <source>How many hours of sleep did you get last night? What helps you get a good night&apos;s sleep? What makes it harder for you to sleep?</source>
+        <target>¿Cuántas horas dormiste anoche? ¿Qué es lo que te ayuda a dormir bien por la noche? ¿Qué es lo que te impide dormir?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0021__h3__L41">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0022__paragraph__L43">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0023__h2__L47">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0024__paragraph__L51">
+        <source>**Delilah** has a robust and busy life. She takes her studies seriously and loves gaming. She hopes to get an esport scholarship to college one day. Each day after school, she goes to her parents&apos; restaurant, where she does her homework at one of the tables and then helps out in the kitchen until her dad brings her home. Most nights, she isn&apos;t even home until dinner time. Delilah&apos;s friends are active on social media and gaming sites, and she usually spends the rest of her evening in her room messaging friends and gaming. She and her two friends usually video chat to say goodnight, and often stay up past midnight laughing and talking. She is up early in the morning to take care of her two younger siblings and get them ready for school. Do you think Delilah gets enough sleep? How might Delilah&apos;s sleeping patterns affect her? This lesson explains why sleep is important to your overall health and well-being.</source>
+        <target>Delilah tiene una vida intensa y ajetreada. Se toma sus estudios muy en serio y le encantan los juegos. Espera conseguir algún día una beca de deportes electrónicos para ir a la universidad. Todos los días después de clase va al restaurante de sus padres donde hace las tareas escolares en una de las mesas, y luego ayuda en la cocina hasta que su padre la lleva de vuelta a casa. La mayoría de las noches no llega a casa hasta la hora de cenar. Las amigas de Delilah son activas en las redes sociales y en sitios de juego, y ella generalmente pasa el resto de la tarde en su habitación enviando mensajes y jugando juegos. Generalmente chatea con sus dos amigas para decirse buenas noches, y a menudo se quedan despiertas hasta pasada la medianoche riendo y conversando. Se despierta temprano por las mañanas para ocuparse de sus dos hermanos menores y prepararlos para ir a la escuela. ¿Crees que Delilah duerme lo suficiente? ¿Cómo podría afectar a Delilah su patrón de sueño? Esta lección explica por qué es importante el sueño para tu salud y bienestar general.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0025__h2__L55">
+        <source>Understanding Sleep</source>
+        <target>Entender el sueño</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0026__paragraph__L57">
+        <source>When you sleep, your brain is still very active, but your body is **unconscious**, meaning it is inactive and without awareness. Some scientists believe that your brain uses sleep to recover from stress, solve problems, and replenish important chemicals it needs in order to function. The truth is, we don&apos;t fully understand everything that happens when we sleep. There are five stages of sleep that have been studied (see figure 2.12). We cycle through the stages every 90 to 110 minutes when we are sleeping.</source>
+        <target>Cuando duermes, tu cerebro sigue muy activo pero tu cuerpo está **inconsciente**, es decir que está inactivo y sin conciencia. Algunos científicos consideran que tu cerebro usa el sueño para recuperarse del estrés, resolver problemas y reponer sustancias químicas importantes que necesita para funcionar. Lo cierto es que no entendemos bien todo lo que ocurre mientras dormimos. Hay cinco etapas del sueño que han sido estudiadas (figura 2.12). Mientras dormimos avanzamos por las etapas cada 90 a 110 minutos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">57</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0027__image-alt__L61">
+        <source>Illustrated circular diagram showing the five stages of sleep with a sleeping figure in the center. Stage 1 — First 5–10 minutes. Drifting in and out of sleep. Easily awakened. Stage 2 — Lasts about 15–20 minutes. Body temperature begins to drop. Breathing slows down. Stage 3 — Blood pressure lowers. Brain wave activity changes. Start of deep sleep. Stage 4 — Lasts about 30 minutes. Deep sleep. Muscles are very relaxed. Stage 5 — Dream stage. Brain activity increases. Eyes move rapidly. Heart rate increases and breathing is rapid and shallow.</source>
+        <target>Diagrama circular ilustrado que muestra las cinco etapas del sueño con una figura durmiendo en el centro. Etapa 1: Primeros 5-10 minutos. Se entra y se sale del sueño. Nos despertamos con facilidad. Etapa 2: Dura entre 15 y 20 minutos. La temperatura corporal empieza a descender. La respiración se hace más lenta. Etapa 3: La presión arterial disminuye. Cambia la actividad de las ondas cerebrales. Comienza el sueño profundo. Etapa 4: Dura unos 30 minutos. Sueño profundo. Los músculos están muy relajados. Etapa 5 — Etapa de ensueño. Aumenta la actividad cerebral. Los ojos se mueven rápidamente. El ritmo cardíaco aumenta y la respiración es rápida y superficial.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0028__figure-caption__L63">
+        <source>Figure 2.12 The five stages of sleep.</source>
+        <target>Figura 2.12 Las cinco etapas del sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0029__h2__L67">
+        <source>The Importance of Sleep</source>
+        <target>La importancia del sueño</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0030__paragraph__L69">
+        <source>Even if we don&apos;t know exactly what happens in our brains during sleep, we do know what happens to our functioning if we don&apos;t sleep enough. Sleep is critically important to our physical and emotional well-being.</source>
+        <target>Aunque no sepamos con precisión qué ocurre en el cerebro mientras dormimos, sabemos lo que le pasa a nuestro funcionamiento si no dormimos lo suficiente. El sueño es crucial para nuestro bienestar físico y emocional.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0031__paragraph__L71">
+        <source>**Benefits of a Good Night&apos;s Sleep**</source>
+        <target>**Beneficios de dormir bien por la noche**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0032__list-item__L73">
+        <source>Helps the body heal and stay healthy</source>
+        <target>Ayuda al cuerpo a sanar y mantenerse saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0033__list-item__L74">
+        <source>Reduces risk of heart attack, stroke, and cancer</source>
+        <target>Reduce el riesgo de ataque cardíaco, derrame cerebral y cáncer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0034__list-item__L75">
+        <source>Helps the body with growth and development</source>
+        <target>Ayuda al cuerpo a crecer y desarrollarse</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0035__list-item__L76">
+        <source>Improves alertness and concentration</source>
+        <target>Mejora el estado de alerta y concentración</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0036__list-item__L77">
+        <source>Reduces depression and enhances mood</source>
+        <target>Reduce la depresión y mejora el estado de ánimo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0037__list-item__L78">
+        <source>Improves memory and productivity</source>
+        <target>Mejora la memoria y la productividad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0038__list-item__L79">
+        <source>Increases alertness and reduces risk of accidents</source>
+        <target>Aumenta la agudeza mental y reduce el riesgo de accidentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">79</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0039__list-item__L80">
+        <source>Helps metabolism and regulates weight</source>
+        <target>Ayuda al metabolismo y regula el peso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0040__h2__L82">
+        <source>Getting Enough Sleep</source>
+        <target>Dormir lo suficiente</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0041__paragraph__L84">
+        <source>Everyone&apos;s need for sleep will vary some, and your needs will differ depending on your age. Teenagers need a lot of sleep to support growth and maturation. Table 2.1 shows guidelines to help you know how much sleep per day is recommended at different stages of life.</source>
+        <target>Las necesidades de sueño de cada uno pueden variar y tus necesidades serán diferentes según tu edad. Los adolescentes necesitan dormir mucho para apoyar el crecimiento y la maduración. La tabla 2.1 presenta pautas que te ayudarán a saber cuánto sueño diario se recomienda en las diferentes etapas de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0042__paragraph__L86">
+        <source>**Table 2.1 — Sleep Recommendations**</source>
+        <target>*Tabla 2.1 Recomendaciones sobre el sueño*</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0043__table-cell__L88">
+        <source>Stage of Life</source>
+        <target>Etapa de la vida</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0044__table-cell__L88">
+        <source>Amount of Recommended Sleep</source>
+        <target>Cantidad de sueño recomendado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0045__table-cell__L90">
+        <source>Newborn (0–3 months)</source>
+        <target>Recién nacido (0-3 meses)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0046__table-cell__L90">
+        <source>14–17 hours</source>
+        <target>14-17 horas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0047__table-cell__L91">
+        <source>Infant (4–12 months)</source>
+        <target>Bebé (4-12 meses)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0048__table-cell__L91">
+        <source>12–16 hours</source>
+        <target>12-16 horas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">91</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0049__table-cell__L92">
+        <source>Toddler (1–2 years)</source>
+        <target>Niño pequeño (1-2 años)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0050__table-cell__L92">
+        <source>11–14 hours</source>
+        <target>11-14 horas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0051__table-cell__L93">
+        <source>Preschool (3–5 years)</source>
+        <target>Preescolar (3-5 años)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0052__table-cell__L93">
+        <source>10–13 hours</source>
+        <target>10-13 horas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0053__table-cell__L94">
+        <source>School age (6–12 years)</source>
+        <target>Edad escolar (6-12 años):</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0054__table-cell__L94">
+        <source>9–12 hours</source>
+        <target>9-12 horas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0055__table-cell__L95">
+        <source>Teenage (13–18 years)</source>
+        <target>Adolescente (13-18 años):</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0056__table-cell__L95">
+        <source>8–10 hours</source>
+        <target>8-10 horas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0057__table-cell__L96">
+        <source>Adult</source>
+        <target>Adultos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0058__table-cell__L96">
+        <source>7 or more hours</source>
+        <target>7 horas o más</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0059__h2__L98">
+        <source>What Happens When You Don&apos;t Sleep Enough or Don&apos;t Sleep Well?</source>
+        <target>¿Qué sucede cuando no duermes lo suficiente o no duermes bien?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0060__paragraph__L100">
+        <source>**Good quality sleep** is sleep that is long enough and is peaceful and deep. Good quality sleep doesn&apos;t just help you feel your best, it also protects you from health conditions, diseases, and other challenges to good health. Research shows that 73 percent of high school students don&apos;t get enough sleep. Poor sleep can contribute to various health issues (see figure 2.13).</source>
+        <target>El **sueño de buena calidad** es un sueño tranquilo y profundo que dura lo suficiente. El sueño de buena calidad no solo te ayuda a sentirte mejor sino que también te protege de trastornos de salud, enfermedades y otros desafíos a la buena salud. Las investigaciones demuestran que el 73 por ciento de los estudiantes de escuela preparatoria no duermen lo suficiente. El sueño deficiente puede contribuir a varios problemas de salud (figura 2.13).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0061__image-alt__L104">
+        <source>Illustrated diagram showing problems associated with poor sleep radiating outward from a central &quot;Poor Sleep&quot; label. Problems shown include: type 2 diabetes, weight gain, mood swings, delayed growth and development, high blood pressure, heart disease, and impaired memory.</source>
+        <target>Diagrama ilustrado que muestra los problemas asociados con la falta de sueño, los cuales se extienden desde una etiqueta central que dice &quot;Falta de sueño&quot;. Entre los problemas que se observan se incluyen: diabetes tipo 2, aumento de peso, cambios en el estado de ánimo, retraso en el crecimiento y el desarrollo, presión arterial alta, enfermedades coronarias y deterioro de la memoria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0062__figure-caption__L106">
+        <source>Figure 2.13 Problems associated with poor sleep.</source>
+        <target>Figura 2.13 Problemas asociados con el sueño deficiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0063__h2__L110">
+        <source>Common Sleep Problems</source>
+        <target>Problemas comunes del sueño</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0064__paragraph__L112">
+        <source>It is not unusual to have problems sleeping now and then. Stress, anxiety, or excitement can sometimes keep us awake or disturb our sleep. Almost everyone experiences an occasional disruption to sleep. Other problems such as **insomnia**, which happens when you are not able to fall asleep or sleep through the night almost every night, result in long-term disruptions to sleep. If your sleep is disrupted night after night, you become **sleep-deprived**. When you are unable to make up for lost sleep over time, your body develops a **sleep debt**. Eventually your judgment, focus, and overall function will suffer. Sleep problems include</source>
+        <target>No es raro tener problemas para dormir de vez en cuando. El estrés, la ansiedad o la exaltación algunas veces nos mantienen despiertos o perturban nuestro sueño. Casi todas las personas sufren una perturbación ocasional del sueño. Otros problemas como el **insomnio**, que ocurre cuando no podemos conciliar el sueño o no podemos dormir toda la noche casi todas las noches, resulta en perturbaciones de largo plazo del sueño. Si tu sueño se ve interrumpido una noche tras otra, te ves **privado de sueño**. Cuando no puedes recuperar el sueño perdido a lo largo del tiempo, tu cuerpo desarrolla una **deuda de sueño**. Finalmente tu juicio, concentración y funcionamiento general se verán afectados. Los problemas del sueño incluyen</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0065__list-item__L114">
+        <source>bed-wetting,</source>
+        <target>mojar la cama,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0066__list-item__L115">
+        <source>insomnia,</source>
+        <target>insomnio,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0067__list-item__L116">
+        <source>nightmares,</source>
+        <target>pesadillas,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0068__list-item__L117">
+        <source>sleepwalking,</source>
+        <target>sonambulismo,</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0069__list-item__L118">
+        <source>sleep apnea (stopping breathing for short periods of time during sleep), and</source>
+        <target>apnea del sueño (dejar de respirar durante períodos breves durante el sueño), y</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0070__list-item__L119">
+        <source>narcolepsy (falling asleep suddenly during the day).</source>
+        <target>narcolepsia (quedarse dormido repentinamente durante el día).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0071__h3__L123">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0072__paragraph__L125">
+        <source>Keeping a journal can help you work through the day&apos;s events and improve the quality of your sleep. Write about your day for five minutes each night before bed to see whether it helps you feel calmer and more peaceful before you try to sleep.</source>
+        <target>Llevar un diario te puede ayudar a resolver los acontecimientos del día y mejorar la calidad de tu sueño. Escribe acerca de tu día todas las noches durante cinco minutos antes de irte a dormir para ver si te ayuda a sentirte más calmado y tranquilo antes de intentar dormir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0073__h2__L129">
+        <source>Self-Management for Good Sleep</source>
+        <target>Automanejo para dormir bien</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0074__paragraph__L131">
+        <source>Because getting enough good quality sleep is important, you should plan for sleep just like you do for other important parts of your life. If you struggle with falling asleep or staying asleep, developing a sleep routine that consists of nightly rituals before going to bed may be useful. For example, your routine may start with turning off all technology and writing in a journal or reading for 15 minutes before turning in. Washing your face and brushing your teeth or using particular relaxation and breathing techniques are examples of simple and more focused rituals you can engage in before going to bed. Below are some good tools and suggestions that might help you sleep your best. Consider including some of these in your sleep routine.</source>
+        <target>Dada la importancia de lograr suficiente sueño de buena calidad, debes planificar tu sueño igual que planificas otras partes importantes de tu vida. Si te cuesta conciliar el sueño o mantenerte dormido, antes de acostarte puede ser útil desarrollar una rutina de sueño que consista en rituales nocturnos. Por ejemplo, tu rutina puede empezar por apagar toda la tecnología y escribir en un diario o leer durante 15 minutos antes de irte a dormir. Lavarte la cara y cepillarte los dientes o usar determinadas técnicas de relajación y respiración son ejemplos de rituales simples y más focalizados que puedes practicar antes de irte a dormir. A continuación hay algunas herramientas y sugerencias buenas que podrían ayudarte a dormir mejor. Considera incluir algunas en tu rutina de sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0075__h3__L133">
+        <source>Things You Should Do Every Day</source>
+        <target>Cosas que debes hacer todos los días</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">133</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0076__list-item__L135">
+        <source>**Take naps.** Short naps can help improve mood, alertness, and performance.</source>
+        <target>**Dormir siestas.** Las siestas cortas pueden mejorar el estado de ánimo, la agudeza mental y el desempeño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0077__list-item__L136">
+        <source>**Get regular exercise.** Daily exercise helps you sleep longer and deeper.</source>
+        <target>**Hacer ejercicio regularmente.** El ejercicio diario te ayuda a dormir más y mejor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0078__list-item__L137">
+        <source>**Get natural light during the day.** Natural light helps your biological clock work at its best.</source>
+        <target>**Recibir luz natural durante el día.** La luz natural ayuda a que tu reloj biológico funcione mejor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0079__list-item__L138">
+        <source>**Practice good time management.** Managing your time well each day can help you avoid situations that might disrupt your sleep.</source>
+        <target>**Practicar un buen manejo del tiempo.** Manejar bien tu tiempo cada día puede ayudarte a evitar situaciones que podrían alterar tu sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0080__h3__L140">
+        <source>Things You Should Do When Preparing to Sleep</source>
+        <target>Cosas que debes hacer cuando te preparas para ir a dormir</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0081__list-item__L142">
+        <source>**Set and follow a sleep schedule.** Going to bed at the same time each night and getting up at the same time in the morning helps your body get into a routine and makes it easier to sleep.</source>
+        <target>**Establecer y cumplir un horario de sueño.** Irse a dormir a la misma hora todas las noches y levantarse a la misma hora todas las mañanas ayuda a tu cuerpo a adoptar una rutina y facilita el sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0082__list-item__L143">
+        <source>**Avoid stimulants (caffeine, screen time, nicotine) before bed.** Caffeine, nicotine, and screen time can keep you awake and make it harder to fall asleep at night.</source>
+        <target>**Evitar estimulantes (cafeína, tiempo frente a la pantalla, nicotina) antes de ir a dormir.** La cafeína, la nicotina y el tiempo frente a la pantalla te pueden mantener despierto y dificultar conciliar el sueño por las noches.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0083__list-item__L144">
+        <source>**Relax before bed.** Doing something relaxing before bed, like taking a bath or reading a book, can help you fall asleep more easily.</source>
+        <target>**Relajarte antes de ir a la cama.** Hacer algo relajante antes de ir a la cama, como darte un baño o leer un libro, te puede ayudar a quedarte dormido más fácilmente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0084__list-item__L145">
+        <source>**Create a quality sleeping environment (temperature, darkness, quiet, comfort).** You will sleep best in a cool, dark, quiet space that is comfortable.</source>
+        <target>**Crear un ambiente de buena calidad para dormir (temperatura, oscuridad, tranquilidad, comodidad).** Dormirás mejor en un espacio fresco, oscuro y tranquilo que te resulte cómodo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">145</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0085__h3__L147">
+        <source>Time Management Practices</source>
+        <target>Prácticas de manejo del tiempo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0086__list-item__L149">
+        <source>**Prioritize tasks.** Use a planner or to-do list to identify your most important tasks for the day. This helps you avoid last-minute cramming or late-night study sessions that cut into sleep time.</source>
+        <target>**Priorizar tareas.** Usa un planificador o una lista de tareas para identificar tus tareas más importantes del día. Esto te ayuda a evitar los apurones de última hora o sesiones de estudio nocturnas que te quitan horas de sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0087__list-item__L150">
+        <source>**Break down large tasks.** Big projects or assignments can feel overwhelming and lead to late nights. Break them down into smaller, more manageable chunks that you can tackle over several days. This prevents you from feeling pressured to stay up late to finish everything at once.</source>
+        <target>**Dividir las tareas grandes.** Los proyectos o tareas grandes pueden parecer abrumadores y te impiden acostarte temprano. Divídelos en partes más pequeñas y manejables que puedas completar a lo largo de varios días. Esto te impide sentirte presionado o quedarte levantado hasta tarde para terminar todo de una vez.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0088__list-item__L151">
+        <source>**Set time limits for activities.** It&apos;s easy to get caught up in social media, video games, or other enjoyable activities. Set time limits for these so they don&apos;t encroach on your sleep schedule. Use alarms or app timers to help you stick to your limits and tell your friends when your cutoff time is.</source>
+        <target>**Fijar límites de tiempo para las actividades.** Es fácil quedarse atrapado en las redes sociales, los video juegos u otras actividades divertidas. Fija límites de tiempo para que no afecten tu cronograma de sueño. Usa alarmas o aplicaciones de cronómetros para ayudarte a respetar tus límites e informa a tus amigos cuál es tu hora límite.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0089__list-item__L152">
+        <source>**Plan your evenings.** Plan the time you need for a pre-sleep routine that helps you wind down. Factor this into your schedule so you have enough time to unwind before bed.</source>
+        <target>**Planificar tus noches.** Define el tiempo que necesitas para una rutina antes de ir a dormir que te ayude a relajarte. Incorpora esto en tu cronograma para tener tiempo suficiente para relajarte antes de acostarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0090__list-item__L153">
+        <source>**Avoid procrastination.** Putting things off until the last minute often leads to late nights and rushed mornings, disrupting your sleep schedule. Tackle tasks as soon as possible to avoid this.</source>
+        <target>**Evitar la procrastinación.** Posponer las cosas hasta último minuto a menudo lleva a acostarte tarde y correr por las mañanas, lo que altera tu cronograma de sueño. Encárgate de las tareas lo antes posible para evitar esto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0091__list-item__L154">
+        <source>**Learn to say &quot;no.&quot;** It&apos;s okay to say no to activities or commitments that will overload your schedule and interfere with your sleep. Prioritize your well-being.</source>
+        <target>**Aprende a decir “no”:** Está bien decir no a actividades o compromisos que sobrecargarán tu cronograma e interferirán con tu sueño. Prioriza tu bienestar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0092__list-item__L155">
+        <source>**Use your weekends wisely.** Even if you think weekends are for relaxing, don&apos;t completely abandon your sleep schedule. Try to maintain a consistent sleep routine on weekends to avoid throwing off your body clock.</source>
+        <target>**Usar tus fines de semana sabiamente.** Si bien a muchas personas les gusta relajarse los fines de semana, no abandones del todo tu cronograma de sueño. Trata de mantener una rutina de sueño consistente incluso los fines de semana para evitar alterar tu reloj biológico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">155</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0093__h3__L159">
+        <source>Skill-Building Challenge: Goal Setting</source>
+        <target>Estímulo para el desarrollo de la habilidad: Establecer metas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0094__paragraph__L161">
+        <source>In order to get good quality sleep, you need to manage your own behaviors and create a plan. The following steps can help you make your plan. Once you&apos;ve made your plan, monitor your behaviors every day for one week and decide whether your plan is working or not.</source>
+        <target>Para lograr una buena calidad de sueño, debes manejar tus conductas y elaborar un plan. Los pasos siguientes te pueden ayudar a diseñar tu plan. Una vez que tengas desarrollado tu plan, monitorea tus conductas a diario durante una semana y decide si tu plan funciona o no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0095__paragraph__L163">
+        <source>**Step 1: Evaluate your current sleep patterns.**</source>
+        <target>**Paso 1: Evalúa tus patrones de sueño actuales.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0096__paragraph__L164">
+        <source>How many hours do you sleep each night? If you are not sure, take your best guess. What is the quality of your sleep? Do you wake up often? Do you have a hard time falling asleep? Do you wake up tired from not getting enough sleep?</source>
+        <target>¿Cuántas horas duermes cada noche? Si no estás seguro, haz un cálculo aproximado. ¿Cómo es la calidad de tu sueño? ¿Te despiertas a menudo? ¿Te cuesta conciliar el sueño? ¿Te despiertas cansado por no haber dormido lo suficiente?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">164</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0097__paragraph__L166">
+        <source>**Step 2: Write out a goal related to your sleep.**</source>
+        <target>**Paso 2: Redacta una meta relacionada con tu sueño.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">166</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0098__paragraph__L167">
+        <source>Do you want to sleep more hours each night? Do you want to sleep better (not wake up or toss and turn)? Do you want to fall asleep faster? Remember to make your goal SMART.</source>
+        <target>¿Deseas dormir más horas por noche? ¿Deseas dormir mejor (no despertarte o dar vueltas en la cama)? ¿Deseas quedarte dormido más rápido? Recuerda establecer una meta que sea SMART.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0099__paragraph__L169">
+        <source>**Step 3: Identify and write down one or two supports and one or two barriers** that might affect your ability to reach your goal.</source>
+        <target>**Paso 3: Identifica y anota uno o dos apoyos y una o dos barreras** que podrían afectar tu capacidad para alcanzar tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0100__paragraph__L171">
+        <source>**Step 4: Monitor your progress** toward your goal and decide whether you need to make any changes.</source>
+        <target>**Paso 4: Monitorear tu progreso** en función de tu meta y decidir si necesitas hacer algún cambio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0101__paragraph__L173">
+        <source>**Step 5: Reflect on your progress** and refine your goal as needed.</source>
+        <target>**Paso 5: Reflexiona sobre tu progreso** y perfecciona tu meta si es necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0102__h3__L179">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">179</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0103__paragraph__L181">
+        <source>This lesson focused on goal setting. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en la fijación de metas. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0104__paragraph__L185">
+        <source>A friend invited you over to play video games after dinner. You know from past experience that once you get to your friend&apos;s house it is hard to get home at a reasonable hour. Last time you went you were there until 1:00 in the morning. Although it would be fun to go, you have a math test tomorrow and you know you need to get a good night&apos;s rest to be successful. Your friend is really pestering you about coming over and is calling you lame. Write a script that demonstrates how you might use your conflict resolution skills to reach an agreeable solution.</source>
+        <target>Un amigo te invitó a jugar videojuegos después de cenar. Sabes por experiencia que una vez que vas a la casa de tu amigo es difícil regresar a una hora razonable. La última vez que fuiste te quedaste hasta la 1 de la mañana. Si bien sería divertido ir, tienes una prueba de matemáticas mañana y sabes que necesitas descansar bien a la noche para que te vaya bien. Tu amigo te está insistiendo mucho para que vayas y dice que eres un tonto si no vas. Escribe un guion que demuestre cómo podrías usar tus habilidades de resolución de conflictos para llegar a una solución aceptable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0105__paragraph__L189">
+        <source>Create a brochure that you could hand out at school that provides tips and tools for getting good quality sleep. Include information about why getting enough quality sleep is important. Make sure your brochure is factually accurate and appeals to your peer group.</source>
+        <target>Diseña un folleto que puedas repartir en la escuela que brinde consejos y herramientas para lograr una buena calidad de sueño. Incluye información sobre la importancia de lograr suficiente sueño de calidad. Asegúrate de que tu folleto sea objetivamente correcto y atractivo para tu grupo de compañeros.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0106__paragraph__L193">
+        <source>Imagine you have a big assignment due in the morning and it is really important to you to do an excellent job and get a good grade. You hoped to get the assignment done early but that didn&apos;t happen and now you are almost out of time. Doing a good job on the assignment will require you to stay up later than usual. A group of your friends also invited you to go out to eat and catch a movie that you really want to see. Apply the decision-making process to help make a decision and analyze the impact of the decision in this situation.</source>
+        <target>Imagina que tienes que entregar una tarea grande a la mañana y es muy importante que hagas un excelente trabajo y obtengas una buena calificación. Esperabas terminar la tarea temprano pero no fue así y ahora casi no te queda tiempo. Para hacer un buen trabajo tendrás que acostarte más tarde de lo habitual. Un grupo de tus amigos también te invitó a salir a comer y mirar una película que tienes muchas ganas de ver. Aplica el proceso de toma de decisiones para ayudarte a tomar una decisión y analiza el impacto de la decisión en esta situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0107__h2__L199">
+        <source>Lesson Review: Healthy Sleep and Rest</source>
+        <target>Revisión de la lección: Sueño y descanso saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">199</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0108__h3__L201">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0109__list-item__L203">
+        <source>Sleep is important to our physical and mental well-being because it helps the body heal and stay healthy; reduces the risk of heart attack, stroke, and cancer; and helps the body with growth and development.</source>
+        <target>El sueño es importante para nuestro bienestar físico y mental porque ayuda al cuerpo a sanar y mantenerse saludable; reduce el riesgo de ataque cardíaco, derrame cerebral y cáncer, y favorece el crecimiento y el desarrollo del cuerpo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0110__list-item__L204">
+        <source>Good quality sleep improves your alertness and concentration, reduces depression, and enhances mood. It can also improve memory, increase alertness, and help you control your weight.</source>
+        <target>La buena calidad de sueño mejora tu estado de alerta y concentración, reduce la depresión y mejora el estado de ánimo. También puede mejorar la memoria, aumentar la agudeza mental y ayudar a controlar el peso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">204</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0111__list-item__L205">
+        <source>The amount of sleep you need each day will vary over the years. Newborns need 14 to 17 hours and infants need 12 to 16. As you grow, the number of hours goes down slightly (toddlers: 11 to 14; preschoolers: 10 to 13; school-age: 9 to 12; teenagers: 8 to 10; adults: 7 or more).</source>
+        <target>La cantidad de sueño que necesitas por día varía con el correr de los años. Los recién nacidos necesitan entre 14 y 17 horas y los bebés necesitan entre 12 y 16. A medida que creces, la cantidad de horas se reduce ligeramente (niños pequeños: 11 a 14; niños de preescolar: 10 a 13; niños en edad escolar: 9 a 12; adolescentes: 8 a 10; adultos: 7 o más).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0112__list-item__L206">
+        <source>Common sleep problems include bed-wetting, insomnia, nightmares, sleepwalking, sleep apnea, and narcolepsy.</source>
+        <target>Los problemas comunes del sueño incluyen mojar la cama, insomnio, pesadillas, sonambulismo, apnea del sueño y narcolepsia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">206</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0113__list-item__L207">
+        <source>You can improve the quality of your sleep by setting and following a sleep schedule; avoiding caffeine, nicotine, and screen time before bed; relaxing before bed; and creating a cool, dark, and quiet sleeping environment that is comfortable.</source>
+        <target>Puedes mejorar la calidad de tu sueño si estableces y cumples un horario para irte a dormir; evitas la cafeína, la nicotina y el tiempo frente a la pantalla antes de ir a la cama; te relajas antes de ir a dormir; y creas un ambiente para dormir fresco, oscuro y tranquilo que sea cómodo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0114__h3__L209">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0115__list-item__L211">
+        <source>It is important that you get good \_\_\_\_\_\_\_\_\_\_\_\_\_\_ sleep each night.</source>
+        <target>Es importante lograr un sueño de buen/a \_\_\_\_\_\_\_\_\_\_\_\_\__ todas las noches.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0116__list-item__L212">
+        <source>If a person does not get enough sleep each night, they may become sleep-\_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Si una persona no logra dormir lo suficiente todas las noches, estará \_\_\_\_\_\_\_\_\_\_\_\_\__ de sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0117__list-item__L213">
+        <source>A(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_ happens when someone does not get enough sleep night after night.</source>
+        <target>Un/una \_\_\_\_\_\_\_\_\_\_\_\_\__ ocurre cuando una persona no duerme lo suficiente una noche tras otra.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0118__list-item__L214">
+        <source>The inability to fall asleep or stay asleep is called \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>La incapacidad de conciliar el sueño y permanecer dormido se llama \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0119__list-item__L215">
+        <source>To help you sleep, you should avoid consuming any \_\_\_\_\_\_\_\_\_\_\_\_\_\_ before bed.</source>
+        <target>Para ayudarte a dormir, debes evitar consumir cualquier \_\_\_\_\_\_\_\_\_\_\_\_\__ antes de ir a la cama.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0120__list-item__L216">
+        <source>When you sleep, your body is \_\_\_\_\_\_\_\_\_\_\_\_\_\_, or inactive and without awareness.</source>
+        <target>Cuando duermes, tu cuerpo está \_\_\_\_\_\_\_\_\_\_\_\_\_\_, o inactivo y sin conciencia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0121__h3__L218">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0122__paragraph__L220">
+        <source>Many high school and college students stay up late or pull an &quot;all-nighter&quot; when preparing for important exams or assessments. Do you think this is a smart decision? Do you think the benefits of studying all night outweigh the impact of not getting any sleep? Explain your thinking using appropriate terminology and facts.</source>
+        <target>Muchos estudiantes de escuela preparatoria y universitarios se quedan despiertos hasta tarde o pasan la noche en vela cuando se preparan para exámenes o pruebas importantes. ¿Crees que esta es una decisión inteligente? ¿Crees que los beneficios de estudiar toda la noche compensan el efecto de no dormir? Explica tu razonamiento con terminología y datos adecuados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0123__h3__L222">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-2-3__0124__paragraph__L224">
+        <source>Talk to a family member in your home about the importance of creating a sleep routine and a good sleeping environment. Look at the environment that person sleeps in and offer suggestions on how to improve their sleep routine and their sleeping environment.</source>
+        <target>Habla con un miembro de tu familia acerca de la importancia de crear una rutina de sueño y un ambiente propicio para dormir. Observa el ambiente en el que duerme esa persona y ofrécele sugerencias sobre cómo mejorar ese ambiente y su rutina de sueño.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-2-3.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

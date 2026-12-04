@@ -1,0 +1,52 @@
+{
+  "lesson": "1.5",
+  "title": "Enfermedades no contagiosas",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "no contagiosas"
+      ],
+      "accepts": [
+        "no transmisibles"
+      ]
+    },
+    {
+      "answers": [
+        "dormir"
+      ]
+    },
+    {
+      "answers": [
+        "coronaria"
+      ]
+    },
+    {
+      "answers": [
+        "hipertensión"
+      ],
+      "accepts": [
+        "presión arterial alta",
+        "hipertension",
+        "presion arterial alta"
+      ]
+    },
+    {
+      "answers": [
+        "osteoporosis"
+      ]
+    },
+    {
+      "answers": [
+        "demencia"
+      ]
+    },
+    {
+      "answers": [
+        "cáncer"
+      ],
+      "accepts": [
+        "cancer"
+      ]
+    }
+  ]
+}

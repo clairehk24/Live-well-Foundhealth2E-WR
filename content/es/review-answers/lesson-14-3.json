@@ -1,0 +1,50 @@
+{
+  "lesson": "14.3",
+  "title": "Seguridad en Internet",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "huella digital"
+      ]
+    },
+    {
+      "answers": [
+        "robo de identidad"
+      ]
+    },
+    {
+      "answers": [
+        "ataques de phishing"
+      ]
+    },
+    {
+      "answers": [
+        "Software malicioso"
+      ]
+    },
+    {
+      "answers": [
+        "pirata informático"
+      ]
+    },
+    {
+      "answers": [
+        "Software antivirus"
+      ]
+    },
+    {
+      "answers": [
+        "números",
+        "símbolos"
+      ],
+      "accepts": [
+        [
+          "numeros"
+        ],
+        [
+          "simbolos"
+        ]
+      ]
+    }
+  ]
+}

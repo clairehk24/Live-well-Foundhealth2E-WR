@@ -1,0 +1,42 @@
+{
+  "lesson": "2.3",
+  "title": "Sueño y descanso saludables",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "calidad"
+      ]
+    },
+    {
+      "answers": [
+        "privado"
+      ]
+    },
+    {
+      "answers": [
+        "deuda de sueño"
+      ],
+      "accepts": [
+        "deuda de sueno"
+      ]
+    },
+    {
+      "answers": [
+        "insomnio"
+      ]
+    },
+    {
+      "answers": [
+        "cafeína"
+      ],
+      "accepts": [
+        "cafeina"
+      ]
+    },
+    {
+      "answers": [
+        "inconsciente"
+      ]
+    }
+  ]
+}

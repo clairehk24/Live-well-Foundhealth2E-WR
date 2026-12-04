@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-15-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-15-introduction__0001__h1__L8">
+        <source>Chapter 15: Environmental Health</source>
+        <target>Capítulo 15: Salud ambiental</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0002__paragraph__L10">
+        <source>**LESSON 15.1** Air, Water, and Noise Pollution</source>
+        <target>**LECCIÓN 15.1** Contaminación del aire y el agua y contaminación sonora</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0003__paragraph__L11">
+        <source>**LESSON 15.2** Chemicals, the Environment, and Your Health</source>
+        <target>**LECCIÓN 15.2** Sustancias químicas, el ambiente y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0004__paragraph__L12">
+        <source>**LESSON 15.3** Conservation and Green Living</source>
+        <target>**LECCIÓN 15.3** Conservación y vida verde</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0005__image-alt__L17">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0006__h2__L21">
+        <source>Understanding My Health: How Environmentally Aware Am I?</source>
+        <target>Entender mi salud: ¿Qué tan consciente soy del ambiente?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0007__paragraph__L23">
+        <source>There are simple actions everyone can take to help support the health of the environment and the people who live in it. This assessment asks you to reflect on your choices and behaviors to see how environmentally aware you are. Respond to each statement in the following chart by selecting the response that is most accurate for you. When you are done, add up your points. The closer your score is to 21, the more environmentally aware you are in your choices.</source>
+        <target>Hay acciones simples que todos pueden realizar para ayudar a mantener la salud del ambiente y de las personas que viven en él. Esta evaluación es para que reflexiones sobre tus elecciones y conductas para ver qué tan consciente eres del ambiente. Responde a cada afirmación en la siguiente tabla marcando la respuesta que consideres más acertada. Cuando hayas terminado, suma tus puntos. Cuánto más se acerque tu puntaje a 21, más consciente sos del ambiente en tus elecciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0008__table-cell__L27">
+        <source>Always</source>
+        <target>Siempre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0009__table-cell__L27">
+        <source>Sometimes</source>
+        <target>A veces</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0010__table-cell__L27">
+        <source>Never</source>
+        <target>Nunca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0011__table-cell__L29">
+        <source>I do not leave the water running when I am washing dishes or brushing my teeth.</source>
+        <target>No dejo correr el agua cuando lavo los platos o me lavo los dientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0012__table-cell__L30">
+        <source>I carry a water bottle with me to school or work.</source>
+        <target>Llevo una botella de agua a la escuela o al trabajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0013__table-cell__L31">
+        <source>I participate in recycling at home, work, and school.</source>
+        <target>Participo en el reciclado en casa, en el trabajo y en la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0014__table-cell__L32">
+        <source>I bring my own bags when I go shopping.</source>
+        <target>Llevo mis propias bolsas cuando voy de compras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0015__table-cell__L33">
+        <source>I volunteer for projects, organizations, or school activities that help protect or clean up the environment.</source>
+        <target>Me ofrezco como voluntario en proyectos, organizaciones o actividades escolares que ayudan a proteger o limpiar el ambiente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0016__table-cell__L34">
+        <source>I turn off my personal device at night or whenever I am not using it.</source>
+        <target>Apago mis dispositivos personales durante la noche o cuando no los estoy utilizando.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0017__table-cell__L35">
+        <source>I walk, ride a bike, or use public transportation (including the school bus).</source>
+        <target>Camino, ando en bicicleta o utilizo el transporte público (incluido el autobús escolar).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0018__paragraph__L37">
+        <source>My score for How Environmentally Aware Am I? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para ¿Qué tan consciente soy del ambiente? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0019__h2__L41">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0020__image-alt__L45">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-15-introduction__0021__paragraph__L49">
+        <source>The health of our environment determines how healthy we can be, from the air we breathe to the water we drink. Taking care of our environment is an important part of our individual, community, and global health.</source>
+        <target>La salud de nuestro ambiente determina qué tan saludables podemos ser, desde el aire que respiramos hasta el agua que bebemos. Cuidar nuestro ambiente es una parte importante de nuestra salud individual, comunitaria y global.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-15-introduction.md</context>
+          <context context-type="linenumber">49</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

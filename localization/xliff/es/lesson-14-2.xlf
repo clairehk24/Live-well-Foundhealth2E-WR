@@ -1,0 +1,1510 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-14-2.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-14-2__0001__h1__L7">
+        <source>LESSON 14.2: Safety in the Community</source>
+        <target>LECCIÓN 14.2: Seguridad en la comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0004__list-item__L15">
+        <source>active shooter</source>
+        <target>tirador activo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0005__list-item__L16">
+        <source>distracted driving</source>
+        <target>conducción distraída</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0006__list-item__L17">
+        <source>driving under the influence (DUI)</source>
+        <target>conducir bajo la influencia (DUI, por sus siglas en inglés)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0007__list-item__L18">
+        <source>drowsy driving</source>
+        <target>conducción somnolienta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0008__list-item__L19">
+        <source>public transportation</source>
+        <target>transporte público</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0009__list-item__L20">
+        <source>ride-hailing service</source>
+        <target>servicio de movilidad a demanda</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0010__h3__L22">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0011__paragraph__L24">
+        <source>Your community consists of your school, your neighborhood, where you work, and the public places you may visit such as movie theaters, parks, restaurants, and stores. Staying safe in your community is very important. While we all hope to be safe wherever we are and with whatever we are doing, we need to make sure we are taking precautions to help keep ourselves and those around us safe. This lesson discusses ways to be safe and free of injury: being aware of your surroundings, including who is in the area with you, and being cautious when using any form of transportation.</source>
+        <target>Tu comunidad está compuesta por tu escuela, tu vecindario, tu lugar de trabajo y los lugares públicos que visitas, como cines, parques, restaurantes y tiendas. Mantenerte seguro en tu comunidad es muy importante. Si bien todos esperamos estar seguros no importa donde estemos y lo que estemos haciendo, debemos asegurarnos de que tomamos las precauciones para estar seguros nosotros y quienes nos rodean. Esta lección analiza formas de estar seguro y evitar lesiones: ser consciente de tu entorno, incluso quién está en la zona contigo, y ser cauteloso al usar cualquier tipo de transporte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0012__h3__L26">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0013__list-item__L28">
+        <source>Explain three actions schools are taking to be safer and more prepared for dangerous situations.</source>
+        <target>Explicar tres medidas que las escuelas están tomando para ser más seguras y estar más preparadas para situaciones peligrosas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0014__list-item__L29">
+        <source>Discuss three ways to stay safe in a public place.</source>
+        <target>Discutir tres maneras de mantenerse seguro en un espacio público.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0015__list-item__L30">
+        <source>Analyze why male teens, teens driving with teen passengers, and teens who have just obtained their license are the three groups at the highest risk for a motor vehicle crash.</source>
+        <target>Analizar por qué los adolescentes varones, los adolescentes que conducen con pasajeros adolescentes y los adolescentes que acaban de obtener su licencia son los tres grupos con mayor riesgo de sufrir un accidente automovilístico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0016__list-item__L31">
+        <source>Identify three ways to stay free of injuries at a job.</source>
+        <target>Identificar tres maneras de no tener lesiones en el trabajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0017__h3__L33">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0018__paragraph__L35">
+        <source>Healthy Living Skills: Interpersonal Communication (Relationship Skills)</source>
+        <target>Habilidades para una vida saludable: Comunicación interpersonal (habilidades para las relaciones)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0019__h3__L37">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0020__paragraph__L39">
+        <source>Whether it was you driving or being a passenger in a vehicle, have you ever been in an accident or almost in an accident because the person driving was reading or responding to a text? Did it make you rethink your behavior in the situation? For example, if you were driving, has it kept you from using your phone while driving? If you were a passenger, has it made you say something to the person who is driving while checking their phone? Why or why not?</source>
+        <target>Ya sea que hayas estado conduciendo o hayas sido pasajero en un vehículo, ¿alguna vez tuviste un accidente o estuviste al borde de tener un accidente porque la persona que conducía estaba leyendo o respondiendo un mensaje de texto? ¿Te hizo repensar tu conducta en la situación? Por ejemplo, si estabas conduciendo tú, ¿ha hecho que dejes de usar tu teléfono mientras conduces? Si eras un pasajero, ¿ha hecho que le digas algo a la persona que revisa su teléfono mientras conduce? ¿Por qué o por qué no?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0021__h3__L41">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0022__paragraph__L43">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0023__h2__L47">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">47</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0024__paragraph__L51">
+        <source>While driving to school one morning, **Sydney** notices a black SUV behind them is weaving in and out of traffic and speeding. Sydney pulls into the right lane hoping the SUV will get by them safely. As the SUV speeds by, Sydney sees the driver looking at their phone and realizes they go to the same school. Would you call 911 and report the speeding, distracted driver or would you say something when you see them at school?</source>
+        <target>**Mientras** conducía a la escuela una mañana, Sydney notó que una camioneta negra que estaba detrás de ella zigzagueaba y circulaba a alta velocidad. Sydney se pasó al carril derecho para permitir que la camioneta la pasara de manera segura. Cuando la camioneta pasó a su lado a gran velocidad, Sydney vio al conductor que estaba mirando su teléfono y se dio cuenta de que iban a la misma escuela. ¿Llamarías al 911 y denunciarías al conductor distraído que iba a exceso de velocidad o le dirías algo cuando lo vieras en la escuela?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">51</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0025__image-alt__L55">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">55</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0026__h2__L61">
+        <source>Community Safety</source>
+        <target>Seguridad en la comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0027__paragraph__L63">
+        <source>A community can be described as a group of people with a common interest participating in similar activities or having similar experiences. You have a variety of communities, which include your school, public places you go to, home, and online social media, among others. It is important to be able to stay safe in all your different communities. Community safety involves reducing injuries, practicing safe behaviors, and working to change unsafe situations.</source>
+        <target>Una comunidad se puede describir como un grupo de personas con un interés en común que participan en actividades similares o tienen experiencias similares. Tienes una variedad de comunidades, que incluyen tu escuela, los lugares públicos a los que vas, tu casa y las redes sociales, entre otros. Es importante poder estar seguro en todas las diferentes comunidades. La seguridad en la comunidad implica reducir las lesiones, practicar conductas seguras, y trabajar para modificar las situaciones inseguras.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0028__h2__L65">
+        <source>School Safety</source>
+        <target>Seguridad en la escuela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0029__paragraph__L67">
+        <source>In an ideal world, your school would always be a safe place for you, your teachers and classmates would be supportive and encouraging, and your education would be nothing less than a positive experience for you. Unfortunately, that&apos;s not always the way it is. There have probably been times when you felt picked on or even bullied by other students. Bullying stems from a real or perceived difference in power and occurs multiple times. If you are being bullied, or if you feel threatened or unsafe in any way, you should ask a trusted adult for help.</source>
+        <target>En un mundo ideal, tu escuela siempre sería un lugar seguro para ti, tus profesores y compañeros de clase te apoyarían y motivarían y tu educación sería nada menos que una experiencia positiva para ti. Lamentablemente, no siempre es así. Probablemente ha habido ocasiones en las que te sentiste fastidiado o incluso hostigado por otros estudiantes. El hostigamiento surge de una diferencia de poder real o percibida y sucede en muchas ocasiones. Si estás siendo hostigado, o te sientes amenazado o inseguro de alguna manera, debes pedirle ayuda a un adulto de confianza.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0030__paragraph__L69">
+        <source>All schools have rules and policies for keeping students safe. Students are responsible for following the rules and for alerting teachers and school staff about unsafe or dangerous situations, such as a weapon being brought to school, alcohol or drugs being used or sold, or anyone who is being bullied; it is then the teachers&apos; and administrators&apos; responsibility to enforce these rules. Schools should strive to have a safe and welcoming environment where both students and adults feel safe and supported. If you see or hear about something that makes you feel unsafe, report it to an adult. By telling an adult what you saw or heard, you can reduce the chance of injuries and unsafe situations at your school.</source>
+        <target>Todas las escuelas tienen sus normas y políticas para mantener a los alumnos seguros. Los estudiantes son responsables de seguir las reglas y avisar a los profesores y al personal escolar sobre situaciones inseguras o peligrosas, como llevar un arma a la escuela, consumir o vender alcohol o drogas, o cualquier persona que sea víctima de hostigamiento; luego es responsabilidad de los profesores y directivos hacer cumplir estas reglas. Las escuelas deben esforzarse para tener un ambiente seguro y acogedor donde ambos, los alumnos y los adultos, se sientan seguros y apoyados. Si ves o escuchas algo que te hace sentir inseguro, informa a un adulto. Al contarle a un adulto lo que viste o escuchaste, puedes reducir las posibilidades de lesiones y situaciones inseguras en tu escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0031__paragraph__L71">
+        <source>Schools are taking actions to do what they can to be safer and more prepared for unsafe situations. Such actions may include teaching problem solving and communication skills to students to help them handle their emotions more effectively. Schools are also working on improving school designs by building well-lit hallways that have convenient exits instead of dead-end hallways. Office areas are centrally located so they are easy to access from all locations in the building. Schools are also locking all outside doors; all visitors must enter through one main door and show identification. Visitors are given a badge to wear to let students and teachers know they have been cleared through the office. While these changes are a good start in helping keep students and teachers safe, everyone has to do their part to speak up when problems exist.</source>
+        <target>Las escuelas están tomando medidas para hacer lo posible para ser más seguras y estar más preparadas para situaciones de inseguridad. Dichas medidas pueden incluir enseñar a los alumnos habilidades de resolución de problemas y de comunicación para ayudarlos a manejar sus emociones de manera más eficaz. Las escuelas también están trabajando para mejorar los diseños edilicios construyendo corredores bien iluminados y con salidas convenientes en lugar de tener pasillos sin salida. Las áreas de oficinas se ubican en el centro a fin de ser de fácil acceso desde todos los puntos del edificio. Las escuelas también están cerrando todas las puertas externas; todos los visitantes deben ingresar por una puerta principal y mostrar su identificación. A los visitantes se les provee una placa de identificación para que los alumnos y los docentes sepan que fueron verificados en la oficina. Si bien estos cambios son un buen comienzo para ayudar a mantener seguros a los estudiantes y profesores, todos deben hacer su parte para hablar cuando haya problemas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0032__h2__L73">
+        <source>Active Shooter Situations</source>
+        <target>Situaciones de tiradores activos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">73</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0033__paragraph__L75">
+        <source>An **active shooter** is a person who is actively engaged in killing or attempting to kill people in a populated area. In today&apos;s schools, an active shooter drill is just as common as a fire drill. While there may be some variations to how you should respond to an active shooter situation, the FBI suggests you run, hide, and fight (see figure 14.2). Make sure you pay attention to what your school policy is for an active shooter and follow directions closely if ever in that situation.</source>
+        <target>Un **tirador activo** es una persona dedicada activamente a matar o intentar matar personas en un área poblada. En las escuelas de hoy en día, un simulacro de tirador activo es tan común como un simulacro de incendios. Si bien puede haber algunas variantes en cómo deberías responder ante una situación de tirador activo, el FBI sugiere que corras, te escondas y pelees (figura 14.2). Asegúrate de prestar atención a cuál es la política de tu escuela para un tirador activo y sigue las instrucciones estrictamente si alguna vez te encuentras en esa situación.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0034__paragraph__L77">
+        <source>If you hear of someone having a gun at school, either tell a trusted adult you know or call 911. Even if you aren&apos;t sure whether someone actually has a gun or not, it is better to be cautious and find out the truth than to not say anything and have people get hurt. If you find a gun, call 911 so it can be safely removed from the area. Do not pick the gun up or play with it because you don&apos;t know if it is loaded or not.</source>
+        <target>Si te enteras de que alguien tiene un arma en la escuela, cuéntale a un adulto de confianza que conozcas o llama al 911. Incluso cuando no estés seguro si alguien realmente tiene un arma o no, es mejor ser cauteloso y descubrir la verdad que no decir nada y hacer que la gente salga lastimada. Si encuentras un arma, llama al 911 para que la retiren de la zona de manera segura. No levantes el arma ni juegues con ella porque no sabes si está cargada o no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0035__image-alt__L81">
+        <source>Three-panel diagram showing active shooter procedures labeled RUN, HIDE, and FIGHT. RUN panel: Run away from the shooter. If there is a way out, try to leave. Help people escape if possible and keep people from entering the area. Call 911 when you are safe. HIDE panel — If escape is not possible: Hide out of the shooter&apos;s view and behind large objects that could provide protection. Be very quiet, turn off lights, close shades, lock and barricade the door. Silence your cell phone and use text messages or social media to try to communicate where you are. Stay in place until law enforcement tells you to come out. FIGHT panel — As a last resort: Fight as a last resort and only if your life is in danger. Act as aggressively as possible and improvise weapons by using chairs, fire extinguishers, scissors, books, etc. Try to severely injure the shooter so they cannot move.</source>
+        <target>Diagrama de tres paneles que muestra los procedimientos en caso de un tirador activo, etiquetados como CORRER, ESCONDERSE y LUCHAR. Panel CORRER: Huye del tirador. Si hay una salida, trata de irte. Ayuda a las personas a escapar si es posible e impide que otras personas ingresen al área. Llama al 911 cuando estés a salvo. Panel ESCONDERSE: Si no es posible escapar: Escóndete fuera de la vista del tirador y detrás de objetos grandes que te brinden protección. Permanece en silencio, apaga luces, cierra persianas, cierra y bloquea la puerta. Silencia tu teléfono celular y usa mensajes de texto o las redes sociales para intentar comunicar dónde estás. Quédate en tu sitio hasta que las fuerzas del orden te digan que salgas. Panel LUCHAR: Como último recurso: Luchar como último recurso y solo si tu vida está en peligro. Actúa de la manera más agresiva posible e improvisa armas con sillas, extintores de incendios, tijeras, libros, etc. Intenta herir al tirador gravemente para que no pueda moverse.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0036__figure-caption__L83">
+        <source>Figure 14.2 Active shooter procedures.</source>
+        <target>Figura 14.2 Procedimientos para tirador activo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0037__h2__L87">
+        <source>Public Safety</source>
+        <target>Seguridad pública</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0038__paragraph__L89">
+        <source>You are at an age when you often have the freedom to be out on your own and with your friends in public and private places. With this freedom also comes responsibility to be more aware of your surroundings: both where you are and who is around you. While it may be fun to go to the mall or to the movies and to take different types of transportation, stay aware of your surroundings to stay safe.</source>
+        <target>Estás en una edad en la que a menudo tienes la libertad de estar solo y con tus amigos en lugares públicos y privados. Con esta libertad también viene la responsabilidad de ser más consciente de tu entorno: tanto de dónde estás como de quién te rodea. Si bien puede ser divertido ir al centro comercial o al cine y tomar diferentes tipos de transporte, debes estar atento a tu entorno para estar seguro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0039__image-alt__L95">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0040__paragraph__L99">
+        <source>**Tips to Stay Safe in Public Places**</source>
+        <target>**Consejos para estar seguro en lugares públicos**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0041__list-item__L101">
+        <source>Always tell your guardian where you are going, how you are getting there, and whom you are going with.</source>
+        <target>Siempre dile a tu tutor a dónde vas, cómo llegarás allí y con quién irás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0042__list-item__L102">
+        <source>Never accept rides from strangers.</source>
+        <target>Nunca aceptes que te lleven extraños.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0043__list-item__L103">
+        <source>Be alert for suspicious people or vehicles.</source>
+        <target>Mantente alerta a personas o vehículos sospechosos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0044__list-item__L104">
+        <source>Avoid walking alone at night.</source>
+        <target>Evita caminar solo durante la noche.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0045__list-item__L105">
+        <source>Always have your cell phone with you and make sure it is fully charged.</source>
+        <target>Siempre lleva contigo tu teléfono celular y asegúrate de que esté totalmente cargado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0046__list-item__L106">
+        <source>Carry only as much cash as you need.</source>
+        <target>Lleva solo la cantidad de dinero que necesites.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0047__list-item__L107">
+        <source>Trust yourself, and if you feel uncomfortable in a location, leave as quickly as you can.</source>
+        <target>Confía en ti mismo, y si te sientes incómodo en un lugar, vete tan rápido como puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0048__h2__L111">
+        <source>Pedestrian Safety</source>
+        <target>Seguridad peatonal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0049__paragraph__L113">
+        <source>No matter where you live, you will eventually have to cross a street or get from the parking lot to the store or school as a pedestrian. According to the National Highway Traffic Safety Association (NHTSA), approximately 21 pedestrians are killed each day in traffic crashes in the United States. Most pedestrian deaths occur when a pedestrian tries to cross the road where there is no intersection and when it is dark. Being aware of your surroundings and everything that is going on when you are walking or jogging can help keep you safe (see figure 14.3).</source>
+        <target>No importa donde vives, en algún momento tendrás que cruzar una calle o ir del estacionamiento a la tienda o a la escuela como peatón. Según la Administración Nacional de Seguridad del Tráfico en las Carreteras (NHTSA), en los Estados Unidos mueren aproximadamente 21 peatones por día en accidentes de tránsito. La mayoría de las muertes sucede cuando un peatón intenta cruzar la calle donde no hay intersecciones y cuando está oscuro. Estar atento a tu entorno y a todo lo que pasa cuando estás caminando o trotando puede ayudarte a mantenerte seguro (figura 14.3).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0050__image-alt__L117">
+        <source>Five-panel illustrated diagram showing tips for being safe as a pedestrian. Panel 1 — Stay alert to what you are doing. Don&apos;t text, listen to loud music, or do anything that takes your eyes, ears, or mind off the road and traffic. Panel 2 — Make eye contact. Don&apos;t step into the roadway until the driver has stopped and has made eye contact so you know they have seen you. Panel 3 — Wear bright clothing and reflective gear so you are easily seen. Panel 4 — Look both ways multiple times before crossing a road and cross in marked crosswalks, at corners, or at intersections and obey pedestrian crossing signals. Panel 5 — If there isn&apos;t a sidewalk, walk on the shoulder on the left side of the road, facing traffic, as far away from the traffic as possible.</source>
+        <target>Diagrama ilustrado de cinco paneles con consejos para estar seguro como peatón. Panel 1: Permanece atento a lo que estás haciendo. No envíes mensajes de texto, no escuches música fuerte ni hagas nada que distraiga tu mirada, tus oídos o la mente de la carretera y el tránsito. Panel 2: Establece contacto visual. No pises la calle hasta que el conductor se haya detenido y haya hecho contacto visual para que sepas que te ha visto. Panel 3: Usa vestimenta brillante y elementos reflectantes para que te vean fácilmente. Panel 4: Mira a ambos lados varias veces antes de cruzar una calle y cruza por las sendas peatonales, en las esquinas o intersecciones, y obedece las señales de cruces peatonales. Panel 5: Si no hay acera, camina sobre la cuneta del lado izquierdo de la calle, de cara al tránsito, tan lejos del tránsito como puedas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0051__figure-caption__L119">
+        <source>Figure 14.3 Tips for being safe as a pedestrian.</source>
+        <target>Figura 14.3 Consejos para estar seguro como peatón.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0052__h2__L123">
+        <source>Bicycle Safety</source>
+        <target>Seguridad en bicicleta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0053__paragraph__L125">
+        <source>Bicycles are a great form of transportation when going to a friend&apos;s house, riding to school, or just getting some exercise. Youth ages five to 19 are more likely to get injured or die in a bicycle crash than by being a passenger in a motor vehicle. To help prevent such injuries, it&apos;s important to follow the same tips as those for pedestrians in the Pedestrian Safety section of this lesson with one significant difference: You must ride with traffic rather than against it as you would if you were walking. When riding it is important that you ride with traffic and follow all traffic signs and signals just like a motorized vehicle. When riding your bicycle it is also important to always wear a properly fitted bicycle helmet to reduce head and brain injuries in the event of a crash (see figure 14.4). If you are riding at night, make sure you have active lighting, which is a light source, not just a reflector, that transmits light so you can be easily seen: white on the front of your bike and red on the back.</source>
+        <target>Las bicicletas son una excelente forma de transporte para ir a la casa de un amigo, ir a la escuela o simplemente hacer algo de ejercicio. Los jóvenes de 5 a 19 años tienen más probabilidades de lesionarse o morir en un accidente de bicicleta que siendo un pasajero en un automóvil. Para ayudar a prevenir tales lesiones es importante seguir los mismos consejos que para los peatones en la sección Seguridad peatonal de esta lección, con una diferencia importante: Debes circular en la misma dirección del tráfico y no en contra de él, como lo harías si estuvieras caminando. Cuando andes en bicicleta, es importante que lo hagas en la misma dirección del tráfico y respetes todos los semáforos y las señales de tránsito como cualquier otro vehículo. También es importante utilizar siempre un casco de bicicleta ajustado de manera correcta para reducir lesiones en la cabeza y el cerebro en caso de un accidente (figura 14.4). Si estás andando en bicicleta durante la noche asegúrate de tener iluminación activa, que es una fuente de luz, no solo un reflector, que emite luz para que te puedan ver con facilidad: de color blanco en la parte delantera y de color rojo en la parte trasera.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0054__image-alt__L129">
+        <source>Photograph of two young people wearing bicycle helmets giving each other a handshake while standing with their bikes on a tree-lined path.</source>
+        <target>Fotografía de dos jóvenes con cascos de bicicleta dándose la mano mientras están parados junto a sus bicicletas en un sendero arbolado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0055__figure-caption__L131">
+        <source>Figure 14.4 Wearing a properly fitted helmet helps reduce injuries.</source>
+        <target>Figura 14.4 Utilizar un casco ajustado de manera correcta ayuda a reducir lesiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0056__h2__L135">
+        <source>Motor Vehicle Safety</source>
+        <target>Seguridad en automóviles</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">135</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0057__paragraph__L137">
+        <source>Teen drivers, ages 15 to 19, are more at risk to have a motor vehicle crash than any other age group (see figure 14.5). Teens are nearly three times more likely to be involved in a fatal crash than drivers ages 20 and older. Male teens, teens driving with teen passengers, and teens who have just obtained their license are the three groups at the highest risk for a motor vehicle crash.</source>
+        <target>Los conductores adolescentes, de 15 a 19 años, corren más riesgo de sufrir un accidente automovilístico que cualquier otro grupo etario (figura 14.5). Los adolescentes tienen casi tres veces más probabilidades de estar involucrados en un accidente fatal que los conductores de más de 20 años de edad. Los adolescentes varones, los adolescentes que conducen con pasajeros adolescentes y los adolescentes que acaban de obtener su licencia son los tres grupos con mayor riesgo de sufrir un accidente automovilístico.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">137</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0058__image-alt__L141">
+        <source>Illustrated diagram of a winding road showing six risk factors for teens in motor vehicles, each represented by a labeled icon along the road: Not wearing seatbelts, Distracted driving, Inexperience in recognizing dangerous situations, Using alcohol or other drugs primarily before driving, Speeding, and Nighttime and weekend driving — with a note that most vehicle crashes occur between 9:00 PM and 6:00 AM on Friday, Saturday, or Sunday nights.</source>
+        <target>Diagrama ilustrado de una carretera sinuosa que muestra seis factores de riesgo para los adolescentes en automóviles, cada uno representado por un icono etiquetado a lo largo de la carretera: No usar cinturones de seguridad, conducir distraído, inexperiencia en reconocer situaciones peligrosas, consumir alcohol u otras drogas principalmente antes de conducir, exceso de velocidad y conducir durante la noche y los fines de semana; cabe señalar que la mayoría de los accidentes de tráfico ocurren entre las 21:00 y las 6:00 horas de los viernes, sábados o domingos por la noche.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">141</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0059__figure-caption__L143">
+        <source>Figure 14.5 Risk factors for teens in motor vehicles.</source>
+        <target>Figura 14.5 Factores de riesgo para adolescentes en automóviles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0060__h3__L147">
+        <source>Graduated Driver Licensing (GDL)</source>
+        <target>Licencia de Conducir Graduada (GDL, por sus siglas en inglés)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0061__paragraph__L149">
+        <source>Every state has some type of three-stage graduated driver licensing requirement. The GDL is put in place to provide a longer period of time to practice driving, limit driving at night, and minimize high-risk driving situations overall for new drivers. The two most common examples of GDL laws include the maximum number of passengers that can be in the car and nighttime driving restrictions for new drivers. GDL laws vary state to state, so make sure you know the laws specific to your state.</source>
+        <target>Cada estado tiene algún tipo de requisito de licencia de conducir graduada de tres etapas. La GDL se implementa para brindar un período de tiempo más largo para practicar la conducción, limitar la conducción durante la noche y minimizar las situaciones de conducción de alto riesgo en general para los nuevos conductores. Los dos ejemplos más comunes de leyes GDL incluyen la cantidad máxima de pasajeros que pueden estar en el auto y las restricciones de conducción nocturna para los nuevos conductores. Las leyes de GDL varían según el estado, así que asegúrate de conocer las leyes específicas de tu estado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0062__h3__L151">
+        <source>Seat Belts</source>
+        <target>Cinturones de seguridad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0063__paragraph__L153">
+        <source>Seat belts help save lives when used properly (see figure 14.6). Approximately 47 percent of teen drivers and their passengers who die in vehicle crashes are not wearing a seatbelt at the time of the crash. Wearing a seatbelt is a federal law; it is the easiest way to reduce the chances of serious injuries and death.</source>
+        <target>Los cinturones de seguridad ayudan a salvar vidas si se usan de manera correcta (figura 14.6). Aproximadamente el 47 por ciento de los conductores adolescentes y sus pasajeros que mueren en accidentes automovilísticos no tenían puesto el cinturón de seguridad al momento del accidente. El uso del cinturón de seguridad es una ley federal; es la forma más fácil de reducir las posibilidades de lesiones graves y la muerte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0064__image-alt__L157">
+        <source>Photograph of a person fastening a seat belt in a vehicle. A caption reads: Remember SAFE — Seat belts Are For Everyone.</source>
+        <target>Fotografía de una persona abrochándose el cinturón de seguridad en un vehículo. La leyenda dice: Recuerda: el cinturón de seguridad es para todos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">157</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0065__figure-caption__L159">
+        <source>Figure 14.6 Using a seat belt properly can save your life in a car crash. Remember SAFE: **S**eat belts **A**re **F**or **E**veryone.</source>
+        <target>Figura 14.6 Utilizar de manera correcta el cinturón de seguridad puede salvar tu vida en un accidente automovilístico. Recuerda SIEMPRE: Todos** **deben** **colocarse** **el** **cinturón de seguridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">159</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0066__h3__L163">
+        <source>Distracted Driving</source>
+        <target>Conducción distraída</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0067__paragraph__L165">
+        <source>**Distracted driving** is any activity that takes the driver&apos;s attention away from driving. Activities may include using your cell phone to talk or text even if it is hands-free, eating and drinking, talking to people in your vehicle, and adjusting the stereo or navigation system. Sending or reading a text for as little as five seconds, at 55 miles (89 km) per hour, is the same as driving the length of a football field with your eyes closed. Imagine the horrible things that could happen in that amount of time and distance.</source>
+        <target>**Conducción distraída** es cualquier actividad que desvíe la atención del conductor de la tarea de conducir. Las actividades pueden incluir usar tu teléfono celular para hablar o enviar mensajes de texto, incluso si es manos libres, comer y beber, hablar con las personas que viajan en tu vehículo y regular el estéreo o el sistema de navegación. Enviar o leer un texto durante tan solo cinco segundos, a 55 millas (89 km) por hora, es lo mismo que conducir a lo largo de una cancha de fútbol con los ojos cerrados. Imagina las cosas horribles que podrían suceder en ese tiempo y esa distancia.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0068__h3__L167">
+        <source>Aggressive Driving and Speed</source>
+        <target>Conducción agresiva y velocidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">167</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0069__paragraph__L169">
+        <source>Aggressive driving, described as multiple unsafe driving behaviors with speeding being a leading behavior, is a significant cause of traffic crashes, many of which are fatal. Other behaviors of aggressive driving include tailgating, weaving in and out of traffic, passing where prohibited, and driving too fast for the conditions, such as wet roads. In a study by the Governors Highway Safety Association, U.S. teen drivers and passengers, ages 16 to 19, were involved in more speeding-related fatalities than all other age groups. The study also found that of the speeding-related teen fatalities, the driver was most often male, had run off the road, or had rolled the vehicle without wearing a seatbelt.</source>
+        <target>La conducción agresiva, descrita como múltiples conductas de conducción inseguras siendo el exceso de velocidad la más importante, es una causa significativa de accidentes de tránsito, muchos de los cuales son mortales. Otras conductas de conducción agresiva incluyen conducir demasiado pegado al vehículo que va delante, zigzaguear, pasar a otros vehículos donde está prohibido y conducir demasiado rápido en ciertas condiciones, como carreteras mojadas. En un estudio realizado por la Asociación de Gobernadores para la Seguridad en las Carreteras, los conductores y pasajeros adolescentes, de 16 a 19 años, estuvieron involucrados en más accidentes fatales relacionados con el exceso de velocidad que todos los demás grupos etarios en los Estados Unidos. El estudio también encontró que de las muertes de adolescentes relacionadas con el exceso de velocidad, la mayoría de las veces el conductor era hombre, había salido de la carretera o había volcado el vehículo sin usar el cinturón de seguridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">169</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0070__h3__L171">
+        <source>Driving Under the Influence</source>
+        <target>Conducir bajo la influencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">171</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0071__paragraph__L173">
+        <source>**Driving under the influence (DUI)** includes operating any type of motorized vehicle—cars, trucks, lawnmowers, mopeds, motorcycles, watercraft, and even bicycles—while being under the influence of drugs or alcohol. A DUI citation can be given to a person who has been drinking alcohol, is under the influence of drugs (OTC, prescription, and illicit), or is driving while drowsy. Alcohol, followed by marijuana, are the two most common DUI-related substances. Both impair judgment, decision making, motor skills, and reaction time. Alcohol impairment can begin after one or two drinks, depending on the person. Marijuana impairment, on the other hand, is more difficult to distinguish in terms of quantity, which is influenced by the method of consumption, quality of the cannabis, and the THC levels in the cannabis. Regardless, any amount of alcohol, marijuana, or any other drug will affect your ability to drive.</source>
+        <target>**Conducir bajo la influencia (DUI, por sus siglas en inglés)** incluye manejar cualquier tipo de vehículo motorizado (autos, camiones, cortadoras de césped, ciclomotores, motocicletas, embarcaciones e incluso bicicletas) mientras se está bajo la influencia de drogas o alcohol. Una persona puede recibir una citación por DUI cuando ha estado bebiendo alcohol, está bajo la influencia de drogas (de venta libre, recetadas e ilegales) o está conduciendo en estado de somnolencia. El alcohol, seguido de la marihuana, son las dos sustancias más comunes relacionadas con DUI. Ambos alteran el juicio, la toma de decisiones, las habilidades motoras y el tiempo de reacción. La alteración por el alcohol puede comenzar después de uno o dos tragos, dependiendo de la persona. La alteración por la marihuana, por otro lado, es más difícil de distinguir en términos de cantidad, lo que está influenciado por el método de consumo, la calidad del cannabis y los niveles de THC en el cannabis. De todas formas, cualquier cantidad de alcohol, marihuana o cualquier otra droga afectará tu capacidad para conducir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">173</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0072__h3__L175">
+        <source>Driving While Drowsy</source>
+        <target>Conducir con somnolencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0073__paragraph__L177">
+        <source>**Drowsy driving**, which is the combination of driving and sleepiness or fatigue, can cause impaired judgment and delayed reactions in drivers. Drivers with less than five hours of sleep are as dangerous as drunk drivers. People overall tend to overestimate how alert they really are, and turning up the radio or rolling down the window may help for a moment but won&apos;t keep a person from falling asleep at the wheel. Being sleepy while driving makes drivers less able to pay attention to the road, slows reaction time if you must brake or steer suddenly, and affects your ability to make good decisions.</source>
+        <target>La **conducción somnolienta**, que es la combinación de conducir y tener sueño o fatiga, puede provocar alteraciones en el juicio y reacciones tardías en los conductores. Los conductores con menos de cinco horas de sueño son tan peligrosos como los conductores ebrios. La gente en general tiende a sobrestimar qué tan atenta están realmente, y subir el volumen de la radio o bajar la ventana puede ayudar por un momento, pero no evitará que la persona se quede dormida al volante. Tener sueño mientras se conduce hace que los conductores sean menos capaces de prestar atención a la carretera, reduce el tiempo de reacción si debes frenar o virar de repente y afecta tu capacidad para tomar buenas decisiones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0074__h3__L181">
+        <source>Healthy Living Tip</source>
+        <target>Consejo saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">181</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0075__paragraph__L183">
+        <source>Make sure that anytime you ride in a motor vehicle you wear a seat belt and encourage everyone else in the car to do so also.</source>
+        <target>Asegúrate de colocarte el cinturón de seguridad cada vez que viajes en un vehículo y alienta a todos los pasajeros a que también lo hagan.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0076__h3__L189">
+        <source>Safe Driving Tips for Teen Drivers</source>
+        <target>Consejos para conducir de manera segura para conductores adolescentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0077__list-item__L191">
+        <source>*Buckle up.* Everyone in the vehicle needs to properly wear their seat belt every time they get into a vehicle.</source>
+        <target>*Abróchate el cinturón de seguridad.* Todos en el vehículo deben usar de manera correcta el cinturón de seguridad cada vez que suben a un vehículo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">191</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0078__list-item__L192">
+        <source>*Have zero tolerance for drinking or impaired driving.* There is no amount of alcohol or any substance that can be safely used before driving, and it&apos;s against the law.</source>
+        <target>*Tener tolerancia cero para beber o conducir bajo los efectos del alcohol.* No existe una cantidad de alcohol o cualquier sustancia que se pueda consumir de manera segura antes de conducir, y es ilegal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">192</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0079__list-item__L193">
+        <source>*Limit the number of passengers in the vehicle.* Many states already stipulate the number of passengers allowed under the GDL laws. Make your own &quot;laws&quot; if the GDL number is too high.</source>
+        <target>*Limita el número de pasajeros en el vehículo.* Muchos estados ya establecen la cantidad de pasajeros permitidos según las leyes de GDL. Haz tus propias &quot;leyes&quot; si el número de GDL es demasiado alto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0080__list-item__L194">
+        <source>*Avoid distracted driving.* Put your phone somewhere out of reach or turn it off so it isn&apos;t a temptation to check or to respond to messages. If you do need to use your phone, safely pull off the road before answering or texting.</source>
+        <target>*Evita la conducción distraída.* Coloca tu teléfono en un lugar fuera de alcance o apágalo para que no sea una tentación revisar o responder mensajes. Si necesitas usar tu teléfono, sal de la carretera de manera segura antes de contestar o enviar mensajes de texto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">194</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0081__list-item__L195">
+        <source>*Do not speed.* Know what the speed limit is and stick to it. Speeding, especially in neighborhoods where kids may be playing, can prevent a person from stopping in time to prevent an accident.</source>
+        <target>*No conduzcas a exceso de velocidad.* Ten en cuenta cuál es el límite de velocidad y respétalo. El exceso de velocidad, especialmente en vecindarios donde puede haber niños jugando, puede impedir que una persona frene a tiempo para evitar un accidente.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">195</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0082__list-item__L196">
+        <source>*Use extra caution when driving at night or in bad weather.* It can be more challenging to see at night; in rainy or snowy conditions, it can even be more difficult. Slow down and be more attentive to everything around you when driving in challenging conditions.</source>
+        <target>*Ten mucho cuidado cuando conduzcas durante la noche o con mal tiempo.* Puede ser más difícil ver de noche; en condiciones de lluvia o nieve, incluso puede ser más difícil. Reduce la velocidad y presta más atención a todo lo que te rodea cuando conduzcas en condiciones difíciles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">196</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0083__list-item__L197">
+        <source>*Speak up if you feel unsafe.* If you feel unsafe or uncomfortable as a driver because of your passengers (being loud or disruptive) or road conditions, make sure you let the people in the car know how you are feeling so they can adjust their behavior to help you to feel more comfortable and confident.</source>
+        <target>*Habla si te sientes inseguro.* Si te sientes inseguro o incómodo como conductor debido a tus pasajeros (son ruidosos o perturbadores) o a las condiciones de la carretera, asegúrate de decirles a las personas que viajan en el auto cómo te sientes para que puedan modificar su conducta para ayudarte a sentirte más cómodo y seguro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0084__h3__L201">
+        <source>Motorcycle Safety</source>
+        <target>Seguridad en motocicleta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">201</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0085__paragraph__L203">
+        <source>If you are riding on a motorcycle or an ATV, make sure you always wear an approved motorcycle or ATV helmet that fits correctly, no matter how fast or how far you will be going. All helmets should be Department Of Transportation (DOT) compliant and have the DOT sticker on them. Helmets reduce the risk of death by 37 percent and the risk of head injuries by 69 percent.</source>
+        <target>Si estás andando en una motocicleta o en un cuatriciclo, asegúrate siempre de utilizar un casco aprobado para motocicleta o cuatriciclo que te ajuste de manera correcta, sin importar cuán rápido o cuán lejos vayas. Todos los cascos deben cumplir con el Departamento de Transporte (DOT, por sus siglas en inglés) y tener la etiqueta adhesiva del DOT. Los cascos reducen el riesgo de muerte en un 37 por ciento y el riesgo de lesiones en la cabeza en un 69 por ciento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0086__paragraph__L205">
+        <source>All states require a motorcycle license of some kind to ride on the street. Completing a motorcycle rider education course is a great way to make sure you have the proper instruction and experience it takes to safely ride a motorcycle.</source>
+        <target>Todos los estados requieren una licencia de motocicleta de algún tipo para circular en la calle. Realizar un curso de educación para motociclistas es una excelente manera de asegurarte de que tienes la instrucción adecuada y la experiencia que se necesita para conducir una motocicleta de manera segura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0087__paragraph__L207">
+        <source>Riding a motorcycle requires the rider to be more aware of their surroundings, requires more coordination than driving a car, and involves more risks because motorcycles aren&apos;t as easily seen as a car. Many motorcycle accidents occur due to other drivers not seeing the motorcyclist: They pull out in front of motorcycles, are distracted while driving, and fail to use their turn signals when changing lanes. Many motorcycle collisions occur because of careless drivers. Motorcyclists who drive defensively and try to anticipate drivers&apos; actions are best at avoiding accidents and serious injuries.</source>
+        <target>Conducir una motocicleta requiere que el conductor sea más consciente de su entorno, requiere más coordinación que conducir un auto e implica más riesgos porque las motocicletas no se ven tan fácilmente como un auto. Muchos accidentes de motocicleta ocurren porque otros conductores no ven al motociclista: se cambian de carril delante de las motocicletas, se distraen mientras conducen y no usan las luces de giro al cambiar de carril. Muchas colisiones de motocicletas ocurren debido a conductores descuidados. Los motociclistas que conducen a la defensiva e intentan anticipar las maniobras de los conductores son mejores para evitar accidentes y lesiones graves.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0088__h3__L211">
+        <source>Safety Tips for Motorcyclists</source>
+        <target>Consejos de seguridad para motociclistas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0089__list-item__L213">
+        <source>Always wear proper clothing, shoes, and a helmet.</source>
+        <target>Siempre utiliza ropa, calzado y casco adecuados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0090__list-item__L214">
+        <source>Wear brightly colored clothing with reflective material to be more visible to other drivers.</source>
+        <target>Utiliza ropa de colores brillantes con material reflectante para ser más visible para otros conductores.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0091__list-item__L215">
+        <source>Go easy on turns to keep from sliding.</source>
+        <target>Toma las curvas con cuidado para evitar resbalarte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">215</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0092__list-item__L216">
+        <source>Make sure other drivers can see you.</source>
+        <target>Asegúrate de que otros conductores puedan verte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0093__list-item__L217">
+        <source>Watch the driver in front of you and behind you. Being rear-ended by a distracted driver is a common risk.</source>
+        <target>Observa al conductor que está delante tuyo y al que está detrás tuyo. Ser chocado en la parte trasera por un conductor distraído es un riesgo común.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">217</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0094__list-item__L218">
+        <source>Stay out of bad weather. Wet roads make riding dangerous.</source>
+        <target>Evita conducir con mal tiempo. Las carreteras mojadas hacen que la conducción sea peligrosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0095__list-item__L219">
+        <source>Never ride under the influence of any type of alcohol or drug.</source>
+        <target>Nunca conduzcas bajo la influencia de ningún tipo de alcohol o drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0096__image-alt__L222">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0097__h3__L227">
+        <source>ATV and UTV Safety</source>
+        <target>Seguridad de ATV y UTV</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">227</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0098__paragraph__L229">
+        <source>ATVs are all-terrain vehicles and UTVs are utility-terrain vehicles. Both are often used for recreational off-road riding. ATVs are typically built for single riders, and UTVs are designed to hold more people. In a two-seater UTV, people sit side by side. In a four-seater UTV, two people sit in front and two people sit in back, similar to an automobile. UTVs tend to be safer than an ATV in part due to the roll-cage-like enclosure, seat belts, and windscreen. They also have more functionality than an ATV because they can tow larger items and come with storage space to pack extra gear. It is illegal in most states for ATVs and UTVs to be driven on public streets and highways.</source>
+        <target>Los ATV son vehículos todo terreno y los UTV son vehículos utilitarios. Ambos se utilizan a menudo para la conducción todo terreno recreativa. Los ATV generalmente se fabrican para una sola persona, y los UTV están diseñados para llevar a más personas. En un UTV de dos asientos, las personas se sientan una al lado de la otra. En un UTV de cuatro asientos, dos personas se sientan adelante y dos personas se sientan atrás, similar a un auto. Los UTV tienden a ser más seguros que los ATV en parte debido a la jaula antivuelco, los cinturones de seguridad y el parabrisas. También tienen más funcionalidad que los ATV porque pueden remolcar objetos más grandes y vienen con espacio de almacenamiento para guardar equipo adicional. En la mayoría de los estados, es ilegal conducir ATV y UTV en calles y autopistas públicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">229</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0099__paragraph__L231">
+        <source>There are no federal regulations or age limits for riding an ATV or UTV, but each state has its own guidelines and laws for driving ATVs and UTVs. Some people may view ATVs as less dangerous and easier to handle than a motorcycle. This has the unfortunate effect of giving them a false sense of security, so they feel more confident and less cautious than they should be. The reality is ATVs and UTVs can be unstable and hard to control at times, and rollovers and collisions with rocks, logs, and other objects can result in serious injuries.</source>
+        <target>No existen regulaciones federales ni límites de edad para conducir un ATV o UTV, pero cada estado tiene sus propias pautas y leyes para conducirlos. Algunas personas pueden ver los ATV como menos peligrosos y más fáciles de conducir que una motocicleta. Esto tiene el desafortunado efecto de darles una falsa sensación de seguridad, por lo que se sienten más confiados y menos prudentes de lo que deberían ser. La realidad es que los ATV y UTV pueden ser inestables y difíciles de controlar por momentos, y los vuelcos y las colisiones con rocas, troncos y otros objetos pueden provocar lesiones graves.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">231</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0100__h3__L235">
+        <source>Safety Guidelines for ATV and UTV Riding</source>
+        <target>Pautas de seguridad para conducir ATV y UTV</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">235</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0101__list-item__L237">
+        <source>Take an ATV or UTV safety training course.</source>
+        <target>Realiza un curso de capacitación en seguridad para ATV o UTV.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">237</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0102__list-item__L238">
+        <source>Always wear proper clothing, shoes, and a helmet.</source>
+        <target>Siempre utiliza ropa, calzado y casco adecuados.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">238</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0103__list-item__L239">
+        <source>Never ride or drive under the influence of any type of alcohol or drug.</source>
+        <target>Nunca conduzcas bajo la influencia de ningún tipo de alcohol o drogas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">239</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0104__list-item__L240">
+        <source>Ride only on designated trails and at a safe speed.</source>
+        <target>Conduce solo por los caminos designados y a una velocidad segura.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">240</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0105__list-item__L241">
+        <source>Never carry a passenger on a single-rider ATV.</source>
+        <target>Nunca lleves un pasajero en un ATV para una sola persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">241</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0106__list-item__L242">
+        <source>Never carry more than one passenger on an ATV specifically designed for two people.</source>
+        <target>Nunca lleves más de un pasajero en un ATV diseñado específicamente para dos personas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">242</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0107__list-item__L243">
+        <source>Ride an ATV that&apos;s the right size for you.</source>
+        <target>Conduce un ATV que sea del tamaño adecuado para ti.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">243</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0108__list-item__L244">
+        <source>UTV drivers and passengers should be tall enough to keep their back flat against the seat back, their feet flat on the floor, and their hands on the hand holds as a passenger and the steering wheel as they drive.</source>
+        <target>Los conductores y pasajeros de UTV deben ser lo suficientemente altos como para mantener la espalda plana contra el respaldo del asiento, los pies apoyados en el piso y las manos en los asideros como pasajero y en el volante mientras conducen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">244</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0109__image-alt__L247">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">247</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0110__h2__L252">
+        <source>Public Transportation Safety</source>
+        <target>Seguridad en el transporte público</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">252</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0111__paragraph__L254">
+        <source>**Public transportation**, such as buses, light rail, trains, and subways, is transportation that charges a set fare, runs on fixed routes, and is available to the public. If you take public transportation, it is important to be aware of safety procedures while you are waiting and once you are aboard. Consider the following tips:</source>
+        <target>El **transporte público**, como autobuses, trenes ligeros, ferrocarriles y subterráneos, es el transporte que cobra una tarifa fija, circula por rutas establecidas y está disponible para el público. Si tomas el transporte público es importante que estés al tanto de los procedimientos de seguridad mientras estés esperando y cuando hayas subido al transporte. Ten en cuenta los siguientes consejos:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">254</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0112__list-item__L256">
+        <source>Avoid isolated areas to be picked up in.</source>
+        <target>Evita áreas aisladas para esperar el transporte.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">256</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0113__list-item__L257">
+        <source>Keep the fare amount or pass ready in your hand.</source>
+        <target>Ten listo en la mano el monto de la tarifa o el pase.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">257</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0114__list-item__L258">
+        <source>Stay alert and be aware of the people around you. If someone bothers you, change seats.</source>
+        <target>Mantente alerta y atento a la gente a tu alrededor. Si alguien te molesta, cambia de asiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">258</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0115__list-item__L259">
+        <source>Stay alert to your surroundings and limit your conversation to general topics.</source>
+        <target>Mantente alerta a tu entorno y limita tu conversación a temas generales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">259</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0116__list-item__L260">
+        <source>A legitimate bus, tram, or train driver has a badge or identification of some kind, so look for that before you get in the vehicle.</source>
+        <target>Un conductor legítimo de autobús, tranvía o tren tiene una placa o algún tipo de identificación; busca eso antes de subir al vehículo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">260</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0117__h2__L262">
+        <source>Ride-Hailing and Ridesharing Services Safety</source>
+        <target>Seguridad de los servicios de movilidad compartida y a demanda</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">262</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0118__paragraph__L264">
+        <source>Another type of transportation you might take is an Uber or a Lyft ride. These are two examples of a **ride-hailing service** or ridesharing service, which means you hail a driver and car from an app on your phone. This is different from public transportation because it takes you wherever you want to go rather than to designated stops. Uber and Lyft are car-for-hire services, which means you request an Uber or a Lyft, and a driver is dispatched. Uber and Lyft drivers do not have a special license like taxi drivers do. Instead, the drivers use their personal vehicles to offer discounted rides. If you are using an Uber or a Lyft, make sure the car make and model, license plate number, and driver&apos;s name and photo match the information on the app. If it doesn&apos;t, don&apos;t get in.</source>
+        <target>Otro tipo de transporte que podrías tomar es un Uber o Lyft. Estos son dos ejemplos de un **servicio de movilidad a demanda** o compartida, lo que significa que llamas a un auto con chofer desde una aplicación en tu teléfono celular. Esto es diferente al transporte público porque te lleva a donde tú quieras en lugar de a paradas designadas. Uber y Lyft son servicios de alquiler de autos, lo que significa que pides un Uber o un Lyft y te envían un conductor. Los conductores de Uber y Lyft no tienen una licencia especial como sí la tienen los conductores de taxis. En cambio, los conductores utilizan sus vehículos particulares para ofrecer viajes con descuento. Si utilizas Uber o Lyft, asegúrate de que la marca y modelo del auto, el número de placa del vehículo y el nombre y la fotografía del conductor coincidan con la información en la aplicación. De lo contrario, no te subas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">264</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0119__h2__L266">
+        <source>Staying Safe at Work</source>
+        <target>Estar seguro en el trabajo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">266</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0120__paragraph__L268">
+        <source>Many teens begin working while in high school; some have seasonal or year-round jobs. Teen workplace injuries involve slippery floors, hot grills and fryers, and sharp knives due to often working in the fast-food industry. Workplace injuries also occur because of inexperience and lack of proper training. Regardless of the job you may have, it is important you stay safe while working. Your employer is responsible for keeping the work environment safe. The Occupational Safety and Health Administration (OSHA) is responsible for enforcing laws around safe working environments.</source>
+        <target>Muchos adolescentes comienzan a trabajar mientras están en la preparatoria; algunos tienen trabajos de temporada o durante todo el año. Las lesiones en el lugar de trabajo de los adolescentes involucran pisos resbaladizos, parrillas y freidoras calientes y cuchillos afilados debido a que a menudo trabajan en la industria de comida rápida. Las lesiones en el lugar de trabajo también ocurren debido a la falta de experiencia y capacitación adecuada. Independientemente del trabajo que puedas tener, es importante que estés seguro mientras trabajas. Tu empleador es responsable de mantener seguro el ambiente de trabajo. La Administración de Salud y Seguridad Ocupacional (OSHA, por sus siglas en inglés) es responsable de hacer cumplir las leyes sobre ambientes de trabajo seguros.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">268</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0121__h3__L272">
+        <source>Tips for Staying Safe at Work</source>
+        <target>Consejos para estar seguro en el trabajo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">272</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0122__list-item__L274">
+        <source>Know the labor laws for your age and state.</source>
+        <target>Conoce las leyes laborales para tu edad y estado.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">274</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0123__list-item__L275">
+        <source>Make sure you are properly trained and ask questions if you don&apos;t understand something.</source>
+        <target>Asegúrate de estar debidamente capacitado y realiza preguntas si no entiendes algo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">275</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0124__list-item__L276">
+        <source>Be alert and recognize potential hazards in your workspace.</source>
+        <target>Estate alerta y reconoce los peligros potenciales en tu lugar de trabajo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">276</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0125__list-item__L277">
+        <source>Wear proper safety gear if applicable.</source>
+        <target>Utiliza el equipo de seguridad adecuado si corresponde.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">277</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0126__list-item__L278">
+        <source>Use safety equipment properly.</source>
+        <target>Utiliza el equipo de seguridad de manera correcta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">278</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0127__list-item__L279">
+        <source>Know and follow all safety rules and instructions.</source>
+        <target>Conoce y sigue todas las reglas e instrucciones de seguridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">279</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0128__list-item__L280">
+        <source>If working with tools and machines: don&apos;t remove machine guards, follow maintenance schedules, and never interfere with moving machinery.</source>
+        <target>Si trabajas con herramientas y máquinas: no quites las protecciones de las máquinas, cumple con los programas de mantenimiento, y nunca toques la maquinaria cuando esté en movimiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">280</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0129__h2__L284">
+        <source>Water Safety</source>
+        <target>Seguridad en el agua</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">284</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0130__paragraph__L286">
+        <source>Water activities include swimming, boating, water skiing, kayaking, stand-up paddleboarding, and many other fun activities. Injuries can include shoulder, back, and knee injuries from repetitive movements from swimming, kayaking, and stand-up paddleboarding. Water skiing and personal watercraft (e.g., jet skis, waverunners) can also result in collision-related injuries if the skier or driver hits the water at a high rate of speed or if personal watercrafts run into something or someone. Injuries including sprains and fractures often happen to the shoulders, back, and knees. In addition to a variety of injuries, water activities also involve the risk of unintentional drowning. Prevent injuries and drowning by following these tips to stay safe in the water.</source>
+        <target>La actividades acuáticas incluyen natación, paseos en lancha, esquí acuático, kayak, surf de remo y muchas otras actividades divertidas. Las lesiones pueden incluir lesiones en los hombros, espalda y rodillas debido a movimientos repetitivos por nadar, hacer kayak y surf de remo. El esquí acuático y las motos de agua (ej. jet skis, waverunners) también pueden provocar lesiones relacionadas con colisiones si el esquiador o el conductor se golpean con el agua a alta velocidad o si las motos de agua personales chocan contra algo o a alguien. Las lesiones como esguinces y fracturas con frecuencia ocurren en los hombros, la espalda y las rodillas. Además de una variedad de lesiones, las actividades acuáticas también implican un riesgo de ahogamiento involuntario. Evita lesiones y el ahogamiento siguiendo estos consejos para estar seguro en el agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">286</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0131__list-item__L288">
+        <source>Learn how to swim.</source>
+        <target>Aprende a nadar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">288</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0132__list-item__L289">
+        <source>Always swim with a friend and in areas with lifeguards.</source>
+        <target>Siempre nada con un amigo y en áreas donde haya guardavidas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">289</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0133__list-item__L290">
+        <source>Make sure you wear a U.S. Coast Guard–approved life jacket when swimming if you are inexperienced or on a boat of any kind or when involved in any water activities.</source>
+        <target>Asegúrate de utilizar un chaleco salvavidas aprobado por la Guardia Costera de los EE. UU. cuando nades si no tienes experiencia o si te encuentras en un bote o lancha de cualquier tipo o cuando participas en cualquier actividad acuática.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">290</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0134__list-item__L291">
+        <source>Do not dive in shallow water or water you can&apos;t see into. Enter the water feet first for your safety.</source>
+        <target>No te tires de cabeza en aguas poco profundas o en aguas turbias en las que no puedas ver. Por tu seguridad, introduce primero los pies en el agua.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">291</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0135__list-item__L292">
+        <source>When swimming in lakes, rivers, or oceans, avoid swimming in really cold water and watch out for currents.</source>
+        <target>Cuando estés nadando en un lago, río u océano evita nadar en aguas muy frías y ten cuidado de las corrientes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">292</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0136__list-item__L293">
+        <source>If someone starts to struggle in the water or begins to drown, reach out and have them grab your hand or arm so you can pull them to a shallower depth. Make sure someone is also holding onto you so you don&apos;t get pulled in. You can also throw a life buoy or extend a pool noodle for the person to grab so you can pull them to the edge.</source>
+        <target>Si alguien comienza a tener dificultades en el agua o comienza a ahogarse, acércate y haz que te tome de la mano o del brazo de manera que puedas llevar a la persona a una profundidad menor. Asegúrate también de que haya alguien sujetándote a ti para que no seas arrastrado hacia adentro. También puedes arrojar una boya salvavidas o acercar un flotador tipo fideo para que la persona se sujete y puedas llevarla al borde.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">293</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0137__list-item__L294">
+        <source>Participate in a boater safety course.</source>
+        <target>Participa en un curso de seguridad para navegantes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">294</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0138__list-item__L295">
+        <source>Don&apos;t use a personal watercraft or waterski at dusk or later.</source>
+        <target>No utilices una moto de agua o esquí acuático al anochecer o más tarde.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">295</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0139__list-item__L296">
+        <source>Do not use alcohol or drugs of any kind when swimming, boating, jet skiing, or using other watercraft. Any type of impairment caused by substance use may result in injury or death to yourself or others.</source>
+        <target>No consumas alcohol o drogas de ningún tipo cuando estés nadando, paseando en lancha, en una moto de agua o utilizando otra embarcación. Cualquier tipo de impedimento causado por el consumo de sustancias puede resultar en lesiones o la muerte para ti o para terceros.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">296</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0140__h3__L300">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">300</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0141__paragraph__L302">
+        <source>Search online to find resources that provide valid and reliable resources in your city or town for the following situations:</source>
+        <target>Busca en Internet recursos que brinden información válida y confiable en tu ciudad o pueblo para las siguientes situaciones:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">302</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0142__list-item__L304">
+        <source>Which intersections or areas have the highest and lowest occurrences of accidents involving pedestrians and vehicles? Involving bicycle and vehicles?</source>
+        <target>¿Qué intersecciones o áreas tienen los números más altos y más bajos de accidentes que involucran a peatones y vehículos? ¿Y que involucran bicicletas y vehículos?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">304</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0143__list-item__L305">
+        <source>Which times of day and night are the safest and least safe to take public transportation?</source>
+        <target>¿Qué horas del día y de la noche son las más seguras y las menos seguras para tomar el transporte público?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">305</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0144__list-item__L306">
+        <source>Which ride-hailing service, if your town or city has one, in your area has the best and worst safety records?</source>
+        <target>¿Qué servicio de movilidad a demanda de tu zona, si lo hay en tu pueblo o ciudad, tiene los mejores y los peores índices de seguridad?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">306</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0145__h3__L312">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">312</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0146__paragraph__L314">
+        <source>This lesson focused on accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en acceder a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">314</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0147__paragraph__L318">
+        <source>You are waiting at the bus stop for the 4:30 bus to take you to the mall. There is one other person, a stranger, at the bus stop with you. The bus is still 10 minutes away. A car pulls up with some guys from your school in it. You know one of them is your friend&apos;s brother who is meeting up with you at the mall. They are all being loud and laughing, and you can&apos;t tell if they are laughing at you or at something else. You feel very uncomfortable. Your friend&apos;s brother asks if you want a ride to the mall to meet his sister. You decline, but he persists, and now some of the other guys in the car start telling you to ride with them. Using your refusal skills, write out what you would say to the guys in the car.</source>
+        <target>Estás esperando el autobús de las 4:30 en la parada de autobuses para que te lleve al centro comercial. Hay una persona más contigo que no conoces en la parada de autobuses. Todavía faltan 10 minutos para que llegue el autobús. Un auto se detiene y ves que dentro hay algunos chicos de tu escuela. Sabes que uno de ellos es el hermano de tu amiga con quien te vas a encontrar en el centro comercial. Todos están haciendo ruido y se están riendo, y no te puedes dar cuenta si se están riendo de ti o de otra cosa. Te sientes muy incómoda. El hermano de tu amiga te pregunta si quieres que te lleve al centro comercial para encontrarte con ella. Le dices que no pero él insiste y otro de los chicos que están en el auto comienza a decirte que vayas con ellos. Utilizando tus habilidades de rechazo, escribe qué les dirías a los chicos que están en el auto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">318</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0148__paragraph__L322">
+        <source>If you drive, keep track of how many times you check your phone while you are driving. Do you check it at stop signs and stop lights or sneak a glance when you get a new message or alert? If you don&apos;t drive, keep track of how many times the driver checks their phone while driving. Checking the phone may have become a habit for people and they aren&apos;t even aware they are doing it. Keep track for one week and then reflect on what you learned about your phone use or that of someone you ride with.</source>
+        <target>Si conduces, lleva un registro de cuántas veces revisas tu teléfono mientras conduces. ¿Lo revisas en las señales de alto y los semáforos o echas un vistazo cuando recibes un nuevo mensaje o notificación? Si no conduces, lleva un registro de cuántas veces el conductor revisa su teléfono mientras conduce. Puede que revisar el teléfono se haya convertido en un hábito para las personas y ni siquiera se dan cuenta de que lo están haciendo. Lleva un registro durante una semana y luego reflexiona sobre lo que aprendiste sobre el uso de tu teléfono o el de alguien con quien viajas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">322</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0149__h2__L328">
+        <source>Lesson Review: Safety in the Community</source>
+        <target>Revisión de la lección: Seguridad en la comunidad</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">328</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0150__h3__L330">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">330</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0151__list-item__L332">
+        <source>Schools are improving building designs to include hallways that have convenient exits and making office areas centrally located so they are easy to access from all locations in the building. Schools are also locking all outside doors so visitors must enter through one main door and show identification to get in. Schools are also developing policies for what to do in an active shooter situation with a focus on run, hide, and fight.</source>
+        <target>Las escuelas están mejorando los diseños edilicios para incluir pasillos que tengan salidas convenientes y haciendo que las áreas de oficinas estén ubicadas en el centro para que sean de fácil acceso desde todas las ubicaciones del edificio. Las escuelas también están cerrando todas las puertas externas de manera que los visitantes deban ingresar por una puerta principal y mostrar su identificación para entrar. Las escuelas también están desarrollando políticas sobre qué hacer en una situación de tirador activo centrándose en los métodos de correr, esconderse y pelear.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">332</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0152__list-item__L333">
+        <source>To stay safe in public places, you should be alert for suspicious people and vehicles, avoid walking alone at night, and always have your fully charged cell phone with you when out in public.</source>
+        <target>Para estar seguro en lugares públicos, debes estar atento a personas y vehículos sospechosos, evitar caminar solo por la noche y siempre tener tu teléfono celular cargado por completo cuando estés fuera de tu casa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">333</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0153__list-item__L334">
+        <source>Male teens, teens driving with teen passengers, and teens who have just obtained their license are at the highest risk for a motor vehicle crash because they are often inexperienced in recognizing dangerous situations, may not wear seatbelts regularly, are often distracted while driving, and tend to speed.</source>
+        <target>Los adolescentes varones, los adolescentes que conducen con pasajeros adolescentes y los adolescentes que acaban de obtener su licencia corren el mayor riesgo de sufrir un accidente automovilístico porque a menudo no tienen experiencia en reconocer situaciones peligrosas, es posible que no usen el cinturón de seguridad habitualmente, a menudo se distraen mientras conducen y tienden a ir a mayor velocidad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">334</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0154__list-item__L335">
+        <source>To avoid workplace injuries, make sure to get the proper training to do your job safely, stay alert for potential hazards in your workspace, wear proper safety gear when applicable, use safety equipment properly, and know and follow the safety rules and instructions.</source>
+        <target>Para evitar lesiones en el lugar de trabajo, asegúrate de obtener la capacitación adecuada para hacer tu trabajo de manera segura, estate atento a posibles peligros en tu espacio laboral, utiliza el equipo de seguridad adecuado cuando corresponda, utiliza el equipo de seguridad de manera correcta y conoce y sigue las reglas e instrucciones de seguridad.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">335</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0155__h3__L337">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">337</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0156__list-item__L339">
+        <source>A person actively engaged in killing or attempting to kill people in a populated area is known as a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Una persona dedicada activamente a matar o intentar matar personas en un área poblada se denomina un/una \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">339</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0157__list-item__L340">
+        <source>Teen workplace injuries are often caused by \_\_\_\_\_\_\_\_\_\_\_\_\_\_ and lack of proper training.</source>
+        <target>Las lesiones de los adolescentes en el lugar de trabajo a menudo son causadas por el/la \_\_\_\_\_\_\_\_\_\_\_\_\__ y la falta de capacitación adecuada.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">340</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0158__list-item__L341">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ is any activity that takes the driver&apos;s attention away from driving.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ es cualquier actividad que desvíe la atención del conductor de la tarea de conducir.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">341</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0159__list-item__L342">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ stands for \_\_\_\_\_\_\_\_\_\_\_\_\_\_, which is when someone who is intoxicated gets behind the wheel of a car.</source>
+        <target>\_\_\_\_\_\_\_\_\_\_\_\_\__ significa \_\_\_\_\_\_\_\_\_\_\_\_\_\_, que es cuando alguien que está ebrio está al volante de un auto.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">342</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0160__list-item__L343">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ driving is as dangerous as drunk driving.</source>
+        <target>Conducir \_\_\_\_\_\_\_\_\_\_\_\_\__ es tan peligroso como conducir ebrio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">343</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0161__list-item__L344">
+        <source>Subways, which charge fares and run on fixed routes, are a type of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Los subterráneos, que cobran tarifas y van por rutas establecidas, son un tipo de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">344</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0162__list-item__L345">
+        <source>Using an app on your phone to hail a driver and car to take you exactly where you need to go is a(n) \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Utilizar una aplicación en tu teléfono celular para llamar a un conductor y un auto para que te lleve exactamente a donde necesitas ir se denomina un/una \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">345</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0163__list-item__L346">
+        <source>List in order the three steps a person should take in an active shooter situation: \_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Enumera en orden los tres pasos que una persona debe seguir en una situación de tirador activo: \_\_\_\_\_\_\_\_\_\_\_\_\_\_, \_\_\_\_\_\_\_\_\_\_\_\_\_\_ y \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">346</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0164__h3__L348">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">348</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0165__paragraph__L350">
+        <source>Do you think teens are more likely to engage in distracted driving? Research information on distracted driving and use it to help you with your answer. Write a paragraph to explain your perspective.</source>
+        <target>¿Crees que los adolescentes tienen más probabilidades de realizar una conducción distraída? Investiga sobre la conducción distraída y utiliza la información para ayudarte con tu respuesta. Escribe un párrafo para explicar tu punto de vista.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">350</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0166__h3__L352">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">352</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-14-2__0167__paragraph__L354">
+        <source>Whenever your best friend rides with you, they refuse to wear their seatbelt and constantly try to show you stuff on their phone. You have repeatedly told them they need to follow the law and wear their seatbelt and to stop showing you their phone, but they just get mad and tell you to stop being so uptight. You need help with what to say to them so they will respect your requests instead of getting upset. Talk to a family member or trusted adult about ways in which you can talk to your friend.</source>
+        <target>Cada vez que tu mejor amigo viaja contigo, se niega a usar el cinturón de seguridad y constantemente trata de mostrarte cosas en su teléfono. Le has dicho muchas veces que debe cumplir con la ley y usar el cinturón de seguridad y que deje de mostrarte su teléfono, pero solo se enoja y te dice que no seas tan estricto. Necesitas ayuda para saber qué decirle para que respete tu pedido en lugar de enojarse. Habla con un miembro de la familia o un adulto de confianza sobre las formas en las que puedes hablar con tu amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-14-2.md</context>
+          <context context-type="linenumber">354</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

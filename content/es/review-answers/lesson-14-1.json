@@ -1,0 +1,47 @@
+{
+  "lesson": "14.1",
+  "title": "Prevención de lesiones y seguridad en el hogar",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "no intencionales"
+      ]
+    },
+    {
+      "answers": [
+        "lesiones intencionales"
+      ]
+    },
+    {
+      "answers": [
+        "consciente de la seguridad"
+      ]
+    },
+    {
+      "answers": [
+        "desastre natural"
+      ]
+    },
+    {
+      "answers": [
+        "casa",
+        "familiar",
+        "amigo"
+      ]
+    },
+    {
+      "answers": [
+        "oxígeno",
+        "calor",
+        "combustible"
+      ],
+      "accepts": [
+        [
+          "oxigeno"
+        ],
+        [],
+        []
+      ]
+    }
+  ]
+}

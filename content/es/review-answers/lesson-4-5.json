@@ -1,0 +1,49 @@
+{
+  "lesson": "4.5",
+  "title": "Tomar decisiones nutricionales saludables",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "procesados"
+      ]
+    },
+    {
+      "answers": [
+        "alimentario tóxico"
+      ],
+      "accepts": [
+        "alimentario toxico"
+      ]
+    },
+    {
+      "answers": [
+        "Sodio"
+      ]
+    },
+    {
+      "answers": [
+        "hipertensión"
+      ],
+      "accepts": [
+        "presión arterial alta",
+        "hipertension",
+        "presion arterial alta"
+      ]
+    },
+    {
+      "answers": [
+        "saturada"
+      ]
+    },
+    {
+      "answers": [
+        "antioxidantes"
+      ]
+    },
+    {
+      "answers": [
+        "insaturadas"
+      ]
+    }
+  ]
+}

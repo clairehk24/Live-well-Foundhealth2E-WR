@@ -1,0 +1,60 @@
+{
+  "lesson": "9.4",
+  "title": "Relaciones de pareja",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "Salir con alguien"
+      ]
+    },
+    {
+      "answers": [
+        "atracción"
+      ],
+      "accepts": [
+        "atraccion"
+      ]
+    },
+    {
+      "answers": [
+        "amor"
+      ]
+    },
+    {
+      "answers": [
+        "sexting"
+      ]
+    },
+    {
+      "answers": [
+        "intimidad"
+      ]
+    },
+    {
+      "answers": [
+        "emocional"
+      ]
+    },
+    {
+      "answers": [
+        "física"
+      ],
+      "accepts": [
+        "fisica"
+      ]
+    },
+    {
+      "answers": [
+        "límites"
+      ],
+      "accepts": [
+        "limites"
+      ]
+    },
+    {
+      "answers": [
+        "Abstinencia"
+      ]
+    }
+  ]
+}

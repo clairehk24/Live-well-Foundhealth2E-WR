@@ -1,0 +1,80 @@
+[
+  {
+    "destination": "scripts/build.mjs",
+    "reference": "Live-well-comphshealth2E-WR/scripts/build.mjs",
+    "referenceSHA256": "a565ddbbb51ab2801ca37f4baec292a73fa525e6bbaf77ee1ae9615aeaecfb86",
+    "adaptedSHA256": "b4ef3f4c1bf782af789841f109752b854e5b7c1e88898c2eaa15520dc1b6ffcd"
+  },
+  {
+    "destination": "scripts/build-resource-hub.mjs",
+    "reference": "Live-well-comphshealth2E-WR/scripts/build-resource-hub.mjs",
+    "referenceSHA256": "f8275873c05c9e8b94e4afdd6afc1627c48ef5da1e0954dd21cb1a8aaded4f9e",
+    "adaptedSHA256": "72fd6169e21b31ab32508c4b8191ab87a2383a5588d918d1bdda29ef18c9b4b2"
+  },
+  {
+    "destination": "scripts/build-lesson-1-1-data.mjs",
+    "reference": "Live-well-comphshealth2E-WR/scripts/build-lesson-1-1-data.mjs",
+    "referenceSHA256": "5a1e425f57f89dabfbb8dc02c62ac90c9c324caeee64985b2fcb4fb1255d8759",
+    "adaptedSHA256": "7b65d440da1c92b8940cefbd21eff0f3e62b9b2b4ecef1d4c52814a794231e40"
+  },
+  {
+    "destination": "scripts/locale-utils.mjs",
+    "reference": "Live-well-comphshealth2E-WR/scripts/locale-utils.mjs",
+    "referenceSHA256": "e3d3260cbd8d5240f0452999c872d4a5bf59b5b24ac70b8675332a06b1516a70",
+    "adaptedSHA256": "e3d3260cbd8d5240f0452999c872d4a5bf59b5b24ac70b8675332a06b1516a70"
+  },
+  {
+    "destination": "scripts/zip-utils.mjs",
+    "reference": "Live-well-comphshealth2E-WR/scripts/zip-utils.mjs",
+    "referenceSHA256": "c78b23d88a6266c98c37cfbeec4897fc6f1b821621c4b29f411fe266fdebf8e9",
+    "adaptedSHA256": "c78b23d88a6266c98c37cfbeec4897fc6f1b821621c4b29f411fe266fdebf8e9"
+  },
+  {
+    "destination": "scripts/validate.mjs",
+    "reference": "Live-well-comphshealth2E-WR/scripts/validate.mjs",
+    "referenceSHA256": "2b46eea17b2859d20eb1cd4ca66a4fd0eda48ddb5bffb7ebd888065593520c70",
+    "adaptedSHA256": "2de75d3e5b90f5ce909b1206f11868e0f30bae1707e51ed89b784263a9a4335c"
+  },
+  {
+    "destination": "scripts/import-sources.py",
+    "reference": "Live-well-comphshealth2E-WR/scripts/import-sources.py",
+    "referenceSHA256": "a65ea6c3c7957ccc46367adaa07319381b2593b1d2a70d414d77a91ef20e447a",
+    "adaptedSHA256": "527a4bc900f4b9252fff9a883b0c06d5c31043c6d50e36e51fbcf9f103a1ec04"
+  },
+  {
+    "destination": "scripts/package-site.py",
+    "reference": "Live-well-comphshealth2E-WR/scripts/package-site.py",
+    "referenceSHA256": "e8d1000c3526eff5974ddc083d5087d7c79075f9c6d13471c3f4c11ea8c55cdc",
+    "adaptedSHA256": "cd98d403d175aa6284d3196f4e8d40274acb20be3d8f8845e909d1ca904ec861"
+  },
+  {
+    "destination": "scripts/verify-upstream.py",
+    "reference": "Live-well-comphshealth2E-WR/scripts/verify-upstream.py",
+    "referenceSHA256": "b16647faf13971e4034ad53c35ac7a94e774335c7de05693d0333126ac71f286",
+    "adaptedSHA256": "7aa3de195a1caa12cba8e9c2e1ce6700df8344b7e4a07ce06a29203e81811c25"
+  },
+  {
+    "destination": "site/resource-hub.css",
+    "reference": "Live-well-comphshealth2E-WR/site/resource-hub.css",
+    "referenceSHA256": "7b77daacec8ff8d7a2d1e9b29e1674778410bd845d72ab666dd4095863ec630f",
+    "adaptedSHA256": "7b77daacec8ff8d7a2d1e9b29e1674778410bd845d72ab666dd4095863ec630f"
+  },
+  {
+    "destination": "site/resource-hub.js",
+    "reference": "Live-well-comphshealth2E-WR/site/resource-hub.js",
+    "referenceSHA256": "10328175c2a05d507ab86f801d053e354ac8d9f2b208df5a875096febe65df84",
+    "adaptedSHA256": "75b2b983eadd9843a7d536b40737c01e8aaabace47d56b03daf0b28944adfc3b"
+  },
+  {
+    "destination": "tests/dom-harness.mjs",
+    "reference": "Live-well-comphshealth2E-WR/tests/dom-harness.mjs",
+    "referenceSHA256": "9410175dc171922ed9fa101c9e24a82cb80cd78f94db0a2ee88217696b40af3d",
+    "adaptedSHA256": "9410175dc171922ed9fa101c9e24a82cb80cd78f94db0a2ee88217696b40af3d"
+  },
+  {
+    "destination": "tests/interactions.mjs",
+    "reference": "Live-well-comphshealth2E-WR/tests/interactions.mjs",
+    "referenceSHA256": "c7ebc0e8ac10c164ff64be591c14d45ffeb1056f6145c9b5bce65dc14bee0d12",
+    "adaptedSHA256": "5b3b2e50a0be6d0ad4a6a43cf15e7ae2c3ac085488de6d1b79d780a2c683adf7"
+  }
+]

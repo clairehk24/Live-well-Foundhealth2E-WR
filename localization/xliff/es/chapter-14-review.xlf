@@ -1,0 +1,826 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-14-review.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-14-review__0001__h1__L8">
+        <source>Chapter 14 Review: Injury Prevention, Safety, and First Aid</source>
+        <target>Capítulo 14 Revisión: Prevención de lesiones, seguridad y primeros auxilios</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0002__h2__L10">
+        <source>Action Plan: Staying Safe and Injury-Free</source>
+        <target>Plan de acción: Mantenerse seguro e ileso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0003__paragraph__L12">
+        <source>Use the My Action Plan worksheet to develop a plan to stay safe and injury-free. Here is an example.</source>
+        <target>Utiliza la ficha Mi plan de acción para desarrollar un plan para mantenerte seguro e ileso. Aquí hay un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0004__h3__L16">
+        <source>My Action Plan: Learn First Aid and CPR</source>
+        <target>Mi plan de acción: Aprender primeros auxilios y RCP</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0005__paragraph__L18">
+        <source>**Step 1: Identify the health behavior you are going to work on.**</source>
+        <target>**Paso 1: Identifica la conducta de salud en la que vas a trabajar.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0006__figure-caption__L20">
+        <source>I want to take a first aid and CPR class.</source>
+        <target>Quiero tomar una clase de primeros auxilios y RCP.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0007__paragraph__L22">
+        <source>**Step 2: Write SMART goal(s).**</source>
+        <target>**Paso 2: Escribe la(s) meta(s) SMART.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0008__paragraph__L24">
+        <source>Write one or two short-term goals (one day to one month long).</source>
+        <target>Escribe una o dos metas a corto plazo (de un día a un mes).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0009__figure-caption__L26">
+        <source>I will do a Google search to find out where I can take a first aid and CPR class.</source>
+        <target>Haré una búsqueda en Google para ver dónde puedo tomar clases de primeros auxilios y RPC.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0010__paragraph__L28">
+        <source>Write a long-term goal (one to six months or more).</source>
+        <target>Escribe una meta a largo plazo (de uno a seis meses o más).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0011__figure-caption__L30">
+        <source>I will sign up for a first aid and CPR class.</source>
+        <target>Me inscribiré en una clase de primeros auxilios y RCP.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0012__paragraph__L32">
+        <source>**Step 3: Make a plan.**</source>
+        <target>**Paso 3: Diseña un plan.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0013__paragraph__L34">
+        <source>Identify two to five action steps (strategies) you could do to meet your goal.</source>
+        <target>Identifica de dos a cinco pasos (estrategias) que podrías dar para cumplir tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0014__figure-caption__L36">
+        <source>I am always busy, so I will block out one hour to look up information on where I can take a first aid and CPR class.</source>
+        <target>Siempre estoy ocupado, así que reservaré una hora para buscar información sobre dónde puedo tomar una clase de primeros auxilios y RCP.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0015__figure-caption__L38">
+        <source>I will have my calendar with me so I can schedule a class when I find one I can take. I know if I don&apos;t sign up for it right away, then I may not get around to it again.</source>
+        <target>Tendré el calendario a mano para poder programar una clase cuando encuentre una que pueda tomar. Sé que si no me inscribo enseguida puede que después no me decida a hacerlo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0016__paragraph__L40">
+        <source>**Step 4: Execute your plan and track your progress.**</source>
+        <target>**Paso 4: Implementa tu plan y lleva un registro de tu progreso.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0017__paragraph__L42">
+        <source>**Short-term goal**</source>
+        <target>**Meta a corto plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0018__list-item__L43">
+        <source>[x] Met  [ ] Not met  Date: May 31</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: 31 de mayo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0019__paragraph__L45">
+        <source>**Long-term goal**</source>
+        <target>**Meta a largo plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0020__list-item__L46">
+        <source>[ ] Met  [x] Not met  Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>[ ] Cumplida [x] No cumplida Fecha: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0021__paragraph__L48">
+        <source>If you met your goal, what supports and actions helped you to be successful?</source>
+        <target>Si cumpliste tu meta, ¿qué apoyos y acciones te ayudaron a lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0022__figure-caption__L50">
+        <source>I met my short-term goal because I set aside one hour and found a first aid and CPR class I could take at the YMCA.</source>
+        <target>Cumplí mi meta a corto plazo porque dediqué una hora y encontré una clase de primeros auxilios y RCP que puedo tomar en el YMCA.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0023__paragraph__L52">
+        <source>If you did not meet your goal, what barriers made it harder for you to be successful?</source>
+        <target>Si no cumpliste tu meta, ¿qué barreras hicieron que fuera más difícil lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0024__figure-caption__L54">
+        <source>I did not meet my long-term goal because even though I found a class, I decided not to sign up for it until a friend could go with me. I am working on trying to get my friend to go with me.</source>
+        <target>No cumplí mi meta a largo plazo porque si bien encontré una clase, decidí no inscribirme hasta que un amigo pudiera ir conmigo. Estoy tratando de que mi amigo venga conmigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0025__h2__L58">
+        <source>Test Your Knowledge</source>
+        <target>Evalúa tus conocimientos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0026__paragraph__L60">
+        <source>Select the best answer for each question.</source>
+        <target>Selecciona la mejor respuesta para cada pregunta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0027__list-item__L62">
+        <source>The correct order of the emergency action steps are</source>
+        <target>El orden correcto de los pasos de acción de emergencia es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0028__list-item__L63">
+        <source>a. call, check, care</source>
+        <target>a. llamar, revisar, atender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0029__list-item__L64">
+        <source>b. care, call, check</source>
+        <target>b. atender, llamar, revisar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0030__list-item__L65">
+        <source>c. check, call, care</source>
+        <target>c. revisar, llamar, atender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0031__list-item__L66">
+        <source>d. check, care, call</source>
+        <target>d. revisar, atender, llamar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0032__list-item__L68">
+        <source>Which natural disaster includes staying safe by dropping, covering, and holding?</source>
+        <target>¿Cuál es el desastre natural que para mantenerse seguro requiere tirarse al piso, cubrirse y sujetarse?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0033__list-item__L69">
+        <source>a. thunderstorm</source>
+        <target>a. tormenta eléctrica</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0034__list-item__L70">
+        <source>b. tornado</source>
+        <target>b. tornado</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0035__list-item__L71">
+        <source>c. earthquake</source>
+        <target>c. terremoto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0036__list-item__L72">
+        <source>d. hurricane</source>
+        <target>d. hurricane</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0037__list-item__L74">
+        <source>How many characters should your password be?</source>
+        <target>¿Cuántos caracteres debe tener tu contraseña?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0038__list-item__L75">
+        <source>a. 6</source>
+        <target>a. 6</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0039__list-item__L76">
+        <source>b. 8</source>
+        <target>b. 8</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0040__list-item__L77">
+        <source>c. 10</source>
+        <target>c. 10</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0041__list-item__L78">
+        <source>d. 12</source>
+        <target>d. 12</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0042__list-item__L80">
+        <source>When the bones that meet at a joint move out of their normal position, this is known as a</source>
+        <target>Cuando los huesos que se unen en una articulación se salen de su posición normal se denomina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0043__list-item__L81">
+        <source>a. sprain</source>
+        <target>a. esguince</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0044__list-item__L82">
+        <source>b. dislocation</source>
+        <target>b. dislocación</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0045__list-item__L83">
+        <source>c. strain</source>
+        <target>c. distensión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0046__list-item__L84">
+        <source>d. fracture</source>
+        <target>d. fractura</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0047__list-item__L86">
+        <source>An example of an intentional injury is</source>
+        <target>Un ejemplo de una lesión intencional es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0048__list-item__L87">
+        <source>a. suicide</source>
+        <target>a. suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0049__list-item__L88">
+        <source>b. drowning</source>
+        <target>b. ahogamiento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0050__list-item__L89">
+        <source>c. motor vehicle crash</source>
+        <target>c. accidente automovilístico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0051__list-item__L90">
+        <source>d. fall</source>
+        <target>d. caída</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0052__list-item__L92">
+        <source>A virus designed to invade your computer system and perform damaging actions on it to change the way it operates is known as</source>
+        <target>Al virus diseñado para invadir tu sistema informático y ejecutar acciones dañinas para cambiar la forma en que funciona se lo denomina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0053__list-item__L93">
+        <source>a. antivirus</source>
+        <target>a. antivirus</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0054__list-item__L94">
+        <source>b. phishing</source>
+        <target>b. phishing</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0055__list-item__L95">
+        <source>c. hacker</source>
+        <target>c. pirata informático</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0056__list-item__L96">
+        <source>d. malware</source>
+        <target>d. software malicioso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0057__list-item__L98">
+        <source>What is the correct order of heat-related emergencies from least critical to most severe?</source>
+        <target>¿Cuál es el orden correcto de las emergencias relacionadas con el calor desde la menos crítica a la más grave?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0058__list-item__L99">
+        <source>a. heat cramps, heat stroke, heat exhaustion</source>
+        <target>a. calambres por calor, golpe de calor, agotamiento por calor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0059__list-item__L100">
+        <source>b. heat stroke, heat cramps, heat exhaustion</source>
+        <target>b. golpe de calor, calambres por calor, agotamiento por calor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0060__list-item__L101">
+        <source>c. heat cramps, heat exhaustion, heat stroke</source>
+        <target>c. calambres por calor, agotamiento por calor, golpe de calor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0061__list-item__L102">
+        <source>d. heat stroke, heat exhaustion, heat cramps</source>
+        <target>d. golpe de calor, agotamiento por calor, calambres por calor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0062__list-item__L104">
+        <source>When doing CPR, what is the ratio of chest compressions to rescue breaths?</source>
+        <target>Cuando realizas RCP, ¿cuál es la relación entre las compresiones en el pecho y las respiraciones de rescate?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0063__list-item__L105">
+        <source>a. 1 to 15</source>
+        <target>a. 1 a 15</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0064__list-item__L106">
+        <source>b. 30 to 2</source>
+        <target>b. 30 a 2</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0065__list-item__L107">
+        <source>c. 15 to 1</source>
+        <target>c. 15 a 1</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0066__list-item__L108">
+        <source>d. 2 to 30</source>
+        <target>d. 2 a 30</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0067__list-item__L110">
+        <source>An example of an unintentional injury is</source>
+        <target>Un ejemplo de una lesión involuntaria es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0068__list-item__L111">
+        <source>a. self-injury</source>
+        <target>a. autolesión</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0069__list-item__L112">
+        <source>b. homicide</source>
+        <target>b. homicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0070__list-item__L113">
+        <source>c. fall</source>
+        <target>c. caída</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0071__list-item__L114">
+        <source>d. suicide</source>
+        <target>d. suicidio</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0072__list-item__L116">
+        <source>RICE stands for</source>
+        <target>RICE representa las iniciales en inglés de</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0073__list-item__L117">
+        <source>a. rest, immobilize, compress, evaluate</source>
+        <target>a. reposo, inmovilizar, comprimir, evaluar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0074__list-item__L118">
+        <source>b. raise, ice, cold, elevate</source>
+        <target>b. levantar, hielo, compresa fría, elevar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0075__list-item__L119">
+        <source>c. raise, immobilize, cold, evaluate</source>
+        <target>c. levantar, inmovilizar, compresa fría, evaluar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0076__list-item__L120">
+        <source>d. rest, immobilize, cold, elevate</source>
+        <target>d. reposo, inmovilizar, compresa fría, elevar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0077__h2__L122">
+        <source>Project-Based Learning: Keeping You Safe and Injury-Free</source>
+        <target>Aprendizaje basado en proyectos: Mantenerte seguro e ileso</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0078__h3__L124">
+        <source>What to Remember</source>
+        <target>Qué recordar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0079__paragraph__L126">
+        <source>There are many areas of your life to think about when you are told to keep safe. It could be at your home, at school, on the Internet, in your social media, during a natural disaster, during a fire, on public transportation, riding your bike, and so many others. Staying safe can be as simple as being aware of your surroundings and the people around you—acquaintances and strangers alike. Keep your head up and keep looking around at all that is happening instead of burying your head in your phone and making yourself vulnerable.</source>
+        <target>Existen muchas áreas de tu vida en las que pensar cuando te dicen que te mantengas seguro. Puede ser en tu casa, en la escuela, en Internet, en tus redes sociales, durante un desastre natural, durante un incendio, en el transporte público, andando en bicicleta y en muchas otras. Estar seguro puede ser tan simple como ser consciente de tu entorno y de las personas que te rodean: tanto conocidos como desconocidos. Mantén la cabeza erguida y mira siempre a tu alrededor para ver todo lo que sucede en lugar de estar mirando tu teléfono celular y estar vulnerable.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0080__h3__L128">
+        <source>Who It Is For</source>
+        <target>Para quién es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0081__paragraph__L130">
+        <source>This is intended for students in your class or school specifically, but it could also be posted to your social media account or your school&apos;s, which could even influence students in other schools with your amazing ideas.</source>
+        <target>Esto está destinado específicamente a los estudiantes de tu clase o escuela, pero también podría publicarse en tu cuenta de redes sociales o en la de tu escuela, lo que podría incluso influir en los estudiantes de otras escuelas con tus increíbles ideas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0082__h3__L132">
+        <source>Why It Is Important</source>
+        <target>Por qué es importante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0083__paragraph__L134">
+        <source>While no one wants to think about bad things happening or about getting injured, these things do happen, so it is important to have a plan to try to stay safe and injury-free.</source>
+        <target>Si bien nadie quiere pensar en las cosas malas que pueden suceder o en lesionarse, estas cosas sí suceden, entonces es importante que tengas un plan para intentar estar seguro e ileso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0084__h3__L136">
+        <source>What to Do</source>
+        <target>Qué hacer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0085__paragraph__L138">
+        <source>You and your partner will plan 31 days of ways to keep yourself safe and injury-free that you could post on a social media platform, or if you don&apos;t have a social media option it could be used as part of the school&apos;s daily announcements. Develop a series of posts that provide one tip per day to keep yourself safe and free of injuries. Each day must include written information and a picture or short video. Work with your teacher to decide how they want your materials collected and if they want you to post directly to social media or not.</source>
+        <target>Tu compañero y tú realizarán un programa de 31 días sobre formas de estar seguros e ilesos que podrían publicar en una plataforma de redes sociales o, si no cuentan con esta opción, podrían usarlo como parte de los anuncios diarios de la escuela. Desarrolla una serie de publicaciones que brinden un consejo al día para mantenerte seguro e ileso. Cada día debe incluir información escrita y una fotografía o video corto. Trabaja con tu docente para decidir cómo quieren recopilar tu material y si quieren que lo publiques directamente en las redes sociales o no.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0086__h3__L140">
+        <source>How to Do It</source>
+        <target>Cómo hacerlo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0087__list-item__L142">
+        <source>Plan your 31 days using information from this chapter as well as other original ideas you have that we haven&apos;t already discussed. Remember that each social media post must include a picture or short video of what you are doing that will keep you safe and injury-free as well as an explanation of what you did and how it is important in your life as a high school student. Make sure your pictures, videos, and explanations are all school appropriate.</source>
+        <target>Realiza el plan de 31 días utilizando información de este capítulo así como también otras ideas originales que tengas que aún no hayamos discutido. Recuerda que cada publicación en las redes sociales debe incluir una fotografía o video corto sobre lo que estás haciendo que te mantendrá seguro e ileso así como también una explicación de lo que hiciste y cómo es importante en tu vida como alumno de escuela preparatoria. Asegúrate de que todas las fotografías, videos y explicaciones sean apropiadas para la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0088__list-item__L143">
+        <source>If both of you have social media, then you should agree on a time of day when you will both make the post at about the same time. This way you can reach twice as many people, especially if you and your partner post on different social media platforms.</source>
+        <target>Si ambos tienen redes sociales, entonces deben acordar una hora del día en la que ambos publiquen aproximadamente en el mismo momento. De esta manera pueden llegar al doble de personas especialmente si tú y tu compañero publican en diferentes redes sociales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0089__list-item__L144">
+        <source>Make sure your teacher can see your social media posts and find out if other students in the class would also like to see your posts if you aren&apos;t already friends with them.</source>
+        <target>Asegúrate de que tu docente pueda ver tus publicaciones en las redes sociales y averigua si a otros alumnos de la clase también les gustaría ver tus publicaciones si aún no son amigos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0090__h2__L146">
+        <source>Cross-Curricular Connections: Music</source>
+        <target>Conexiones intercurriculares: Música</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-14-review__0091__paragraph__L148">
+        <source>Create a song that teaches younger students about how to stay safe during different natural disasters. Make a different verse for each disaster you teach about and use a common chorus between verses. Make sure your song has a strong beat and that the lyrics are clear and easy for a younger person to learn and remember.</source>
+        <target>Elabora una canción que les enseñe a los estudiantes más jóvenes sobre cómo mantenerse seguro durante diferentes desastres naturales. Crea un verso diferente para cada desastre que enseñes y utiliza un estribillo común entre los versos. Asegúrate de que tu canción tenga un ritmo fuerte y que la letra sea clara y fácil para que las personas más jóvenes la puedan aprender y recordar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-14-review.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

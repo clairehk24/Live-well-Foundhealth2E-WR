@@ -1,0 +1,61 @@
+{
+  "lesson": "14.2",
+  "title": "Seguridad en la comunidad",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "tirador activo"
+      ]
+    },
+    {
+      "answers": [
+        "inexperiencia"
+      ]
+    },
+    {
+      "answers": [
+        "Conducción distraída"
+      ],
+      "accepts": [
+        "conduccion distraida"
+      ]
+    },
+    {
+      "answers": [
+        "DUI",
+        "conducir bajo la influencia"
+      ],
+      "accepts": [
+        [],
+        [
+          "conducir bajo la influencia del alcohol"
+        ]
+      ]
+    },
+    {
+      "answers": [
+        "somnoliento"
+      ]
+    },
+    {
+      "answers": [
+        "transporte público"
+      ],
+      "accepts": [
+        "transporte publico"
+      ]
+    },
+    {
+      "answers": [
+        "servicio de movilidad a demanda"
+      ]
+    },
+    {
+      "answers": [
+        "correr",
+        "esconderse",
+        "luchar"
+      ]
+    }
+  ]
+}

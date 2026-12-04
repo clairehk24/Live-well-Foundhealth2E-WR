@@ -1,0 +1,67 @@
+{
+  "lesson": "4.4",
+  "title": "Los sistemas digestivo y urinario",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "Digestión"
+      ],
+      "accepts": [
+        "Digestion"
+      ]
+    },
+    {
+      "answers": [
+        "Absorción"
+      ],
+      "accepts": [
+        "Absorcion"
+      ]
+    },
+    {
+      "answers": [
+        "Eliminación"
+      ],
+      "accepts": [
+        "Eliminacion"
+      ]
+    },
+    {
+      "answers": [
+        "esófago"
+      ],
+      "accepts": [
+        "esofago"
+      ]
+    },
+    {
+      "answers": [
+        "vesícula"
+      ],
+      "accepts": [
+        "vesicula"
+      ]
+    },
+    {
+      "answers": [
+        "grueso"
+      ]
+    },
+    {
+      "answers": [
+        "riñon"
+      ],
+      "accepts": [
+        "rinon"
+      ]
+    },
+    {
+      "answers": [
+        "probióticos"
+      ],
+      "accepts": [
+        "probioticos"
+      ]
+    }
+  ]
+}

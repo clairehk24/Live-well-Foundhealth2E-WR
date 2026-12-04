@@ -1,0 +1,42 @@
+{
+  "lesson": "2.2",
+  "title": "Vista y oído saludables",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "hipermetropía"
+      ],
+      "accepts": [
+        "hipermetropia"
+      ]
+    },
+    {
+      "answers": [
+        "miopía"
+      ],
+      "accepts": [
+        "miopia"
+      ]
+    },
+    {
+      "answers": [
+        "equilibrio"
+      ]
+    },
+    {
+      "answers": [
+        "norma"
+      ]
+    },
+    {
+      "answers": [
+        "sensorineural"
+      ]
+    },
+    {
+      "answers": [
+        "tinnitus"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/lesson-10-4.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="lesson-10-4__0001__h1__L7">
+        <source>LESSON 10.4: Violence, Weapons, and Gangs</source>
+        <target>LECCIÓN 10.4: Violencia, armas y pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0002__h2__L11">
+        <source>Lesson Overview</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0003__h3__L13">
+        <source>Terms to Learn</source>
+        <target>Términos a aprender</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0004__list-item__L15">
+        <source>gang</source>
+        <target>pandilla</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0005__list-item__L16">
+        <source>suspicious activity</source>
+        <target>actividad sospechosa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0006__list-item__L17">
+        <source>youth violence</source>
+        <target>violencia juvenil</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0007__h3__L19">
+        <source>The Big Picture</source>
+        <target>Concepto general</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0008__paragraph__L21">
+        <source>Youth violence, including school violence and gang activity, is a serious problem in many U.S. schools and communities. If we are to reduce or stop youth violence, we need to understand what causes it and how it affects us individually and as a community. This includes understanding the risks associated with owning and carrying weapons.</source>
+        <target>La violencia juvenil, incluida la violencia escolar y la actividad pandillera, es un problema grave en muchas escuelas y comunidades de los EE. UU. Si queremos reducir o detener la violencia juvenil, tenemos que entender qué la causa y cómo nos afecta individualmente y como comunidad. Esto incluye comprender los riesgos asociados con poseer y portar armas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0009__h3__L23">
+        <source>Learning Targets</source>
+        <target>Objetivos de aprendizaje</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0010__list-item__L25">
+        <source>Compare the risks associated with various types of weapons.</source>
+        <target>Comparar los riesgos asociados con varios tipos de armas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0011__list-item__L26">
+        <source>Describe the risks and consequences of gang involvement.</source>
+        <target>Describir los riesgos y las consecuencias de la participación en pandillas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0012__list-item__L27">
+        <source>Explain how to avoid and report gang violence.</source>
+        <target>Explicar cómo evitar y denunciar la violencia de pandillas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0013__list-item__L28">
+        <source>Analyze how public policies regarding weapons influence the health and safety of communities.</source>
+        <target>Analizar cómo las políticas públicas en materia de armas influyen en la salud y seguridad de las comunidades.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0014__h3__L30">
+        <source>SEL Connection</source>
+        <target>Conexión con el ASE</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0015__paragraph__L32">
+        <source>Avoiding Gang Violence</source>
+        <target>Evitar la violencia de pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0016__h3__L34">
+        <source>Write About It</source>
+        <target>Escribe sobre el tema</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0017__paragraph__L36">
+        <source>How do you feel about gun ownership? Do you think guns help prevent or contribute to violent behaviors?</source>
+        <target>¿Cómo te sientes acerca de la posesión de armas? ¿Crees que las armas ayudan a prevenir o contribuyen a conductas violentas?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0018__h3__L38">
+        <source>Note-Taking Guide</source>
+        <target>Guía de toma de notas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0019__paragraph__L40">
+        <source>[Note-Taking Guide — link to be added]</source>
+        <target>[Guía de toma de notas — enlace por añadir]</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0020__h2__L44">
+        <source>Getting Started</source>
+        <target>Primeros pasos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0021__paragraph__L48">
+        <source>**Sierra&apos;s** boyfriend Max has been hanging around a pretty rough crowd lately. She is worried that Max&apos;s new friends are part of a local gang. Sierra has tried to hang out with the group hoping that Max would behave differently if she was around, but that hasn&apos;t happened. Last night the group shoplifted from a local convenience store, and Max took one item to make sure he impressed his new friends. One of the guys had a concealed gun in his pocket, but fortunately, he never took it out. Max had never stolen anything before. Sierra is worried about the way Max is changing, and she doesn&apos;t know what to do or who to talk to. She is also worried for her own safety—she doesn&apos;t want to be pressured to join the group, but she also doesn&apos;t want to lose Max. What can Sierra do in this situation?</source>
+        <target>Sierra está preocupada porque últimamente su novio Max ha estado pasando el tiempo con gente bastante ruda. Le preocupa que los nuevos amigos de Max sean parte de una pandilla local. Sierra ha tratado de pasar tiempo con el grupo con la esperanza de que Max se comporte de manera diferente si ella estaba presente, pero eso no sucedió. Anoche, el grupo se robó algunos productos de una tienda local y Max hizo lo mismo para asegurarse de impresionar a sus nuevos amigos. Uno de los chicos tenía un arma escondida en el bolsillo, pero afortunadamente nunca la sacó. Max nunca había robado nada antes. Sierra está preocupada por la forma en que Max está cambiando y no sabe qué hacer ni con quién hablar. También está preocupada por su propia seguridad: no quiere que la presionen para unirse al grupo, pero tampoco quiere perder a Max. ¿Qué puede hacer Sierra en esta situación?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0022__h2__L52">
+        <source>Youth Violence</source>
+        <target>Violencia juvenil</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0023__paragraph__L54">
+        <source>**Youth violence** refers to violent behavior by young people ages 10 to 24. Most often, it is peer-to-peer violence involving fights, threats with weapons, and gang activity. Bullying is also a form of youth violence, especially when the bullying involves physical aggression. Perpetrators of youth violence often show aggressive behavior at a very young age and often lack impulse control, emotional control, and social and problem-solving skills.</source>
+        <target>**Violencia juvenil** se refiere a la conducta violenta de personas jóvenes de 10 a 24 años. En la mayoría de los casos, es una violencia entre pares que implica peleas, amenazas con armas y actividad de pandillas. El hostigamiento también es una forma de violencia juvenil, especialmente cuando involucra agresión física. Los autores de violencia juvenil a menudo muestran una conducta agresiva desde muy jóvenes y carecen de control de los impulsos, control emocional y habilidades sociales y de resolución de problemas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0024__paragraph__L56">
+        <source>Youth violence doesn&apos;t just affect the young people involved—it can also harm the safety or sense of safety in a community. Violence increases the need of young people needing emergency medical care. It causes people to avoid living in certain neighborhoods, making these neighborhoods less desirable for other businesses and services. Violence also prevents social services from social workers, police, and public defenders from providing adequate assistance to victims of other crimes.</source>
+        <target>La violencia juvenil no solo afecta a los jóvenes involucrados: también puede dañar la seguridad o la sensación de seguridad en una comunidad. La violencia aumenta la necesidad de los jóvenes de atención médica de emergencia. Hace que las personas eviten vivir en determinados vecindarios, lo que hace que estos vecindarios resulten menos atractivos para otros negocios y servicios. La violencia también impide que los servicios sociales como trabajadores sociales, policía y defensores públicos brinden asistencia adecuada a las víctimas de otros delitos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">56</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0025__paragraph__L59">
+        <source>Youth violence is a common occurrence in the United States. Consider some of these statistics:</source>
+        <target>La violencia juvenil es un fenómeno común en los Estados Unidos. Considera algunas de estas estadísticas:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">59</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0026__list-item__L61">
+        <source>In 2023, 9 percent of students were threatened with a weapon at school.</source>
+        <target>En 2023, el 9 por ciento de los estudiantes fueron amenazados con un arma en la escuela.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">61</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0027__list-item__L62">
+        <source>Safety concerns at school or on the way to school caused 13 percent of students to miss school.</source>
+        <target>Las preocupaciones por la seguridad en la escuela o camino a la escuela hicieron que el 13 por ciento de los estudiantes no asistiera a clases.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0028__list-item__L63">
+        <source>There are 3.5 deaths per 100,000 children and adolescents in the United States each year. This translates to 7 youths dying from firearms every day.</source>
+        <target>Hay 3.5 muertes por cada 100 000 niños y adolescentes en los Estados Unidos cada año. Esto se traduce en 7 jóvenes que mueren por armas de fuego todos los días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0029__list-item__L64">
+        <source>Gun violence is the leading cause of death for youth ages 1 to 19.</source>
+        <target>La violencia con armas de fuego es la principal causa de muerte entre los jóvenes de 1 a 19 años.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0030__image-alt__L67">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">67</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0031__h2__L72">
+        <source>Weapons, Violence, and Risk</source>
+        <target>Armas, violencia y riesgo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0032__paragraph__L74">
+        <source>Weapons are an unfortunate part of violent actions and behaviors. While a majority of weapons are intended to be used for legal activities like hunting, or for self-protection, all weapons pose their own risks and can cause harm to the user. The presence of weapons in a house, on school grounds, or in public settings increases the likelihood of both accidents and violent events. The following sections highlight the dangers associated with a variety of commonly owned weapons.</source>
+        <target>Las armas son una parte lamentable de las acciones y conductas violentas. Si bien la mayoría de las armas están destinadas a utilizarse en actividades legales como la caza o la defensa personal, todas las armas tienen sus propios riesgos y pueden causar daño a la persona. La presencia de armas en una casa, en instalaciones escolares o en lugares públicos aumenta la probabilidad de accidentes y eventos violentos. Las siguientes secciones resaltan los peligros asociados con una variedad de armas que comúnmente se poseen.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0033__h3__L76">
+        <source>Firearms</source>
+        <target>Armas de fuego</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0034__paragraph__L78">
+        <source>Firearms like pistols, rifles, and shotguns are dangerous weapons that have deadly consequences. Gun violence peaked during the COVID-19 pandemic and has declined slightly since. In 2024, there was an average of 108 gun deaths each day in the United States. Gun violence is the leading cause of death for all children and teens ages 1 to 19 (followed by motor vehicle accidents); Black children and teens are four times more likely to die from gun violence than their white peers and males are four times more likely to die by firearms than their female peers.</source>
+        <target>Las armas de fuego como pistolas, rifles y escopetas son armas peligrosas que tienen consecuencias mortales. La violencia con armas de fuego alcanzó un pico durante la pandemia de COVID 19 y desde entonces se redujo levemente. En 2024, hubo un promedio de 108 muertes por armas de fuego por día en los Estados Unidos. La violencia con armas es la principal causa de muerte de todos los niños y adolescentes de 1 a 19 años (seguida de los accidentes vehiculares); los niños y adolescentes de raza negra tienen cuatro veces más probabilidades de morir a causa de la violencia con armas que sus pares de raza blanca y los varones tienen cuatro veces más probabilidades de morir por armas de fuego que sus pares mujeres.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0035__paragraph__L80">
+        <source>Understanding and following all gun safety rules and having good gun handling skills are important parts of being a responsible gun owner. Even when gun safety is followed, the presence of a gun in the home, at school, or in public increases the risk of accidental shootings, suicide, and homicide (see figure 10.12).</source>
+        <target>Comprender y seguir todas las reglas de seguridad de las armas y tener buenas habilidades para manejarlas son partes importantes de ser un propietario de armas responsable. Incluso cuando se cumple con la seguridad de las armas, la presencia de un arma en el hogar, en la escuela o en público aumenta el riesgo de disparos accidentales, suicidio y homicidio (figura 10.12).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0036__image-alt__L84">
+        <source>Illustrated diagram showing three risks associated with access to firearms, each depicted with an icon. Unintentional shooting — Risk of being involved in an unintentional shooting is four times higher when a gun is in the home. Suicide — Suicide rates are four times higher among children who live with a gun in the home. Homicide — The risk of being involved in a homicide is three times greater when a gun is in the home.</source>
+        <target>Diagrama ilustrado que muestra tres riesgos asociados al acceso a las armas de fuego, cada uno representado con un icono. Disparo involuntario — el riesgo de verse involucrado en un disparo involuntario es cuatro veces mayor cuando hay un arma en el hogar. Suicidio — las tasas de suicidio son cuatro veces más altas entre los niños que viven con un arma en la casa. Homicidio — el riesgo de verse involucrado en un homicidio es tres veces mayor cuando hay un arma en el hogar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0037__figure-caption__L86">
+        <source>Figure 10.12 Risks associated with access to firearms.</source>
+        <target>Figura 10.12 Riesgos asociados al acceso a armas de fuego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0038__h3__L90">
+        <source>Knives</source>
+        <target>Cuchillos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0039__paragraph__L92">
+        <source>Knives are second to firearms when it comes to weapons used to commit serious violent crimes. Not all people who carry a knife have criminal intent. Some people will choose to carry a knife because it makes them feel safer. Sometimes people choose to carry a knife because they think it is less dangerous than carrying a gun. The reality is that carrying a knife also means carrying risk. If you carry a knife, you are carrying a dangerous weapon—it can result in a prison sentence even if you never use the knife to hurt anyone. Knives can also be taken from you and used against you. In fact, people who carry knives are more likely to be hospitalized due to stab wounds than people who don&apos;t carry knives. Knife wounds can cause serious injury and can be fatal—even when a person is not trying to kill someone.</source>
+        <target>Los cuchillos se encuentran en el segundo lugar después de las armas de fuego cuando se trata de armas que se utilizan para cometer delitos violentos graves. No todas las personas que llevan consigo un cuchillo tienen una intención dolosa. Algunas personas llevan consigo un cuchillo porque las hace sentir más seguras. A veces, las personas llevan consigo un cuchillo porque creen que es menos peligroso que un arma. La realidad es que portar un cuchillo también significa correr riesgos. Si llevas contigo un cuchillo, estás portando un arma peligrosa: puede resultar en una condena de prisión incluso si nunca usas el cuchillo para lastimar a nadie. Alguien también puede quitarte el cuchillo y usarlo en tu contra. De hecho, las personas que portan cuchillos tienen más probabilidades de ser hospitalizadas debido a puñaladas que las personas que no portan cuchillos. Las puñaladas pueden causar lesiones graves y pueden ser fatales, incluso cuando una persona no tiene la intención de matar a alguien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0040__h3__L94">
+        <source>Protective Spray Devices</source>
+        <target>Aerosoles para defensa personal</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0041__paragraph__L96">
+        <source>Mace, pepper spray, and other forms of protective sprays are common options for self-defense. The most common of these products is pepper spray, which is legal for anyone over age 18 to carry in all states. It&apos;s an economical and relatively safe choice for self-defense: It can help hold off an attacker long enough for a potential victim to escape to safety.</source>
+        <target>El gas lacrimógeno (Mace), el gas pimienta y otros tipos de aerosoles de protección son opciones comunes para defensa propia. El más común de estos productos es el gas pimienta, que es legal para cualquier persona mayor de 18 años en todos los estados. Es una opción económica y relativamente segura para la defensa personal. Puede ayudar a frenar a un atacante el tiempo suficiente para que una posible víctima escape a un lugar seguro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0042__paragraph__L100">
+        <source>Pepper spray is designed to temporarily disrupt breathing and vision. An accidental discharge that gets into a victim&apos;s lungs or eyes could make it harder to escape a dangerous situation. When carrying pepper spray, it is critical to know how to safely discharge the device in order to help avoid this risk. Other available self-defense sprays may be made from chemicals that are more potent than pepper spray and may be illegal to carry in some jurisdictions.</source>
+        <target>El gas pimienta está diseñado para afectar de manera temporal la respiración y la visión. Una descarga accidental que llegue a los pulmones o los ojos de la víctima podría dificultar escapar de una situación peligrosa. Si llevas contigo gas pimienta, es fundamental saber cómo disparar el dispositivo de forma segura para ayudar a evitar este riesgo. Otros aerosoles de defensa personal disponibles pueden estar hechos de sustancias químicas que son más potentes que el gas pimienta y su portación puede ser ilegal en algunas jurisdicciones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0043__image-alt__L103">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">103</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0044__h2__L108">
+        <source>Gang Violence</source>
+        <target>Violencia de pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0045__paragraph__L110">
+        <source>A **gang** is a group of people who commit violent and illegal acts. There are many reasons why youth actively join or find themselves pressured into joining a gang. Gangs often promise economic benefits (often from illegal activity like theft or drug sales), and they claim to offer protection, friendships, and status. While gangs can provide a feeling of safety and protection from other violent youth, gangs are actually unsafe and dangerous because they involve violent, often illegal, behaviors. Although no single, universal feature definitively makes a group into a gang, some common characteristics exist:</source>
+        <target>Una **pandilla** es un grupo de personas que comete actos violentos e ilegales. Hay muchas razones por las que los jóvenes se unen activamente o se ven presionados para unirse a una pandilla. A menudo, las pandillas prometen beneficios económicos (muchas veces de actividades ilegales como el robo o la venta de drogas) y aseguran ofrecer protección, amistades y estatus. Mientras que las pandillas pueden dar una sensación de seguridad y protección frente a otros jóvenes violentos, las pandillas son en realidad inseguras y peligrosas porque se involucran en conductas violentas, a menudo ilegales. Aunque ninguna característica única y universal convierte definitivamente a un grupo en una pandilla, existen algunas características comunes:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0046__list-item__L112">
+        <source>Gangs have three or more members.</source>
+        <target>Las pandillas tienen tres miembros o más.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0047__list-item__L113">
+        <source>Members share an identity, often linked to a name and other symbols.</source>
+        <target>Los miembros comparten una identidad, a menudo vinculada a un nombre y otros símbolos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0048__list-item__L114">
+        <source>Members view themselves as a gang; likewise, others recognize them as a gang.</source>
+        <target>Los miembros se consideran a sí mismos una pandilla y los demás los reconocen como tal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0049__list-item__L115">
+        <source>Gangs have some permanence and a degree of organization.</source>
+        <target>Las pandillas tienen cierta permanencia y un grado de organización.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">115</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0050__list-item__L116">
+        <source>Gangs are involved in an elevated level of delinquent or criminal activity.</source>
+        <target>Las pandillas están involucradas en un elevado número de actividades delictivas o criminales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0051__h3__L118">
+        <source>Risk Factors of Gang Violence</source>
+        <target>Factores de riesgo de la violencia de pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0052__paragraph__L120">
+        <source>The factors that put a young person at risk for gang involvement are similar to the risks seen in other forms of youth violence. These factors are influenced at the individual, peer, school, family, and community levels (see figure 10.13).</source>
+        <target>Los factores que exponen a un joven al riesgo de involucrarse en una pandilla son similares a los riesgos que se observan en otras formas de violencia juvenil. Estos factores están influenciados a nivel individual, de pares, escolar, familiar y comunitario (figura 10.13).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0053__table-cell__L123">
+        <source>Level</source>
+        <target>Nivel</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0054__table-cell__L123">
+        <source>Risk Factors</source>
+        <target>Factores de riesgo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">123</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0055__table-cell__L125">
+        <source>**Individual**</source>
+        <target>**Individual**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0056__table-cell__L125">
+        <source>Illegal gun ownership; drug trafficking; aggression; alcohol or drug use; previous delinquency; previous victim of violence</source>
+        <target>Posesión ilegal de armas; tráfico de drogas; agresión; consumo de alcohol o drogas; delincuencia previa; víctima de violencia previa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">125</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0057__table-cell__L126">
+        <source>**Peer**</source>
+        <target>**Pares**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0058__table-cell__L126">
+        <source>Affiliation with gang members; friends who use drugs; strong friendships with delinquent peers</source>
+        <target>Conocer miembros de una pandilla; amigos que consumen drogas; lazos fuertes con pares delincuentes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0059__table-cell__L127">
+        <source>**School**</source>
+        <target>**Escuela**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0060__table-cell__L127">
+        <source>Poor performance; low motivation; negative labeling by teachers; lack of role models; low connection to school</source>
+        <target>Mal desempeño; baja motivación; concepto negativo de los maestros; falta de modelos de conducta; poca conexión con la escuela</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">127</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0061__table-cell__L128">
+        <source>**Family**</source>
+        <target>**Familia**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0062__table-cell__L128">
+        <source>Parent or guardian drug or alcohol abuse; family members who are gang members; lack of role models; family violence or neglect</source>
+        <target>Abuso de alcohol o drogas por parte de los padres o tutores; miembros de la familia en una pandilla; falta de modelos a seguir; violencia o negligencia familiar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0063__table-cell__L129">
+        <source>**Community**</source>
+        <target>**Comunitarios**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0064__table-cell__L129">
+        <source>High poverty; high crime; drug availability; firearm availability; cultural norms around gangs</source>
+        <target>Alta tasa de pobreza; alta tasa de delitos; disponibilidad de drogas; disponibilidad de armas de fuego; normas culturales sobre las pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">129</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0065__figure-caption__L131">
+        <source>Figure 10.13 Risk factors of gang violence.</source>
+        <target>Figura 10.13 Factores de riesgo de la violencia de pandillas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">131</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0066__h3__L134">
+        <source>Consequences of Gang Violence</source>
+        <target>Consecuencias de la violencia de pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0067__paragraph__L136">
+        <source>Even if a young person is only a member of a gang for a short time, the consequences can last a lifetime. Gang members who are not killed or seriously injured often abuse alcohol or drugs or both. They develop extensive police records that can limit education and employment opportunities in the future. Gang members are also more likely to be incarcerated and to become victims of violent crime themselves.</source>
+        <target>Aunque un joven sólo sea miembro de una pandilla durante un corto período de tiempo, las consecuencias pueden durar toda la vida. Los pandilleros que no son asesinados ni resultan gravemente heridos a menudo abusan del consumo de alcohol, las drogas o ambos. Desarrollan una extensa ficha policial que puede limitar las oportunidades de educación y empleo en el futuro. Los miembros de pandillas también tienen más probabilidades de ir a la cárcel y de convertirse ellos mismos en víctimas de delitos violentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0068__h3__L138">
+        <source>Avoiding Gang Violence</source>
+        <target>Evitar la violencia de pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0069__paragraph__L140">
+        <source>Young people can help reduce gang violence by not joining gangs in the first place. Joining clubs, sport teams, and student organizations or participating in available after-school or community programs is a better way to find a place where you belong that is healthy and safe. It is also important to avoid gangs and areas frequented by gangs whenever you can. Even if you aren&apos;t part of a gang, you can become a victim of gang violence. Gangs are well skilled at using pressure to coerce young people into participating. If someone is pressuring you to get involved in a gang, use the following refusal skills and talk to someone you trust who will support you in your decision:</source>
+        <target>Los jóvenes pueden ayudar a reducir la violencia de pandillas al no unirse a ellas en primer lugar. Unirse a clubes, equipos deportivos y organizaciones estudiantiles o participar en programas extracurriculares o comunitarios es una mejor forma de encontrar un lugar al que pertenecer que es saludable y seguro. También es importante evitar las pandillas y las áreas frecuentadas por las pandillas en la medida de lo posible. Aunque no seas parte de una pandilla, puedes convertirte en una víctima de la violencia de pandillas. Las pandillas tienen mucha habilidad en el uso de la presión para obligar a los jóvenes a participar. Si alguien te está presionando para que entres en una pandilla, usa las siguientes habilidades de rechazo y habla con alguien en quien confíes que te apoyará en tu decisión:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0070__list-item__L142">
+        <source>Use a strong voice, stand up tall, and be clear that your answer is &quot;no.&quot;</source>
+        <target>Usa una voz fuerte, mantente erguido y deja en claro que tu respuesta es “no”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0071__list-item__L143">
+        <source>Give a reason why you are saying &quot;no.&quot;</source>
+        <target>Explica la razón por la que dices que “no”.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">143</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0072__list-item__L144">
+        <source>Walk away and go to a safe place like your classroom, home, or a community center.</source>
+        <target>Aléjate y ve a un lugar seguro, como tu aula, tu casa o un centro comunitario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0073__h3__L146">
+        <source>Reporting Gang Violence</source>
+        <target>Denunciar la violencia de pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0074__paragraph__L148">
+        <source>It is important to talk to adults you trust if you feel pressured by gang members or are a victim of gang violence. Others can help you make decisions that will keep you safer in dangerous situations. It is also possible to get help in safely leaving a gang. If you are a victim of gang violence and you don&apos;t know where to turn for help, you can call the National Center for Victims of Crime (855-484-2846) or chat 24 hours a day through the HopeLine at www.thehopeline.com.</source>
+        <target>Es importante hablar con adultos de confianza si te sientes presionado por miembros de una pandilla o eres víctima de la violencia de pandillas. Otros pueden ayudarte a tomar decisiones que te mantengan más seguro en situaciones peligrosas. También es posible obtener ayuda para abandonar una pandilla de manera segura. Si eres víctima de violencia de pandillas y no sabes a quién acudir para pedir ayuda, puedes llamar al Centro Nacional para las Víctimas del Delito (855-484-2846) o chatear las 24 horas a través de HopeLine en www.thehopeline.com.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0075__h2__L150">
+        <source>School Violence</source>
+        <target>Violencia escolar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0076__paragraph__L152">
+        <source>School violence is any violent act committed on school grounds or at school functions. It occurs in hallways, on buses, in classrooms, in bathrooms, and at concerts or events. Fights, the use of weapons at school, and bullying are examples of school violence. Schools should be a safe place for all students, faculty, and staff.</source>
+        <target>La violencia escolar es cualquier acto violento cometido en el predio escolar o en actividades escolares. Ocurre en pasillos, autobuses, aulas, baños y en conciertos o eventos. Las peleas, el uso de armas en la escuela y el hostigamiento son ejemplos de violencia escolar. Las escuelas deben ser un lugar seguro para todos los estudiantes, los docentes y el personal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0077__paragraph__L154">
+        <source>Violence in school can have consequences for an offender&apos;s education and can result in criminal charges. Most schools maintain violence-prevention programs and have school policies and procedures in place in the event of a violent act. The best way to prevent violence at school is to follow the rules designed to keep you safe and to report violent or **suspicious activity**. A suspicious activity is anything that causes a feeling that something is wrong or that someone is doing something wrong.</source>
+        <target>La violencia en la escuela puede tener consecuencias para la educación del agresor y puede dar lugar a cargos penales. La mayoría de las escuelas tienen programas de prevención de la violencia y cuentan con políticas y procedimientos escolares en caso de un acto violento. La mejor manera de prevenir la violencia en la escuela es seguir las reglas diseñadas para mantenerte a salvo y denunciar actividades violentas o sospechosas. Una **actividad sospechosa** es cualquier cosa que dé la impresión de que algo está mal o de que alguien está haciendo algo malo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0078__paragraph__L158">
+        <source>Suspicious behavior at school might include the following:</source>
+        <target>La conducta sospechosa en la escuela puede incluir lo siguiente:</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0079__list-item__L160">
+        <source>Something that looks out of place like an unattended backpack in the hallway</source>
+        <target>Algo que parece fuera de lugar como una mochila sin supervisión en el pasillo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0080__list-item__L161">
+        <source>Someone hanging out where they don&apos;t belong or usually don&apos;t hang out</source>
+        <target>Alguien que pasa el tiempo donde no corresponde o donde no suele pasar el tiempo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">161</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0081__list-item__L162">
+        <source>A strange adult lingering near the parking lot or athletic fields</source>
+        <target>Un adulto extraño que permanece cerca del estacionamiento o de los campos de deporte</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">162</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0082__list-item__L163">
+        <source>A group of people trying to be secretive about their actions, potentially buying and selling drugs</source>
+        <target>Un grupo de personas que intentan mantener el secreto sobre sus acciones, posiblemente comprando y vendiendo drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">163</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0083__paragraph__L165">
+        <source>It is also important not to allow your own biases to influence how you view the behaviors of people who are different from yourself. Being different is not the same thing as acting suspicious.</source>
+        <target>También es importante no permitir que tu propio sesgo influya en cómo ves las conductas de las personas que son diferentes a ti. Ser diferente no es lo mismo que actuar de manera sospechosa.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">165</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0084__image-alt__L168">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">168</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0085__h3__L175">
+        <source>Skill-Building Challenge: Accessing Valid and Reliable Resources</source>
+        <target>Estímulo para el desarrollo de la habilidad: Acceder a recursos válidos y confiables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">175</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0086__paragraph__L177">
+        <source>Research your local laws related to owning and carrying weapons. Describe these laws and analyze how they might influence individual behaviors and choices and the health and safety of your community. Be sure to record your sources and make sure that they are valid and reliable. Develop a two-minute speech that either supports the value of the existing laws or supports changing the laws. Share your speech with a classmate and discuss your respective positions.</source>
+        <target>Investiga tus leyes locales relacionadas con la posesión y la portación de armas. Describe estas leyes y analiza cómo podrían influir en las conductas y elecciones individuales y en la salud y seguridad de tu comunidad. Asegúrate de registrar tus fuentes y asegúrate de que sean válidas y confiables. Desarrolla un discurso de dos minutos que apoye el valor de las leyes existentes o que apoye el cambio de las leyes. Comparte tu discurso con un compañero de clase y discutan sus respectivas posturas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">177</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0087__h3__L183">
+        <source>Healthy Living Skills</source>
+        <target>Habilidades para una vida saludable</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">183</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0088__paragraph__L185">
+        <source>This lesson focused on accessing valid and reliable resources. Here are some more ways you can develop healthy living skills related to this lesson.</source>
+        <target>Esta lección se centró en el acceso a recursos válidos y confiables. Aquí hay algunas otras maneras en las que puedes desarrollar habilidades para una vida saludable relacionadas con esta lección.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">185</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0089__paragraph__L189">
+        <source>Consider how you would respond if you found yourself in a threatening situation and needed help. Describe a potential situation you may realistically face, identify the risks the situation poses to you and others, and outline the important things you would want to say when seeking help. Focus on using *I* messages. Practice the conversation with a classmate or friend.</source>
+        <target>Considera cómo responderías si te encontraras en una situación amenazante y necesitaras ayuda. Describe una situación potencial que puedas enfrentar en la realidad, identifica los riesgos que la situación presenta para ti y para los demás, y señala las cosas importantes que querrías decir cuando busques ayuda. Concéntrate en usar mensajes* *en primera persona. Practica la conversación con un compañero de clase o un amigo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">189</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0090__paragraph__L193">
+        <source>What are the short- and long-term consequences of becoming involved in a gang? Develop a decision tree or write a short story that illustrates what might happen to someone who chooses to join a gang versus someone who does not. Refer to the Decision Making Skill Cue to help you organize your thoughts.</source>
+        <target>¿Cuáles son las consecuencias a corto y a largo plazo de verte involucrado en una pandilla? Desarrolla un árbol de decisiones o escribe una breve historia que ilustre lo que podría sucederle a alguien que decide unirse a una pandilla versus alguien que no lo hace. Consulta los Pasos para la habilidad de tomar decisiones para ayudarte a organizar tus pensamientos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">193</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0091__paragraph__L197">
+        <source>Identify the situations in your life that might make you more likely to engage in violent behaviors or be the victim of violence. Determine some ways you might reduce your exposure to the situations you identified and follow through on at least one of those ideas.</source>
+        <target>Identifica las situaciones en tu vida que podrían volverte más propenso a involucrarte en conductas violentas o ser la víctima de violencia. Determina algunas maneras en las que podrías reducir tu exposición a las situaciones que identificaste y profundiza en al menos una de esas ideas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">197</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0092__h2__L203">
+        <source>Lesson Review: Violence, Weapons, and Gangs</source>
+        <target>Revisión de la lección: Violencia, armas y pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">203</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0093__h3__L205">
+        <source>Lesson Summary</source>
+        <target>Resumen de la lección</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">205</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0094__list-item__L207">
+        <source>Youth violence is violence committed by and against individuals ages 10 to 24 and includes fights, threats with weapons, gang violence, and bullying.</source>
+        <target>La violencia juvenil es la violencia cometida por y contra personas de 10 a 24 años e incluye peleas, amenazas con armas, violencia de pandillas y hostigamiento.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">207</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0095__list-item__L208">
+        <source>Firearms, knives, and protective spray devices are weapons that can provide both protection and dangers for the owner.</source>
+        <target>Las armas de fuego, los cuchillos y los aerosoles de protección son armas que pueden brindar protección y peligros para el propietario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">208</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0096__list-item__L209">
+        <source>Unintentional shooting, suicide, and homicide are all consequences of having access to firearms.</source>
+        <target>Los disparos no intencionales, el suicidio y el homicidio son todas consecuencias de tener acceso a armas de fuego.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">209</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0097__list-item__L210">
+        <source>Knives are second to firearms when it comes to weapons that are used to commit violent crimes.</source>
+        <target>Los cuchillos se encuentran en el segundo lugar después de las armas de fuego cuando se trata de armas que se utilizan para cometer delitos violentos.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">210</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0098__list-item__L211">
+        <source>A gang is a group of people who commit violent and illegal acts.</source>
+        <target>Una pandilla es un grupo de personas que comete actos violentos e ilegales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">211</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0099__list-item__L212">
+        <source>School violence can happen anywhere on campus or at a school event. Hallways, restrooms, isolated areas, and buses are common places for school violence to occur.</source>
+        <target>La violencia escolar puede ocurrir en cualquier parte del campus o en un evento escolar. Los pasillos, los baños, las áreas aisladas y los autobuses son lugares comunes donde puede producirse la violencia escolar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">212</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0100__list-item__L213">
+        <source>Gang violence can be avoided by joining safe and healthy clubs or organizations like sports teams, band, or other student organizations.</source>
+        <target>La violencia de pandillas puede evitarse uniéndose a clubes u organizaciones seguros y saludables, como equipos deportivos, bandas de música u otras organizaciones estudiantiles.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">213</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0101__list-item__L214">
+        <source>It is critical to report gang violence to a trusted adult or to the National Center for Victims of Crime (855-484-2846).</source>
+        <target>Es esencial denunciar la violencia de pandillas a un adulto de confianza o al Centro Nacional para las Víctimas del Delito (855-484-2846).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">214</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0102__h3__L216">
+        <source>Reviewing Concepts and Vocabulary</source>
+        <target>Revisión de conceptos y vocabulario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">216</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0103__list-item__L218">
+        <source>Bullying committed by people ages 10 to 24 is an example of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>El hostigamiento cometido por personas de 10 a 24 años es un ejemplo de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">218</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0104__list-item__L219">
+        <source>Access to firearms increases the likelihood of unintentional shootings, \_\_\_\_\_\_\_\_\_\_\_\_\_\_, and homicide.</source>
+        <target>El acceso a las armas de fuego aumenta la probabilidad de tiroteos no intencionales, \_\_\_\_\_\_\_\_\_\_\_\_\__ y homicidio.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">219</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0105__list-item__L220">
+        <source>\_\_\_\_\_\_\_\_\_\_\_\_\_\_ are used in more violent crimes than any other weapon.</source>
+        <target>Los/las \_\_\_\_\_\_\_\_\_\_\_\_\__ se utilizan en más delitos violentos que cualquier otra arma.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">220</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0106__list-item__L221">
+        <source>There is no single defining feature of a \_\_\_\_\_\_\_\_\_\_\_\_\_\_, but it shares some common characteristics.</source>
+        <target>No existe una única característica que define a un/una \_\_\_\_\_\_\_\_\_\_\_\_\_\_, pero comparte algunas características comunes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">221</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0107__list-item__L222">
+        <source>Someone hanging out where they don&apos;t belong or usually don&apos;t hang out is an example of \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</source>
+        <target>Alguien que pasa el tiempo donde no corresponde o donde no suele pasar el tiempo es un ejemplo de \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">222</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0108__h3__L224">
+        <source>Thinking Critically</source>
+        <target>Pensamiento crítico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">224</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0109__paragraph__L226">
+        <source>What could be done in your community to help prevent kids and young people from joining gangs? Come up with at least one idea and explain why you think it would work.</source>
+        <target>¿Qué se podría hacer en tu comunidad para ayudar a evitar que los niños y los jóvenes se unan a pandillas? Sugiere al menos una idea y explica por qué crees que funcionaría.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">226</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0110__h3__L228">
+        <source>Take It Home</source>
+        <target>En casa</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">228</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="lesson-10-4__0111__paragraph__L230">
+        <source>Talk to a parent or guardian to understand their views on owning weapons like mace, knives, and guns. Try to understand what influences their perspectives and choices. In a paragraph, reflect on how your family&apos;s views might influence your personal views about owning weapons.</source>
+        <target>Habla con alguno de tus padres o tutor para comprender sus puntos de vista sobre la posesión de armas como el gas lacrimógeno Mace, los cuchillos y las armas. Trata de comprender qué influye en sus puntos de vista y elecciones. En un párrafo, reflexiona sobre cómo las opiniones de tu familia pueden influir en tus opiniones personales sobre la posesión de armas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">lesson-10-4.md</context>
+          <context context-type="linenumber">230</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

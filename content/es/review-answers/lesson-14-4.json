@@ -1,0 +1,55 @@
+{
+  "lesson": "14.4",
+  "title": "Primeros auxilios y procedimientos de emergencia",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "reanimación cardiopulmonar"
+      ],
+      "accepts": [
+        "RCP",
+        "reanimacion cardiopulmonar"
+      ]
+    },
+    {
+      "answers": [
+        "desfibrilador externo automático"
+      ],
+      "accepts": [
+        "AED",
+        "desfibrilador externo automatico"
+      ]
+    },
+    {
+      "answers": [
+        "Anafilaxia"
+      ]
+    },
+    {
+      "answers": [
+        "paro cardíaco"
+      ],
+      "accepts": [
+        "paro cardiaco"
+      ]
+    },
+    {
+      "answers": [
+        "herida"
+      ]
+    },
+    {
+      "answers": [
+        "Conmoción cerebral"
+      ],
+      "accepts": [
+        "Conmocion cerebral"
+      ]
+    },
+    {
+      "answers": [
+        "Precauciones universales"
+      ]
+    }
+  ]
+}

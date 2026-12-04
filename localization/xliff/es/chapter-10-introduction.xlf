@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-10-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-10-introduction__0001__h1__L8">
+        <source>Chapter 10: Violence and Conflict</source>
+        <target>Capítulo 10: Violencia y conflicto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0002__paragraph__L10">
+        <source>**LESSON 10.1** Understanding Violent Behavior</source>
+        <target>**LECCIÓN 10.1** Entender la conducta violenta</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0003__paragraph__L11">
+        <source>**LESSON 10.2** Anger, Aggression, and Conflict</source>
+        <target>**LECCIÓN 10.2** Enojo, agresión y conflicto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0004__paragraph__L12">
+        <source>**LESSON 10.3** Bullying and Hazing</source>
+        <target>**LECCIÓN 10.3** Hostigamiento y novatadas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0005__paragraph__L13">
+        <source>**LESSON 10.4** Violence, Weapons, and Gangs</source>
+        <target>**LECCIÓN 10.4** Violencia, armas y pandillas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0006__paragraph__L14">
+        <source>**LESSON 10.5** Relationships and Violence</source>
+        <target>**LECCIÓN 10.5** Relaciones y violencia</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0007__image-alt__L19">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0008__h2__L23">
+        <source>Understanding My Health: My Knowledge of Anger and Conflict</source>
+        <target>Entender mi salud: Mi conocimiento sobre el enojo y el conflicto</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0009__paragraph__L25">
+        <source>This self-assessment is designed to examine your behaviors related to anger and conflict. Understanding how to recognize and deal with anger and conflict will help you be more successful in relationships, school, and eventually your career. When you are done, add up your points. The closer your score is to 24, the more you seem able to deal with anger and conflict in productive ways.</source>
+        <target>Esta autoevaluación está diseñada para examinar tus conductas relacionadas con el enojo y el conflicto. Entender cómo reconocer y lidiar con el enojo y el conflicto te ayudará a tener más éxito en las relaciones, en la escuela y eventualmente en tu carrera. Cuando hayas terminado, suma tus puntos. Cuanto más se acerque tu puntaje a 24, es más probable que puedas lidiar con el enojo y el conflicto de formas productivas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0010__table-cell__L29">
+        <source>Always</source>
+        <target>Siempre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0011__table-cell__L29">
+        <source>Sometimes</source>
+        <target>A veces</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0012__table-cell__L29">
+        <source>Never</source>
+        <target>Nunca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0013__table-cell__L31">
+        <source>When I feel angry, I am able to control my emotions.</source>
+        <target>Cuando estoy enojado, soy capaz de controlar mis emociones.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0014__table-cell__L32">
+        <source>When I feel angry, I know how to calm myself down without being violent to myself or others.</source>
+        <target>Cuando estoy enojado, sé cómo calmarme sin ser violento conmigo ni con los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0015__table-cell__L33">
+        <source>I understand that conflict is a normal part of life.</source>
+        <target>Entiendo que el conflicto es una parte normal de la vida.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0016__table-cell__L34">
+        <source>I refuse to stand by and do nothing if I see bullying or other aggressive behavior.</source>
+        <target>Me niego a quedarme de brazos cruzados sin hacer nada si veo hostigamiento u otra conducta agresiva.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0017__table-cell__L35">
+        <source>I know an adult I could talk to if I felt threatened or unsafe.</source>
+        <target>Conozco a un adulto con el que podría hablar si me sintiera amenazado o inseguro.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0018__table-cell__L36">
+        <source>I appreciate diversity and celebrate differences in others.</source>
+        <target>Aprecio la diversidad y celebro las diferencias de los demás.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0019__table-cell__L37">
+        <source>I avoid saying things online that I wouldn&apos;t be willing to say in person.</source>
+        <target>Evito decir cosas en línea que no estaría dispuesto a decir en persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0020__table-cell__L38">
+        <source>I am clear on what my personal boundaries are, and I don&apos;t allow others to change them.</source>
+        <target>Tengo claros cuáles son mis límites personales y no permito que otros los cambien.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0021__paragraph__L40">
+        <source>My score for My Knowledge of Anger and Conflict = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para Mi conocimiento sobre el enojo y el conflicto = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0022__h2__L44">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">44</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0023__image-alt__L48">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-10-introduction__0024__paragraph__L52">
+        <source>Conflict, anger, and violence can be uncomfortable or even frightening to deal with. Good health doesn&apos;t require people never to feel angry or never to experience conflict. Staying healthy and safe does require us to understand how to avoid risk, manage conflict, and get out of violent situations.</source>
+        <target>El conflicto, el enojo y la violencia pueden ser incómodos y afrontarlos puede dar miedo. La buena salud no requiere que las personas nunca se enojen ni que nunca tengan conflictos. Mantenerse saludables y seguros sí requiere que entendamos cómo evitar los riesgos, manejar el conflicto y salir de situaciones violentas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-10-introduction.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

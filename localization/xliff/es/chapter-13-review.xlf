@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-13-review.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-13-review__0001__h1__L8">
+        <source>Chapter 13 Review: Legal and Illicit Drugs</source>
+        <target>Capítulo 13 Revisión: Drogas legales e ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0002__h2__L10">
+        <source>Action Plan: Deciding to Be Drug-Free</source>
+        <target>Plan de acción: Decidir no consumir drogas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0003__paragraph__L12">
+        <source>Use the My Action Plan worksheet to quit using OTC or prescription products incorrectly. Here is an example.</source>
+        <target>Utiliza la ficha Mi plan de acción para dejar de tomar medicamentos recetados o de venta libre de manera incorrecta. Aquí hay un ejemplo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0004__h3__L16">
+        <source>My Action Plan: Stop Abusing Prescription Drugs</source>
+        <target>Mi plan de acción: Dejar de abusar de medicamentos recetados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0005__paragraph__L18">
+        <source>**Step 1: Identify the health behavior you are going to work on.**</source>
+        <target>**Paso 1: Identifica la conducta de salud en la que vas a trabajar.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">18</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0006__figure-caption__L20">
+        <source>I am going to stop abusing prescription drugs to help me focus and make myself feel better.</source>
+        <target>Voy a dejar de abusar de medicamentos recetados para ayudarme a concentrarme y para sentirme mejor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">20</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0007__paragraph__L22">
+        <source>**Step 2: Write SMART goal(s).**</source>
+        <target>**Paso 2: Escribe la(s) meta(s) SMART.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">22</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0008__paragraph__L24">
+        <source>Write one or two short-term goals (one day to one month).</source>
+        <target>Escribe una o dos metas a corto plazo (de un día a un mes).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">24</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0009__figure-caption__L26">
+        <source>I will get a regular amount of sleep each night so I am rested and can focus better.</source>
+        <target>Voy a dormir una cantidad regular de horas cada noche para estar descansado y poder concentrarme mejor.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0010__paragraph__L28">
+        <source>Write a long-term goal (one to six months or more).</source>
+        <target>Escribe una meta a largo plazo (de uno a seis meses o más).</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0011__figure-caption__L30">
+        <source>I will not use anyone else&apos;s prescription drugs.</source>
+        <target>No voy a consumir los medicamentos recetados de otra persona.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0012__paragraph__L32">
+        <source>**Step 3: Make a plan.**</source>
+        <target>**Paso 3: Diseña un plan.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0013__paragraph__L34">
+        <source>Identify two to four action steps (strategies) you could do to meet your goal.</source>
+        <target>Identifica de dos a cuatro pasos (estrategias) que podrías dar para cumplir tu meta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0014__figure-caption__L36">
+        <source>I will set an alarm on my phone 30 minutes before my bedtime so I can start getting ready for bed. This will help me relax and be ready to fall asleep.</source>
+        <target>Pondré la alarma en mi teléfono 30 minutos antes de irme a dormir para poder empezar a prepararme para ir a la cama. Esto me ayudará a relajarme y estar listo para quedarme dormido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0015__figure-caption__L38">
+        <source>I will chew gum to help me stay focused and alert.</source>
+        <target>Usaré goma de mascar para ayudarme a mantenerme concentrado y alerta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0016__paragraph__L40">
+        <source>**Step 4: Execute your plan and track your progress.**</source>
+        <target>**Paso 4: Implementa tu plan y lleva un registro de tu progreso.**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0017__paragraph__L42">
+        <source>**Short-term goal**</source>
+        <target>**Meta a corto plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0018__list-item__L43">
+        <source>[x] Met  [ ] Not met  Date: November 18</source>
+        <target>[x] Cumplida  [ ] No cumplida  Fecha: 18 de noviembre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">43</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0019__paragraph__L45">
+        <source>**Long-term goal**</source>
+        <target>**Meta a largo plazo**</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">45</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0020__list-item__L46">
+        <source>[ ] Met  [x] Not met  Date: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</source>
+        <target>[ ] Cumplida [x] No cumplida Fecha: \_\_\_\_\_\_\_\_\_\_\_\_\_\_</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0021__paragraph__L48">
+        <source>If you met your goal, what supports and actions helped you to be successful?</source>
+        <target>Si cumpliste tu meta, ¿qué apoyos y acciones te ayudaron a lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">48</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0022__figure-caption__L50">
+        <source>I have gotten eight hours of sleep each night this week. Setting an alarm for 30 minutes before I go to bed has made me aware of the time and has helped me get into a routine, so I am able to fall asleep quickly.</source>
+        <target>Dormí ocho horas todas las noches esta semana. Poner la alarma en mi teléfono 30 minutos antes de irme a dormir me hizo darme cuenta del tiempo y me ayudó a tener una rutina, entonces puedo quedarme dormido rápido.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0023__paragraph__L52">
+        <source>If you did not meet your goal, what barriers made it harder for you to be successful?</source>
+        <target>Si no cumpliste tu meta, ¿qué barreras hicieron que fuera más difícil lograrlo?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">52</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0024__figure-caption__L54">
+        <source>For my long-term goal, I have done a lot better this week, but I didn&apos;t completely meet it. I have used my friend&apos;s prescription drugs twice this week. In the past, I might have used four times a week, so two times is better. It was hard to be successful because I like the way they make me really focused on what I need to do.</source>
+        <target>Para mi meta a largo plazo me fue mucho mejor esta semana pero no la cumplí totalmente. Tomé los medicamentos recetados de mi amigo dos veces esta semana. Antes los habría tomado cuatro veces en la semana, así que dos veces es mejor. Fue difícil poder alcanzar la meta porque me gusta cómo me permite concentrarme en lo que tengo que hacer.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0025__h2__L58">
+        <source>Test Your Knowledge</source>
+        <target>Evalúa tus conocimientos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">58</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0026__paragraph__L60">
+        <source>Select the best answer for each question.</source>
+        <target>Selecciona la mejor respuesta para cada pregunta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">60</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0027__list-item__L62">
+        <source>Which three factors are drug ads required to tell consumers?</source>
+        <target>¿Cuáles son los tres factores que los anuncios de medicamentos deben informar a los consumidores?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">62</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0028__list-item__L63">
+        <source>a. prescription name, an approved use, risks of the drug</source>
+        <target>a. El nombre del medicamento, un uso aprobado, los riesgos del medicamento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">63</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0029__list-item__L64">
+        <source>b. risks of the drug, how it&apos;s advertised, prescription name</source>
+        <target>b. Los riesgos del medicamento, cómo se publicita el medicamento, el nombre del medicamento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">64</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0030__list-item__L65">
+        <source>c. generic name, risks of the drug, how it&apos;s advertised</source>
+        <target>c. El nombre genérico, los riesgos de la droga, cómo se publicita</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">65</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0031__list-item__L66">
+        <source>d. an approved use, generic name, risks of the drug</source>
+        <target>d. un uso aprobado, el nombre genérico, los riesgos del medicamento</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">66</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0032__list-item__L68">
+        <source>Ecstasy is a(n)</source>
+        <target>El éxtasis es un</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">68</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0033__list-item__L69">
+        <source>a. stimulant</source>
+        <target>a. estimulante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">69</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0034__list-item__L70">
+        <source>b. inhalant</source>
+        <target>b. inhalante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">70</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0035__list-item__L71">
+        <source>c. hallucinogen</source>
+        <target>c. alucinógeno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">71</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0036__list-item__L72">
+        <source>d. depressant</source>
+        <target>d. depresor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">72</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0037__list-item__L74">
+        <source>Using a substance that you continue to take even though you experience problems as a result is called</source>
+        <target>El hecho de consumir una sustancia que continúas consumiendo a pesar de experimentar problemas como consecuencia se denomina</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">74</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0038__list-item__L75">
+        <source>a. substance use misuse</source>
+        <target>a. uso indebido de sustancias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0039__list-item__L76">
+        <source>b. substance use abuse</source>
+        <target>b. abuso de sustancias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">76</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0040__list-item__L77">
+        <source>c. substance use</source>
+        <target>c. consumo de sustancias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">77</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0041__list-item__L78">
+        <source>d. substance use disorder</source>
+        <target>d. trastorno por consumo de sustancias</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">78</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0042__list-item__L80">
+        <source>Which type of drug category should be used by one person only?</source>
+        <target>¿Qué tipo de categoría de medicamento debería ser usado por una persona sola?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">80</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0043__list-item__L81">
+        <source>a. generic</source>
+        <target>a. genérico</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">81</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0044__list-item__L82">
+        <source>b. OTC</source>
+        <target>b. de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">82</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0045__list-item__L83">
+        <source>c. brand name</source>
+        <target>c. de marca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">83</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0046__list-item__L84">
+        <source>d. prescription</source>
+        <target>d. recetados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">84</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0047__list-item__L86">
+        <source>Fentanyl is a(n)</source>
+        <target>El fentanilo es un</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">86</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0048__list-item__L87">
+        <source>a. stimulant</source>
+        <target>a. estimulante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">87</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0049__list-item__L88">
+        <source>b. opioid</source>
+        <target>b. opioide</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">88</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0050__list-item__L89">
+        <source>c. hallucinogen</source>
+        <target>c. alucinógeno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">89</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0051__list-item__L90">
+        <source>d. inhalant</source>
+        <target>d. inhalante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">90</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0052__list-item__L92">
+        <source>What is the fastest-growing drug problem in the United States affecting teens&apos; mental and physical health?</source>
+        <target>¿Cuál es el problema de drogas que más rápido está creciendo en los Estados Unidos que afecta la salud mental y física de los adolescentes?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">92</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0053__list-item__L93">
+        <source>a. OTC drugs</source>
+        <target>a. medicamentos de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">93</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0054__list-item__L94">
+        <source>b. illicit drugs</source>
+        <target>b. drogas ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">94</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0055__list-item__L95">
+        <source>c. prescription drugs</source>
+        <target>c. medicamentos recetados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">95</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0056__list-item__L96">
+        <source>d. hallucinogenic drugs</source>
+        <target>d. drogas alucinógenas</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">96</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0057__list-item__L98">
+        <source>Drugs that stimulate, depress, or cause hallucinations are \_\_\_\_\_\_\_\_\_\_\_\_\_\_ drugs.</source>
+        <target>Los fármacos que estimulan, deprimen o causan alucinaciones se llaman fármacos \_\_\_\_\_\_\_\_\_\_\_\_\_\_.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">98</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0058__list-item__L99">
+        <source>a. illicit</source>
+        <target>a. ilegales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">99</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0059__list-item__L100">
+        <source>b. prescription</source>
+        <target>b. recetados</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">100</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0060__list-item__L101">
+        <source>c. stimulant</source>
+        <target>c. estimulante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">101</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0061__list-item__L102">
+        <source>d. OTC</source>
+        <target>d. de venta libre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">102</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0062__list-item__L104">
+        <source>This category of drugs is composed of both legal and illicit drugs.</source>
+        <target>Esta categoría de drogas está compuesta tanto de drogas legales como ilegales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">104</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0063__list-item__L105">
+        <source>a. inhalants</source>
+        <target>b. inhalantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">105</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0064__list-item__L106">
+        <source>b. opioids</source>
+        <target>b. opioides</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">106</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0065__list-item__L107">
+        <source>c. club drugs</source>
+        <target>c. drogas de club</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">107</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0066__list-item__L108">
+        <source>d. depressants</source>
+        <target>d. depresores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">108</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0067__list-item__L110">
+        <source>Meth is a(n)</source>
+        <target>La meta es un</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">110</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0068__list-item__L111">
+        <source>a. stimulant</source>
+        <target>a. estimulante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">111</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0069__list-item__L112">
+        <source>b. opioid</source>
+        <target>b. opioide</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">112</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0070__list-item__L113">
+        <source>c. hallucinogen</source>
+        <target>c. alucinógeno</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">113</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0071__list-item__L114">
+        <source>d. depressant</source>
+        <target>d. depresor</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">114</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0072__list-item__L116">
+        <source>Rubber cement, hair spray, gasoline, and nail polish remover are examples of</source>
+        <target>Pegamento de caucho, laca en spray, gasolina y removedor de esmalte de uñas son ejemplos de</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">116</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0073__list-item__L117">
+        <source>a. stimulants</source>
+        <target>a. estimulantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">117</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0074__list-item__L118">
+        <source>b. inhalants</source>
+        <target>b. inhalantes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">118</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0075__list-item__L119">
+        <source>c. hallucinogens</source>
+        <target>c. alucinógenos</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">119</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0076__list-item__L120">
+        <source>d. depressants</source>
+        <target>d. depresores</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">120</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0077__h2__L122">
+        <source>Project-Based Learning: Reducing Prescription Drug Use in High School Students</source>
+        <target>Aprendizaje basado en proyectos: Reducir el consumo de medicamentos recetados en alumnos de escuela preparatoria</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">122</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0078__h3__L124">
+        <source>What to Remember</source>
+        <target>Qué recordar</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">124</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0079__paragraph__L126">
+        <source>Prescription drugs are designed to treat specific illnesses and conditions. Abuse of prescription drugs can be deadly.</source>
+        <target>Los medicamentos recetados están diseñados para tratar enfermedades y afecciones específicas. El abuso de medicamentos recetados puede ser mortal.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">126</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0080__h3__L128">
+        <source>Who It Is For</source>
+        <target>Para quién es</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">128</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0081__paragraph__L130">
+        <source>Adult family members, community members, and peers.</source>
+        <target>Miembros adultos de la familia, miembros de la comunidad y pares.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">130</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0082__h3__L132">
+        <source>Why It Is Important</source>
+        <target>Por qué es importante</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">132</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0083__paragraph__L134">
+        <source>The use of prescription drugs, other than prescribed, by teens is the fastest-growing drug problem in the United States, affecting teens&apos; mental and physical health.</source>
+        <target>El consumo de medicamentos recetados, de manera diferente a la indicada, por parte de adolescentes es el problema de drogas que más rápido está creciendo en los Estados Unidos, y afecta la salud mental y física de los adolescentes.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">134</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0084__h3__L136">
+        <source>What to Do</source>
+        <target>Qué hacer</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">136</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0085__paragraph__L138">
+        <source>Create a multimedia presentation on the use of prescription drugs in high school to present at a school board meeting.</source>
+        <target>Elabora una presentación multimedia sobre el consumo de medicamentos recetados en la escuela preparatoria para presentarla en una reunión del consejo escolar.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">138</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0086__h3__L140">
+        <source>How to Do It</source>
+        <target>Cómo hacerlo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">140</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0087__paragraph__L142">
+        <source>Work in a small team of three to five students. Conduct online research about prescription drug use by high school students to get the information you will need for your presentation. Remember to use valid and reliable resources when gathering information.</source>
+        <target>Trabaja en un grupo pequeño de tres a cinco alumnos. Investiga en Internet sobre el consumo de medicamentos recetados por parte de alumnos de la escuela preparatoria para obtener la información que necesitarás para la presentación. Recuerda utilizar recursos válidos y confiables cuando recoges información.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">142</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0088__paragraph__L144">
+        <source>Create a presentation that addresses the following questions, uses multimedia (e.g., PowerPoint), and involves active participation by everyone in your group.</source>
+        <target>Elabora una presentación que trate las siguientes preguntas, en la que se utilice multimedia (ej., PowerPoint) e involucre la participación activa de todos en tu grupo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">144</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0089__list-item__L146">
+        <source>Where do students get prescription drugs?</source>
+        <target>¿Dónde obtienen los alumnos los medicamentos recetados?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">146</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0090__list-item__L147">
+        <source>Why are students using prescription drugs?</source>
+        <target>¿Por qué los alumnos consumen medicamentos recetados?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">147</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0091__list-item__L148">
+        <source>Which prescription drugs are most commonly used by students?</source>
+        <target>¿Cuáles son los medicamentos recetados que más consumen los alumnos?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">148</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0092__list-item__L149">
+        <source>What are the signs you may see if students are using prescription drugs, other than prescribed?</source>
+        <target>¿Cuáles son las señales que puedes ver si los alumnos están consumiendo medicamentos recetados de manera diferente a la indicada?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">149</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0093__list-item__L150">
+        <source>What are some possible consequences of using prescription drugs, other than prescribed?</source>
+        <target>¿Cuáles son las posibles consecuencias de consumir medicamentos recetados de manera diferente a la indicada?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">150</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0094__list-item__L151">
+        <source>Provide statistics, if possible, on prescription drug use by high school students.</source>
+        <target>Proporciona estadísticas, en la medida de lo posible, sobre el consumo de medicamentos recetados por parte de alumnos de escuela preparatoria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">151</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0095__list-item__L152">
+        <source>Note that prescription drug use can lead to a substance use disorder.</source>
+        <target>Menciona que el consumo de medicamentos recetados puede llevar a un trastorno por consumo de sustancias tóxicas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">152</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0096__list-item__L153">
+        <source>Provide additional resources.</source>
+        <target>Proporciona recursos adicionales.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">153</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0097__list-item__L154">
+        <source>Add additional information as needed.</source>
+        <target>Agrega información adicional según sea necesario.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">154</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0098__paragraph__L156">
+        <source>Practice your presentation so you can present without reading directly off your slides or notecards. Ask the people at the board meeting to make a plan of action to help reduce the use of prescription drugs in high school students.</source>
+        <target>Practica tu presentación para que puedas presentarla sin leerla directamente de las diapositivas o de tarjetas con apuntes. Solicita a las personas presentes en la reunión del consejo que diseñen un plan de acción para ayudar a reducir el consumo de medicamentos recetados entre los alumnos de escuela preparatoria.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">156</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0099__h2__L158">
+        <source>Cross-Curricular Connections: Social Studies</source>
+        <target>Conexiones intercurriculares: Estudios sociales</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">158</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-13-review__0100__paragraph__L160">
+        <source>Research the history of a prescription drug that you or someone in your family has taken, or that you learned about in this lesson. Include information on how they have been controlled or regulated over the decades. Once you have your information, create a time line that shows how things have changed and evolved over time.</source>
+        <target>Investiga los antecedentes de un medicamento recetado que tú o alguien de tu familia haya tomado, o que hayas aprendido en esta lección. Incluye información sobre cómo se controlaron o regularon a lo largo de las décadas. Una vez que tengas la información, realiza una línea de tiempo que muestre cómo cambiaron y evolucionaron las cosas a lo largo del tiempo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-13-review.md</context>
+          <context context-type="linenumber">160</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

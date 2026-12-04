@@ -1,0 +1,44 @@
+{
+  "lesson": "10.1",
+  "title": "Entender la conducta violenta",
+  "reviewingConcepts": [
+    {
+      "answers": [
+        "conducta"
+      ]
+    },
+    {
+      "answers": [
+        "emocional"
+      ]
+    },
+    {
+      "answers": [
+        "delincuente"
+      ],
+      "accepts": [
+        "victimario"
+      ]
+    },
+    {
+      "answers": [
+        "prejuicio"
+      ]
+    },
+    {
+      "answers": [
+        "intolerancia"
+      ]
+    },
+    {
+      "answers": [
+        "testigo"
+      ]
+    },
+    {
+      "answers": [
+        "respeto"
+      ]
+    }
+  ]
+}

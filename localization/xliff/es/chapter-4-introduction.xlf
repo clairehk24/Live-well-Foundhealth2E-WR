@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2">
+  <file original="content/lessons/chapter-4-introduction.md" source-language="en" target-language="es" datatype="plaintext">
+    <body>
+      <trans-unit id="chapter-4-introduction__0001__h1__L8">
+        <source>Chapter 4: Food and Your Health</source>
+        <target>Capítulo 4: La alimentación y tu salud</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0002__paragraph__L10">
+        <source>**LESSON 4.1** Understanding Foods and Nutrients</source>
+        <target>**LECCIÓN 4.1** Entender los alimentos y los nutrientes</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0003__paragraph__L11">
+        <source>**LESSON 4.2** Energy Balance, Hunger, and Appetite</source>
+        <target>**LECCIÓN 4.2** Equilibrio energético, hambre y apetito</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0004__paragraph__L12">
+        <source>**LESSON 4.3** Tips and Tools for Eating Well</source>
+        <target>**LECCIÓN 4.3** Consejos y herramientas para comer bien</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0005__paragraph__L13">
+        <source>**LESSON 4.4** The Digestive and Urinary Systems</source>
+        <target>**LECCIÓN 4.4** Los sistemas digestivo y urinario</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0006__paragraph__L14">
+        <source>**LESSON 4.5** Making Healthy Nutrition Decisions</source>
+        <target>**LECCIÓN 4.5** Tomar decisiones nutricionales saludables</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0007__image-alt__L19">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0008__h2__L23">
+        <source>Understanding My Health: Is My Diet Healthy?</source>
+        <target>Entender mi salud: ¿Mi dieta es saludable?</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">23</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0009__paragraph__L25">
+        <source>In order to help you make good dietary choices, you need to first understand your current habits. Complete the following self-assessment to help you understand your choices so that you can consider changing them if needed. Answer each question in the following chart by selecting the response that is most accurate for you. When you are done, add up your points. The closer you are to 30 points, the healthier your diet is.</source>
+        <target>Para ayudarte a tomar buenas decisiones alimentarias, primero debes comprender tus hábitos actuales. Completa la siguiente autoevaluación para ayudarte a comprender tus opciones, de modo que puedas considerar cambiarlas si es necesario. Responde cada pregunta en la siguiente tabla seleccionando la respuesta que sea más acertada para ti. Cuando hayas terminado, suma tus puntos. Cuanto más cerca estés de 30 puntos, más saludable será tu dieta.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0010__table-cell__L29">
+        <source>Always</source>
+        <target>Siempre</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0011__table-cell__L29">
+        <source>Sometimes</source>
+        <target>A veces</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0012__table-cell__L29">
+        <source>Never</source>
+        <target>Nunca</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0013__table-cell__L31">
+        <source>I eat at least 5 servings of fruits and vegetables each day.</source>
+        <target>Como al menos 5 porciones de frutas y verduras al día.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0014__table-cell__L32">
+        <source>I eat whole grain bread instead of white bread.</source>
+        <target>Como pan integral en lugar de pan blanco.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">32</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0015__table-cell__L33">
+        <source>I avoid fried foods like chips, fries, and fried meat.</source>
+        <target>Evito los alimentos fritos como papas fritas y carnes fritas.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">33</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0016__table-cell__L34">
+        <source>I choose meat substitutes like nuts, beans, and seeds or choose leaner meats like chicken, fish, and turkey.</source>
+        <target>Elijo sustitutos de la carne, como frutos secos, frijoles y semillas o elijo carnes más magras, como pollo, pescado y pavo.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">34</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0017__table-cell__L35">
+        <source>I choose healthy fats like fish, nuts, and avocados.</source>
+        <target>Elijo grasas saludables, como pescado, frutos secos y aguacates.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">35</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0018__table-cell__L36">
+        <source>I drink at least 8 cups (64 ounces) of water each day.</source>
+        <target>Bebo al menos 8 vasos (64 onzas) de agua todos los días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">36</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0019__table-cell__L37">
+        <source>I avoid drinking soda or energy drinks that contain sugar and caffeine.</source>
+        <target>Evito beber refrescos o bebidas energizantes que contengan azúcar y cafeína.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">37</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0020__table-cell__L38">
+        <source>I eat only until I am satisfied and avoid overeating.</source>
+        <target>Solo como hasta que estoy satisfecho y evito comer en exceso.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">38</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0021__table-cell__L39">
+        <source>I limit processed baked goods like cakes, muffins, and sweet breads.</source>
+        <target>Limito los productos horneados procesados como pasteles, muffins y panes dulces.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">39</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0022__table-cell__L40">
+        <source>I eat a healthy breakfast every day.</source>
+        <target>Como un desayuno saludable todos los días.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">40</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0023__paragraph__L42">
+        <source>My score for Is My Diet Healthy? = \_\_\_\_\_\_\_\_\_\_\_\_\_\_ (total number of points)</source>
+        <target>Mi puntaje para ¿Mi dieta es saludable? = \_\_\_\_\_\_\_\_\_\_\_\_\__ (cantidad total de puntos)</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">42</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0024__h2__L46">
+        <source>Chapter Overview</source>
+        <target>Descripción general del capítulo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">46</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0025__image-alt__L50">
+        <source>Decorative</source>
+        <target>Decorativo</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">50</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="chapter-4-introduction__0026__paragraph__L54">
+        <source>Food is fuel for your body. Just as a car needs gas or your cell phone needs power to run, your body needs food to function. The types of foods you eat will determine how well your body works, performs, and ages. The habits you create as a young adult will have an impact on your nutrition choices throughout your life. This means that making good food choices and building healthy nutrition habits now is extra important.</source>
+        <target>La comida es combustible para tu cuerpo. Así como un automóvil necesita gasolina o tu teléfono celular necesita energía para funcionar, tu cuerpo necesita alimentos. Los tipos de alimentos que consumes determinarán cómo funciona, se desempeña y envejece tu cuerpo. Los hábitos que creas cuando eres un adulto joven tendrán un impacto en tus opciones nutricionales durante toda tu vida. Esto significa que ahora es muy importante hacer buenas elecciones de alimentos y desarrollar hábitos de nutrición saludables.</target>
+
+        <context-group purpose="location">
+          <context context-type="sourcefile">chapter-4-introduction.md</context>
+          <context context-type="linenumber">54</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
